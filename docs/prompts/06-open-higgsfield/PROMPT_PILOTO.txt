@@ -1,0 +1,18 @@
+Use a skill video-director para planejar um vídeo de tecnologia de
+10 segundos, vertical, sem exibir meu nome, idade ou profissão.
+Conceito: uma ideia abstrata se transforma em um produto digital.
+Visual: azul profundo, preto e luz ciano; três planos simples.
+Sem narração nesta primeira versão.
+
+Primeiro faça preflight do ComfyUI e informe os modelos e nós ausentes,
+compatibilidade com a GPU, armazenamento e estimativa de consumo.
+Não baixe pesos nem inicie renderizações pagas sem minha confirmação.
+
+Proponha roteiro e storyboard. Depois, gere uma única imagem de referência
+para revisão. Após aprovação, faça um teste curto de movimento antes
+de produzir o vídeo inteiro. Preserve os parâmetros do teste.
+
+Defina movimento, luz, câmera e som por plano. Evite texto dentro das
+imagens geradas; deixe espaço para adicionarmos títulos no Remotion.
+Entregue os clipes, configurações e uma montagem de prévia.
+Liste falhas e verificações não realizadas, sem prometer consistência facial.

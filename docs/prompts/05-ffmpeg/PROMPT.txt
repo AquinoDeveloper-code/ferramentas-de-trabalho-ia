@@ -1,0 +1,17 @@
+Faça uma auditoria do FFmpeg somente na pasta deste projeto.
+Identifique versão, caminho e recursos dos executáveis usados pelo Terminal
+e pelas dependências. Não atualize programas nem substitua binários
+embutidos automaticamente.
+
+Liste chamadas com -vsync e -filter_complex_script, explicando quais
+precisam mudar para a versão-alvo. Proponha o fps_mode adequado a cada
+caso e preserve a intenção de sincronização.
+
+Antes de alterar, faça backup ou use o controle de versão. Aplique mudanças
+apenas nos arquivos do projeto que precisem delas. Rode testes curtos com
+saídas novas e confira duração, frames, áudio e imagem. Não sobrescreva
+arquivos originais.
+
+Verifique drawvg e whisper antes de sugerir exemplos. Se faltarem, explique
+as dependências. Não prometa ganhos de desempenho de GPU sem medir na
+máquina local. Ao final, apresente alterações, testes e limitações.

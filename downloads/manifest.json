@@ -1,0 +1,22 @@
+[
+  {
+    "file": "editor-de-capas.zip",
+    "bytes": 7190,
+    "sha256": "23969c2b66e0041e822bdfa398f680b3800441f248c07d8f4fd2c1479d66c4e1"
+  },
+  {
+    "file": "motion-remotion.zip",
+    "bytes": 1032172,
+    "sha256": "57efe0d16464a761c74f96c0d6ec442c61908159d869d5ea7880d8faea8c631a"
+  },
+  {
+    "file": "npc-memory-lab.zip",
+    "bytes": 17459,
+    "sha256": "5fddf25ea7150055fb3e1626b58d9d8d060fe808be3d0781ba44760e67678538"
+  },
+  {
+    "file": "colecao-publica-completa.zip",
+    "bytes": 4360063,
+    "sha256": "29e40f114527139f07de2bb72ca59e67022b94c81053eee0659e9cfddc1ab34c"
+  }
+]

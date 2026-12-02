@@ -1,0 +1,18 @@
+Quero criar um filme de 15 segundos para Instagram em 1080 x 1920.
+Use Lemo-Opuscar e me ajude a escolher um estilo na galeria oficial.
+Tema: transformar uma ideia em um produto de software.
+Público: empreendedores interessados em tecnologia.
+Identidade: preto, azul profundo e um destaque em ciano.
+Não exiba nome, idade nem outras informações pessoais.
+
+Antes de programar, proponha um storyboard com quatro cenas.
+Para cada cena, descreva a mensagem, o movimento, o ponto de luz,
+o enquadramento da câmera e os efeitos sonoros.
+Use aceleração e desaceleração intencionais. Quando adequado,
+inclua preparação da ação e movimento secundário.
+Mantenha os textos curtos e legíveis em uma tela de celular.
+Não acrescente narração por padrão; proponha a opção separadamente.
+
+Primeiro renderize um teste de três segundos para eu revisar.
+Depois da revisão, gere o filme completo e salve o MP4 em Exportações,
+junto com os arquivos editáveis e uma explicação de como trocar o tema.

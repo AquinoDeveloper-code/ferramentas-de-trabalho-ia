@@ -1,0 +1,25 @@
+Quero explorar possíveis reações a uma ideia de software, sem tratar
+agentes de IA como clientes reais.
+
+Ideia: [DESCREVA A SOLUÇÃO].
+Público: [QUEM ENFRENTA O PROBLEMA].
+Preço hipotético: [VALOR E FORMA DE COBRANÇA].
+Alternativas atuais: [COMO RESOLVEM HOJE].
+Evidências disponíveis: [LINKS OU DOCUMENTOS].
+
+Antes de iniciar, apresente as suposições, o número de agentes, as rodadas,
+as limitações e a estimativa de consumo, quando disponível. Proponha
+um piloto pequeno e aguarde minha confirmação desse orçamento.
+
+Inclua perfis favoráveis, indiferentes e céticos, fundamentados nos
+materiais fornecidos. Não invente dados de mercado para preencher lacunas.
+
+No relatório, separe:
+- Objeções e dúvidas geradas na simulação.
+- O que está apoiado nos documentos fornecidos.
+- Hipóteses sensíveis ao modelo, à população e ao preço assumidos.
+- Cinco perguntas para entrevistar pessoas reais.
+- Um teste simples de interesse e um de disposição a pagar.
+
+Se mostrar percentuais, identifique-os como resultados exclusivos desta
+simulação. Não interprete como intenção de compra da população real.

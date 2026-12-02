@@ -1,0 +1,65 @@
+NPC MEMORY LAB — FERRAMENTA LOCAL
+
+COMEÇAR NO MACBOOK
+1. Extraia o ZIP.
+2. Abra index.html no Safari ou Chrome. Não precisa instalar Node para usar.
+3. Clique em Exemplo guiado para ver uma agressão com uma testemunha.
+4. Clique nos NPCs e compare memórias, medo, confiança e ressentimento.
+5. Avance turnos e troque a região do jogador para observar encontros.
+6. Exporte o save JSON antes de fechar e importe para continuar depois.
+
+A interface tenta salvar no armazenamento local do navegador. Alguns
+navegadores restringem esse recurso em arquivos locais; a exportação JSON
+é o mecanismo portátil. Importar ou Novo mundo substitui o estado aberto.
+Guarde uma exportação se quiser preservar a partida anterior.
+
+O QUE FUNCIONA
+- 20 NPCs determinísticos, distribuídos por três regiões e facções.
+- Traços de coragem, lealdade e ambição; recursos abstratos.
+- Ajuda, agressão, roubo, misericórdia e morte.
+- Conhecimento somente para o alvo e testemunhas selecionadas.
+- Até dez memórias por NPC, com memórias temporárias e duradouras.
+- Decisão por utilidade: confrontar, evitar, negociar, buscar ajuda, esperar.
+- Diretor que registra encontros na região correta e limita frequência.
+- Importar/exportar o estado inteiro e reprodução determinística do núcleo.
+
+LIMITES EXPLÍCITOS
+É um laboratório de regras e dados, não um jogo 3D nem plugin pronto para
+Unity, Unreal ou Godot. Encontro é um registro: não há combate, navegação,
+diálogo gerado, propagação de rumores ou guerra de facções implementados.
+Buscar ajuda é uma intenção; não gera aliados automaticamente.
+Cada personagem tem um vínculo simples com outro. Famílias não são simuladas.
+Testemunhas são escolhidas manualmente; não há teste de visão ou audição.
+A engine aceita testemunhas informadas pelo integrador, mesmo de outra região;
+a interface só oferece quem está na região do alvo.
+
+Duas ações iguais registradas separadamente são dois acontecimentos.
+A mesma testemunha duplicada na lista de um evento é deduplicada.
+Misericórdia e morte preservam memória; não implementamos reanimação.
+Memória excedente é descartada pela mais antiga, mesmo se for duradoura.
+Os pesos e cooldowns são parâmetros iniciais de demonstração, não balanceamento final.
+
+ARQUIVOS
+engine.js — núcleo original, sem dependências, também utilizável em Node.
+app.js — interface, importação/exportação e armazenamento local.
+index.html e style.css — painel local.
+exemplo-save.json — estado de demonstração para importar.
+test-engine.cjs — testes do núcleo, execute node test-engine.cjs.
+INTEGRACAO.txt — contrato e orientações para adaptar ao seu game.
+LICENSE.txt — licença MIT desta implementação original.
+
+VERIFICAÇÃO
+Passaram testes do núcleo para determinismo, alvo/testemunha, ausência de
+conhecimento global, deduplicação de testemunhas, morte, limites, utilidade,
+cooldowns, região, decaimento e continuação após salvar/carregar.
+JavaScript da interface passou na checagem de sintaxe.
+O ambiente não disponibilizou a rota de navegador exigida para QA visual;
+não foi possível concluir teste interativo da interface nesta entrega.
+A integração em uma engine de jogo ainda não foi realizada.
+
+REFERÊNCIAS
+Mod enRAGE: https://www.nexusmods.com/reddeadredemption2/mods/10967
+Estudo não oficial: https://github.com/r-metal/enrage-decomped
+Este projeto NÃO contém código, assets, falas nem dependências desses mods.
+Não é uma reprodução exata do sistema deles e não tem vínculo com seus autores.
+Não usa rede, APIs pagas, IA generativa ou contas de terceiros.

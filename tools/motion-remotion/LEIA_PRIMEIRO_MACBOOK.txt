@@ -1,0 +1,75 @@
+MVP — PULSO / MOTION STUDIO
+
+O QUE É
+Vídeo demonstrativo de 15 segundos, vertical 1080 x 1920, 30 fps.
+Marca fictícia PULSO. Textos, animações e trilha sintetizada criados para
+a demonstração. Inspirado na linguagem visual da referência, com conteúdo
+próprio. Não é a skill particular do autor do Reel.
+
+1. ASSISTIR
+Abra output/mvp.mp4 com QuickTime ou outro reprodutor de MP4.
+Não precisa instalar programas para assistir ao vídeo pronto.
+
+2. LEVAR AO MACBOOK
+Baixe e extraia o ZIP. Mova a pasta motion-mvp para Documentos.
+Caminho sugerido: ~/Documents/motion-mvp
+O projeto não foi instalado automaticamente no seu Mac.
+
+3. EDITAR COM CLAUDE CODE
+Selecione a pasta motion-mvp como projeto local no Claude Code.
+Envie:
+
+“Este é meu projeto Remotion. Leia LEIA_PRIMEIRO_MACBOOK.txt e
+src/config.js. Verifique se Node.js está disponível, instale as
+dependências com npm ci e abra a prévia com npm run studio.
+Adapte a marca, as cores e os textos para minha empresa, preservando
+a legibilidade em 1080 x 1920. Confira cada cena e o áudio, apresente
+uma prévia e exporte o MP4 com npm run render.”
+
+4. USAR PELO TERMINAL
+Instale Node.js LTS pelo site oficial https://nodejs.org se necessário.
+Abra Terminal e execute uma linha de cada vez:
+
+cd ~/Documents/motion-mvp
+npm ci
+npm run studio
+
+O Remotion informa um endereço local para a prévia no navegador.
+Para gerar o MP4, use outro Terminal na mesma pasta:
+
+npm run render
+
+O vídeo será salvo em output/mvp.mp4, substituindo a exportação anterior.
+A primeira renderização pode baixar um navegador compatível.
+
+5. ONDE PERSONALIZAR
+src/config.js -> marca, cores, frases e chamada final.
+src/index.jsx -> cenas, duração, movimentos e composição.
+src/style.css -> fonte e estilo geral.
+public/trilha.wav -> trilha sintetizada do MVP.
+public/MotionSans.ttf -> fonte incluída, DejaVu Sans Bold.
+output/ -> vídeo pronto e prévia.
+
+Textos muito maiores podem exigir reduzir a fonte em src/index.jsx.
+O MVP usa cinco cenas fixas; ainda não há formulário nem geração em lote.
+A edição é feita por código ou com auxílio do Claude Code.
+Você pode reutilizar a trilha desta demonstração nos vídeos do projeto.
+Para gerar novamente a mesma trilha, execute python3 criar_audio.py.
+Nenhum serviço de IA é chamado pelo projeto durante a reprodução.
+
+6. ROTEIRO / TEMPOS
+00:00–00:02,5 — Uma ideia. Objeto geométrico em movimento.
+00:02,5–00:05 — Tire do papel. Seta e cartão animados.
+00:05–00:08 — Texto. Ritmo. Impacto. Barras pulsantes.
+00:08–00:11,5 — Um fluxo. Infinitas possibilidades. Etapas em cartões.
+00:11,5–00:15 — Faça sua marca mover. Encerramento PULSO.
+
+7. REFERÊNCIAS E LIMITES
+Referência de formato: https://www.instagram.com/reel/DfuR0rStafF/
+Remotion: https://www.remotion.dev/docs/
+Skills oficiais: https://www.remotion.dev/docs/ai/skills
+O projeto foi renderizado e conferido no ambiente desta conversa.
+A instalação no seu MacBook depende do Node.js e das condições locais.
+Confira os termos e a licença do Remotion para seu tipo de uso:
+https://www.remotion.dev/license
+A licença da fonte incluída está em FONT-LICENSE.txt.

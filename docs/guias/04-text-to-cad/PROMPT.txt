@@ -1,0 +1,24 @@
+Use text-to-cad para criar um suporte de mesa para celular na horizontal.
+É um protótipo de baixa consequência, sem aplicação estrutural crítica.
+
+Dados que vou fornecer:
+- Dimensões do celular com capa: [LARGURA x ALTURA x ESPESSURA] mm.
+- Peso: [VALOR] g.
+- Inclinação desejada: [ÂNGULO OU PREFERÊNCIA].
+- Material: [MATERIAL].
+- Impressora e bico, se conhecidos: [MODELO E DIÂMETRO].
+
+Não invente medidas ausentes; apresente as perguntas necessárias.
+Proponha um design paramétrico com base estável, acesso ao conector,
+folga para a capa e cantos arredondados.
+
+Mostre primeiro as dimensões propostas e uma prévia. Depois da revisão,
+gere o script editável e exporte STEP e STL ou 3MF.
+
+Verifique a geometria e a adequação à impressão. Explique limitações.
+Se fizer simulação de esforços, registre material, cargas, restrições e
+hipóteses sobre a impressão. Não declare a peça certificada ou validada
+fisicamente com base apenas na simulação.
+
+Não conecte à impressora, não envie trabalhos nem inicie fabricação.
+Prepare os arquivos para eu revisar antes de qualquer ação física.

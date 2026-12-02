@@ -1,0 +1,18 @@
+# Estado e limitações
+
+[Wiki inicial](../../README.md)
+
+| Entrega | Disponível | Validação | Pendente |
+|---|---|---|---|
+| Editor de capas | Foto, texto, recorte fornecido, PNG e configurações | Sintaxe | Teste interativo completo; IA e recorte automático |
+| Remotion | Projeto e demo original de 15 s | MP4 renderizado, frames conferidos e arquivo decodificado | Novos estilos dos guias e edição de gravações reais |
+| NPC Memory Lab | Regras, painel, eventos e save | Testes determinísticos do núcleo e sintaxe | QA interativo, sensores, engine, combate e navegação |
+| Onze guias | Documentos e prompts | Leitura dos materiais e fontes na data indicada | Instalação de ferramentas externas e atualização de versões |
+
+## O que os testes não provam
+
+Passar testes do núcleo NPC não valida navegação, multiplayer ou comportamento em um jogo completo. Conferir um MP4 não valida todas as configurações de Mac. Ter um guia não significa possuir licença ou instalador de um produto comercial.
+
+## Documentos históricos
+
+Os textos originais preservam contexto de uma conversa de desenvolvimento. Frases como “já entregue”, “nosso MVP” e referências a ZIPs antigos apontam para esse histórico. Para caminhos atuais, use o README deste repositório e os READMEs em `tools/`.

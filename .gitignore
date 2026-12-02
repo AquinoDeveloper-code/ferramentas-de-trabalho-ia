@@ -1,0 +1,17 @@
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+*.zip
+.npm/
+.cache/
+modelos/
+save*.json
+npc-memory-save.json
+tools/motion-remotion/output/

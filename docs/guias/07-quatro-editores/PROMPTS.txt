@@ -1,0 +1,23 @@
+HERK — EDIÇÃO
+Use edit-video para analisar [ARQUIVO]. Faça transcrição com tempos e
+proponha cortes de pausas e repetições, preservando os exemplos e o sentido.
+Mostre a lista antes de renderizar. Use gravações existentes e não gere
+assets pagos sem me consultar. Salve um rascunho em Exportacoes.
+
+OPENFILM — AJUSTES VISUAIS
+Monte um vídeo vertical de 30 segundos com [ARQUIVOS]. Proponha a sequência,
+organize clips, legendas e áudio em um projeto editável. Mostre o rascunho
+antes de exportar. Quero poder mover títulos e ajustar cortes na timeline.
+Não altere os originais nem publique o resultado.
+
+OPENMONTAGE — REAPROVEITAMENTO
+Analise [VIDEO LONGO] e proponha três trechos de 20 a 45 segundos, com
+início, fim, gancho fiel e mensagem completa. Identifique os tempos na
+fonte e explique cada escolha. Primeiro confira qual pipeline e quais
+provedores realmente estão disponíveis. Não ative serviços pagos sozinho.
+
+HYPERFRAMES — GRÁFICOS
+Crie um trecho vertical de dez segundos para explicar [CONCEITO], usando
+texto curto, um gráfico simples e movimento intencional. Use dados que
+eu fornecer, sem inventar estatísticas. Mostre storyboard, valide a
+composição e entregue MP4 e projeto editável após revisar áudio e imagem.

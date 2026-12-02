@@ -1,0 +1,26 @@
+{
+  "status": "especificacao ilustrativa, nao implementada",
+  "tema": "pedido entre celular e servidor",
+  "durationSeconds": 10,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "styles": [
+    {
+      "id": "volume",
+      "implementationSuggestion": "geometria Three.js ou Blender"
+    },
+    {
+      "id": "papel",
+      "implementationSuggestion": "SVG e camadas"
+    },
+    {
+      "id": "linhas",
+      "implementationSuggestion": "SVG e animacao de traco"
+    },
+    {
+      "id": "pontos",
+      "implementationSuggestion": "Canvas ou SVG, pontos deterministicos"
+    }
+  ]
+}

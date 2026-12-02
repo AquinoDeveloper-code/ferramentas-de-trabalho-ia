@@ -1,0 +1,31 @@
+ESTÚDIO DE CAPAS — MVP LOCAL PARA MACBOOK
+
+1. Extraia o ZIP e abra index.html com Safari ou Chrome.
+2. Escolha uma foto em JPG, PNG ou WebP. Se o iPhone fornecer HEIC,
+   converta para JPEG ou PNG no app Pré-Visualização antes de carregar.
+3. Escreva o título (uma linha por bloco), selecione cores e ajuste a foto.
+4. Para profundidade, carregue um recorte da pessoa com transparência.
+   No Mac, use uma ferramenta de remoção de fundo e salve como PNG.
+   Ajuste escala e posição do recorte sobre a foto de fundo.
+5. Clique em Baixar capa PNG. O resultado vai para Downloads conforme
+   as configurações do seu navegador.
+
+O QUE ESTÁ INCLUÍDO
+- Editor local com foto, título, cores, três formatos e recorte opcional.
+- Exportação PNG em resolução completa.
+- Salvar e reabrir configurações JSON (não inclui as fotos).
+- Código do editor local. Fotos pessoais não são distribuídas.
+
+IMPORTANTE
+Este MVP monta composições com imagens fornecidas. Não gera imagens
+com IA, não modifica rostos e não remove fundos automaticamente.
+Não exporta vídeo. Use uma foto original sem letras para criar novas composições.
+O editor funciona offline, não faz upload e não exige conta ou instalação.
+Os arquivos carregados ficam na memória da aba; recarregar a página
+limpa as fotos. Guarde seus originais e exporte o resultado antes de fechar.
+
+PARA DESENVOLVER
+index.html contém a interface. app.js contém o desenho no Canvas e a
+exportação. É possível conectá-lo depois a um backend de geração de
+imagens, recorte ou renderização Remotion. Nenhuma API ou chave foi
+incluída neste pacote.

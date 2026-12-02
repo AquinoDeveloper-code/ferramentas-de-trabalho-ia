@@ -1,0 +1,17 @@
+Use Last30Days para pesquisar automação com IA e ferramentas de software
+para pequenos negócios brasileiros nos últimos 30 dias.
+
+Antes de pesquisar, informe quais fontes estão disponíveis, quais exigem
+configuração e qual intervalo de datas será coberto.
+
+Entregue:
+1. Cinco assuntos recorrentes com links e datas.
+2. Problemas concretos relatados por usuários, separando evidência de hipótese.
+3. Dez ideias de vídeos curtos com gancho, público e mensagem central.
+4. Três hipóteses de produto e um teste barato para cada uma.
+5. Limitações, fontes não consultadas e dados inconclusivos.
+
+Não prometa viralização. Não invente dados. Se afirmar crescimento,
+explique com qual período comparou e se os critérios são equivalentes.
+Priorize materiais em português, mas indique quando faltarem evidências
+locais e use referências internacionais de forma explícita.

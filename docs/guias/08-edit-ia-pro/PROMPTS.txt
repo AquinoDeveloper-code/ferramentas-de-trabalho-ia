@@ -1,0 +1,27 @@
+Analise esta referência apenas para estudar sua linguagem visual.
+Liste tipografia, cores, duração dos planos, enquadramento, ritmo,
+legendas, movimentos e efeitos sonoros que conseguir identificar.
+Diga o que não foi possível observar. Não invente fontes ou parâmetros.
+
+Proponha uma folha de estilo própria para um canal de tecnologia, com
+azul profundo, branco e destaque ciano. Não exiba nome, idade nem profissão.
+Mantenha a inspiração no ritmo e na composição, usando texto e assets próprios.
+Mostre um storyboard e uma prévia curta antes de editar todo o material.
+
+7. PROMPT ORIGINAL — EDIÇÃO DO BRUTO
+
+Edite [ARQUIVO] para um vídeo vertical de [DURAÇÃO ALVO] segundos.
+Primeiro confira quais ferramentas e dependências estão disponíveis.
+
+Transcreva com tempos e apresente os cortes propostos. Remova repetições
+claras e pausas que prejudiquem o ritmo, preservando meu significado.
+Quando houver várias tomadas, explique a escolha em vez de decidir
+somente por duração ou pelo fato de ser a última.
+
+Use a folha de estilo revisada, legendas legíveis, áudio equilibrado e
+poucos elementos gráficos úteis. Não invente falas ou dados e não use
+serviços pagos sem informar a necessidade e o custo estimado.
+
+Entregue primeiro uma prévia de cinco a dez segundos. Após revisar,
+gere o rascunho completo. Salve MP4 e projeto editável em Exportacoes,
+sem sobrescrever os originais e sem publicar automaticamente.

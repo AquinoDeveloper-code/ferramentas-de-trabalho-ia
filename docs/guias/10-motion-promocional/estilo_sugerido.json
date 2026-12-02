@@ -1,0 +1,12 @@
+{
+  "observacao": "Valores propostos para recriacao independente, nao extraidos do projeto do autor.",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSeconds": 15,
+  "colors": {
+    "accent": "#E52535",
+    "ink": "#111114",
+    "paper": "#FFFFFF"
+  }
+}

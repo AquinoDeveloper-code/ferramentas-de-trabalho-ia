@@ -1,0 +1,24 @@
+Crie uma cópia do nosso projeto Remotion e adapte para um anúncio vertical
+de 15 segundos, 1080 x 1920, 30 fps, inspirado no ritmo e na hierarquia da
+referência fornecida. Não copie a campanha do iFood nem suas condições.
+
+Use vermelho #E52535, quase preto #111114 e branco #FFFFFF como proposta
+inicial. Coloque um celular com minhas capturas reais como elemento que
+conecta as cenas. Se faltarem capturas, peça os arquivos ou use placeholders
+claramente identificados, sem apresentá-los como produto funcional.
+
+Storyboard:
+0–3: SUA IDEIA. EM AÇÃO.
+3–6: MENOS ETAPAS.
+6–10: MAIS CLAREZA, com dois benefícios reais fornecidos por mim.
+10–13: demonstração ou condição comercial confirmada.
+13–15: marca e chamada para ver a demonstração.
+
+Antes de implementar, proponha composição e movimentos por cena.
+Mostre frames-chave e uma transição de teste antes da exportação completa.
+Use animações suaves, contraste e efeitos sonoros discretos. Não inclua
+estatísticas, preço, desconto ou prazo que eu não tenha fornecido.
+Não exiba nome, idade nem profissão.
+
+Mantenha os originais, entregue MP4 e projeto editável e confira duração,
+legibilidade e áudio. Não publique nem acione serviços pagos sem consulta.

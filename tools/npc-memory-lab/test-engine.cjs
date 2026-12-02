@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict');const E=require('./engine.js');
+let w=E.create(42);assert.equal(w.npcs.length,20);assert.deepEqual(w,E.create(42));
+E.apply(w,'attack','npc-0',['npc-3','npc-3']);assert.equal(w.npcs[0].memories.length,1);assert.equal(w.npcs[3].memories.length,1);assert.equal(w.npcs[1].memories.length,0);assert.equal(w.events[0].witnessIds.length,1);
+const restored=E.validate(JSON.parse(JSON.stringify(w)));assert.deepEqual(restored,w);for(let i=0;i<10;i++)assert.deepEqual(E.step(restored),E.step(w));assert.deepEqual(restored,w);
+let mercy=E.create();E.apply(mercy,'help','npc-0');assert.equal(E.decision(mercy.npcs[0]).action,'negotiate');
+let dead=E.create();E.apply(dead,'kill','npc-0',['npc-3']);for(let i=0;i<10;i++)E.step(dead);assert.ok(!dead.encounters.some(e=>e.npcId==='npc-0'));assert.throws(()=>E.apply(dead,'help','npc-0'));assert.equal(dead.npcs[1].memories.length,0);
+let limits=E.create();for(let i=0;i<30;i++)E.apply(limits,'attack','npc-0');assert.equal(limits.npcs[0].memories.length,10);assert.ok(limits.npcs[0].fear<=100);
+for(let i=0;i<30;i++)E.step(limits);for(let i=1;i<limits.encounters.length;i++)assert.ok(limits.encounters[i].tick-limits.encounters[i-1].tick>=3);
+let regional=E.create();E.apply(regional,'help','npc-1');for(let i=0;i<8;i++)E.step(regional);assert.equal(regional.encounters.length,0);regional.region='Bosque';assert.equal(E.step(regional).npcId,'npc-1');assert.throws(()=>E.validate({version:7}));
+let decay=E.create();E.apply(decay,'attack','npc-0');for(let i=0;i<40;i++)E.step(decay);assert.equal(decay.npcs[0].memories.length,0);assert.equal(E.decision(decay.npcs[0]).action,'wait');
+console.log('OK: identidade determinística, percepção, deduplicação, save/load, morte, decisões, limites, região e decaimento.');
+let bad=E.create();bad.npcs[0].fear=101;assert.throws(()=>E.validate(bad));bad=E.create();bad.npcs[0].memories=[null];assert.throws(()=>E.validate(bad));

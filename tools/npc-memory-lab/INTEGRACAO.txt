@@ -1,0 +1,52 @@
+CONTRATO DO NÚCLEO — ADAPTAR AO SEU GAME
+
+JAVASCRIPT NO NAVEGADOR
+Carregue engine.js com uma tag script. Ele disponibiliza NPCMemory.
+
+NODE
+const E = require('./engine.js');
+let world = E.create(42, 20);
+E.apply(world, 'attack', 'npc-0', ['npc-3']);
+const intention = E.decision(world.npcs[3]);
+const encounter = E.step(world);
+const save = JSON.stringify(world);
+world = E.validate(JSON.parse(save));
+
+MÉTODOS
+create(seed, count) cria estado independente. count usado no laboratório: 20.
+apply(world, type, targetId, witnessIds) registra uma ação do jogador.
+step(world) avança um turno, decai emoções e pode registrar um encontro.
+decision(npc) retorna {action, score, scores, reason}; não executa tarefas.
+validate(parsed) valida um save e retorna o objeto ou lança erro.
+world.region define onde o jogador está antes de chamar step.
+
+DADOS
+ID permanente é diferente do handle/objeto carregado da engine.
+Serialize dados, nunca referências a GameObjects, Actors ou Nodes.
+Memória contém eventId, tipo, alvo, origem, turno, intensidade e duração.
+Ação registra actorId player. O MVP não suporta eventos arbitrários entre NPCs.
+Encontro tem triggerEventId para explicar a ligação com o passado.
+Saves de demonstração têm version 1; mudanças de esquema exigem migração.
+
+ADAPTAÇÃO SUGERIDA
+Unity: portar os tipos e regras para C#, e conectar eventos a sensores/IA.
+Unreal: portar para estruturas/subsystems, com SaveGame para persistência.
+Godot: portar para Resource/dados e um serviço persistente; conectar sinais.
+JavaScript: engine.js pode ser usado diretamente, com adaptadores próprios.
+
+RESPONSABILIDADES DO JOGO
+- Produzir uma única notificação por ação real (eventId externo + deduplicação).
+- Determinar testemunhas por visão, audição, distância e identidade reconhecida.
+- Definir tempo e região por regras de gameplay.
+- Validar navegação e ponto de encontro antes de instanciar NPC.
+- Não materializar NPC morto, nem duplicar um ID já ativo.
+- Escolher animação, diálogo ou comportamento correspondente à intenção.
+- Confirmar o resultado da interação como um novo evento quando implementado.
+- Em multiplayer, manter autoridade e persistência no servidor.
+
+PRÓXIMAS EVOLUÇÕES
+1. Configurar pesos e regras externamente.
+2. Adicionar fila de encontros com aceitar/concluir/cancelar.
+3. Conectar reputação e informação transmitida sem conhecimento onisciente.
+4. Criar famílias e relações em grafo.
+5. Sincronizar o save com seu formato de jogo e fazer testes na engine.

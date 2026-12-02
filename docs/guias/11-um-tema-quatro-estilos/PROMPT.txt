@@ -1,0 +1,21 @@
+Crie uma proposta de biblioteca visual própria no nosso projeto Remotion.
+Use o mesmo tema em quatro estilos: volume 3D, papel recortado, linhas
+vetoriais e pontos. Não copie assets, textos ou estilos privados do
+Método Ilustrando.
+
+Tema: um pedido sai do celular, chega ao servidor e retorna.
+Formato: 1080 x 1920, dez segundos, 30 fps.
+Sem nome, idade ou profissão na tela.
+
+Primeiro proponha storyboard e arquitetura dos componentes. Mantenha
+roteiro e conteúdo separados de cor, material, câmera e animação.
+Gere o mesmo frame-chave nos quatro estilos para eu comparar.
+
+Informe o que exige geometria 3D real e o que pode ser feito em SVG,
+Canvas ou composição de camadas. Não apresente cartões inclinados como
+um modelo 3D completo. Registre dependências novas antes de instalar.
+
+Após a escolha, faça uma transição de teste. Depois entregue o vídeo,
+a configuração do estilo e o projeto editável. Use pontos determinísticos
+para evitar cintilação, revise textos e não invente dados ou promessas.
+Não use serviços pagos nem publique sem consulta.

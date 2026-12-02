@@ -1,0 +1,111 @@
+# Ferramentas de Trabalho IA
+
+**Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
+
+Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
+
+> Comece por uma ferramenta. Os programas de terceiros citados nos guias precisam de instalação própria; não formam uma suíte integrada. Não há geração por IA habilitada apenas por baixar esta pasta.
+
+## Navegação da wiki
+
+| Página | O que você encontra |
+|---|---|
+| [Início e mapa](docs/wiki/Inicio.md) | Como escolher um caminho e localizar os arquivos |
+| [Primeiros passos no Mac](docs/wiki/MacBook.md) | Download, organização na Mesa e execução local |
+| [Editor de capas](tools/editor-de-capas/README.md) | Foto, textos, cores, profundidade e PNG |
+| [Vídeos com Remotion](tools/motion-remotion/README.md) | Prévia, configuração e renderização MP4 |
+| [NPC Memory Lab](tools/npc-memory-lab/README.md) | Memória, relações e encontros persistentes |
+| [Catálogo de guias](docs/guias/README.md) | Onze grupos de estudos com PDF, TXT e prompts |
+| [Biblioteca de prompts](docs/prompts/README.md) | Pedidos por assunto e ferramenta |
+| [Arquitetura e integração](docs/wiki/Arquitetura.md) | O que se conecta hoje e o que ainda é proposta |
+| [Estado e limitações](docs/wiki/Estado.md) | Entregue, testado e pendente |
+| [Perguntas frequentes](docs/wiki/FAQ.md) | Conta, internet, chaves, custos e privacidade |
+| [Downloads](downloads/README.md) | Pacotes locais e geração de ZIPs |
+
+Essas páginas vivem no próprio Git: os links funcionam no GitHub e depois do download. Não dependem de ativar o recurso GitHub Wiki.
+
+## Ferramentas disponíveis
+
+| Projeto | Uso | Requisito para começar | Estado |
+|---|---|---|---|
+| [Editor de capas](tools/editor-de-capas/) | Montar capas com foto e texto | Navegador; abrir `index.html` | MVP local; sem geração IA ou recorte automático |
+| [Motion Remotion](tools/motion-remotion/) | Produzir vídeos com código | Node/npm; instalar dependências | Demonstração de 15 s renderizada |
+| [NPC Memory Lab](tools/npc-memory-lab/) | Simular memória e consequências de ações | Navegador; abrir `index.html` | Núcleo testado; integração com engines pendente |
+
+### Quero testar agora
+
+1. Baixe o repositório em **Code → Download ZIP** e extraia.
+2. Abra `tools/editor-de-capas/index.html` para montar uma capa.
+3. Ou abra `tools/npc-memory-lab/index.html` e clique em **Exemplo guiado**.
+4. Para assistir ao vídeo pronto, abra [o MP4 original de demonstração](examples/motion-remotion/mvp.mp4).
+
+[![Storyboard do MVP original](examples/motion-remotion/storyboard.jpg)](examples/motion-remotion/mvp.mp4)
+
+Para editar o vídeo:
+
+```bash
+cd tools/motion-remotion
+npm ci
+npm run studio
+# Depois de revisar e encerrar a prévia:
+npm run render
+```
+
+O resultado fica em `tools/motion-remotion/output/mvp.mp4`. Os textos e cores ficam em `src/config.js`; a composição e os tempos ficam em `src/index.jsx`.
+
+## Conteúdos da biblioteca
+
+- **Produção e animação:** Remotion, Lemo-Opuscar, HyperFrames, Herk Edit Kit, OpenFilm e OpenMontage.
+- **Pesquisa:** Last30Days para examinar discussões recentes e apoiar pautas.
+- **Simulação:** MiroFish para explorar hipóteses com agentes sintéticos.
+- **CAD:** Text-to-CAD e um roteiro para protótipos simples.
+- **Geração visual:** Open Higgsfield Skills e planejamento com ComfyUI.
+- **Referências criativas:** motion azul/branco, anúncio com celular e quatro direções visuais.
+- **Produtos comerciais citados:** análises separadas de qualquer pacote privado, licença ou instalador.
+
+Os guias são documentos históricos com data de conferência. Leia a fonte oficial antes de executar comandos: versões, serviços e licenças mudam.
+
+## Organização
+
+```text
+.
+├── tools/
+│   ├── editor-de-capas/       # HTML/Canvas, sem backend
+│   ├── motion-remotion/       # React + Remotion
+│   └── npc-memory-lab/        # Núcleo JS e painel de simulação
+├── docs/
+│   ├── wiki/                 # Manual de uso e decisões
+│   ├── guias/                # Estudos por assunto, PDFs e texto
+│   └── prompts/              # Pedidos originais por tema
+├── examples/motion-remotion/ # MP4 e storyboard próprios
+├── scripts/                  # Validação, pacotes e publicação
+├── downloads/                # Instruções e pacotes gerados
+└── .github/workflows/         # Verificações automáticas
+```
+
+## Validar e gerar pacotes
+
+Com Node.js e Python 3 disponíveis, a partir da raiz:
+
+```bash
+node scripts/check.cjs
+python3 scripts/package.py
+```
+
+A validação executa testes do núcleo NPC, checagem de sintaxe e links locais da documentação. Ela **não equivale a teste interativo da interface ou integração em Unity, Unreal ou Godot**.
+
+Os ZIPs gerados em `downloads/` contêm o código publicável e documentação. Dependências, saves pessoais, credenciais e gravações de referência não entram. Um workflow manual também produz os pacotes como artefatos do GitHub Actions.
+
+## Privacidade e direitos
+
+- Nenhum token deve ser incluído no repositório ou enviado em issues.
+- Fotos pessoais e capas com rosto foram retiradas da edição pública.
+- Reels baixados, áudio, frames e transcrições integrais de terceiros não são redistribuídos; os guias preservam links de referência.
+- O código do enRAGE estudado não está incluído. O NPC Memory Lab é uma implementação independente.
+- Produtos comerciais citados não são distribuídos neste repositório.
+
+Veja [publicação e conteúdo excluído](docs/wiki/Publicacao.md), [segurança](SECURITY.md) e [licenças](NOTICE.md).
+
+## Próximas etapas
+
+Consulte o [roadmap](ROADMAP.md). As prioridades são validar as interfaces no navegador, integrar o núcleo NPC na engine escolhida e testar edição de uma gravação real. Geração de imagens por IA e recorte automático do editor de capas continuam pendentes.

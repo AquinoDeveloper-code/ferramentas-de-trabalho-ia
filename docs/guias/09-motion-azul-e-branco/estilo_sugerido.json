@@ -1,0 +1,13 @@
+{
+  "observacao": "Proposta original; valores nao extraidos do projeto do autor. Nao e config.js pronto para importacao.",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "durationSeconds": 20,
+  "colors": {
+    "accent": "#1745FF",
+    "paper": "#F7F7F2",
+    "ink": "#151515"
+  },
+  "marginX": 72
+}

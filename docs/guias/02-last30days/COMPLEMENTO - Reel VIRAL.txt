@@ -1,0 +1,75 @@
+PESQUISA DE TENDÊNCIAS — NOVA REFERÊNCIA PARA LAST30DAYS
+
+Reel: https://www.instagram.com/reel/DfnCc-AhTPd/
+Duração: aproximadamente 30 segundos. Conferência: 01/12/2026.
+Resumo e orientações próprias, sem transcrição literal integral.
+
+1. RESUMO POR TEMPO
+00:00–00:08 — Anuncia uma skill de pesquisa de tendências e sua popularidade.
+00:08–00:20 — Cita discussões recentes e engajamento em redes sociais.
+00:20–00:26 — Sugere usar os sinais para planejar conteúdo futuro.
+00:26–00:30 — Convite para solicitar o link comentando VIRAL.
+Nenhuma mensagem ou comentário foi enviado.
+
+2. RELAÇÃO COM O GUIA ANTERIOR
+
+A fala não nomeia a skill. A descrição de pesquisa nos últimos 30 dias,
+fontes e uso com Claude é compatível com Last30Days, já analisada nesta
+conversa. Sem o link do autor, não é possível garantir que ele esteja
+indicando exatamente o mesmo repositório ou uma versão específica.
+
+Referência pública útil e conferida:
+https://github.com/mvanhorn/last30days-skill
+
+Não criamos uma segunda instalação. Este complemento fica na pasta
+04 - Guias/02 - Last30Days junto ao guia existente.
+
+3. COMO USAR A REFERÊNCIA PÚBLICA
+
+No modo interativo do Claude Code, o README publica:
+/plugin marketplace add mvanhorn/last30days-skill
+/plugin install last30days
+
+Para agentes compatíveis como Codex e Cursor, a alternativa publicada é:
+npx skills add mvanhorn/last30days-skill -g
+
+Escolha o método para seu ambiente. As fontes dependem da configuração;
+contas e APIs externas podem ter custos. Não houve instalação no Mac
+nem pesquisa temática executada por essa skill nesta conversa.
+
+4. PASSO A PASSO ORIGINAL PARA ESCOLHER PAUTAS
+
+1) Defina nicho, público, idioma, região e período da pesquisa.
+2) Confirme quais fontes realmente podem ser consultadas.
+3) Colete os tópicos com links, datas e métricas disponíveis.
+4) Separe reclamações recorrentes, dúvidas e novidades de anúncios pagos.
+5) Para alegar crescimento, compare períodos com critérios equivalentes.
+6) Escolha três pautas úteis ao seu público e formule um roteiro próprio.
+7) Produza um piloto no nosso MVP Remotion e teste a recepção real.
+8) Registre resultados para orientar as próximas pautas.
+
+A quantidade de curtidas ou comentários não garante que seu vídeo terá
+bom desempenho. Também não é, sozinha, prova de crescimento do assunto.
+Nenhuma ferramenta garante prever a viralização da semana seguinte.
+
+5. PROMPT ORIGINAL
+
+Pesquise, com Last30Days, discussões recentes sobre automação com IA para
+pequenos negócios brasileiros. Defina explicitamente o período e informe
+fontes disponíveis e indisponíveis antes de pesquisar.
+
+Liste cinco assuntos com evidências e links datados. Para cada um, diga
+qual problema concreto aparece, quais métricas foram observadas e onde
+faltam dados. Não invente engajamento nem prometa viralização.
+
+Sugira três roteiros de até 30 segundos para um canal de tecnologia,
+com gancho fiel, demonstração ou explicação e chamada final.
+Se afirmar crescimento, mostre a comparação entre períodos.
+Não agende pesquisas nem ative serviços pagos automaticamente.
+
+6. CONTEÚDO DO PACOTE
+
+O ZIP individual reúne o guia Last30Days anterior e este complemento.
+O ZIP Ferramentas de IA também foi atualizado na nuvem, preservando as
+ferramentas e os guias existentes. Baixe novamente para levar ao Mac;
+nenhuma pasta local do seu computador foi alterada.

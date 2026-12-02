@@ -1,0 +1,25 @@
+Use o projeto Remotion desta pasta para criar uma nova versão, preservando
+a original. A referência é o Reel de motion azul e branco que forneci.
+Use a referência para estudar ritmo, hierarquia e transições, sem copiar
+as falas, o logo, os cartões ou a identidade do autor.
+
+Crie um vídeo de tecnologia com 20 segundos, 1080 x 1920 a 30 fps.
+Paleta: azul #1745FF, branco #F7F7F2 e preto #151515.
+Sem nome, idade ou profissão na tela.
+
+Use este storyboard:
+0–3: UMA BOA IDEIA.
+3–6: PRECISA SER VISTA.
+6–10: celular abstrato e os conceitos CLAREZA, RITMO, IDENTIDADE.
+10–14: blocos se reorganizam em composição limpa.
+14–17: DO CÓDIGO À TELA.
+17–20: QUAL IDEIA VOCÊ VAI TIRAR DO PAPEL?
+
+Proponha a composição de cada cena antes de editar. Anime palavras e
+cartões com aceleração/desaceleração e transições que conectem as cenas.
+Não use marcações numéricas como se fossem dados reais.
+Ajuste composição, duração e trilha; não apenas as strings de config.js.
+Primeiro gere frames-chave para revisão e um teste curto de transição.
+Depois, exporte MP4 com áudio e o projeto editável, conferindo duração,
+legibilidade, cortes e ausência de texto fora do quadro.
+Não gere assets pagos sem apresentar a necessidade e estimativa de custo.

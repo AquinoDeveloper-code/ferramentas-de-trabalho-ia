@@ -1,0 +1,32 @@
+# Início da wiki
+
+[Voltar ao catálogo](../../README.md)
+
+## Escolha pelo objetivo
+
+| Quero… | Comece por… |
+|---|---|
+| Montar uma capa com foto | [Editor de capas](../../tools/editor-de-capas/README.md) |
+| Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
+| Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
+| Estudar NPCs que lembram do jogador | [NPC Memory Lab](../../tools/npc-memory-lab/README.md) |
+| Escolher pautas | [Last30Days](../guias/02-last30days/README.md) |
+| Explorar hipóteses de reação | [MiroFish](../guias/03-mirofish/README.md) |
+| Planejar geração de clipes com GPU | [Open Higgsfield](../guias/06-open-higgsfield/README.md) |
+| Criar um protótipo de peça | [Text-to-CAD](../guias/04-text-to-cad/README.md) |
+
+## O primeiro tutorial de organização
+
+Crie pastas para **originais**, **referências**, **projeto editável** e **exportações**. Mantenha gravações originais separadas de saídas de processamento. Se usar um agente, abra a pasta principal do projeto para que ele tenha o contexto local autorizado.
+
+Defina mensagem, formato e estilo antes de solicitar a exportação. Teste um trecho curto, revise e só então gere a versão completa. Os comandos e requisitos específicos ficam no guia da ferramenta escolhida.
+
+## Como ler um guia
+
+1. Identifique se é uma ferramenta disponível ou uma proposta de recriação.
+2. Confira as fontes oficiais e a data da análise.
+3. Prepare o ambiente e os serviços escolhidos.
+4. Adapte os prompts ao seu material.
+5. Revise o resultado e registre as limitações.
+
+Não publique resultados sintéticos como validação de clientes reais, nem trate métricas de outro computador como benchmark local.
