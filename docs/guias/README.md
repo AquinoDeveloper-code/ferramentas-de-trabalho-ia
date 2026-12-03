@@ -1,6 +1,6 @@
 # Guias e referências
 
-São análises, instruções e propostas. Os programas de terceiros citados **não estão instalados ou incluídos**. As verificações registram a data de cada análise.
+Treze grupos de análises e instruções próprias. Os programas externos não estão instalados ou incluídos. Confira requisitos e licenças na fonte atual.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -13,5 +13,5 @@ São análises, instruções e propostas. Os programas de terceiros citados **n�
 - [09 - Motion azul e branco](./09-motion-azul-e-branco/README.md)
 - [10 - Motion promocional](./10-motion-promocional/README.md)
 - [11 - Um tema quatro estilos](./11-um-tema-quatro-estilos/README.md)
-
-Os PDFs e prompts ficam nas mesmas pastas. O complemento de tendências foi reunido com Last30Days.
+- [12 - Antes e depois](./12-antes-e-depois/README.md)
+- [13 - Watch analise de video](./13-watch-analise-de-video/README.md)

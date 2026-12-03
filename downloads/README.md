@@ -16,6 +16,6 @@ Na raiz, com Python 3:
 python3 scripts/package.py
 ```
 
-São criados `editor-de-capas.zip`, `motion-remotion.zip`, `npc-memory-lab.zip` e `colecao-publica-completa.zip`, com caminhos preservados e sem arquivos pessoais. `manifest.json` contém tamanho e SHA-256.
+São criados `editor-de-capas.zip`, `motion-remotion.zip`, `npc-memory-lab.zip` , `guias-e-prompts.zip` e `colecao-publica-completa.zip`, com caminhos preservados e sem arquivos pessoais. `manifest.json` contém tamanho e SHA-256.
 
 Os ZIPs são ignorados pelo Git. O workflow de pacotes os envia como artefatos, e o comando de Release pode anexá-los. Não execute um pacote direto de dentro do ZIP: extraia antes.

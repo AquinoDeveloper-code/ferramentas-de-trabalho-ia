@@ -1,0 +1,19 @@
+# Changelog
+
+## v0.2.0 — 03/12/2026
+
+### Documentação
+
+- Adiciona guias antes/depois e Watch, com instruções próprias e links conferidos.
+- Amplia a biblioteca de onze para treze grupos de guias.
+- Atualiza wiki versionada, catálogo, prompts e downloads.
+
+### Limites
+
+- Os guias são materiais de referência, não novas integrações funcionais.
+- Não inclui os vídeos analisados nem o pacote de terceiros da skill Watch.
+- Não declara que a amostragem de frames examina todos os quadros.
+
+## v0.1.0 — 02/12/2026
+
+Três ferramentas locais, onze grupos de guias, demonstração Remotion, wiki versionada e validações automáticas.

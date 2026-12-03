@@ -15,8 +15,13 @@
     "sha256": "5fddf25ea7150055fb3e1626b58d9d8d060fe808be3d0781ba44760e67678538"
   },
   {
+    "file": "guias-e-prompts.zip",
+    "bytes": 507320,
+    "sha256": "578eb1721b8431e80eaf4ce57a5ad71a9f279ad6907ac5d66ccdbf32660b4b4c"
+  },
+  {
     "file": "colecao-publica-completa.zip",
-    "bytes": 4360769,
-    "sha256": "c38fce317958995d08b6020dec8d145b33a9d920ed0f173ff0085b687377e15a"
+    "bytes": 4433364,
+    "sha256": "eaec2f6e26fc26bf18aacc9d40fe78ebec4ffa47725ed92aa005a845749f94f5"
   }
 ]

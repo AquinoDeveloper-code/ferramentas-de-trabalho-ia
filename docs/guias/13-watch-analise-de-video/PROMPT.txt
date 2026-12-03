@@ -1,0 +1,17 @@
+Use a skill watch para analisar [LINK OU ARQUIVO], com preferência por
+processamento local. Antes de começar, confira acesso, dependências e
+como será obtida a transcrição. Não envie o vídeo para serviços externos
+nem ative transcrição paga sem informar e pedir confirmação.
+
+Entregue:
+1. Evidências: frames inspecionados, timestamps e origem da transcrição.
+2. Resumo por cenas com o que aparece, o que é dito e o papel da cena.
+3. Análise dos primeiros três segundos e do restante do gancho.
+4. Tipografia, paleta, enquadramento, ritmo e transições observáveis.
+5. Trechos incertos ou não cobertos pela amostragem.
+6. Proposta de roteiro próprio e um teste visual para nosso projeto.
+
+Não invente fontes, configurações ou estatísticas. Não afirme vendas ou
+viralização comprovada só pela edição. Se um detalhe não aparecer nos
+frames, peça uma análise mais densa daquele intervalo. Gere um resumo,
+não reproduza integralmente falas ou assets de terceiros.

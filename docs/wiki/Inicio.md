@@ -9,6 +9,8 @@
 | Montar uma capa com foto | [Editor de capas](../../tools/editor-de-capas/README.md) |
 | Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
 | Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
+| Analisar cenas de uma referência | [Watch e análise visual](Analise-de-Video.md) |
+| Criar antes/depois | [Guia de transformação](../guias/12-antes-e-depois/README.md) |
 | Estudar NPCs que lembram do jogador | [NPC Memory Lab](../../tools/npc-memory-lab/README.md) |
 | Escolher pautas | [Last30Days](../guias/02-last30days/README.md) |
 | Explorar hipóteses de reação | [MiroFish](../guias/03-mirofish/README.md) |

@@ -2,6 +2,8 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
+Atualização documental **v0.2.0 · 03/12/2026**: [Watch e análise visual](docs/guias/13-watch-analise-de-video/README.md), [antes/depois](docs/guias/12-antes-e-depois/README.md) e [histórico](CHANGELOG.md).
+
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
 > Comece por uma ferramenta. Os programas de terceiros citados nos guias precisam de instalação própria; não formam uma suíte integrada. Não há geração por IA habilitada apenas por baixar esta pasta.
@@ -15,10 +17,12 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Editor de capas](tools/editor-de-capas/README.md) | Foto, textos, cores, profundidade e PNG |
 | [Vídeos com Remotion](tools/motion-remotion/README.md) | Prévia, configuração e renderização MP4 |
 | [NPC Memory Lab](tools/npc-memory-lab/README.md) | Memória, relações e encontros persistentes |
-| [Catálogo de guias](docs/guias/README.md) | Onze grupos de estudos com PDF, TXT e prompts |
+| [Catálogo de guias](docs/guias/README.md) | Treze grupos de estudos com PDF, TXT e prompts |
 | [Biblioteca de prompts](docs/prompts/README.md) | Pedidos por assunto e ferramenta |
 | [Arquitetura e integração](docs/wiki/Arquitetura.md) | O que se conecta hoje e o que ainda é proposta |
 | [Estado e limitações](docs/wiki/Estado.md) | Entregue, testado e pendente |
+| [Análise visual de vídeo](docs/wiki/Analise-de-Video.md) | Evidências, frames, transcrição e recriação |
+| [Atualizações](docs/wiki/Atualizacoes.md) | Novidades por versão |
 | [Perguntas frequentes](docs/wiki/FAQ.md) | Conta, internet, chaves, custos e privacidade |
 | [Downloads](downloads/README.md) | Pacotes locais e geração de ZIPs |
 
@@ -60,7 +64,8 @@ O resultado fica em `tools/motion-remotion/output/mvp.mp4`. Os textos e cores fi
 - **Simulação:** MiroFish para explorar hipóteses com agentes sintéticos.
 - **CAD:** Text-to-CAD e um roteiro para protótipos simples.
 - **Geração visual:** Open Higgsfield Skills e planejamento com ComfyUI.
-- **Referências criativas:** motion azul/branco, anúncio com celular e quatro direções visuais.
+- **Referências criativas:** motion azul/branco, anúncio com celular, quatro direções visuais e antes/depois.
+- **Análise visual:** Watch, amostragem de frames e transcrição, com distinção entre evidência e interpretação.
 - **Produtos comerciais citados:** análises separadas de qualquer pacote privado, licença ou instalador.
 
 Os guias são documentos históricos com data de conferência. Leia a fonte oficial antes de executar comandos: versões, serviços e licenças mudam.

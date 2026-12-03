@@ -1,0 +1,43 @@
+{
+  "status": "proposta propria, nao implementada",
+  "durationSeconds": 15,
+  "width": 1080,
+  "height": 1920,
+  "segments": [
+    {
+      "start": 0,
+      "end": 2,
+      "clip": "area1-antes"
+    },
+    {
+      "start": 2,
+      "end": 5,
+      "clip": "area1-depois"
+    },
+    {
+      "start": 5,
+      "end": 6,
+      "clip": "area2-antes"
+    },
+    {
+      "start": 6,
+      "end": 9,
+      "clip": "area2-depois"
+    },
+    {
+      "start": 9,
+      "end": 10,
+      "clip": "area3-antes"
+    },
+    {
+      "start": 10,
+      "end": 13,
+      "clip": "area3-depois"
+    },
+    {
+      "start": 13,
+      "end": 15,
+      "clip": "resultado-geral"
+    }
+  ]
+}

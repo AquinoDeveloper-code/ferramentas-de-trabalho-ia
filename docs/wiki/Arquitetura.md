@@ -36,3 +36,7 @@ Leia o [contrato do núcleo](../../tools/npc-memory-lab/INTEGRACAO.txt).
 ## Recriar referências visuais
 
 Separe conteúdo de aparência. Mesmos fatos e roteiro podem receber estilos diferentes. Mas uma paleta em JSON não implementa geometria, materiais ou câmera. Os guias de motion registram o que foi observado e o que é proposta técnica própria.
+
+## Evidência de vídeo
+
+O [fluxo de análise visual](Analise-de-Video.md) precede a recriação. Uma skill externa pode coletar frames e transcrição; o relatório precisa identificar o que foi de fato inspecionado e os limites da amostragem. Essa integração não foi implementada no editor de capas ou no Remotion.

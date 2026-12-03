@@ -1,0 +1,17 @@
+Edite os pares de vídeos que vou fornecer em um antes/depois de 15 segundos,
+vertical 1080 x 1920. Preserve os originais e não gere uma transformação
+falsa por IA.
+
+Primeiro confira quais arquivos representam a mesma área. Apresente um
+plano de cortes antes de renderizar. Alinhe os pares por pontos fixos,
+ajustando enquadramento sem distorcer o objeto.
+
+Use cortes diretos como primeira opção. Dê mais tempo aos resultados que
+aos problemas quando isso melhorar a compreensão. Faça um teste de um
+único par antes do vídeo completo. Só sincronize à música se eu fornecer
+ou autorizar uma faixa com direitos adequados.
+
+A faixa de miniaturas é opcional. Se usada, crie-a a partir dos meus próprios
+clipes e deixe-a discreta. Não finja que é uma interface interativa no MP4.
+Entregue rascunho, projeto editável e MP4 depois da revisão. Não publique
+nem use serviços pagos automaticamente.

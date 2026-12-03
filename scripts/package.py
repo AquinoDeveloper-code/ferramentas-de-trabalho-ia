@@ -21,6 +21,7 @@ def write(name, files):
 results=[]
 for folder in sorted((ROOT/'tools').iterdir()):
     if folder.is_dir():results.append(write(folder.name+'.zip',list(folder.rglob('*'))+[ROOT/'LICENSE',ROOT/'NOTICE.md']))
+results.append(write('guias-e-prompts.zip',list((ROOT/'docs').rglob('*'))+[ROOT/'LICENSE',ROOT/'NOTICE.md']))
 all_files=[p for p in ROOT.rglob('*') if 'downloads' not in p.relative_to(ROOT).parts or p == OUT/'README.md']
 results.append(write('colecao-publica-completa.zip',all_files))
 (OUT/'manifest.json').write_text(json.dumps(results,ensure_ascii=False,indent=2)+'\n')

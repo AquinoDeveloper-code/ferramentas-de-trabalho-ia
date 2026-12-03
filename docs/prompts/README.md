@@ -1,6 +1,6 @@
 # Biblioteca de prompts
 
-Pedidos originais para usar depois de escolher e configurar a ferramenta. Substitua os campos e confira os custos antes de executar. Um prompt não instala automaticamente as dependências nem concede acesso ao disco.
+Pedidos próprios por tema. Configure a ferramenta correspondente antes de executar e confirme qualquer custo externo.
 
 - [01-animacao-e-lemo-opuscar](./01-animacao-e-lemo-opuscar/)
 - [02-last30days](./02-last30days/)
@@ -13,3 +13,5 @@ Pedidos originais para usar depois de escolher e configurar a ferramenta. Substi
 - [09-motion-azul-e-branco](./09-motion-azul-e-branco/)
 - [10-motion-promocional](./10-motion-promocional/)
 - [11-um-tema-quatro-estilos](./11-um-tema-quatro-estilos/)
+- [12-antes-e-depois](./12-antes-e-depois/)
+- [13-watch-analise-de-video](./13-watch-analise-de-video/)
