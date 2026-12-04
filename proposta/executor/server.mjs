@@ -64,6 +64,8 @@ function interpretar(e, ev) {
   else if (ev.type === 'assistant') {
     for (const c of ev.message?.content || []) {
       if (c.type === 'text' && c.text.trim()) registrar(e, c.text.trim());
+      if (c.type === 'text' && /Failed to authenticate|OAuth session expired/.test(c.text))
+        registrar(e, '▸ O Claude Code deste Mac está sem login. No terminal do Mac, rode `claude` e depois `/login`; em seguida tente de novo.');
       if (c.type === 'tool_use') {
         const i = c.input || {};
         const alvo = i.file_path || i.command || i.pattern || i.path || i.description || '';
@@ -94,7 +96,9 @@ function iniciar(prompt) {
 
   const args = ['-p', prompt, '--output-format', 'stream-json', '--verbose', '--permission-mode', 'acceptEdits',
     '--allowedTools', ...PERMITIDO, '--disallowedTools', ...NEGADO];
-  const proc = spawn(CLAUDE, args, { cwd: WORKTREE, env: { ...process.env, CI: '1' }, stdio: ['ignore', 'pipe', 'pipe'] });
+  // Ambiente como o de um terminal comum: sem as variáveis de outra sessão do Claude que tenha iniciado o servidor.
+  const env = Object.fromEntries(Object.entries(process.env).filter(([k]) => !/^(CLAUDE|ANTHROPIC)/.test(k)));
+  const proc = spawn(CLAUDE, args, { cwd: WORKTREE, env, stdio: ['ignore', 'pipe', 'pipe'] });
   e.proc = proc;
   let buf = '';
   proc.stdout.on('data', (d) => {
