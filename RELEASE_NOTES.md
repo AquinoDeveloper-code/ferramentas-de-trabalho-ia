@@ -1,5 +1,5 @@
-# v0.7.0 — Da referência ao vídeo original
+# v0.8.0 — Quatro utilitários para Mac
 
-Novo guia com extração de estrutura, evidências, roteiro original, storyboard e direção visual. Baseado na legenda pública do Reel DgiFklxB2qk, sem verificação audiovisual ou acesso à equipe comercial.
+Guia de instalação e uso de AltTab, Maccy, Stats e MonitorControl, com canais oficiais, requisitos e testes propostos. Baseado na legenda pública do Reel DgiASaPATVd e fontes oficiais, sem verificação audiovisual.
 
-README, wiki, catálogo e ZIPs passam a dezenove grupos. Entrega documental, sem novo vídeo renderizado ou integração automática.
+README, wiki, catálogo e ZIPs passam a vinte grupos. Nenhum aplicativo instalado no Mac do usuário, testado funcionalmente ou redistribuído.

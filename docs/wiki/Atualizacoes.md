@@ -2,6 +2,12 @@
 
 [Wiki inicial](../../README.md)
 
+## 04/12/2026 — v0.8.0
+
+- Guia de AltTab, Maccy, Stats e MonitorControl com fontes oficiais e testes propostos.
+- Documenta requisitos, permissões, recursos opcionais e limitações de monitores.
+- Catálogo e pacotes passam a vinte grupos; nenhum app de terceiros instalado ou redistribuído.
+
 ## 04/12/2026 — v0.7.0
 
 - Guia de adaptação de referências com contrato de evidências e roteiro original.

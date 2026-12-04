@@ -11,6 +11,7 @@
 | Planejar produção semanal | [Produção com aprovação](Producao-com-Aprovacao.md) |
 | Conferir recursos do FFmpeg | [Compatibilidade e migração](FFmpeg-Compatibilidade.md) |
 | Adaptar uma referência com história própria | [Adaptação de referências](Adaptacao-de-Referencias.md) |
+| Melhorar o uso diário do Mac | [Utilitários para Mac](Utilitarios-Mac.md) |
 | Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
 | Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
 | Analisar cenas de uma referência | [Watch e análise visual](Analise-de-Video.md) |
