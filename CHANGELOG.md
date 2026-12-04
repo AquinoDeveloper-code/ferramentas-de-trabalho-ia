@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.3.0 — 04/12/2026
+
+- Documenta WhisperX, FFmpeg, MediaPipe, BEN2, Depth Anything e HyperFrames por responsabilidade.
+- Acrescenta análise de comercial conceitual de notebook.
+- Atualiza wiki, catálogo, prompts e pacotes; quinze grupos de guias.
+- Preserva a distinção entre documentação e recursos implementados.
+
 ## v0.2.0 — 03/12/2026
 
 ### Documentação

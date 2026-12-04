@@ -2,6 +2,13 @@
 
 [Wiki inicial](../../README.md)
 
+## 04/12/2026 — v0.3.0
+
+- Guia das seis ferramentas de edição, com distinção entre máscara, landmarks e profundidade.
+- Análise do comercial conceitual de notebook e storyboard próprio.
+- Wiki ampliada com recorte/profundidade e comerciais de produto.
+- Catálogo e downloads passam a quinze grupos de guias. Não há nova integração funcional dos modelos.
+
 ## 03/12/2026 — v0.2.0
 
 - Guia de **antes e depois**: montagem por enquadramento correspondente, gravação, recortes e storyboard original.

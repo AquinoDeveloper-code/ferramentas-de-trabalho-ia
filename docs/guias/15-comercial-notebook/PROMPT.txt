@@ -1,0 +1,16 @@
+Crie uma proposta de comercial conceitual de 15 segundos para [PRODUTO],
+vertical 1080 x 1920 a 30 fps, no nosso projeto Remotion.
+Use os assets autorizados e as telas reais que eu fornecer.
+
+Estética: limpa, alternância de fundos claros e escuros, produto em destaque,
+texto curto, espaço vazio e movimentos suaves. Mostre uma abertura,
+dois detalhes de uso e um encerramento com minha própria marca.
+
+Antes de implementar, diga quais cenas podem ser 2,5D e quais exigem
+modelo ou novos ângulos. Não invente vistas do produto, especificações,
+benefícios mensuráveis ou telas de uma função ainda inexistente.
+Se usar placeholders, identifique-os explicitamente na revisão.
+
+Mostre frames-chave e um teste curto de movimento. Não inclua meu nome,
+idade ou profissão. Use música autorizada e não acione serviços pagos
+sem consulta. Depois de revisar, entregue MP4 e projeto editável.

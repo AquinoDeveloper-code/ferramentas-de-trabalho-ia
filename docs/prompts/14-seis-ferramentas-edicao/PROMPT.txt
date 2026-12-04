@@ -1,0 +1,16 @@
+Planeje um piloto de cinco segundos para colocar um título atrás da pessoa
+no meu vídeo, usando uma implementação independente.
+
+Antes de instalar, confira o sistema e proponha somente as dependências
+necessárias. Prefira o projeto Remotion existente para composição.
+Preserve o original. Verifique se a máscara da pessoa mantém a mesma
+resolução, enquadramento, frame rate e tempo do vídeo-base.
+
+Mostre primeiro a máscara e um frame de composição. Explique problemas
+em cabelo, mãos e objetos finos. Profundidade deve ser opcional: não use
+Depth Anything como substituto automático da máscara.
+
+Se houver cortes, mantenha uma única linha do tempo para vídeo, legenda,
+máscara e dados de tracking. Não gere falas, números ou resultados falsos.
+Confira as licenças dos pesos para o uso pretendido e não ative serviços
+pagos sem consulta. Entregue um teste curto e os parâmetros utilizados.

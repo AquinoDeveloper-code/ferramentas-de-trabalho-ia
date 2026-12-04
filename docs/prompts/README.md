@@ -1,6 +1,6 @@
 # Biblioteca de prompts
 
-Pedidos próprios por tema. Configure a ferramenta correspondente antes de executar e confirme qualquer custo externo.
+Pedidos próprios. Configure a ferramenta correspondente e confira custos e licenças antes de executar.
 
 - [01-animacao-e-lemo-opuscar](./01-animacao-e-lemo-opuscar/)
 - [02-last30days](./02-last30days/)
@@ -15,3 +15,5 @@ Pedidos próprios por tema. Configure a ferramenta correspondente antes de execu
 - [11-um-tema-quatro-estilos](./11-um-tema-quatro-estilos/)
 - [12-antes-e-depois](./12-antes-e-depois/)
 - [13-watch-analise-de-video](./13-watch-analise-de-video/)
+- [14-seis-ferramentas-edicao](./14-seis-ferramentas-edicao/)
+- [15-comercial-notebook](./15-comercial-notebook/)

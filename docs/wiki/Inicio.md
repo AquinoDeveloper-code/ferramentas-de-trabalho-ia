@@ -10,6 +10,8 @@
 | Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
 | Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
 | Analisar cenas de uma referência | [Watch e análise visual](Analise-de-Video.md) |
+| Colocar texto atrás de uma pessoa | [Recorte e profundidade](Recorte-e-Profundidade.md) |
+| Planejar um comercial de produto | [Guia de comerciais](Comerciais-de-Produto.md) |
 | Criar antes/depois | [Guia de transformação](../guias/12-antes-e-depois/README.md) |
 | Estudar NPCs que lembram do jogador | [NPC Memory Lab](../../tools/npc-memory-lab/README.md) |
 | Escolher pautas | [Last30Days](../guias/02-last30days/README.md) |
