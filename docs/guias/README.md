@@ -1,6 +1,6 @@
 # Guias e referências
 
-Vinte grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+Vinte e um grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -22,3 +22,4 @@ Vinte grupos de análises e instruções próprias. Confira a base de evidência
 - [18 - FFmpeg compatibilidade](./18-ffmpeg-compatibilidade/README.md)
 - [19 - Referencia para video original](./19-referencia-video-original/README.md)
 - [20 - Utilitarios para Mac](./20-utilitarios-mac/README.md)
+- [21 - Skills oficiais Anthropic](./21-skills-anthropic/README.md)

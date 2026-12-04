@@ -1,5 +1,5 @@
-# v0.8.0 — Quatro utilitários para Mac
+# v0.9.0 — Skills oficiais da Anthropic
 
-Guia de instalação e uso de AltTab, Maccy, Stats e MonitorControl, com canais oficiais, requisitos e testes propostos. Baseado na legenda pública do Reel DgiASaPATVd e fontes oficiais, sem verificação audiovisual.
+Guia de seleção, instalação e testes, com comandos e manifesto conferidos no repositório anthropics/skills. Referência editorial baseada na legenda do Reel DgiFnyLRnbd, sem verificação audiovisual.
 
-README, wiki, catálogo e ZIPs passam a vinte grupos. Nenhum aplicativo instalado no Mac do usuário, testado funcionalmente ou redistribuído.
+README, wiki, catálogo e ZIPs passam a vinte e um grupos. Nenhuma skill instalada ou testada funcionalmente; código da Anthropic não redistribuído.

@@ -22,3 +22,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [18-ffmpeg-compatibilidade](./18-ffmpeg-compatibilidade/)
 - [19-referencia-video-original](./19-referencia-video-original/)
 - [20-utilitarios-mac](./20-utilitarios-mac/)
+- [21-skills-anthropic](./21-skills-anthropic/)

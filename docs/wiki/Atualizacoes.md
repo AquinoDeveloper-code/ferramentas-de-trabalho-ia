@@ -2,6 +2,12 @@
 
 [Wiki inicial](../../README.md)
 
+## 04/12/2026 — v0.9.0
+
+- Guia de skills oficiais da Anthropic, conjuntos e comandos conferidos no repositório.
+- Inclui seleção sugerida, teste com cópias e distinção entre instalação e execução.
+- Catálogo e pacotes passam a vinte e um grupos; plugins não instalados ou redistribuídos.
+
 ## 04/12/2026 — v0.8.0
 
 - Guia de AltTab, Maccy, Stats e MonitorControl com fontes oficiais e testes propostos.
