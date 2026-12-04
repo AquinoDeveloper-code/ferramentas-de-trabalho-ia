@@ -103,5 +103,10 @@
     "title": "21 - Skills oficiais Anthropic",
     "path": "docs/guias/21-skills-anthropic",
     "files": 4
+  },
+  {
+    "title": "22 - Corvo API fiscal",
+    "path": "docs/guias/22-corvo-api-fiscal",
+    "files": 4
   }
 ]

@@ -1,5 +1,11 @@
 # Changelog
 
+## 04/12/2026 — v0.10.0
+
+- Guia de avaliação do Corvo, projeto associado por correspondência à descrição do Reel.
+- Distingue NFS-e, NF-e/NFC-e, simulação e ambientes fiscais; registra a licença AGPL.
+- Catálogo e pacotes passam a vinte e dois grupos, sem instalação ou emissão fiscal.
+
 ## 04/12/2026 — v0.9.0
 
 - Guia de skills oficiais da Anthropic, conjuntos e comandos conferidos no repositório.

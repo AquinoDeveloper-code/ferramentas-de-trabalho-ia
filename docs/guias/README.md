@@ -1,6 +1,6 @@
 # Guias e referências
 
-Vinte e um grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+Vinte e dois grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -23,3 +23,4 @@ Vinte e um grupos de análises e instruções próprias. Confira a base de evid�
 - [19 - Referencia para video original](./19-referencia-video-original/README.md)
 - [20 - Utilitarios para Mac](./20-utilitarios-mac/README.md)
 - [21 - Skills oficiais Anthropic](./21-skills-anthropic/README.md)
+- [22 - Corvo API fiscal](./22-corvo-api-fiscal/README.md)
