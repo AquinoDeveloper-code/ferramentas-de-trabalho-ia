@@ -1,5 +1,11 @@
 # Changelog
 
+## 04/12/2026 — v0.4.0
+
+- Acrescenta guia de doze técnicas de motion, parâmetros sugeridos e storyboard original.
+- Registra explicitamente a análise baseada na legenda, sem verificação audiovisual.
+- Atualiza wiki, catálogo e pacotes para dezesseis grupos; nenhuma nova integração funcional.
+
 ## v0.3.0 — 04/12/2026
 
 - Documenta WhisperX, FFmpeg, MediaPipe, BEN2, Depth Anything e HyperFrames por responsabilidade.

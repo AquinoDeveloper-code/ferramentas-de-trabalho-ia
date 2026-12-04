@@ -1,6 +1,6 @@
 # Biblioteca de prompts
 
-Pedidos próprios. Configure a ferramenta correspondente e confira custos e licenças antes de executar.
+Pedidos próprios para adaptar ao projeto escolhido.
 
 - [01-animacao-e-lemo-opuscar](./01-animacao-e-lemo-opuscar/)
 - [02-last30days](./02-last30days/)
@@ -17,3 +17,4 @@ Pedidos próprios. Configure a ferramenta correspondente e confira custos e lice
 - [13-watch-analise-de-video](./13-watch-analise-de-video/)
 - [14-seis-ferramentas-edicao](./14-seis-ferramentas-edicao/)
 - [15-comercial-notebook](./15-comercial-notebook/)
+- [16-vocabulario-motion](./16-vocabulario-motion/)

@@ -2,7 +2,7 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
-Atualização documental **v0.3.0 · 04/12/2026**: [seis ferramentas de edição](docs/guias/14-seis-ferramentas-edicao/README.md), [comercial de notebook](docs/guias/15-comercial-notebook/README.md) e [histórico](CHANGELOG.md).
+Atualização documental **v0.4.0 · 04/12/2026**: [vocabulário de motion](docs/guias/16-vocabulario-motion/README.md) e [histórico](CHANGELOG.md).
 
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
@@ -17,13 +17,14 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Editor de capas](tools/editor-de-capas/README.md) | Foto, textos, cores, profundidade e PNG |
 | [Vídeos com Remotion](tools/motion-remotion/README.md) | Prévia, configuração e renderização MP4 |
 | [NPC Memory Lab](tools/npc-memory-lab/README.md) | Memória, relações e encontros persistentes |
-| [Catálogo de guias](docs/guias/README.md) | Quinze grupos de estudos com PDF, TXT e prompts |
+| [Catálogo de guias](docs/guias/README.md) | Dezesseis grupos de estudos com PDF, TXT e prompts |
 | [Biblioteca de prompts](docs/prompts/README.md) | Pedidos por assunto e ferramenta |
 | [Arquitetura e integração](docs/wiki/Arquitetura.md) | O que se conecta hoje e o que ainda é proposta |
 | [Estado e limitações](docs/wiki/Estado.md) | Entregue, testado e pendente |
 | [Análise visual de vídeo](docs/wiki/Analise-de-Video.md) | Evidências, frames, transcrição e recriação |
 | [Recorte e profundidade](docs/wiki/Recorte-e-Profundidade.md) | Máscaras, tracking e sincronização das camadas |
 | [Comerciais de produto](docs/wiki/Comerciais-de-Produto.md) | Assets, composição e 2,5D versus 3D |
+| [Vocabulário de motion](docs/wiki/Vocabulario-Motion.md) | Técnicas, parâmetros e aplicação em Remotion |
 | [Atualizações](docs/wiki/Atualizacoes.md) | Novidades por versão |
 | [Perguntas frequentes](docs/wiki/FAQ.md) | Conta, internet, chaves, custos e privacidade |
 | [Downloads](downloads/README.md) | Pacotes locais e geração de ZIPs |

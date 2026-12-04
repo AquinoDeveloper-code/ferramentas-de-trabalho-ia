@@ -2,6 +2,12 @@
 
 [Wiki inicial](../../README.md)
 
+## 04/12/2026 — v0.4.0
+
+- Acrescenta guia de doze técnicas de motion, parâmetros sugeridos e storyboard original.
+- Registra explicitamente a análise baseada na legenda, sem verificação audiovisual.
+- Atualiza wiki, catálogo e pacotes para dezesseis grupos; nenhuma nova integração funcional.
+
 ## 04/12/2026 — v0.3.0
 
 - Guia das seis ferramentas de edição, com distinção entre máscara, landmarks e profundidade.

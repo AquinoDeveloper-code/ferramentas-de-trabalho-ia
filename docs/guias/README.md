@@ -1,6 +1,6 @@
 # Guias e referências
 
-Quinze grupos de análises e instruções próprias. Projetos externos não estão instalados ou incluídos. Confira as fontes atuais antes de usar.
+Dezesseis grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -17,3 +17,4 @@ Quinze grupos de análises e instruções próprias. Projetos externos não est�
 - [13 - Watch analise de video](./13-watch-analise-de-video/README.md)
 - [14 - Seis ferramentas de edicao](./14-seis-ferramentas-edicao/README.md)
 - [15 - Comercial de notebook](./15-comercial-notebook/README.md)
+- [16 - Vocabulario de motion](./16-vocabulario-motion/README.md)

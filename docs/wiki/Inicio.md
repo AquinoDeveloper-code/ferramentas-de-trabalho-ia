@@ -7,6 +7,7 @@
 | Quero… | Comece por… |
 |---|---|
 | Montar uma capa com foto | [Editor de capas](../../tools/editor-de-capas/README.md) |
+| Aprender a pedir movimentos precisos | [Vocabulário de motion](Vocabulario-Motion.md) |
 | Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
 | Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
 | Analisar cenas de uma referência | [Watch e análise visual](Analise-de-Video.md) |
