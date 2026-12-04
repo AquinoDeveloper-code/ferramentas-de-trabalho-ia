@@ -1,5 +1,5 @@
-# v0.4.0 — Vocabulário de motion
+# v0.5.0 — Produção semanal com agentes
 
-Novo guia com doze técnicas, parâmetros de partida, storyboard e prompt próprio para Remotion. Baseado na legenda pública do Reel DggPeBNuHo_; o vídeo e o áudio não foram verificados.
+Guia de arquitetura para pesquisa, roteiro, voz, montagem, revisão e publicação com aprovação por versão. Baseado na legenda pública do Reel DgfoDpDhlwZ, sem verificação audiovisual nem acesso à equipe privada anunciada.
 
-Wiki, README, catálogo e downloads atualizados para dezesseis grupos. Atualização documental, sem novos efeitos implementados e sem mídia de terceiros.
+README, wiki, catálogo e pacotes atualizados para dezessete grupos. Estudo documental: sem contas conectadas, publicação automática ou nova integração funcional.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 04/12/2026 — v0.5.0
+
+- Guia de produção semanal com agentes, revisão, aprovação por versão e publicação por plataforma.
+- Distingue a oferta comercial observada da arquitetura própria sugerida.
+- Catálogo e pacotes passam a dezessete grupos; nenhuma conta conectada ou publicação automática implementada.
+
 ## 04/12/2026 — v0.4.0
 
 - Acrescenta guia de doze técnicas de motion, parâmetros sugeridos e storyboard original.
