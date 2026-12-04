@@ -1,5 +1,11 @@
 # Changelog
 
+## 04/12/2026 — v0.13.0
+
+- Guia de avaliação do ZapFlow com instalação documentada e piloto fictício proposto.
+- Distingue QR/Baileys e API oficial; registra correção específica publicada pelo mantenedor.
+- Catálogo e pacotes passam a vinte e cinco grupos; nenhum CRM instalado ou canal conectado.
+
 ## 04/12/2026 — v0.12.0
 
 - Guia de Claude Animated Shorts com projeto, revisão e árvore de templates conferidos.

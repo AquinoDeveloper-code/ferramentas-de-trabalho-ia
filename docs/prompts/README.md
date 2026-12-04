@@ -26,3 +26,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [22-corvo-api-fiscal](./22-corvo-api-fiscal/)
 - [23-whatsapp-muse-claude](./23-whatsapp-muse-claude/)
 - [24-curtas-three-remotion](./24-curtas-three-remotion/)
+- [25-zapflow-crm](./25-zapflow-crm/)
