@@ -1,5 +1,5 @@
-# v0.11.0 — Recados para tarefas
+# v0.12.0 — Curtas com three.js e Remotion
 
-Guia de captura com Muse e organização por e-mail no Claude, com classificação, registro de origem e deduplicação proposta. Referência baseada na legenda do Reel DgiGF2vuJx7 e fontes oficiais, sem verificação audiovisual.
+Guia de avaliação de mromidev/claude-animated-shorts, com revisão registrada, templates conferidos e piloto próprio proposto. Referência baseada na legenda do Reel DgEzQQaDT4u, sem verificação audiovisual.
 
-README, wiki, catálogo e ZIPs passam a vinte e três grupos. Nenhuma conta conectada, mensagem enviada ou automação agendada.
+README, wiki, catálogo e ZIPs passam a vinte e quatro grupos. Sem instalação da skill, execução de templates ou novo vídeo renderizado. Código e mídia externos não redistribuídos.

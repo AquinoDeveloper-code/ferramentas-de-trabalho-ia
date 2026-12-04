@@ -1,5 +1,11 @@
 # Changelog
 
+## 04/12/2026 — v0.12.0
+
+- Guia de Claude Animated Shorts com projeto, revisão e árvore de templates conferidos.
+- Explica preparação de projeto separado, piloto e distinção entre código MIT e mídia de referência.
+- Catálogo e pacotes passam a vinte e quatro grupos; nenhum template executado ou vídeo novo renderizado.
+
 ## 04/12/2026 — v0.11.0
 
 - Guia WhatsApp/Muse/e-mail/Claude com fontes oficiais e piloto manual proposto.

@@ -1,6 +1,6 @@
 # Guias e referências
 
-Vinte e três grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+Vinte e quatro grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -25,3 +25,4 @@ Vinte e três grupos de análises e instruções próprias. Confira a base de ev
 - [21 - Skills oficiais Anthropic](./21-skills-anthropic/README.md)
 - [22 - Corvo API fiscal](./22-corvo-api-fiscal/README.md)
 - [23 - WhatsApp Muse Claude](./23-whatsapp-muse-claude/README.md)
+- [24 - Curtas threejs Remotion](./24-curtas-three-remotion/README.md)
