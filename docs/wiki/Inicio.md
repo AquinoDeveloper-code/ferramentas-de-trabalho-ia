@@ -14,6 +14,7 @@
 | Melhorar o uso diário do Mac | [Utilitários para Mac](Utilitarios-Mac.md) |
 | Escolher skills para documentos e desenvolvimento | [Skills oficiais](Skills-Anthropic.md) |
 | Avaliar uma API fiscal com MCP | [Corvo API fiscal](Corvo-API-Fiscal.md) |
+| Organizar recados em tarefas | [Recados para tarefas](Recados-para-Tarefas.md) |
 | Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
 | Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
 | Analisar cenas de uma referência | [Watch e análise visual](Analise-de-Video.md) |

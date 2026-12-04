@@ -108,5 +108,10 @@
     "title": "22 - Corvo API fiscal",
     "path": "docs/guias/22-corvo-api-fiscal",
     "files": 4
+  },
+  {
+    "title": "23 - WhatsApp Muse Claude",
+    "path": "docs/guias/23-whatsapp-muse-claude",
+    "files": 4
   }
 ]

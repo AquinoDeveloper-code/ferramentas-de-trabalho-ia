@@ -1,5 +1,5 @@
-# v0.10.0 — Corvo: API fiscal e MCP
+# v0.11.0 — Recados para tarefas
 
-Guia de avaliação com fontes do projeto, distinção entre documentos e ambientes, piloto simulado proposto e pontos de integração. Associação ao Reel DgfueGit7a- inferida pela descrição, sem verificação audiovisual.
+Guia de captura com Muse e organização por e-mail no Claude, com classificação, registro de origem e deduplicação proposta. Referência baseada na legenda do Reel DgiGF2vuJx7 e fontes oficiais, sem verificação audiovisual.
 
-README, wiki, catálogo e ZIPs passam a vinte e dois grupos. Não instala código do Corvo, não conecta certificados/MCP e não emite documentos fiscais.
+README, wiki, catálogo e ZIPs passam a vinte e três grupos. Nenhuma conta conectada, mensagem enviada ou automação agendada.

@@ -24,3 +24,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [20-utilitarios-mac](./20-utilitarios-mac/)
 - [21-skills-anthropic](./21-skills-anthropic/)
 - [22-corvo-api-fiscal](./22-corvo-api-fiscal/)
+- [23-whatsapp-muse-claude](./23-whatsapp-muse-claude/)

@@ -2,6 +2,12 @@
 
 [Wiki inicial](../../README.md)
 
+## 04/12/2026 — v0.11.0
+
+- Guia WhatsApp/Muse/e-mail/Claude com fontes oficiais e piloto manual proposto.
+- Explica classificação, deduplicação persistente e retomada de falhas parciais.
+- Catálogo e pacotes passam a vinte e três grupos; nenhuma conta conectada ou rotina criada.
+
 ## 04/12/2026 — v0.10.0
 
 - Guia de avaliação do Corvo, projeto associado por correspondência à descrição do Reel.
