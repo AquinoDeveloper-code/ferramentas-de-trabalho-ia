@@ -1,5 +1,5 @@
-# v0.5.0 — Produção semanal com agentes
+# v0.6.0 — FFmpeg: compatibilidade e migração
 
-Guia de arquitetura para pesquisa, roteiro, voz, montagem, revisão e publicação com aprovação por versão. Baseado na legenda pública do Reel DgfoDpDhlwZ, sem verificação audiovisual nem acesso à equipe privada anunciada.
+Guia com pré-requisitos, diagnóstico, receitas para WebP, Whisper, drawvg, encoders e migração de scripts. Referência baseada na legenda pública do Reel Dgf4glyqTyE, complementada por fontes oficiais.
 
-README, wiki, catálogo e pacotes atualizados para dezessete grupos. Estudo documental: sem contas conectadas, publicação automática ou nova integração funcional.
+Conversão CPU H.264 e leitura de grafo de arquivo testadas num trecho próprio de um segundo. Outros recursos são receitas condicionais, sem teste local. Nenhuma atualização de FFmpeg ou integração com Claude Code foi instalada. README, wiki, catálogo e pacotes passam a dezoito grupos.

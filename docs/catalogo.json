@@ -83,5 +83,10 @@
     "title": "17 - Producao semanal com agentes",
     "path": "docs/guias/17-producao-semanal-agentes",
     "files": 4
+  },
+  {
+    "title": "18 - FFmpeg compatibilidade",
+    "path": "docs/guias/18-ffmpeg-compatibilidade",
+    "files": 4
   }
 ]

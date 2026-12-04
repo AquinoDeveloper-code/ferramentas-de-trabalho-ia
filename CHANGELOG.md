@@ -1,5 +1,11 @@
 # Changelog
 
+## 04/12/2026 — v0.6.0
+
+- Guia FFmpeg com diagnóstico por build, receitas condicionais e correção de atribuições por versão.
+- Documenta migração de opções e alternativas para MacBook.
+- Conversão CPU e leitura de grafo testadas em trecho próprio; catálogo passa a dezoito grupos.
+
 ## 04/12/2026 — v0.5.0
 
 - Guia de produção semanal com agentes, revisão, aprovação por versão e publicação por plataforma.

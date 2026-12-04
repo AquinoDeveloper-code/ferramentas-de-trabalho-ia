@@ -7,7 +7,7 @@
 | Editor de capas | Foto, texto, recorte fornecido, PNG e configurações | Sintaxe | Teste interativo completo; IA e recorte automático |
 | Remotion | Projeto e demo original de 15 s | MP4 renderizado, frames conferidos e arquivo decodificado | Novos estilos dos guias e edição de gravações reais |
 | NPC Memory Lab | Regras, painel, eventos e save | Testes determinísticos do núcleo e sintaxe | QA interativo, sensores, engine, combate e navegação |
-| Dezessete guias | Documentos e prompts | Leitura dos materiais e fontes na data indicada | Instalação de ferramentas externas e atualização de versões |
+| Dezoito guias | Documentos e prompts | Leitura dos materiais e fontes na data indicada | Instalação de ferramentas externas e atualização de versões |
 
 ## O que os testes não provam
 

@@ -1,6 +1,6 @@
 # Guias e referências
 
-Dezessete grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+Dezoito grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -19,3 +19,4 @@ Dezessete grupos de análises e instruções próprias. Confira a base de evidê
 - [15 - Comercial de notebook](./15-comercial-notebook/README.md)
 - [16 - Vocabulario de motion](./16-vocabulario-motion/README.md)
 - [17 - Producao semanal com agentes](./17-producao-semanal-agentes/README.md)
+- [18 - FFmpeg compatibilidade](./18-ffmpeg-compatibilidade/README.md)
