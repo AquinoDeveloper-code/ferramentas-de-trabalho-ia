@@ -17,6 +17,7 @@
 | Organizar recados em tarefas | [Recados para tarefas](Recados-para-Tarefas.md) |
 | Planejar um curta 2D em cenário 3D | [Curtas three.js e Remotion](Curtas-Three-Remotion.md) |
 | Avaliar um CRM de WhatsApp | [ZapFlow CRM](ZapFlow-CRM.md) |
+| Recriar giro e zoom no Premiere | [Giro e motion blur](Premiere-Giro-Motion-Blur.md) |
 | Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
 | Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
 | Analisar cenas de uma referência | [Watch e análise visual](Analise-de-Video.md) |

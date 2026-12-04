@@ -2,6 +2,12 @@
 
 [Wiki inicial](../../README.md)
 
+## 04/12/2026 — v0.14.0
+
+- Guia de giro Basic 3D/Drop Shadow e zoom Transform com motion blur.
+- Referência audiovisual acessada, com transcrição automática e frames amostrados; parâmetros próprios diferenciados dos observados.
+- Catálogo e pacotes passam a vinte e seis grupos; sem execução do Premiere ou mídia externa redistribuída.
+
 ## 04/12/2026 — v0.13.0
 
 - Guia de avaliação do ZapFlow com instalação documentada e piloto fictício proposto.

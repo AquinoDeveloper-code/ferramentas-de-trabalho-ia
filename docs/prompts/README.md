@@ -27,3 +27,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [23-whatsapp-muse-claude](./23-whatsapp-muse-claude/)
 - [24-curtas-three-remotion](./24-curtas-three-remotion/)
 - [25-zapflow-crm](./25-zapflow-crm/)
+- [26-premiere-giro-motion-blur](./26-premiere-giro-motion-blur/)
