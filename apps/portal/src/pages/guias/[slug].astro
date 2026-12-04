@@ -1,0 +1,70 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url } from '../../lib/url.js';
+import { todosGuias, guiasDe, dominio } from '../../lib/guias.js';
+export function getStaticPaths() { return todosGuias().map((g) => ({ params: { slug: g.slug }, props: { g } })); }
+const { g } = Astro.props;
+const irmaos = guiasDe(g.f).filter((x) => x.slug !== g.slug);
+const arq = (f) => url(`arquivos/${g.slug}/${encodeURIComponent(f)}`);
+---
+<Base titulo={g.v} largo>
+  <div class="crumb"><a href={url('biblioteca/')}>Biblioteca</a> › <a href={url(`funcionalidades/${g.f}/`)}>{g.funcionalidade.nome}</a></div>
+  <div data-pagefind-body>
+  <h1>{g.titulo}</h1>
+  <p>
+    <span class="chip" data-pagefind-filter="funcionalidade">{g.funcionalidade.nome}</span>
+    <span class={`chip ${g.estado}`}>{g.estadoNome}</span>
+    <span class={`chip ${g.evidencia === 'Só legenda' ? 'legenda' : ''}`}>{g.evidencia}</span>
+    {g.data && <span class="chip">Conferido em {g.data}</span>}
+  </p>
+  {g.evidencia === 'Só legenda' && <div class="nota">Este guia parte da legenda pública da publicação. O vídeo e o áudio não foram verificados.</div>}
+  </div>
+  <div class="cols">
+    <article data-pagefind-body>
+      <div class="texto">
+        {g.blocks.map((b) => b.t === 'h' ? <h2>{b.text}</h2> : <p set:html={b.html} />)}
+      </div>
+    </article>
+    <aside>
+      {g.prompts.map((p, i) => <section class="cx">
+        <div class="cxh"><b>{g.prompts.length > 1 ? p.arquivo.replace(/\.txt$/, '').replace(/_/g, ' ') : 'Prompt'}</b><button class="btn p" data-copiar={`p${i}`}>Copiar</button></div>
+        <pre id={`p${i}`}>{p.texto}</pre>
+      </section>)}
+      {g.extras.map((p, i) => <details class="cx"><summary><b>{p.arquivo.replace(/\.txt$/, '').replace(/_/g, ' ')}</b></summary><button class="btn" data-copiar={`e${i}`} style="margin:8px 0">Copiar</button><pre id={`e${i}`}>{p.texto}</pre></details>)}
+      <section class="cx">
+        <b>Baixar</b>
+        <p style="margin:6px 0 0">
+          {g.pdfs.map((f) => <a class="btn" href={arq(f)} style="margin:0 6px 6px 0">PDF</a>)}
+          <a class="btn" href={arq('GUIA.txt')} style="margin:0 6px 6px 0">TXT</a>
+          {g.jsons.map((f) => <a class="btn" href={arq(f)} style="margin:0 6px 6px 0">{f}</a>)}
+        </p>
+      </section>
+      {irmaos.length > 0 && <section class="cx">
+        <b>Outras variações em {g.funcionalidade.nome}</b>
+        <ul>{irmaos.map((x) => <li><a href={url(`guias/${x.slug}/`)}>{x.v}</a></li>)}</ul>
+        <a href={url(`funcionalidades/${g.f}/`)}>Comparar lado a lado</a>
+      </section>}
+      {g.fontes.length > 0 && <details class="cx"><summary><b>Fontes ({g.fontes.length})</b></summary>
+        <ul>{g.fontes.map((u) => <li><a href={u} rel="noopener">{dominio(u)}</a></li>)}</ul></details>}
+    </aside>
+  </div>
+  <style>
+    .cols{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:40px;align-items:start}
+    aside{position:sticky;top:72px;max-height:calc(100vh - 88px);overflow:auto;display:flex;flex-direction:column;gap:12px;font-size:14px}
+    .cx{border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+    .cxh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+    .cx pre{margin:0;white-space:pre-wrap;font:12.5px/1.5 ui-monospace,Menlo,monospace;background:var(--soft);border-radius:6px;padding:10px;max-height:340px;overflow:auto}
+    .cx ul{margin:6px 0;padding-left:18px}
+    .cx summary{cursor:pointer}
+    .texto{max-width:74ch}
+    .texto :global(p){white-space:pre-line;overflow-wrap:anywhere}
+    .texto h2{font-size:17px;letter-spacing:.02em;border-top:1px solid var(--line);padding-top:20px}
+    @media(max-width:900px){.cols{grid-template-columns:1fr}aside{position:static;max-height:none;order:-1}}
+  </style>
+  <script>
+    document.querySelectorAll('[data-copiar]').forEach((b) => b.addEventListener('click', async () => {
+      await navigator.clipboard.writeText(document.getElementById(b.dataset.copiar).textContent);
+      const t = b.textContent; b.textContent = 'Copiado'; setTimeout(() => (b.textContent = t), 1500);
+    }));
+  </script>
+</Base>

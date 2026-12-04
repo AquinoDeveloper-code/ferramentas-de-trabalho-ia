@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url } from '../../lib/url.js';
+const src = url('tools/npc-memory-lab/index.html');
+---
+<Base titulo="NPC Memory Lab" largo>
+  <div style="display:flex;gap:16px;align-items:end;flex-wrap:wrap;margin-bottom:14px">
+    <div style="flex:1;min-width:260px"><h1>NPC Memory Lab</h1><p class="mut" style="margin:0">Simulação de memória, relações e encontros entre NPCs. Sem rede e sem IA generativa.</p></div>
+    <a class="btn" href={src} target="_blank" rel="noopener">Abrir em tela cheia</a>
+    <a class="btn" href={url('funcionalidades/labs/')}>Sobre</a>
+  </div>
+  <iframe src={src} title="NPC Memory Lab" style="width:100%;height:calc(100vh - 190px);min-height:620px;border:1px solid var(--line);border-radius:10px"></iframe>
+</Base>

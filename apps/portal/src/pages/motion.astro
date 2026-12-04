@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/url.js';
+import { estilos } from '../data/catalogo.js';
+import { guia } from '../lib/guias.js';
+const pronto = estilos.filter((e) => e.estado === 'implementado');
+const spec = estilos.filter((e) => e.estado !== 'implementado').map((e) => ({ ...e, g: guia(e.guia) }));
+---
+<Base titulo="Motion">
+  <h1>Motion</h1>
+  <p class="mut">Vídeo vertical por código com Remotion. Escolha um estilo. Só o primeiro tem código; os demais abrem o guia e o prompt para você implementar com um agente.</p>
+  <h2>Pronto para usar</h2>
+  {pronto.map((e) => <div class="pronto">
+    <video controls preload="metadata" poster={url('exemplos/motion-remotion/storyboard.jpg')} src={url('exemplos/motion-remotion/mvp.mp4')}></video>
+    <div>
+      <h3>{e.nome} <span class="chip implementado">Implementado</span></h3>
+      <p>{e.resumo} {e.duracao}, 1080 × 1920, 30 fps.</p>
+      <p class="mut">A renderização é local. Na pasta <code>tools/motion-remotion</code>:</p>
+      <pre>npm ci
+npm run studio
+npm run render</pre>
+      <p class="mut">Textos e cores ficam em <code>src/config.js</code>. O resultado sai em <code>output/mvp.mp4</code>.</p>
+      <a class="btn" href={url('funcionalidades/motion/')}>Comparar estilos e guias de direção</a>
+    </div>
+  </div>)}
+  <h2>Estilos em especificação</h2>
+  <div class="grid g4">
+    {spec.map((e) => <a class="card" href={url(`guias/${e.guia}/`)}>
+      <div class="amostra">{e.cores.map((c) => <span style={`background:${c}`}></span>)}</div>
+      <h3>{e.nome}</h3>
+      <p>{e.g.paraQue}</p>
+      <p style="margin-top:8px"><span class={`chip ${e.g.estado}`}>{e.g.estadoNome}</span><span class="chip">{e.duracao}</span></p>
+    </a>)}
+  </div>
+  <div class="nota">As cores das amostras são ilustrativas. A paleta proposta de cada estilo está no guia.</div>
+  <style>
+    .pronto{display:grid;grid-template-columns:220px 1fr;gap:24px;align-items:start;border:1px solid var(--line);border-radius:10px;padding:16px}
+    .pronto video{width:100%;aspect-ratio:9/16;background:#000;border-radius:8px}
+    .pronto pre{background:var(--soft);border-radius:6px;padding:10px 12px;font:13px/1.6 ui-monospace,Menlo,monospace;margin:0 0 12px}
+    .amostra{display:flex;height:54px;border-radius:6px;overflow:hidden;border:1px solid var(--line);margin-bottom:10px}
+    .amostra span{flex:1}
+    @media(max-width:620px){.pronto{grid-template-columns:1fr}.pronto video{max-width:220px}}
+  </style>
+</Base>

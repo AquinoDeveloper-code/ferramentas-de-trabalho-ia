@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Telas propostas — Ferramentas de Trabalho IA</title>
+<style>
+  :root{--ink:#1c1f24;--mut:#667085;--line:#cfd4dc;--soft:#f3f5f8;--acc:#2456d6;--accbg:#e9effd;--new:#0a7d4f;--newbg:#e6f6ee}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  header.top{padding:28px 32px 8px;max-width:1280px;margin:auto}
+  h1{font-size:26px;margin:0 0 6px}
+  h2{font-size:20px;margin:0 0 4px}
+  h3{font-size:14px;margin:0 0 8px}
+  p{margin:0 0 10px}
+  .mut{color:var(--mut)}
+  nav.idx{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);z-index:5}
+  nav.idx div{max-width:1280px;margin:auto;padding:8px 32px;display:flex;gap:6px;flex-wrap:wrap}
+  nav.idx a{font-size:13px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
+  nav.idx a.done{background:var(--accbg);border-color:var(--acc);color:var(--acc)}
+  main{max-width:1280px;margin:auto;padding:8px 32px 60px}
+  section{padding:30px 0;border-bottom:1px solid var(--line)}
+  .q{font-weight:600;margin:10px 0 14px}
+  .opts{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr))}
+  label.opt{display:block;border:2px solid var(--line);border-radius:10px;padding:14px;cursor:pointer;background:#fff}
+  label.opt:has(input:checked){border-color:var(--acc);background:#fbfcff}
+  label.opt input{margin-right:8px;accent-color:var(--acc)}
+  .ttl{font-weight:700}
+  .rec{font-size:11px;background:var(--accbg);color:var(--acc);border-radius:4px;padding:1px 6px;margin-left:6px;font-weight:600}
+  ul.pc{margin:10px 0 0;padding-left:18px;font-size:13px;color:var(--mut)}
+  /* wireframe */
+  .wf{border:1px solid var(--ink);border-radius:6px;margin:12px 0 4px;font-size:11.5px;overflow:hidden;background:#fff;min-height:250px;display:flex;flex-direction:column}
+  .bar{display:flex;align-items:center;gap:8px;padding:6px 8px;border-bottom:1px solid var(--ink);background:var(--soft)}
+  .bar b{font-size:12px}
+  .sp{flex:1}
+  .row{display:flex;flex:1;min-height:0}
+  .side{width:112px;border-right:1px solid var(--line);padding:8px;display:flex;flex-direction:column;gap:4px;flex-shrink:0}
+  .side span{padding:2px 5px;border-radius:3px}
+  .side .on{background:var(--ink);color:#fff}
+  .body{flex:1;padding:8px;display:flex;flex-direction:column;gap:6px;min-width:0}
+  .bx{border:1px solid var(--line);border-radius:4px;padding:5px 7px;background:#fff}
+  .bx.g{background:var(--soft)}
+  .bx.d{border-style:dashed;color:var(--mut)}
+  .btn{display:inline-block;border:1px solid var(--ink);border-radius:4px;padding:1px 7px;background:#fff;white-space:nowrap}
+  .btn.p{background:var(--ink);color:#fff}
+  .chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:0 7px;margin:1px 2px 1px 0;white-space:nowrap}
+  .chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .new{outline:2px solid var(--new);background:var(--newbg)}
+  .tag{font-size:10px;color:var(--new);font-weight:700}
+  .grid{display:grid;gap:6px}
+  .c2{grid-template-columns:1fr 1fr}.c3{grid-template-columns:repeat(3,1fr)}.c4{grid-template-columns:repeat(4,1fr)}
+  .ph{background:repeating-linear-gradient(45deg,#eef0f4,#eef0f4 6px,#fff 6px,#fff 12px);border:1px solid var(--line);border-radius:4px;display:flex;align-items:center;justify-content:center;color:var(--mut);min-height:60px}
+  .tabs{display:flex;gap:0;border-bottom:1px solid var(--line)}
+  .tabs span{padding:3px 9px;border:1px solid transparent;border-bottom:0}
+  .tabs .on{border-color:var(--line);border-radius:4px 4px 0 0;font-weight:700;background:#fff;margin-bottom:-1px}
+  table.t{border-collapse:collapse;width:100%}
+  table.t td,table.t th{border:1px solid var(--line);padding:3px 5px;text-align:left;vertical-align:top}
+  table.t th{background:var(--soft)}
+  .ba{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .cap{font-size:12px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.04em;margin-top:8px}
+  #resumo{white-space:pre-wrap;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:14px;font:13px/1.5 ui-monospace,Menlo,monospace}
+  button.copy{font:inherit;padding:7px 14px;border-radius:6px;border:1px solid var(--acc);background:var(--acc);color:#fff;cursor:pointer;margin-top:10px}
+  textarea,input.cmp{font:inherit;width:100%;border:1px solid var(--line);border-radius:8px;padding:9px 11px;background:#fff;color:var(--ink)}
+  textarea{resize:vertical;min-height:64px}
+  .nota-sec{margin-top:16px}
+  .nota-sec label,.lbl{display:block;font-size:13px;font-weight:600;margin:0 0 4px}
+  .painel{border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:18px}
+  .painel h3{font-size:16px;margin:0 0 4px}
+  pre.saida{white-space:pre-wrap;overflow-wrap:anywhere;background:#11151c;color:#e6e9ef;border-radius:8px;padding:12px;font:12.5px/1.55 ui-monospace,Menlo,monospace;max-height:55vh;overflow:auto;margin:10px 0 0}
+  pre.cmd{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:12px;font:12.5px/1.5 ui-monospace,Menlo,monospace;max-height:260px;overflow:auto;margin:0}
+  .acoes{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+  button.b{font:inherit;padding:8px 16px;border-radius:6px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
+  button.b.p{background:var(--acc);border-color:var(--acc);color:#fff}
+  button.b.x{border-color:#b42318;color:#b42318}
+  button.b:disabled{opacity:.45;cursor:not-allowed}
+  .st{font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px;background:var(--soft)}
+  .st.rodando{background:var(--accbg);color:var(--acc)}.st.concluida{background:var(--newbg);color:var(--new)}.st.falhou,.st.interrompida{background:#fde8e6;color:#b42318}
+  .hist{list-style:none;margin:8px 0 0;padding:0;font-size:13px}
+  .hist li{border-top:1px solid var(--line);padding:8px 0;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+  .hist a{cursor:pointer;color:var(--acc);text-decoration:underline}
+  .erro{color:#b42318;font-size:14px;margin-top:8px}
+  @media(max-width:760px){.ba{grid-template-columns:1fr}header.top,main,nav.idx div{padding-left:16px;padding-right:16px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Telas propostas</h1>
+  <p class="mut">Plataforma sobre o repo <b>ferramentas-de-trabalho-ia</b>. Em cada bloco, marque a opção que prefere. Se quiser, descreva em texto livre o que espera de cada tela. No fim da página você copia o comando pronto ou manda executar direto. Os desenhos são wireframes: mostram estrutura, não o visual final.</p>
+</header>
+<nav class="idx"><div id="idx"></div></nav>
+<main>
+
+<!-- D1 -->
+<section id="d1" data-d="Produto">
+  <h2>1. Que produto é este?</h2>
+  <p class="mut">Define tudo o que vem depois. Detalhes em <a href="02-opcoes-produto-arquitetura.md">02-opcoes-produto-arquitetura.md</a>.</p>
+  <div class="opts">
+    <label class="opt"><input type="radio" name="d1" value="A — Portal (site estático, sem backend)"><span class="ttl">A — Portal</span><span class="rec">recomendada para começar</span>
+      <div class="wf"><div class="bar"><b>Ferramentas IA</b><span class="sp"></span><span class="bx">Buscar…</span></div>
+        <div class="body"><div class="grid c3"><div class="bx g">Biblioteca<br>25 guias</div><div class="bx g">Editor de capas</div><div class="bx g">NPC Lab</div></div>
+        <div class="ph" style="flex:1">ler · copiar prompt · usar no navegador</div><div class="mut">Astro · Pagefind · GitHub Pages</div></div></div>
+      <ul class="pc"><li>1 a 2 semanas, custo perto de zero</li><li>Vídeo continua sendo renderizado no terminal</li></ul></label>
+    <label class="opt"><input type="radio" name="d1" value="B — Estúdio (app com projetos, login e render no servidor)"><span class="ttl">B — Estúdio</span>
+      <div class="wf"><div class="bar"><b>Estúdio</b><span class="sp"></span><span class="btn p">+ Projeto</span><span class="chip">LS</span></div>
+        <div class="body"><div class="bx">Vídeo da semana · 3 de 6 etapas</div>
+        <div class="grid c4"><div class="bx g">Pauta ✓</div><div class="bx g">Roteiro ✓</div><div class="bx g">Capa ✓</div><div class="bx new">Vídeo…</div></div>
+        <div class="ph" style="flex:1">prévia · renderizar · aprovar</div><div class="mut">React+Vite · FastAPI · Postgres · worker Remotion · Gemini/Ollama</div></div></div>
+      <ul class="pc"><li>Única opção em que se produz vídeo sem terminal</li><li>6 a 10 semanas, custo recorrente, 6 estilos a implementar</li></ul></label>
+    <label class="opt"><input type="radio" name="d1" value="C — Kit local para agentes (plugin + MCP)"><span class="ttl">C — Kit local para agentes</span>
+      <div class="wf"><div class="bar"><b>Claude Code</b></div>
+        <div class="body" style="font-family:ui-monospace,Menlo,monospace"><div>&gt; /motion estilo azul-e-branco tema "pedido"</div><div class="bx g">skill motion → MCP renderizar_video</div><div>✓ output/pedido.mp4 (10 s)</div><div>&gt; /capa titulo "DA IDEIA AO CÓDIGO"</div><div class="bx g">skill capas → MCP gerar_capa</div><div class="sp"></div><div class="mut" style="font-family:inherit">Plugin · skills · servidor MCP local</div></div></div>
+      <ul class="pc"><li>É como os guias já foram escritos</li><li>Só serve a quem usa Claude Code; sem interface visual</li></ul></label>
+    <label class="opt"><input type="radio" name="d1" value="A agora, evoluindo para B"><span class="ttl">A agora, evoluindo para B</span><span class="rec">minha recomendação</span>
+      <div class="wf"><div class="body"><div class="bx g"><b>Fase 1</b> — Portal: fonte única, biblioteca, capas e NPC no navegador</div><div style="text-align:center">↓ mesmo <code>content/</code> e mesmos <code>packages/</code></div><div class="bx g"><b>Fase 2</b> — Estúdio: projetos, render e aprovação, quando houver 3 estilos de vídeo prontos</div><div class="bx d">Opcional depois: canal C sobre o mesmo conteúdo</div></div></div>
+      <ul class="pc"><li>Entrega rápida e adia a decisão de custo</li></ul></label>
+  </div>
+</section>
+
+<!-- D2 -->
+<section id="d2" data-d="Navegação">
+  <h2>2. Navegação principal</h2>
+  <p class="q">Como a pessoa encontra o que quer?</p>
+  <div class="opts">
+    <label class="opt"><input type="radio" name="d2" value="A — Menu lateral por funcionalidade"><span class="ttl">A — Menu lateral por funcionalidade</span>
+      <div class="wf"><div class="bar"><b>Ferramentas IA</b><span class="sp"></span><span class="bx">Buscar…</span></div><div class="row">
+        <div class="side"><span class="on">Início</span><span>Motion</span><span>Edição</span><span>Referência</span><span>Pauta</span><span>Capas</span><span>Assets</span><span>WhatsApp</span><span>Agentes</span><span>Labs</span><span>Biblioteca</span></div>
+        <div class="body"><div class="bx g">Continue de onde parou</div><div class="grid c2"><div class="ph">Motion</div><div class="ph">Capas</div></div><div class="bx">Novidades · v0.13.0</div></div></div></div>
+      <ul class="pc"><li>Mostra o mapa inteiro; bom para quem volta sempre</li><li>11 itens no menu é muito para o primeiro acesso</li></ul></label>
+    <label class="opt"><input type="radio" name="d2" value="B — Início por objetivo (Quero…)"><span class="ttl">B — Início por objetivo ("Quero…")</span><span class="rec">recomendada</span>
+      <div class="wf"><div class="bar"><b>Ferramentas IA</b><span class="sp"></span><span>Biblioteca</span><span>Ferramentas</span><span class="bx">Buscar…</span></div>
+        <div class="body"><b style="font-size:14px">O que você quer fazer?</b>
+        <div class="grid c3"><div class="bx g">Montar uma capa</div><div class="bx g">Criar um vídeo animado</div><div class="bx g">Editar uma gravação</div><div class="bx g">Analisar uma referência</div><div class="bx g">Escolher a pauta</div><div class="bx g">Planejar a semana</div><div class="bx g">Organizar WhatsApp</div><div class="bx g">Conectar agentes</div><div class="bx g">Testar o NPC Lab</div></div>
+        <div class="mut">Reaproveita a tabela "Escolha pelo objetivo" que já existe em wiki/Inicio.md</div></div></div>
+      <ul class="pc"><li>Leva direto à tarefa; o repo já pensa assim</li><li>Esconde a estrutura; precisa de biblioteca à parte</li></ul></label>
+    <label class="opt"><input type="radio" name="d2" value="C — Busca primeiro (paleta de comandos)"><span class="ttl">C — Busca primeiro</span>
+      <div class="wf"><div class="bar"><b>Ferramentas IA</b></div><div class="body" style="align-items:center;justify-content:center">
+        <div class="bx" style="width:80%;font-size:13px">🔍 ffmpeg legenda…</div>
+        <div class="bx" style="width:80%"><div><b>Guia</b> · FFmpeg: compatibilidade e migração</div><div><b>Kit</b> · Seis ferramentas → WhisperX</div><div><b>Prompt</b> · Diagnosticar instalação do FFmpeg</div></div>
+        <div><span class="chip">Motion</span><span class="chip">Edição</span><span class="chip">Capas</span><span class="chip">+8</span></div></div></div>
+      <ul class="pc"><li>Rápida para quem sabe o que procura</li><li>Ruim para descobrir o que existe</li></ul></label>
+  </div>
+</section>
+
+<!-- D3 -->
+<section id="d3" data-d="Conteúdo parecido">
+  <h2>3. Conteúdo parecido na mesma funcionalidade</h2>
+  <p class="mut">Seu pedido principal. Exemplo real: os guias 07 (quatro editores), 14 (seis ferramentas) e 08 (Edit IA Pro) tratam de "kits para editar gravações"; os guias 05 e 18 tratam de FFmpeg.</p>
+  <p class="q">Como mostrar as variações dentro de uma funcionalidade?</p>
+  <div class="opts">
+    <label class="opt"><input type="radio" name="d3" value="A — Abas de variação"><span class="ttl">A — Abas de variação</span>
+      <div class="wf"><div class="bar"><b>Edição de gravações</b><span class="sp"></span><span class="chip">3 variações</span></div><div class="body">
+        <div class="tabs"><span class="on">Quatro editores</span><span>Seis ferramentas</span><span>Edit IA Pro</span><span>FFmpeg</span></div>
+        <div class="bx g">Herk Edit Kit · OpenFilm · OpenMontage · HyperFrames</div><div class="ph" style="flex:1">texto do guia 07</div><div><span class="btn">Copiar prompt</span> <span class="btn">Fontes</span></div></div></div>
+      <ul class="pc"><li>Simples; cada guia continua inteiro</li><li>Não ajuda a escolher entre as variações</li></ul></label>
+    <label class="opt"><input type="radio" name="d3" value="B — Comparador lado a lado"><span class="ttl">B — Comparador lado a lado</span><span class="rec">recomendada</span>
+      <div class="wf"><div class="bar"><b>Edição de gravações</b><span class="sp"></span><span class="btn">Comparar</span></div><div class="body">
+        <table class="t"><tr><th></th><th>Quatro editores</th><th>Seis ferramentas</th><th>Edit IA Pro</th></tr>
+        <tr><td>Para quê</td><td>Cortes, timeline, reaproveitar longos</td><td>Montar o fluxo peça a peça</td><td>Pacote pronto</td></tr>
+        <tr><td>Exige</td><td>Node 22, FFmpeg</td><td>Python, modelos, GPU ajuda</td><td>Compra</td></tr>
+        <tr><td>Em comum</td><td colspan="2">HyperFrames · FFmpeg</td><td>—</td></tr>
+        <tr><td>Evidência</td><td>Repos conferidos</td><td>Repos conferidos</td><td>Sem repo verificável</td></tr>
+        <tr><td></td><td><span class="btn">Abrir</span></td><td><span class="btn">Abrir</span></td><td><span class="btn">Abrir</span></td></tr></table>
+        <div class="bx d">FFmpeg: versão vigente (guia 18) · histórico (guia 05)</div></div></div>
+      <ul class="pc"><li>Mostra o que é igual e o que muda; evita ler três guias</li><li>Exige escrever a tabela de comparação de cada grupo (8 grupos)</li></ul></label>
+    <label class="opt"><input type="radio" name="d3" value="C — Guia único mesclado"><span class="ttl">C — Guia único mesclado</span>
+      <div class="wf"><div class="bar"><b>Edição de gravações</b></div><div class="body">
+        <div class="bx g">1. Transcrever — WhisperX <span class="mut">(guia 14)</span></div><div class="bx g">2. Cortar — Herk Edit Kit ou OpenFilm <span class="mut">(guia 07)</span></div><div class="bx g">3. Recortar fundo — BEN2 <span class="mut">(guia 14)</span></div><div class="bx g">4. Compor — HyperFrames <span class="mut">(guias 07 e 14)</span></div><div class="bx g">5. Exportar — FFmpeg <span class="mut">(guias 05 e 18)</span></div><div class="bx d">Alternativa comercial: Edit IA Pro (guia 08)</div></div></div>
+      <ul class="pc"><li>Sem repetição nenhuma; vira um passo a passo</li><li>Reescreve os guias e perde o vínculo com o Reel de origem</li></ul></label>
+  </div>
+</section>
+
+<!-- D4 -->
+<section id="d4" data-d="Biblioteca">
+  <h2>4. Biblioteca de guias</h2>
+  <p class="q">Como listar os 25 guias?</p>
+  <div class="opts">
+    <label class="opt"><input type="radio" name="d4" value="A — Cartões agrupados por funcionalidade"><span class="ttl">A — Cartões agrupados por funcionalidade</span><span class="rec">recomendada</span>
+      <div class="wf"><div class="bar"><b>Biblioteca</b><span class="sp"></span><span class="bx">Buscar…</span></div><div class="body">
+        <div><span class="chip on">Todos</span><span class="chip">Implementado</span><span class="chip">Especificação</span><span class="chip">Só legenda</span></div>
+        <b>Motion · 9 guias</b><div class="grid c4"><div class="bx g">PULSO<br><span class="tag">código</span></div><div class="bx">Azul e branco</div><div class="bx">Promocional</div><div class="bx">+6</div></div>
+        <b>Edição · 5 guias</b><div class="grid c4"><div class="bx">Quatro editores</div><div class="bx">Seis ferramentas</div><div class="bx">Edit IA Pro</div><div class="bx">FFmpeg ×2</div></div>
+        <b>WhatsApp · 2 guias</b><div class="grid c4"><div class="bx">Recados</div><div class="bx">ZapFlow CRM</div></div></div></div>
+      <ul class="pc"><li>Deixa o agrupamento visível de cara</li></ul></label>
+    <label class="opt"><input type="radio" name="d4" value="B — Tabela densa com filtros"><span class="ttl">B — Tabela densa com filtros</span>
+      <div class="wf"><div class="bar"><b>Biblioteca</b><span class="sp"></span><span class="bx">Funcionalidade ▾</span><span class="bx">Estado ▾</span></div><div class="body">
+        <table class="t"><tr><th>#</th><th>Guia</th><th>Funcionalidade</th><th>Estado</th><th>Conferido</th></tr>
+        <tr><td>09</td><td>Motion azul e branco</td><td>Motion</td><td>Especificação</td><td>01/12</td></tr>
+        <tr><td>14</td><td>Seis ferramentas</td><td>Edição</td><td>Análise</td><td>04/12</td></tr>
+        <tr><td>18</td><td>FFmpeg compatibilidade</td><td>Edição</td><td>Análise</td><td>04/12</td></tr>
+        <tr><td>25</td><td>ZapFlow CRM</td><td>WhatsApp</td><td>Só legenda</td><td>04/12</td></tr>
+        <tr><td colspan="5" class="mut">… 21 linhas</td></tr></table></div></div>
+      <ul class="pc"><li>Tudo numa tela; boa para manutenção</li><li>Menos convidativa para quem chega</li></ul></label>
+  </div>
+</section>
+
+<!-- D5 -->
+<section id="d5" data-d="Página do guia">
+  <h2>5. Página do guia</h2>
+  <p class="mut">Hoje cada guia existe quatro vezes (TXT, README, PDF, e o prompt em duas pastas). Aqui vira uma página.</p>
+  <div class="opts">
+    <label class="opt"><input type="radio" name="d5" value="A — Abas (Guia · Prompt · Fontes)"><span class="ttl">A — Abas</span>
+      <div class="wf"><div class="bar"><b>Motion azul e branco</b><span class="sp"></span><span class="btn">PDF</span><span class="btn">TXT</span></div><div class="body">
+        <div><span class="chip">Motion</span><span class="chip">Especificação</span><span class="chip">Conferido 01/12/2026</span></div>
+        <div class="tabs"><span class="on">Guia</span><span>Prompt</span><span>Fontes</span><span>estilo.json</span></div><div class="ph" style="flex:1">texto do guia</div></div></div>
+      <ul class="pc"><li>Página limpa</li><li>Prompt fica a um clique de distância</li></ul></label>
+    <label class="opt"><input type="radio" name="d5" value="B — Duas colunas com prompt fixo"><span class="ttl">B — Duas colunas com prompt fixo</span><span class="rec">recomendada</span>
+      <div class="wf"><div class="bar"><b>Motion azul e branco</b><span class="sp"></span><span class="btn">PDF</span><span class="btn">TXT</span></div><div class="row">
+        <div class="body"><div><span class="chip">Motion</span><span class="chip">Especificação</span></div><div class="bx d">Evidência: vídeo visto · conferido 01/12/2026</div><div class="ph" style="flex:1">texto do guia</div></div>
+        <div class="side" style="width:150px;border-right:0;border-left:1px solid var(--line)"><b>Prompt</b><div class="bx g" style="flex:1">Recrie em Remotion um motion azul e branco…</div><span class="btn p">Copiar</span><span class="btn">Abrir no estúdio</span><b>Variações</b><span>Promocional</span><span>Quatro estilos</span></div></div></div>
+      <ul class="pc"><li>O prompt é o que mais se usa; fica sempre à vista</li><li>Menos espaço para o texto em telas pequenas</li></ul></label>
+  </div>
+</section>
+
+<!-- D6 -->
+<section id="d6" data-d="Estúdio de motion">
+  <h2>6. Estúdio de motion</h2>
+  <p class="mut">Hoje só o estilo PULSO existe em código. Os outros seis são especificações dos guias 09, 10, 11, 12, 15 e 24.</p>
+  <div class="opts">
+    <label class="opt"><input type="radio" name="d6" value="A — Galeria de estilos primeiro"><span class="ttl">A — Galeria de estilos primeiro</span><span class="rec">recomendada</span>
+      <div class="wf"><div class="bar"><b>Motion</b> · escolha um estilo</div><div class="body">
+        <div class="grid c4"><div class="ph">PULSO<br>✓ pronto</div><div class="ph">Azul e branco</div><div class="ph">Promocional</div><div class="ph">Antes e depois</div><div class="ph">Volume</div><div class="ph">Papel</div><div class="ph">Linhas</div><div class="ph">Pontos</div></div>
+        <div class="bx d">Estilo sem código abre o guia e o prompt, com o selo "especificação"</div></div></div>
+      <ul class="pc"><li>Mostra as variações como uma escolha só</li><li>Fica vazia até os estilos serem implementados</li></ul></label>
+    <label class="opt"><input type="radio" name="d6" value="B — Formulário e prévia direto"><span class="ttl">B — Formulário e prévia direto</span>
+      <div class="wf"><div class="bar"><b>Motion</b><span class="sp"></span><span class="bx">Estilo: PULSO ▾</span><span class="btn p">Renderizar</span></div><div class="row">
+        <div class="side" style="width:150px"><b>Marca</b><span class="bx">PULSO</span><b>Gancho</b><span class="bx">UMA IDEIA.</span><b>Passos</b><span class="bx">ROTEIRO…</span><b>Cores</b><span><span class="chip">■</span><span class="chip">■</span><span class="chip">■</span></span></div>
+        <div class="body"><div class="ph" style="flex:1">prévia 9:16 · Remotion Player</div><div class="bx">▶ 00:04 / 00:15</div></div></div></div>
+      <ul class="pc"><li>Útil já com um estilo só; espelha o <code>config.js</code> atual</li><li>As variações ficam escondidas num seletor</li></ul></label>
+  </div>
+  <p class="q" style="margin-top:22px">Onde o vídeo é renderizado?</p>
+  <div class="opts">
+    <label class="opt"><input type="radio" name="d6b" value="Local (baixa o JSON e roda npm run render)"><span class="ttl">Local</span> — a plataforma gera a configuração; você roda <code>npm run render</code>. Sem custo.</label>
+    <label class="opt"><input type="radio" name="d6b" value="No servidor (fila + worker)"><span class="ttl">No servidor</span> — botão "Renderizar" e download do MP4. Exige a opção B de produto e checar a licença do Remotion.</label>
+  </div>
+</section>
+
+<!-- D7 -->
+<section id="d7" data-d="Editor de capas">
+  <h2>7. Editor de capas</h2>
+  <p class="mut">A tela atual é mantida. Em verde, só o que seria acrescentado.</p>
+  <div class="ba">
+    <div><div class="cap">Hoje</div>
+      <div class="wf"><div class="bar"><b>Estúdio de Capas</b></div><div class="row">
+        <div class="side" style="width:170px"><span class="bx">1. Foto de fundo</span><span class="bx">2. Pessoa recortada — opcional</span><span class="bx">Título</span><span class="bx">Rodapé</span><span class="bx">Formato ▾</span><span class="bx">Cores · tamanho · posição</span><span class="bx">Enquadramento · escurecer</span><span class="bx">Recorte: escala e posição</span><span class="btn p">Baixar capa PNG</span><span class="btn">Salvar JSON</span><span class="btn">Reabrir</span></div>
+        <div class="body"><div class="ph" style="flex:1">prévia</div></div></div></div></div>
+    <div><div class="cap">Proposto</div>
+      <div class="wf"><div class="bar"><b>Estúdio de Capas</b><span class="sp"></span><span class="bx new">Templates ▾</span></div><div class="row">
+        <div class="side" style="width:170px"><span class="bx">1. Foto de fundo</span><span class="bx">2. Pessoa recortada — opcional</span><span class="bx new">Recortar automaticamente</span><span class="bx">Título</span><span class="bx">Rodapé</span><span class="bx">Formato ▾</span><span class="bx">Cores · tamanho · posição</span><span class="bx">Enquadramento · escurecer</span><span class="bx">Recorte: escala e posição</span><span class="btn p">Baixar capa PNG</span><span class="btn">Salvar JSON</span><span class="btn">Reabrir</span></div>
+        <div class="body"><div class="ph new" style="flex:1">prévia · arrastar título e recorte</div></div></div></div></div>
+  </div>
+  <p class="q">Quais acréscimos entram? (pode marcar mais de um)</p>
+  <div class="opts">
+    <label class="opt"><input type="checkbox" name="d7" value="Templates prontos"><span class="ttl">Templates prontos</span> — do roadmap. Só front.</label>
+    <label class="opt"><input type="checkbox" name="d7" value="Arrastar na prévia"><span class="ttl">Arrastar na prévia</span> — do roadmap. Só front.</label>
+    <label class="opt"><input type="checkbox" name="d7" value="Recorte automático no navegador"><span class="ttl">Recorte automático no navegador</span> — modelo roda local (WASM); sem servidor, mas baixa dezenas de MB e precisa de licença conferida.</label>
+    <label class="opt"><input type="checkbox" name="d7" value="Recorte automático no servidor"><span class="ttl">Recorte automático no servidor</span> — melhor qualidade (BEN2); exige a opção B e envia a foto para o backend.</label>
+    <label class="opt"><input type="checkbox" name="d7" value="Nenhum por enquanto"><span class="ttl">Nenhum por enquanto</span> — só integrar a tela atual.</label>
+  </div>
+</section>
+
+<!-- D8 -->
+<section id="d8" data-d="Pipeline de produção">
+  <h2>8. Pipeline de produção com aprovação</h2>
+  <p class="mut">Só existe se o produto for B. Vem do guia 17 e encadeia pauta → referência → roteiro → capa → vídeo → revisão.</p>
+  <div class="opts">
+    <label class="opt"><input type="radio" name="d8" value="A — Quadro por etapa (kanban)"><span class="ttl">A — Quadro por etapa</span>
+      <div class="wf"><div class="bar"><b>Produção</b><span class="sp"></span><span class="btn p">+ Vídeo</span></div><div class="body"><div class="grid c4" style="flex:1">
+        <div class="bx g"><b>Pauta</b><div class="bx">IA no caixa</div></div><div class="bx g"><b>Roteiro</b><div class="bx">Pix parcelado</div></div><div class="bx g"><b>Montagem</b><div class="bx">Antes e depois</div></div><div class="bx g"><b>Aprovar</b><div class="bx new">3 dicas FFmpeg<br><span class="btn">Ver</span> <span class="btn p">Aprovar</span></div></div></div></div></div>
+      <ul class="pc"><li>Mostra o gargalo; aprovação fica explícita</li></ul></label>
+    <label class="opt"><input type="radio" name="d8" value="B — Calendário semanal"><span class="ttl">B — Calendário semanal</span>
+      <div class="wf"><div class="bar"><b>Semana 49</b><span class="sp"></span><span class="btn">‹</span><span class="btn">›</span></div><div class="body"><div class="grid" style="grid-template-columns:repeat(5,1fr);flex:1">
+        <div class="bx g"><b>Seg</b><div class="bx">IA no caixa<br><span class="tag">aprovado</span></div></div><div class="bx g"><b>Ter</b><div class="bx">Pix<br>roteiro</div></div><div class="bx g"><b>Qua</b><div class="bx d">vazio</div></div><div class="bx g"><b>Qui</b><div class="bx">Antes/depois<br>montagem</div></div><div class="bx g"><b>Sex</b><div class="bx d">vazio</div></div></div></div></div>
+      <ul class="pc"><li>Combina com "um vídeo por dia" do guia</li><li>Esconde em que etapa cada um travou</li></ul></label>
+    <label class="opt"><input type="radio" name="d8" value="Fora do escopo"><span class="ttl">Fora do escopo</span> — o guia 17 fica só como leitura.</label>
+  </div>
+</section>
+
+<!-- D9 -->
+<section id="d9" data-d="Escopo">
+  <h2>9. O que entra no escopo</h2>
+  <p class="q">NPC Memory Lab (domínio de jogos, sem ligação com o resto)</p>
+  <div class="opts">
+    <label class="opt"><input type="radio" name="d9a" value="Dentro, numa seção Labs"><span class="ttl">Dentro, numa seção "Labs"</span><span class="rec">recomendada</span> — embute a tela atual; custo baixo.</label>
+    <label class="opt"><input type="radio" name="d9a" value="Repo separado"><span class="ttl">Repo separado</span> — a plataforma fica só com produção de conteúdo.</label>
+  </div>
+  <p class="q" style="margin-top:18px">Guias fora do eixo de conteúdo: WhatsApp (23, 25), API fiscal (22), utilitários Mac (20)</p>
+  <div class="opts">
+    <label class="opt"><input type="radio" name="d9b" value="Só leitura na biblioteca"><span class="ttl">Só leitura na biblioteca</span><span class="rec">recomendada</span> — aparecem como guias, sem tela própria.</label>
+    <label class="opt"><input type="radio" name="d9b" value="Viram módulos com tela"><span class="ttl">Viram módulos com tela</span> — por exemplo, caixa de recados do WhatsApp. Aumenta muito o escopo.</label>
+    <label class="opt"><input type="radio" name="d9b" value="Saem da plataforma"><span class="ttl">Saem da plataforma</span> — ficam só no Git.</label>
+  </div>
+  <p class="q" style="margin-top:18px">Quem usa?</p>
+  <div class="opts">
+    <label class="opt"><input type="radio" name="d9c" value="Só eu"><span class="ttl">Só eu</span> — sem login; pode rodar local.</label>
+    <label class="opt"><input type="radio" name="d9c" value="Público, leitura aberta"><span class="ttl">Público, leitura aberta</span> — site aberto, sem contas.</label>
+    <label class="opt"><input type="radio" name="d9c" value="Público com contas"><span class="ttl">Público com contas</span> — exige a opção B, privacidade e limites de uso.</label>
+  </div>
+</section>
+
+<section id="fim">
+  <h2>Mandar executar</h2>
+  <p class="mut">As escolhas marcadas acima e os textos que você escreveu viram um pedido para o Claude Code.</p>
+  <span class="lbl">Suas escolhas</span>
+  <div id="resumo"></div>
+  <div class="nota-sec"><label for="livre">O que você quer que seja feito?</label>
+    <textarea id="livre" rows="4" placeholder="Ex.: implemente no portal as telas que marquei; comece pelo editor de capas com templates prontos."></textarea></div>
+
+  <div class="painel">
+    <h3>Forma 1 — copiar o comando</h3>
+    <p class="mut">Cole no terminal do Mac. Roda o Claude Code na pasta do repo.</p>
+    <pre class="cmd" id="cmd"></pre>
+    <div class="acoes"><button class="b p" id="copy">Copiar comando</button><button class="b" id="copyp">Copiar só o pedido</button></div>
+  </div>
+
+  <div class="painel" id="exec">
+    <h3>Forma 2 — executar daqui</h3>
+    <p class="mut">O servidor no Mac roda o Claude Code numa cópia separada do repo (branch <code>exec/telas</code>), uma execução por vez. Funciona pelo celular na mesma rede.</p>
+    <label class="lbl" for="tok">Senha</label>
+    <input class="cmp" id="tok" type="password" autocomplete="off" placeholder="senha do executor">
+    <div class="acoes">
+      <button class="b p" id="run">Executar</button>
+      <button class="b x" id="stop" hidden>Parar</button>
+      <span class="st" id="st" hidden></span>
+    </div>
+    <div class="erro" id="err" hidden></div>
+    <pre class="saida" id="out" hidden></pre>
+    <h3 style="margin-top:18px">Histórico</h3>
+    <ul class="hist" id="hist"><li class="mut">Informe a senha para ver o histórico.</li></ul>
+  </div>
+</section>
+</main>
+<script>
+const REPO='/Users/lucasaquino/Documents/Lucas/ferramentas-de-trabalho-ia';
+const $=(id)=>document.getElementById(id);
+const secs=[...document.querySelectorAll('section[data-d]')];
+const idx=$('idx');
+secs.forEach(s=>{
+  const a=document.createElement('a');a.href='#'+s.id;a.textContent=s.dataset.d;a.id='i-'+s.id;idx.appendChild(a);
+  const d=document.createElement('div');d.className='nota-sec';
+  d.innerHTML='<label for="n-'+s.id+'">Quer descrever algo sobre esta tela? (opcional)</label><textarea id="n-'+s.id+'" data-nota rows="2" placeholder="Escreva em texto livre"></textarea>';
+  s.appendChild(d);
+});
+const fim=document.createElement('a');fim.href='#fim';fim.textContent='Executar';idx.appendChild(fim);
+
+// Guarda escolhas e textos no aparelho, para não perder ao recarregar.
+const K='telas-proposta-v1';
+function salvar(){
+  const st={c:[...document.querySelectorAll('input[type=radio]:checked,input[type=checkbox]:checked')].map(i=>i.name+'|'+i.value),t:{}};
+  document.querySelectorAll('textarea').forEach(t=>st.t[t.id]=t.value);
+  try{localStorage.setItem(K,JSON.stringify(st))}catch{}
+}
+try{
+  const st=JSON.parse(localStorage.getItem(K)||'null');
+  if(st){document.querySelectorAll('input[type=radio],input[type=checkbox]').forEach(i=>i.checked=st.c.includes(i.name+'|'+i.value));
+    document.querySelectorAll('textarea').forEach(t=>{if(st.t[t.id])t.value=st.t[t.id]});}
+  $('tok').value=sessionStorage.getItem(K+'-tok')||'';
+}catch{}
+
+function escolhas(){
+  const out=[];
+  secs.forEach(s=>{
+    const names=[...new Set([...s.querySelectorAll('input[name]')].map(i=>i.name))];
+    let any=false;
+    names.forEach((n,k)=>{
+      const v=[...s.querySelectorAll('input[name="'+n+'"]:checked')].map(i=>i.value);
+      if(v.length){any=true;out.push('- '+s.dataset.d+(names.length>1?' ('+(k+1)+')':'')+': '+v.join(' + '));}
+    });
+    const nota=s.querySelector('[data-nota]').value.trim();
+    if(nota){any=true;out.push('- '+s.dataset.d+' — observação: '+nota.replace(/\s*\n\s*/g,' '));}
+    $('i-'+s.id).classList.toggle('done',any);
+  });
+  return out;
+}
+function montar(){
+  const e=escolhas(), livre=$('livre').value.trim();
+  $('resumo').textContent=e.length?e.join('\n'):'Nenhuma opção marcada ainda.';
+  const p=['Você está no repositório ferramentas-de-trabalho-ia. O portal fica em apps/portal (Astro) e a proposta em proposta/.',
+    'Leia proposta/README.md e o README.md da raiz antes de alterar qualquer coisa.','',
+    'Pedido:',livre||'(sem descrição; aplique as escolhas abaixo)'];
+  if(e.length)p.push('','Escolhas feitas nas telas da proposta:',...e);
+  p.push('','Regras: trabalhe só neste diretório; não faça push nem publique; não apague arquivos fora do que o pedido exige. Se alterar o portal, rode `npm run build` em apps/portal e `node scripts/check.cjs` na raiz e corrija o que falhar. Termine com um resumo curto, em português, do que mudou e do que ficou pendente.');
+  const prompt=p.join('\n');
+  $('cmd').textContent="cd '"+REPO+"' && claude -p '"+prompt.replace(/'/g,"'\\''")+"' --permission-mode acceptEdits";
+  $('run').disabled=!livre&&!e.length;
+  return prompt;
+}
+document.addEventListener('change',()=>{montar();salvar()});
+document.addEventListener('input',()=>{montar();salvar()});
+montar();
+
+async function copiar(b,t){
+  try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
+  const o=b.textContent;b.textContent='Copiado';setTimeout(()=>b.textContent=o,1500);
+}
+$('copy').onclick=e=>copiar(e.target,$('cmd').textContent);
+$('copyp').onclick=e=>copiar(e.target,montar());
+
+// ---------- Forma 2: executor ----------
+const semServidor=location.protocol==='file:';
+if(semServidor){$('exec').querySelector('p').textContent='Disponível só quando a página é aberta pelo servidor do executor (http://IP-do-Mac:4323), não como arquivo.';$('run').disabled=true;}
+let poll=null;
+async function api(m,p,body){
+  const r=await fetch(p,{method:m,headers:{authorization:'Bearer '+$('tok').value.trim(),'content-type':'application/json'},body:body?JSON.stringify(body):undefined});
+  const j=await r.json().catch(()=>({}));
+  if(!r.ok)throw new Error(j.erro||('Erro '+r.status));
+  return j;
+}
+function erro(m){$('err').hidden=!m;$('err').textContent=m||''}
+const NOMES={rodando:'Rodando',concluida:'Concluída',falhou:'Falhou',interrompida:'Interrompida'};
+function estado(e){$('st').hidden=false;$('st').className='st '+e;$('st').textContent=NOMES[e]||e;$('stop').hidden=e!=='rodando';$('run').disabled=e==='rodando'||(!$('livre').value.trim()&&!escolhas().length)}
+function acompanhar(id,limpar){
+  clearInterval(poll);const out=$('out');out.hidden=false;if(limpar)out.textContent='';let n=0;
+  const passo=async()=>{
+    try{
+      const j=await api('GET','/api/execucoes/'+id+'?desde='+n);
+      if(j.linhas.length){const fundo=out.scrollTop+out.clientHeight>=out.scrollHeight-30;out.textContent+=j.linhas.join('\n')+'\n';n=j.total;if(fundo)out.scrollTop=out.scrollHeight}
+      estado(j.estado);
+      if(j.estado!=='rodando'){clearInterval(poll);historico()}
+    }catch(x){erro(x.message)}
+  };
+  passo();poll=setInterval(passo,1500);
+}
+async function historico(){
+  try{
+    const j=await api('GET','/api/execucoes');
+    const itens=j.historico.map(h=>'<li><span class="st '+h.estado+'">'+(NOMES[h.estado]||h.estado)+'</span><span>'+new Date(h.inicio).toLocaleString('pt-BR')+'</span>'+(h.commit?'<code>'+h.commit+'</code>':'')+'<a data-id="'+h.id+'">ver saída</a></li>');
+    $('hist').innerHTML=itens.join('')||'<li class="mut">Nenhuma execução ainda.</li>';
+    if(j.rodando&&!poll)acompanhar(j.rodando.id,true);
+    return true;
+  }catch(x){$('hist').innerHTML='<li class="mut">'+x.message+'</li>';return false}
+}
+$('hist').onclick=e=>{const id=e.target.dataset.id;if(id){erro('');acompanhar(id,true);$('out').scrollIntoView({block:'nearest'})}};
+$('run').onclick=async()=>{
+  erro('');if(!$('tok').value.trim())return erro('Informe a senha.');
+  try{const j=await api('POST','/api/executar',{prompt:montar()});estado('rodando');acompanhar(j.id,true)}catch(x){erro(x.message)}
+};
+$('stop').onclick=()=>api('POST','/api/parar').catch(x=>erro(x.message));
+$('tok').addEventListener('change',()=>{try{sessionStorage.setItem(K+'-tok',$('tok').value.trim())}catch{};poll=null;historico()});
+if(!semServidor&&$('tok').value)historico();
+</script>
+
+</body>
+</html>

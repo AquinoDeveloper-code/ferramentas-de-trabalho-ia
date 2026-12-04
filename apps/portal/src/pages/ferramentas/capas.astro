@@ -1,0 +1,13 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url } from '../../lib/url.js';
+const src = url('tools/editor-de-capas/index.html');
+---
+<Base titulo="Editor de capas" largo>
+  <div style="display:flex;gap:16px;align-items:end;flex-wrap:wrap;margin-bottom:14px">
+    <div style="flex:1;min-width:260px"><h1>Editor de capas</h1><p class="mut" style="margin:0">Monte a capa aqui mesmo. Tudo é processado no navegador; nenhuma foto é enviada.</p></div>
+    <a class="btn" href={src} target="_blank" rel="noopener">Abrir em tela cheia</a>
+    <a class="btn" href={url('funcionalidades/capas/')}>Sobre</a>
+  </div>
+  <iframe src={src} title="Editor de capas" style="width:100%;height:calc(100vh - 190px);min-height:620px;border:1px solid var(--line);border-radius:10px"></iframe>
+</Base>

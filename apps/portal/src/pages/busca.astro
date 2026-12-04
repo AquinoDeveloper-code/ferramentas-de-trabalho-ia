@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/url.js';
+---
+<Base titulo="Buscar">
+  <h1>Buscar</h1>
+  <p class="mut">Procura no texto dos guias.</p>
+  <link rel="stylesheet" href={url('pagefind/pagefind-ui.css')} />
+  <div id="busca" data-base={url('pagefind/')}></div>
+  <p id="semindice" class="nota" hidden>O índice de busca é gerado no build (<code>npm run build</code>) e não existe no modo de desenvolvimento.</p>
+  <script is:inline>
+    (function () {
+      var el = document.getElementById('busca'), s = document.createElement('script');
+      s.src = el.dataset.base + 'pagefind-ui.js';
+      s.onload = function () { new PagefindUI({ element: '#busca', showSubResults: false, showImages: false, autofocus: true,
+        translations: { placeholder: 'ffmpeg, legenda, recorte…', zero_results: 'Nada encontrado para [SEARCH_TERM]' } }); };
+      s.onerror = function () { document.getElementById('semindice').hidden = false; };
+      document.head.appendChild(s);
+    })();
+  </script>
+</Base>

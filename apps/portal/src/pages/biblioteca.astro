@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/url.js';
+import { funcionalidades } from '../data/catalogo.js';
+import { guiasDe, todosGuias } from '../lib/guias.js';
+const grupos = funcionalidades.map((f) => ({ f, lista: guiasDe(f.id) })).filter((x) => x.lista.length);
+---
+<Base titulo="Biblioteca">
+  <h1>Biblioteca</h1>
+  <p class="mut">{todosGuias().length} guias. Conteúdo parecido fica junto, como variações da mesma funcionalidade.</p>
+  <div id="filtros" style="margin:16px 0 4px">
+    <button class="btn p" data-f="todos">Todos</button>
+    <button class="btn" data-f="especificacao">Especificação</button>
+    <button class="btn" data-f="analise">Análise</button>
+    <button class="btn" data-f="legenda">Só legenda</button>
+    <button class="btn" data-f="video">Vídeo analisado</button>
+  </div>
+  {grupos.map(({ f, lista }) => <section data-grupo>
+    <h2><a href={url(`funcionalidades/${f.id}/`)} style="color:inherit;text-decoration:none">{f.nome}</a> <span class="mut" style="font-weight:400;font-size:15px">· <span data-n>{lista.length}</span> {lista.length > 1 ? 'variações' : 'guia'}</span>
+      {lista.length > 1 && <a href={url(`funcionalidades/${f.id}/`)} style="font-size:14px;font-weight:400;margin-left:8px">comparar</a>}</h2>
+    <div class="grid g3">
+      {lista.map((g) => <a class="card" href={url(`guias/${g.slug}/`)} data-tags={`${g.estado} ${g.evidencia === 'Só legenda' ? 'legenda' : 'video'}`}>
+        <h3>{g.v}</h3>
+        <p>{g.paraQue}</p>
+        <p style="margin-top:8px"><span class={`chip ${g.estado}`}>{g.estadoNome}</span><span class={`chip ${g.evidencia === 'Só legenda' ? 'legenda' : ''}`}>{g.evidencia}</span></p>
+      </a>)}
+    </div>
+  </section>)}
+  <script>
+    const bs = [...document.querySelectorAll('#filtros button')];
+    bs.forEach((b) => b.addEventListener('click', () => {
+      bs.forEach((x) => x.classList.toggle('p', x === b));
+      const f = b.dataset.f;
+      document.querySelectorAll('[data-grupo]').forEach((s) => {
+        let n = 0;
+        s.querySelectorAll('[data-tags]').forEach((c) => { const on = f === 'todos' || c.dataset.tags.split(' ').includes(f); c.hidden = !on; if (on) n++; });
+        s.hidden = n === 0; s.querySelector('[data-n]').textContent = n;
+      });
+    }));
+  </script>
+</Base>

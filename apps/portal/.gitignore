@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.astro/
+# Gerados por scripts/sync-assets.mjs a partir de docs/, tools/ e examples/
+public/arquivos/
+public/tools/
+public/exemplos/

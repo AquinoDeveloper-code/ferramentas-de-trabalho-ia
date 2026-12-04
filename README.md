@@ -8,6 +8,24 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 
 > Comece por uma ferramenta. Os programas de terceiros citados nos guias precisam de instalação própria; não formam uma suíte integrada. Não há geração por IA habilitada apenas por baixar esta pasta.
 
+## Portal
+
+O portal em `apps/portal` reúne os guias e as ferramentas numa navegação só. Ele lê `docs/guias`, `tools/` e `examples/` no build; nada é copiado para dentro dele no Git.
+
+```bash
+cd apps/portal
+npm install
+npm run dev      # desenvolvimento, sem busca
+npm run build    # gera dist/ e o índice de busca
+npm run preview
+```
+
+Requer Node 22.12 ou superior. Para publicar em subpasta, defina `BASE_PATH` (por exemplo `/ferramentas-de-trabalho-ia`) antes do build. Ao criar um guia novo em `docs/guias`, registre-o em `apps/portal/src/data/catalogo.js`; o build falha se faltar.
+
+- **Como funcionava?** A navegação era por pastas do GitHub. Cada guia existia em TXT, README e PDF, o prompt em duas pastas, e quatro índices eram mantidos à mão.
+- **Como está funcionando?** Um site estático com início por objetivo, biblioteca agrupada por funcionalidade, comparador lado a lado das variações, página de guia com o prompt sempre visível, galeria de estilos de motion, editor de capas e NPC Lab embutidos e busca no texto.
+- **Por que está assim agora?** É a fase 1 da [proposta de plataforma](proposta/README.md): resolve a duplicação sem backend nem custo e prepara o conteúdo para o estúdio da fase 2.
+
 ## Navegação da wiki
 
 | Página | O que você encontra |

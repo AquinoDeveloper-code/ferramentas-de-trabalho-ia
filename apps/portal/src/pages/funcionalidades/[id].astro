@@ -1,0 +1,39 @@
+---
+import Base from '../../layouts/Base.astro';
+import { url } from '../../lib/url.js';
+import { funcionalidades, ferramentas } from '../../data/catalogo.js';
+import { guiasDe, dominio } from '../../lib/guias.js';
+export function getStaticPaths() { return funcionalidades.map((f) => ({ params: { id: f.id }, props: { f } })); }
+const { f } = Astro.props;
+const lista = guiasDe(f.id);
+const chaves = f.grupos ? Object.keys(f.grupos) : [null];
+const grupos = chaves.map((k) => ({ nome: k ? f.grupos[k] : null, lista: lista.filter((g) => (g.grupo || null) === k) })).filter((x) => x.lista.length);
+const t = f.ferramenta && ferramentas[f.ferramenta];
+const doms = (g) => [...new Set(g.fontes.map(dominio))].filter((d) => !/instagram/.test(d)).slice(0, 4);
+---
+<Base titulo={f.nome} largo>
+  <div class="crumb"><a href={url('biblioteca/')}>Biblioteca</a></div>
+  <h1>{f.nome}</h1>
+  <p class="mut">{f.resumo}</p>
+  {t && <a class="card" href={url(t.rota)} style="max-width:460px;margin:16px 0"><h3>Abrir {t.nome}</h3><p>{t.resumo}</p></a>}
+  {f.emComum && <div class="nota"><b>Em comum:</b> {f.emComum}</div>}
+  {lista.length === 0 && <p>Ainda não há guias nesta funcionalidade.</p>}
+  {grupos.map((gr) => <section>
+    {gr.nome && <h2>{gr.nome}</h2>}
+    {gr.lista.length === 1
+      ? <a class="card" href={url(`guias/${gr.lista[0].slug}/`)} style="max-width:460px"><h3>{gr.lista[0].v}</h3><p>{gr.lista[0].paraQue}</p></a>
+      : <div class="tscroll"><table class="cmp">
+        <thead><tr><th></th>{gr.lista.map((g) => <th>{g.v}</th>)}</tr></thead>
+        <tbody>
+          <tr><th>Para quê</th>{gr.lista.map((g) => <td>{g.paraQue}</td>)}</tr>
+          <tr><th>Exige</th>{gr.lista.map((g) => <td>{g.exige}</td>)}</tr>
+          <tr><th>Estado</th>{gr.lista.map((g) => <td><span class={`chip ${g.estado}`}>{g.estadoNome}</span></td>)}</tr>
+          <tr><th>Evidência</th>{gr.lista.map((g) => <td><span class={`chip ${g.evidencia === 'Só legenda' ? 'legenda' : ''}`}>{g.evidencia}</span></td>)}</tr>
+          <tr><th>Conferido em</th>{gr.lista.map((g) => <td>{g.data || '—'}</td>)}</tr>
+          <tr><th>Fontes</th>{gr.lista.map((g) => <td>{doms(g).join(', ') || '—'}</td>)}</tr>
+          <tr><th>Prompts</th>{gr.lista.map((g) => <td>{g.prompts.length}</td>)}</tr>
+          <tr><th></th>{gr.lista.map((g) => <td><a class="btn p" href={url(`guias/${g.slug}/`)}>Abrir</a></td>)}</tr>
+        </tbody>
+      </table></div>}
+  </section>)}
+</Base>

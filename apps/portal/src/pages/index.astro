@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/url.js';
+import { funcionalidades, ferramentas } from '../data/catalogo.js';
+import { guiasDe, todosGuias } from '../lib/guias.js';
+const destino = (f) => f.ferramenta ? url(ferramentas[f.ferramenta].rota) : url(`funcionalidades/${f.id}/`);
+const total = todosGuias().length;
+---
+<Base>
+  <h1>O que você quer fazer?</h1>
+  <p class="mut">Três ferramentas que rodam no seu computador e {total} guias agrupados por objetivo.</p>
+  <div class="grid g3" style="margin-top:22px">
+    {funcionalidades.map((f) => {
+      const n = guiasDe(f.id).length;
+      return <a class="card" href={destino(f)}>
+        <h3>{f.quero}</h3>
+        <p>{f.resumo}</p>
+        <p style="margin-top:8px">
+          {f.ferramenta && <span class="chip implementado">Ferramenta</span>}
+          {n > 0 && <span class="chip">{n} {n === 1 ? 'guia' : 'guias'}</span>}
+        </p>
+      </a>;
+    })}
+  </div>
+  <h2>Ferramentas</h2>
+  <div class="grid g3">
+    {Object.values(ferramentas).map((t) => <a class="card" href={url(t.rota)}><h3>{t.nome}</h3><p>{t.resumo}</p></a>)}
+  </div>
+  <p style="margin-top:28px"><a href={url('biblioteca/')}>Ver a biblioteca completa</a></p>
+</Base>
