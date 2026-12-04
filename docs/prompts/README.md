@@ -20,3 +20,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [16-vocabulario-motion](./16-vocabulario-motion/)
 - [17-producao-semanal-agentes](./17-producao-semanal-agentes/)
 - [18-ffmpeg-compatibilidade](./18-ffmpeg-compatibilidade/)
+- [19-referencia-video-original](./19-referencia-video-original/)

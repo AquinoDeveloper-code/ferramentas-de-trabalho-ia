@@ -1,5 +1,11 @@
 # Changelog
 
+## 04/12/2026 — v0.7.0
+
+- Guia de adaptação de referências com contrato de evidências e roteiro original.
+- Inclui storyboard próprio e direção visual sem depender do catálogo comercial anunciado.
+- Wiki e pacotes passam a dezenove grupos; nenhum leitor multimodal ou gerador automático implementado.
+
 ## 04/12/2026 — v0.6.0
 
 - Guia FFmpeg com diagnóstico por build, receitas condicionais e correção de atribuições por versão.

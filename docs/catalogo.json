@@ -88,5 +88,10 @@
     "title": "18 - FFmpeg compatibilidade",
     "path": "docs/guias/18-ffmpeg-compatibilidade",
     "files": 4
+  },
+  {
+    "title": "19 - Referencia para video original",
+    "path": "docs/guias/19-referencia-video-original",
+    "files": 4
   }
 ]

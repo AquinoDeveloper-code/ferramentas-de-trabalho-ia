@@ -1,5 +1,5 @@
-# v0.6.0 — FFmpeg: compatibilidade e migração
+# v0.7.0 — Da referência ao vídeo original
 
-Guia com pré-requisitos, diagnóstico, receitas para WebP, Whisper, drawvg, encoders e migração de scripts. Referência baseada na legenda pública do Reel Dgf4glyqTyE, complementada por fontes oficiais.
+Novo guia com extração de estrutura, evidências, roteiro original, storyboard e direção visual. Baseado na legenda pública do Reel DgiFklxB2qk, sem verificação audiovisual ou acesso à equipe comercial.
 
-Conversão CPU H.264 e leitura de grafo de arquivo testadas num trecho próprio de um segundo. Outros recursos são receitas condicionais, sem teste local. Nenhuma atualização de FFmpeg ou integração com Claude Code foi instalada. README, wiki, catálogo e pacotes passam a dezoito grupos.
+README, wiki, catálogo e ZIPs passam a dezenove grupos. Entrega documental, sem novo vídeo renderizado ou integração automática.
