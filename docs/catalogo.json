@@ -138,5 +138,10 @@
     "title": "28 - OpenCut editor",
     "path": "docs/guias/28-opencut-editor",
     "files": 4
+  },
+  {
+    "title": "29 - Virality Predictor",
+    "path": "docs/guias/29-virality-predictor",
+    "files": 4
   }
 ]

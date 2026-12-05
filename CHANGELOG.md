@@ -1,5 +1,11 @@
 # Changelog
 
+## 05/12/2026 — v0.17.0
+
+- Guia de Virality Predictor com integração oficial e experimento comparativo proposto.
+- Distingue previsões do modelo, visualização cerebral e métricas reais de público.
+- Catálogo e pacotes passam a vinte e nove grupos; sem upload, pontuação ou validação preditiva.
+
 ## 05/12/2026 — v0.16.0
 
 - Guia OpenCut com identificação audiovisual e fontes oficiais.

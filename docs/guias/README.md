@@ -1,6 +1,6 @@
 # Guias e referências
 
-Vinte e oito grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+Vinte e nove grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -30,3 +30,4 @@ Vinte e oito grupos de análises e instruções próprias. Confira a base de evi
 - [26 - Premiere giro e motion blur](./26-premiere-giro-motion-blur/README.md)
 - [27 - Storyboard motion interface](./27-storyboard-motion-interface/README.md)
 - [28 - OpenCut editor](./28-opencut-editor/README.md)
+- [29 - Virality Predictor](./29-virality-predictor/README.md)

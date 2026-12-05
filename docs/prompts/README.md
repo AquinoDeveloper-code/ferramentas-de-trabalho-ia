@@ -30,3 +30,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [26-premiere-giro-motion-blur](./26-premiere-giro-motion-blur/)
 - [27-storyboard-motion-interface](./27-storyboard-motion-interface/)
 - [28-opencut-editor](./28-opencut-editor/)
+- [29-virality-predictor](./29-virality-predictor/)

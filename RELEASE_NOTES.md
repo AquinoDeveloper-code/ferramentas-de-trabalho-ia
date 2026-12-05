@@ -1,5 +1,5 @@
-# v0.16.0 — OpenCut editor
+# v0.17.0 — Virality Predictor
 
-Guia de avaliação com distinção entre classic e reescrita, requisitos e piloto proposto. Reel DgktNLzBewr acessado com transcrição automática e frames amostrados.
+Guia com fontes oficiais, instalação documentada e protocolo de comparação de ganchos. Referência baseada na legenda do Reel Df5oxEiFbom, sem verificação audiovisual.
 
-README, wiki, catálogo e ZIPs passam a vinte e oito grupos. Sem instalação, teste funcional ou exportação no OpenCut; código e mídia externos não redistribuídos.
+README, wiki, catálogo e ZIPs passam a vinte e nove grupos. Previsões não são métricas reais ou garantias. Nenhum upload, pontuação ou validação do serviço foi realizado.
