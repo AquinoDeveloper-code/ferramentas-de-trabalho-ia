@@ -1,6 +1,6 @@
 # Guias e referências
 
-Vinte e seis grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+Vinte e sete grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -28,3 +28,4 @@ Vinte e seis grupos de análises e instruções próprias. Confira a base de evi
 - [24 - Curtas threejs Remotion](./24-curtas-three-remotion/README.md)
 - [25 - ZapFlow CRM WhatsApp](./25-zapflow-crm/README.md)
 - [26 - Premiere giro e motion blur](./26-premiere-giro-motion-blur/README.md)
+- [27 - Storyboard motion interface](./27-storyboard-motion-interface/README.md)

@@ -2,6 +2,12 @@
 
 [Wiki inicial](../../README.md)
 
+## 05/12/2026 — v0.15.0
+
+- Guia de storyboard para motion de interface com referência visual acessada e amostrada.
+- Inclui storyboard original, contrato de cenas e proposta em Remotion sem atribuir framework ao autor.
+- Catálogo e pacotes passam a vinte e sete grupos; sem nova composição ou vídeo próprio renderizado.
+
 ## 04/12/2026 — v0.14.0
 
 - Guia de giro Basic 3D/Drop Shadow e zoom Transform com motion blur.
