@@ -21,6 +21,16 @@ npm run render
 
 A exportação vai para `output/mvp.mp4`; uma exportação seguinte pode substituí-la.
 
+## Reel de quiques (comparativo)
+
+Segunda composição, `Quiques`: 7 segundos, três trilhas com uma bolinha quicando rumo à meta ([vídeo pronto](../../examples/motion-remotion/quiques.mp4)). Textos, cores e alturas ficam em `src/quiques.data.json`; a trilha é regerada com `python3 criar_audio_quiques.py`.
+
+```bash
+npm run render:quiques
+```
+
+Se o render fechar com `Target closed`, use o Chrome instalado: acrescente `-- --chrome-mode=chrome-for-testing --browser-executable="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`.
+
 ## Personalizar
 
 | Arquivo | Responsabilidade |

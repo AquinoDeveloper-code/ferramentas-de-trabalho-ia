@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "studio": "remotion studio src/index.jsx",
-    "render": "remotion render src/index.jsx MotionMVP output/mvp.mp4 --codec=h264 --pixel-format=yuv420p"
+    "render": "remotion render src/index.jsx MotionMVP output/mvp.mp4 --codec=h264 --pixel-format=yuv420p",
+    "render:quiques": "remotion render src/index.jsx Quiques output/quiques.mp4 --codec=h264 --pixel-format=yuv420p"
   },
   "dependencies": {
     "@remotion/cli": "4.0.543",
