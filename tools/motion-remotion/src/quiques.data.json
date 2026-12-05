@@ -1,35 +1,53 @@
 {
   "fps": 30,
-  "duracaoFrames": 210,
-  "inicioFrame": 8,
-  "fimFrame": 188,
+  "duracaoFrames": 360,
+  "inicioFrame": 10,
+  "fimFrame": 250,
+  "fechoFrame": 272,
   "x0": 70,
   "x1": 930,
   "metaAltura": 80,
-  "legenda": "IA NO TRABALHO",
+  "legenda": "ANÚNCIO OU CONTEÚDO?",
   "meta": "Meta",
   "cores": {"fundo": "#151612", "linha": "#F3F1E8", "destaque": "#C3F53B"},
+  "fecho": {
+    "linhas": ["Anúncio chama.", "Conteúdo convence."],
+    "destaque": "Use os dois.",
+    "cta": "SALVE PARA PLANEJAR O PRÓXIMO MÊS"
+  },
   "trilhas": [
     {
-      "titulo": "Só IA",
-      "base": 570,
-      "impulso": "+ prompt",
+      "titulo": "Só anúncios",
+      "icones": ["verba"],
+      "explica": "Pagou, apareceu. Parou de pagar, sumiu.",
+      "explicaEm": 300,
+      "topo": 220,
+      "base": 560,
+      "impulso": "+ verba",
       "impulsos": [70, 370, 670],
       "arcos": [[115,62],[70,26],[45,10],[30,4],[40,0],[115,62],[70,26],[45,10],[30,4],[40,0],[115,62],[70,26],[45,10],[30,4]]
     },
     {
-      "titulo": "Só processo",
-      "base": 1010,
+      "titulo": "Só reels e posts",
+      "icones": ["conteudo"],
+      "explica": "Sem verba, cresce devagar. Mas acumula.",
+      "explicaEm": 420,
+      "topo": 720,
+      "base": 1040,
       "impulso": "",
       "impulsos": [],
       "arcos": [[54,6],[54,8],[54,11],[54,14],[54,18],[54,23],[54,28],[54,34],[54,41],[54,49],[54,58],[54,68],[54,79],[54,91],[54,104],[50,118]]
     },
     {
-      "titulo": "Processo + IA",
-      "base": 1530,
-      "impulso": "+ prompt",
+      "titulo": "Conteúdo + anúncios",
+      "icones": ["conteudo", "verba"],
+      "explica": "O anúncio traz gente. O conteúdo segura.",
+      "explicaEm": 540,
+      "topo": 1120,
+      "base": 1580,
+      "impulso": "+ verba",
       "impulsos": [70, 370, 670],
-      "arcos": [[50,10],[50,15],[50,22],[50,31],[50,42],[50,55],[60,84],[60,104],[60,126],[60,150],[60,176],[65,262],[65,290],[65,314],[65,334]]
+      "arcos": [[50,10],[50,15],[50,22],[50,31],[50,42],[50,55],[60,84],[60,104],[60,126],[60,150],[60,176],[65,240],[65,264],[65,284],[65,300]]
     }
   ]
 }

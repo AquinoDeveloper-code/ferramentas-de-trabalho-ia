@@ -58,19 +58,48 @@ function Trilha({t, x, f}) {
   );
 }
 
+function Icone({tipo}) {
+  if (tipo === 'verba') return (
+    <svg width="52" height="52" viewBox="0 0 52 52"><circle cx="26" cy="26" r="23" fill="none" stroke={destaque} strokeWidth="3" />
+      <text x="26" y="36" textAnchor="middle" fill={destaque} fontSize="28" fontFamily="MotionSans, sans-serif">$</text></svg>
+  );
+  return (
+    <svg width="52" height="52" viewBox="0 0 52 52"><rect x="4" y="4" width="44" height="44" rx="11" fill="none" stroke={linha} strokeWidth="3" />
+      <polygon points="21,16 37,26 21,36" fill={linha} /></svg>
+  );
+}
+
 export const Quiques = () => {
   const f = useCurrentFrame();
   const x = interpolate(f, [d.inicioFrame, d.fimFrame], [d.x0, d.x1], clamp);
   const entrada = interpolate(f, [0, 8], [0, 1], clamp);
+  const fecho = interpolate(f, [d.fechoFrame, d.fechoFrame + 14], [0, 1], clamp);
+  const sobe = (atraso) => {
+    const p = interpolate(f, [d.fechoFrame + atraso, d.fechoFrame + atraso + 12], [0, 1], clamp);
+    return {opacity: p, transform: `translateY(${(1 - p) * 30}px)`};
+  };
   return (
-    <AbsoluteFill style={{background: fundo, fontFamily: 'MotionSans, sans-serif', opacity: entrada}}>
-      <div style={{position: 'absolute', top: 170, width: '100%', textAlign: 'center', color: linha, opacity: .6, fontSize: 24, letterSpacing: 6}}>{d.legenda}</div>
-      {d.trilhas.map((t, i) => (
-        <div key={t.titulo} style={{position: 'absolute', top: [290, 770, 1040][i], width: '100%', textAlign: 'center', color: linha, fontSize: 62, letterSpacing: -1}}>{t.titulo}</div>
-      ))}
-      <svg width="1080" height="1920" style={{position: 'absolute', inset: 0, fontFamily: 'MotionSans, sans-serif'}}>
-        {d.trilhas.map((t) => <Trilha key={t.titulo} t={t} x={x} f={f} />)}
-      </svg>
+    <AbsoluteFill style={{background: fundo, fontFamily: 'MotionSans, sans-serif', color: linha, opacity: entrada}}>
+      <AbsoluteFill style={{opacity: 1 - fecho * .9}}>
+        <div style={{position: 'absolute', top: 130, width: '100%', textAlign: 'center', opacity: .6, fontSize: 24, letterSpacing: 6}}>{d.legenda}</div>
+        {d.trilhas.map((t) => (
+          <div key={t.titulo} style={{position: 'absolute', top: t.topo, width: '100%'}}>
+            <div style={{display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 18, fontSize: 58, letterSpacing: -1}}>
+              {t.icones.map((i) => <Icone key={i} tipo={i} />)}<span>{t.titulo}</span>
+            </div>
+            <div style={{marginTop: 16, textAlign: 'center', fontSize: 31, color: destaque,
+              opacity: interpolate(x, [t.explicaEm, t.explicaEm + 40], [0, 1], clamp)}}>{t.explica}</div>
+          </div>
+        ))}
+        <svg width="1080" height="1920" style={{position: 'absolute', inset: 0, fontFamily: 'MotionSans, sans-serif'}}>
+          {d.trilhas.map((t) => <Trilha key={t.titulo} t={t} x={x} f={f} />)}
+        </svg>
+      </AbsoluteFill>
+      <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', textAlign: 'center', padding: 70}}>
+        {d.fecho.linhas.map((l, i) => <div key={l} style={{fontSize: 84, letterSpacing: -3, lineHeight: 1.15, ...sobe(6 + i * 14)}}>{l}</div>)}
+        <div style={{fontSize: 104, letterSpacing: -4, color: destaque, marginTop: 50, ...sobe(40)}}>{d.fecho.destaque}</div>
+        <div style={{fontSize: 24, letterSpacing: 4, marginTop: 90, opacity: .7 * sobe(56).opacity}}>{d.fecho.cta}</div>
+      </AbsoluteFill>
       <Audio src={staticFile('trilha-quiques.wav')} volume={.7} />
     </AbsoluteFill>
   );

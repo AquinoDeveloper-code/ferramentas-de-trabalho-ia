@@ -23,7 +23,7 @@ A exportação vai para `output/mvp.mp4`; uma exportação seguinte pode substit
 
 ## Reel de quiques (comparativo)
 
-Segunda composição, `Quiques`: 7 segundos, três trilhas com uma bolinha quicando rumo à meta ([vídeo pronto](../../examples/motion-remotion/quiques.mp4)). Textos, cores e alturas ficam em `src/quiques.data.json`; a trilha é regerada com `python3 criar_audio_quiques.py`.
+Segunda composição, `Quiques`: 12 segundos, três trilhas (só anúncios, só conteúdo, os dois juntos) com uma bolinha quicando rumo à meta, uma frase explicando cada trilha e fecho com conclusão ([vídeo pronto](../../examples/motion-remotion/quiques.mp4)). Textos, cores e alturas ficam em `src/quiques.data.json`; a trilha é regerada com `python3 criar_audio_quiques.py`.
 
 ```bash
 npm run render:quiques
