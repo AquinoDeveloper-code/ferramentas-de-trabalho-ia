@@ -33,3 +33,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [29-virality-predictor](./29-virality-predictor/)
 - [30-openmotion](./30-openmotion/)
 - [31-modo-editor-ia](./31-modo-editor-ia/)
+- [32-comercial-acai](./32-comercial-acai/)

@@ -1,5 +1,11 @@
 # Changelog
 
+## 05/12/2026 — v0.20.0
+
+- Guia de comercial conceitual de açaí com storyboard e prompt originais.
+- Declara limite da análise baseada na legenda e separa proposta própria de cenas não verificadas.
+- Catálogo e pacotes passam a trinta e dois grupos; sem geração de assets ou render novo.
+
 ## 05/12/2026 — v0.19.0
 
 - Guia de avaliação da oferta Modo Editor IA, com página pública conferida.
