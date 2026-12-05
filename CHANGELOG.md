@@ -1,5 +1,11 @@
 # Changelog
 
+## 05/12/2026 — v0.19.0
+
+- Guia de avaliação da oferta Modo Editor IA, com página pública conferida.
+- Propõe fluxo independente e diferencia ferramentas existentes de integração não implementada.
+- Catálogo e pacotes passam a trinta e um grupos; sem acesso ao produto pago ou novo render.
+
 ## 05/12/2026 — v0.18.0
 
 - Guia OpenMotion com requisitos, caminhos de conexão e piloto de adaptação proposto.

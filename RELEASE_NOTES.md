@@ -1,5 +1,5 @@
-# v0.18.0 — OpenMotion
+# v0.19.0 — Edição assistida: avaliação e fluxo próprio
 
-Guia de avaliação com requisitos, distinção entre caminhos cloud/local e piloto de adaptação de referência. Baseado na legenda do Reel DgkIIfyBF15 e fontes oficiais, sem verificação audiovisual.
+Guia da oferta pública Modo Editor IA e proposta independente de edição, legendas, capa e exportação. Referência baseada na legenda do Reel Dgkvnw2slIF e página comercial, sem verificação audiovisual ou acesso ao pacote pago.
 
-README, wiki, catálogo e ZIPs passam a trinta grupos. Sem instalação, conexão MCP, geração ou exportação; código e mídia externos não redistribuídos.
+README, wiki, catálogo e ZIPs passam a trinta e um grupos. Sem compra, instalação, integração automática ou vídeo novo renderizado.

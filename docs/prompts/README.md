@@ -32,3 +32,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [28-opencut-editor](./28-opencut-editor/)
 - [29-virality-predictor](./29-virality-predictor/)
 - [30-openmotion](./30-openmotion/)
+- [31-modo-editor-ia](./31-modo-editor-ia/)
