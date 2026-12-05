@@ -1,5 +1,5 @@
-# v0.17.0 — Virality Predictor
+# v0.18.0 — OpenMotion
 
-Guia com fontes oficiais, instalação documentada e protocolo de comparação de ganchos. Referência baseada na legenda do Reel Df5oxEiFbom, sem verificação audiovisual.
+Guia de avaliação com requisitos, distinção entre caminhos cloud/local e piloto de adaptação de referência. Baseado na legenda do Reel DgkIIfyBF15 e fontes oficiais, sem verificação audiovisual.
 
-README, wiki, catálogo e ZIPs passam a vinte e nove grupos. Previsões não são métricas reais ou garantias. Nenhum upload, pontuação ou validação do serviço foi realizado.
+README, wiki, catálogo e ZIPs passam a trinta grupos. Sem instalação, conexão MCP, geração ou exportação; código e mídia externos não redistribuídos.

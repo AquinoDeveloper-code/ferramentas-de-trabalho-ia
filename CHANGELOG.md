@@ -1,5 +1,11 @@
 # Changelog
 
+## 05/12/2026 — v0.18.0
+
+- Guia OpenMotion com requisitos, caminhos de conexão e piloto de adaptação proposto.
+- Distingue skills, runtime, MCP, serviços externos e verificação da exportação.
+- Catálogo e pacotes passam a trinta grupos; sem instalação, geração ou render externo.
+
 ## 05/12/2026 — v0.17.0
 
 - Guia de Virality Predictor com integração oficial e experimento comparativo proposto.

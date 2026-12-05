@@ -21,6 +21,7 @@
 | Animar uma interface a partir de rascunhos | [Storyboard e interface](Storyboard-Motion-Interface.md) |
 | Avaliar um editor de timeline aberto | [OpenCut](OpenCut.md) |
 | Comparar ganchos com previsão rotulada | [Virality Predictor](Virality-Predictor.md) |
+| Avaliar recriação editável com minha marca | [OpenMotion](OpenMotion.md) |
 | Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
 | Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
 | Analisar cenas de uma referência | [Watch e análise visual](Analise-de-Video.md) |

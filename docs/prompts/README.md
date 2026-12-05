@@ -31,3 +31,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [27-storyboard-motion-interface](./27-storyboard-motion-interface/)
 - [28-opencut-editor](./28-opencut-editor/)
 - [29-virality-predictor](./29-virality-predictor/)
+- [30-openmotion](./30-openmotion/)
