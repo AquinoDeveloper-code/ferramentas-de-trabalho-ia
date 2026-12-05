@@ -1,5 +1,5 @@
-# v0.15.0 — Storyboard para motion de interface
+# v0.16.0 — OpenCut editor
 
-Guia com estados, cursor, apresentação comparativa e storyboard próprio. Referência DgkVoJWq6Ra acessada e amostrada visualmente; áudio não analisado e framework do autor não identificado.
+Guia de avaliação com distinção entre classic e reescrita, requisitos e piloto proposto. Reel DgktNLzBewr acessado com transcrição automática e frames amostrados.
 
-README, wiki, catálogo e ZIPs passam a vinte e sete grupos. Sem composição nova, áudio ou vídeo próprio renderizado. Mídia externa não redistribuída.
+README, wiki, catálogo e ZIPs passam a vinte e oito grupos. Sem instalação, teste funcional ou exportação no OpenCut; código e mídia externos não redistribuídos.

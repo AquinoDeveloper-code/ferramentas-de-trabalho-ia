@@ -1,5 +1,11 @@
 # Changelog
 
+## 05/12/2026 — v0.16.0
+
+- Guia OpenCut com identificação audiovisual e fontes oficiais.
+- Separa classic arquivada e reescrita em desenvolvimento, sem confundir roadmap com entrega.
+- Catálogo e pacotes passam a vinte e oito grupos; editor não instalado ou testado funcionalmente.
+
 ## 05/12/2026 — v0.15.0
 
 - Guia de storyboard para motion de interface com referência visual acessada e amostrada.
