@@ -46,6 +46,13 @@
   .modelos small,.hist small{color:var(--mudo);font-size:14px}
   #filtro{font:inherit;width:100%;padding:10px 12px;border:1.5px solid var(--borda);border-radius:10px;margin-top:6px}
   #promptFinal{min-height:46dvh;font:14px/1.5 ui-monospace,Menlo,monospace}
+  .engines{display:grid;gap:8px;border:0;padding:0;margin:0}
+  .engines legend{font-weight:600;font-size:15px;padding:0;margin-bottom:8px}
+  .engines label{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;align-items:start;border:1.5px solid var(--borda);border-radius:12px;padding:11px 12px;font-weight:400;font-size:16px;cursor:pointer}
+  .engines label:has(input:checked){border-color:var(--tinta);background:#fafaf5}
+  .engines input{margin:4px 0 0;width:18px;height:18px;accent-color:var(--tinta)}
+  .engines small{grid-column:2;color:var(--mudo);font-size:14px}
+  .chip{display:inline-block;font-size:14px;font-weight:600;background:var(--destaque);border-radius:999px;padding:4px 12px;justify-self:start}
   .linha{display:grid;grid-template-columns:1fr 1fr;gap:10px}
   [hidden]{display:none!important}
 </style>
@@ -75,6 +82,7 @@
         <div class="modelos" id="modelos"><p class="mudo">Carregando…</p></div>
       </details>
     </div>
+    <fieldset class="engines" id="engines"><legend>Engine (o que do repo será usado)</legend></fieldset>
     <button class="btn forte" id="executar">Ver o prompt</button>
     <div class="mudo">Você revisa o prompt completo antes de executar.</div>
     <div id="aviso" class="erro" role="alert"></div>
@@ -83,6 +91,7 @@
   <section id="revisao" hidden>
     <h2>Prompt que vai para o Claude Code</h2>
     <div class="cartao">
+      <span class="chip" id="chipPrevia"></span>
       <div class="mudo">É exatamente este texto: instruções do app, o seu pedido e a referência. Pode editar.</div>
       <textarea id="promptFinal" spellcheck="false" aria-label="Prompt final"></textarea>
       <div class="linha">
@@ -98,6 +107,8 @@
     <h2 id="painelTitulo">Andamento</h2>
     <div class="cartao">
       <div class="estado"><span class="giro" id="giro"></span><span id="etapa"></span></div>
+      <span class="chip" id="chipEngine" hidden></span>
+      <div class="mudo" id="motivoEngine" hidden></div>
       <div class="mudo" id="resumoPedido"></div>
       <div id="entrega" style="display:grid;gap:12px"></div>
       <div class="resposta" id="resposta"></div>
@@ -181,12 +192,13 @@ $('form').onsubmit = async (ev) => {
   $('aviso').textContent = '';
   if (enviando) { $('aviso').textContent = 'Espere o envio do arquivo terminar.'; return; }
   const pedido = $('pedido').value.trim(), link = $('link').value.trim();
+  const engine = document.querySelector('input[name=engine]:checked')?.value || 'auto';
   if (!pedido && !upload && !link && !rascunho) { $('aviso').textContent = 'Escreva o que você quer ou envie uma referência.'; return; }
   $('executar').disabled = true; $('executar').textContent = 'Montando o prompt…';
   try {
-    const j = await api('POST', '/api/previa', rascunho && !upload ? { base: rascunho, pedido, link } : { pedido, link, upload });
+    const j = await api('POST', '/api/previa', rascunho && !upload ? { base: rascunho, pedido, link, engine } : { pedido, link, upload, engine });
     rascunho = j.id; upload = null;
-    $('promptFinal').value = j.prompt;
+    $('promptFinal').value = j.prompt; $('chipPrevia').textContent = 'Engine: ' + j.engineNome;
     $('aviso2').textContent = (j.avisos || []).filter((a) => /não consegui/.test(a)).map((a) => a.replace(/^▸\s*/, '')).join(' ');
     $('form').hidden = true; $('revisao').hidden = false;
     $('revisao').scrollIntoView({ block: 'start' });
@@ -220,6 +232,8 @@ function mostrar(j) {
   $('giro').hidden = !rodando;
   $('etapa').textContent = rodando ? (j.etapa || 'Trabalhando') + '…' : NOMES[j.estado] || j.estado;
   $('etapa').className = j.estado === 'falhou' || j.estado === 'interrompida' ? 'erro' : '';
+  $('chipEngine').hidden = !j.engineNome; $('chipEngine').textContent = 'Engine: ' + (j.engineNome || '');
+  $('motivoEngine').hidden = !(j.engine === 'auto'); $('motivoEngine').textContent = j.engineMotivo ? 'Por quê: ' + j.engineMotivo : (rodando ? 'O agente ainda está escolhendo a engine.' : 'O agente não registrou a escolha.');
   $('resumoPedido').textContent = [j.pedido, j.refNome && 'Referência: ' + j.refNome, j.link].filter(Boolean).join(' · ');
   $('parar').hidden = !rodando;
   if (j.prompt != null) { $('detPrompt').hidden = false; $('promptUsado').textContent = j.prompt; $('detPromptTitulo').textContent = 'Ver o prompt usado' + (j.editado ? ' (editado por você)' : ''); }
@@ -262,7 +276,7 @@ async function historico() {
     b.type = 'button';
     const t = Object.assign(document.createElement('span'), { className: 't', textContent: e.pedido || e.refNome || e.link || 'Pedido' });
     const s = Object.assign(document.createElement('span'), { className: 'selo ' + e.estado,
-      textContent: `${NOMES[e.estado] || e.estado} · ${quando(e.inicio)}${(e.saida || []).some((a) => a.tipo.startsWith('video/')) ? ' · vídeo' : ''}` });
+      textContent: `${NOMES[e.estado] || e.estado} · ${quando(e.inicio)}${e.engineNome ? ' · ' + e.engineNome : ''}${(e.saida || []).some((a) => a.tipo.startsWith('video/')) ? ' · vídeo' : ''}` });
     b.append(t, s);
     b.onclick = () => acompanhar(e.id);
     return b;
@@ -273,6 +287,14 @@ async function historico() {
 (async () => {
   try { limiteMB = (await api('GET', '/api/estado')).limiteUploadMB || limiteMB; } catch {}
   $('escolher').textContent = `Enviar vídeo (até ${limiteMB} MB)`;
+  api('GET', '/api/engines').then((r) => {
+    for (const g of r.engines) {
+      const l = document.createElement('label');
+      const i = Object.assign(document.createElement('input'), { type: 'radio', name: 'engine', value: g.id, checked: g.id === 'auto' });
+      l.append(i, Object.assign(document.createElement('span'), { textContent: g.nome }), Object.assign(document.createElement('small'), { textContent: g.faz }));
+      $('engines').append(l);
+    }
+  }).catch(() => {});
   api('GET', '/api/modelos').then((m) => { modelos = m.modelos; listarModelos(); }).catch(() => {});
   const j = await historico().catch(() => null);
   if (j?.rodando) acompanhar(j.rodando.id);
