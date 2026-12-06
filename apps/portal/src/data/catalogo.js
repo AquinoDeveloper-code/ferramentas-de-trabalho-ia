@@ -67,7 +67,31 @@ export const guias = {
 
   '20-utilitarios-mac': { f: 'mac', v: 'Quatro utilitários para Mac', estado: 'analise',
     paraQue: 'AltTab, Maccy, Stats e MonitorControl para o dia a dia', exige: 'macOS 12 ou 14, conforme o app' },
+
+  '26-premiere-giro-motion-blur': { f: 'edicao', grupo: 'kit', v: 'Premiere: giro e motion blur', estado: 'analise',
+    paraQue: 'Giro com sombra e zoom com motion blur em um editor tradicional', exige: 'Adobe Premiere Pro' },
+  '28-opencut-editor': { f: 'edicao', grupo: 'kit', v: 'OpenCut', estado: 'analise',
+    paraQue: 'Avaliar o editor aberto nas versões classic e reescrita', exige: 'Node e navegador; conferir o estado do projeto' },
+  '31-modo-editor-ia': { f: 'edicao', grupo: 'kit', v: 'Modo Editor IA', estado: 'analise',
+    paraQue: 'Avaliar a oferta comercial e montar um fluxo próprio equivalente', exige: 'Compra opcional; fluxo próprio usa FFmpeg e agente' },
+  '27-storyboard-motion-interface': { f: 'motion', grupo: 'direcao', v: 'Do storyboard ao motion de interface', estado: 'analise',
+    paraQue: 'Planejar quadro a quadro antes de animar telas de produto', exige: 'Telas próprias; projeto Remotion da coleção' },
+  '32-comercial-acai': { f: 'motion', grupo: 'estilo', v: 'Comercial de açaí', estado: 'analise',
+    paraQue: 'Roteiro e produção de um comercial conceitual de alimento', exige: 'Imagens ou clipes próprios do produto' },
+  '30-openmotion': { f: 'referencia', v: 'Referência para projeto editável (OpenMotion)', estado: 'analise',
+    paraQue: 'Converter uma referência em projeto de motion editável', exige: 'Conferir licença e instalação do OpenMotion' },
+  '29-virality-predictor': { f: 'pauta', v: 'Avaliar ganchos (Virality Predictor)', estado: 'analise',
+    paraQue: 'Comparar ganchos antes de gravar, conhecendo os limites da previsão', exige: 'Roteiros ou ganchos escritos' },
+  '33-planejamento-stories': { f: 'producao', v: 'Sessenta Stories planejados', estado: 'analise',
+    paraQue: 'Calendário de Stories com rascunhos originais em CSV', exige: 'Revisão humana antes de publicar' },
+  '35-apresentadora-virtual-veiculos': { f: 'assets', v: 'Apresentadora virtual', estado: 'analise',
+    paraQue: 'Anúncio de loja de veículos com apresentadora gerada', exige: 'Serviço de avatar; fotos reais dos veículos' },
+  '34-pulso-clinicas': { f: 'agentes', v: 'Sistema para clínicas (Pulso)', estado: 'analise',
+    paraQue: 'Avaliar um sistema de clínica com piloto fictício', exige: 'Dados fictícios; nunca dados reais de pacientes' },
 };
+
+// Guia novo sem entrada acima ainda aparece no portal, em "Novos guias", até ser classificado.
+export const PADRAO = { f: 'novos', v: null, estado: 'analise', paraQue: 'Guia recém-adicionado, ainda sem classificação', exige: 'Ver o guia' };
 
 // Ferramentas com código. `rota` aponta para a página do portal.
 export const ferramentas = {
@@ -103,6 +127,8 @@ export const funcionalidades = [
     resumo: 'Experimentos fora do eixo de conteúdo.' },
   { id: 'mac', nome: 'Mac', quero: 'Melhorar o uso do Mac',
     resumo: 'Utilitários de produtividade.' },
+  { id: 'novos', nome: 'Novos guias', quero: 'Ver os guias novos',
+    resumo: 'Guias que entraram no repositório e ainda não foram classificados.' },
 ];
 
 // Estilos do estúdio de motion. O primeiro é o único com código.

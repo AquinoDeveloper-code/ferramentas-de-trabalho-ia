@@ -1,7 +1,7 @@
 // Lê docs/guias em tempo de build. GUIA.txt é a fonte do texto; README.md e PDF são cópias de formato.
 import fs from 'node:fs';
 import path from 'node:path';
-import { guias as meta, funcionalidades, ESTADOS } from '../data/catalogo.js';
+import { guias as meta, funcionalidades, ESTADOS, PADRAO } from '../data/catalogo.js';
 
 const ROOT = path.resolve(process.cwd(), '../..');
 const DIR = path.join(ROOT, 'docs/guias');
@@ -31,8 +31,7 @@ let cache;
 export function todosGuias() {
   if (cache) return cache;
   cache = fs.readdirSync(DIR).filter((d) => fs.statSync(path.join(DIR, d)).isDirectory()).sort().map((slug) => {
-    const m = meta[slug];
-    if (!m) throw new Error(`Guia sem metadados em src/data/catalogo.js: ${slug}`);
+    const m = meta[slug] || PADRAO;
     const dir = path.join(DIR, slug);
     const files = fs.readdirSync(dir);
     const txt = fs.readFileSync(path.join(dir, 'GUIA.txt'), 'utf8');
@@ -42,7 +41,7 @@ export function todosGuias() {
     const fontes = [...new Set(txt.match(/https?:\/\/[^\s<]+[^\s<.,;:)]/g) || [])].filter((u) => !/localhost/.test(u));
     const ler = (f) => ({ arquivo: f, texto: fs.readFileSync(path.join(dir, f), 'utf8').trim() });
     return {
-      slug, numero: slug.slice(0, 2), titulo, blocks, ...m,
+      slug, numero: slug.slice(0, 2), titulo, blocks, ...m, v: m.v || titulo,
       estadoNome: ESTADOS[m.estado],
       evidencia: soLegenda ? 'Só legenda' : 'Vídeo analisado',
       data, fontes,

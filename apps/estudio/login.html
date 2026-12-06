@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Estúdio · entrar</title>
+<style>
+  body{margin:0;min-height:100dvh;display:grid;place-items:center;background:#f5f4ef;color:#151612;font:17px/1.45 system-ui,-apple-system,sans-serif}
+  form{width:min(360px,calc(100% - 40px));display:grid;gap:14px}
+  h1{font-size:26px;margin:0}
+  p{margin:0;color:#5c5d55}
+  input,button{font:inherit;padding:14px 16px;border-radius:12px;border:1.5px solid #151612;width:100%;box-sizing:border-box}
+  button{background:#151612;color:#fff;font-weight:600}
+  #erro{color:#b3261e;min-height:1.4em}
+</style>
+</head>
+<body>
+<form id="f">
+  <h1>Estúdio</h1>
+  <p>Digite a senha para entrar.</p>
+  <input id="s" type="password" autocomplete="current-password" placeholder="Senha" required aria-label="Senha">
+  <button>Entrar</button>
+  <div id="erro" role="alert"></div>
+</form>
+<script>
+document.getElementById('f').onsubmit = async (ev) => {
+  ev.preventDefault();
+  const erro = document.getElementById('erro');
+  erro.textContent = '';
+  try {
+    const r = await fetch('/entrar', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ senha: document.getElementById('s').value.trim() }) });
+    if (r.ok) location.reload(); else erro.textContent = (await r.json()).erro || 'Não foi possível entrar.';
+  } catch { erro.textContent = 'Sem conexão com o servidor.'; }
+};
+</script>
+</body>
+</html>

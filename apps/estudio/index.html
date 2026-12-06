@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Estúdio</title>
+<style>
+  :root{--tinta:#151612;--papel:#f5f4ef;--cartao:#fff;--borda:#dcdad0;--mudo:#5c5d55;--ok:#1d6b3a;--erro:#b3261e;--destaque:#c3f53b}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.45 system-ui,-apple-system,sans-serif}
+  main{max-width:640px;margin:0 auto;padding:16px 16px 60px}
+  header{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+  h1{font-size:24px;margin:0}
+  h2{font-size:18px;margin:28px 0 10px}
+  nav a,nav button{font:inherit;font-size:15px;color:var(--mudo);background:none;border:0;padding:8px 0 8px 14px;text-decoration:underline;cursor:pointer}
+  .cartao{background:var(--cartao);border:1px solid var(--borda);border-radius:16px;padding:16px;display:grid;gap:12px}
+  label{font-weight:600;font-size:15px}
+  textarea,input[type=url]{font:inherit;width:100%;padding:13px 14px;border:1.5px solid var(--borda);border-radius:12px;background:#fff;color:inherit}
+  textarea{min-height:120px;resize:vertical}
+  textarea:focus,input:focus{outline:2px solid var(--tinta);outline-offset:1px}
+  .btn{font:inherit;font-weight:600;padding:15px 16px;border-radius:12px;border:1.5px solid var(--tinta);background:#fff;color:var(--tinta);width:100%;cursor:pointer;text-align:center;display:block;text-decoration:none}
+  .btn.forte{background:var(--tinta);color:#fff}
+  .btn:disabled{opacity:.45;cursor:default}
+  .mudo{color:var(--mudo);font-size:15px}
+  .erro{color:var(--erro)}
+  #arquivo{display:flex;gap:10px;align-items:center;font-size:15px}
+  #arquivo span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  #arquivo button{font:inherit;font-size:15px;border:0;background:none;text-decoration:underline;color:var(--mudo);padding:6px}
+  progress{width:100%;height:8px}
+  .estado{display:flex;gap:10px;align-items:center;font-weight:600}
+  .giro{width:18px;height:18px;border:3px solid var(--borda);border-top-color:var(--tinta);border-radius:50%;animation:g 1s linear infinite;flex:none}
+  @keyframes g{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion:reduce){.giro{animation:none}}
+  video,img.saida{width:100%;max-height:70dvh;border-radius:12px;background:#000;display:block}
+  pre{margin:0;font:13px/1.5 ui-monospace,Menlo,monospace;white-space:pre-wrap;word-break:break-word;max-height:300px;overflow:auto;background:#f0efe8;border-radius:10px;padding:10px}
+  .resposta{white-space:pre-wrap;word-break:break-word}
+  details summary{cursor:pointer;color:var(--mudo);font-size:15px;padding:6px 0}
+  .hist{display:grid;gap:8px}
+  .hist button{font:inherit;text-align:left;background:var(--cartao);border:1px solid var(--borda);border-radius:12px;padding:12px 14px;display:grid;gap:2px;cursor:pointer;color:inherit}
+  .hist .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .selo{font-size:13px;font-weight:600}
+  .selo.concluida{color:var(--ok)} .selo.falhou,.selo.interrompida{color:var(--erro)}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Estúdio</h1>
+    <nav><a href="/portal/">Guias</a><button id="sair">Sair</button></nav>
+  </header>
+
+  <form class="cartao" id="form">
+    <div style="display:grid;gap:8px">
+      <label for="file">Referência (opcional)</label>
+      <input id="file" type="file" accept="video/*,image/*" hidden>
+      <button type="button" class="btn" id="escolher">Enviar vídeo de referência</button>
+      <div id="arquivo" hidden><span id="arqNome"></span><button type="button" id="tirar">remover</button></div>
+      <progress id="prog" max="100" value="0" hidden></progress>
+      <input id="link" type="url" inputmode="url" placeholder="ou cole um link" aria-label="Link da referência">
+    </div>
+    <div style="display:grid;gap:8px">
+      <label for="pedido">O que você quer?</label>
+      <textarea id="pedido" placeholder="Ex.: um vídeo de 10 s no mesmo ritmo da referência, com o tema “por que postar toda semana”"></textarea>
+    </div>
+    <button class="btn forte" id="executar">Executar</button>
+    <div id="aviso" class="erro" role="alert"></div>
+  </form>
+
+  <section id="painel" hidden>
+    <h2 id="painelTitulo">Andamento</h2>
+    <div class="cartao">
+      <div class="estado"><span class="giro" id="giro"></span><span id="etapa"></span></div>
+      <div class="mudo" id="resumoPedido"></div>
+      <div id="entrega" style="display:grid;gap:12px"></div>
+      <div class="resposta" id="resposta"></div>
+      <button class="btn" id="parar" hidden>Parar</button>
+      <details id="detalhes"><summary>Ver o passo a passo</summary><pre id="log"></pre></details>
+    </div>
+  </section>
+
+  <h2>Pedidos anteriores</h2>
+  <div class="hist" id="hist"><p class="mudo">Nenhum pedido ainda.</p></div>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const NOMES = { rodando: 'Em andamento', concluida: 'Concluído', falhou: 'Falhou', interrompida: 'Interrompido' };
+let upload = null, enviando = null, acompanhando = null, limiteMB = 95;
+
+async function api(metodo, rota, corpo) {
+  const r = await fetch(rota, { method: metodo, headers: corpo ? { 'content-type': 'application/json' } : {}, body: corpo ? JSON.stringify(corpo) : undefined });
+  if (r.status === 401) { location.reload(); throw new Error('Sessão expirada.'); }
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw Object.assign(new Error(j.erro || 'Erro ' + r.status), { dados: j });
+  return j;
+}
+const mb = (n) => (n / 1048576).toFixed(n < 10485760 ? 1 : 0) + ' MB';
+const quando = (iso) => new Date(iso).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
+
+// ---------- referência ----------
+$('escolher').onclick = () => $('file').click();
+$('tirar').onclick = () => { enviando?.abort(); upload = null; $('file').value = ''; $('arquivo').hidden = true; $('prog').hidden = true; $('escolher').hidden = false; };
+$('file').onchange = () => {
+  const f = $('file').files[0];
+  if (!f) return;
+  $('aviso').textContent = '';
+  if (f.size > limiteMB * 1048576) { $('aviso').textContent = `O arquivo tem ${mb(f.size)}; o limite é ${limiteMB} MB.`; $('file').value = ''; return; }
+  upload = null;
+  $('escolher').hidden = true; $('arquivo').hidden = false; $('prog').hidden = false; $('prog').value = 0;
+  $('arqNome').textContent = `Enviando ${f.name} (${mb(f.size)})`;
+  const x = enviando = new XMLHttpRequest();
+  x.open('POST', '/api/upload');
+  x.setRequestHeader('x-nome', encodeURIComponent(f.name));
+  x.setRequestHeader('content-type', f.type || 'application/octet-stream');
+  x.upload.onprogress = (ev) => { if (ev.lengthComputable) $('prog').value = ev.loaded / ev.total * 100; };
+  x.onload = () => {
+    enviando = null; $('prog').hidden = true;
+    let j = {}; try { j = JSON.parse(x.responseText); } catch {}
+    if (x.status === 201) { upload = j.upload; $('arqNome').textContent = `${f.name} · ${mb(f.size)}${j.duracao ? ' · ' + j.duracao.toFixed(1) + ' s' : ''}`; }
+    else { $('tirar').onclick(); $('aviso').textContent = j.erro || 'O envio falhou.'; if (x.status === 401) location.reload(); }
+  };
+  x.onerror = () => { enviando = null; $('tirar').onclick(); $('aviso').textContent = 'O envio falhou; confira a conexão e tente de novo.'; };
+  x.send(f);
+};
+
+// ---------- executar ----------
+$('form').onsubmit = async (ev) => {
+  ev.preventDefault();
+  $('aviso').textContent = '';
+  if (enviando) { $('aviso').textContent = 'Espere o envio do arquivo terminar.'; return; }
+  const pedido = $('pedido').value.trim(), link = $('link').value.trim();
+  if (!pedido && !upload && !link) { $('aviso').textContent = 'Escreva o que você quer ou envie uma referência.'; return; }
+  $('executar').disabled = true;
+  try {
+    const j = await api('POST', '/api/executar', { pedido, link, upload });
+    $('pedido').value = ''; $('link').value = ''; $('tirar').onclick();
+    acompanhar(j.id);
+  } catch (x) {
+    $('aviso').textContent = x.message;
+    if (x.dados?.id) acompanhar(x.dados.id); else $('executar').disabled = false;
+  }
+};
+$('parar').onclick = () => api('POST', '/api/parar').catch((x) => { $('aviso').textContent = x.message; });
+$('sair').onclick = async () => { await fetch('/sair', { method: 'POST' }); location.reload(); };
+
+// ---------- andamento e resultado ----------
+function mostrar(j) {
+  const rodando = j.estado === 'rodando';
+  $('painel').hidden = false;
+  $('painelTitulo').textContent = rodando ? 'Andamento' : 'Resultado · ' + quando(j.inicio);
+  $('giro').hidden = !rodando;
+  $('etapa').textContent = rodando ? (j.etapa || 'Trabalhando') + '…' : NOMES[j.estado] || j.estado;
+  $('etapa').className = j.estado === 'falhou' || j.estado === 'interrompida' ? 'erro' : '';
+  $('resumoPedido').textContent = [j.pedido, j.refNome && 'Referência: ' + j.refNome, j.link].filter(Boolean).join(' · ');
+  $('parar').hidden = !rodando;
+  $('resposta').textContent = rodando ? '' : (j.resposta || '');
+  const ent = $('entrega');
+  if (ent.dataset.id !== j.id + j.estado) {
+    ent.dataset.id = j.id + j.estado; ent.replaceChildren();
+    for (const a of j.saida || []) {
+      const url = `/arquivos/${j.id}/${encodeURIComponent(a.nome)}`;
+      if (a.tipo.startsWith('video/')) { const v = document.createElement('video'); v.controls = true; v.playsInline = true; v.preload = 'metadata'; v.src = url; ent.append(v); }
+      else if (a.tipo.startsWith('image/')) { const i = document.createElement('img'); i.className = 'saida'; i.alt = a.nome; i.src = url; ent.append(i); }
+      const b = document.createElement('a'); b.className = 'btn forte'; b.href = url + '?baixar'; b.download = a.nome; b.textContent = `Baixar ${a.nome} (${mb(a.bytes)})`; ent.append(b);
+    }
+    if (!rodando && j.estado === 'concluida' && !(j.saida || []).length && !j.resposta) ent.append(Object.assign(document.createElement('p'), { className: 'mudo', textContent: 'Concluído sem arquivo para baixar.' }));
+  }
+}
+
+async function acompanhar(id) {
+  const eu = acompanhando = {};
+  let n = 0;
+  $('log').textContent = ''; $('entrega').dataset.id = '';
+  $('painel').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  while (acompanhando === eu) {
+    let j;
+    try { j = await api('GET', `/api/execucoes/${id}?desde=${n}`); } catch { await new Promise((r) => setTimeout(r, 3000)); continue; }
+    if (acompanhando !== eu) return;
+    if (j.linhas.length) { $('log').textContent += j.linhas.join('\n') + '\n'; n = j.total; $('log').scrollTop = $('log').scrollHeight; }
+    mostrar(j);
+    $('executar').disabled = j.estado === 'rodando';
+    if (j.estado !== 'rodando') { historico(); return; }
+    await new Promise((r) => setTimeout(r, 1500));
+  }
+}
+
+async function historico() {
+  const j = await api('GET', '/api/execucoes');
+  const h = $('hist');
+  if (!j.historico.length) return j;
+  h.replaceChildren(...j.historico.map((e) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    const t = Object.assign(document.createElement('span'), { className: 't', textContent: e.pedido || e.refNome || e.link || 'Pedido' });
+    const s = Object.assign(document.createElement('span'), { className: 'selo ' + e.estado,
+      textContent: `${NOMES[e.estado] || e.estado} · ${quando(e.inicio)}${(e.saida || []).some((a) => a.tipo.startsWith('video/')) ? ' · vídeo' : ''}` });
+    b.append(t, s);
+    b.onclick = () => acompanhar(e.id);
+    return b;
+  }));
+  return j;
+}
+
+(async () => {
+  try { limiteMB = (await api('GET', '/api/estado')).limiteUploadMB || limiteMB; } catch {}
+  $('escolher').textContent = `Enviar vídeo de referência (até ${limiteMB} MB)`;
+  const j = await historico().catch(() => null);
+  if (j?.rodando) acompanhar(j.rodando.id);
+})();
+</script>
+</body>
+</html>

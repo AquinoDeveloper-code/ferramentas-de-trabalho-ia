@@ -10,7 +10,7 @@ const total = todosGuias().length;
   <h1>O que você quer fazer?</h1>
   <p class="mut">Três ferramentas que rodam no seu computador e {total} guias agrupados por objetivo.</p>
   <div class="grid g3" style="margin-top:22px">
-    {funcionalidades.map((f) => {
+    {funcionalidades.filter((f) => f.ferramenta || guiasDe(f.id).length).map((f) => {
       const n = guiasDe(f.id).length;
       return <a class="card" href={destino(f)}>
         <h3>{f.quero}</h3>
