@@ -28,6 +28,7 @@
 | Avaliar um sistema administrativo de clínica | [Pulso para clínicas](Pulso-Clinicas.md) |
 | Planejar anúncio com apresentadora virtual | [Apresentadora virtual](Apresentadora-Virtual.md) |
 | Planejar texto e formas em movimento | [Motion tipográfico](Motion-Tipografico.md) |
+| Planejar um documentário animado | [Documentário animado](Documentario-Animado.md) |
 | Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
 | Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
 | Analisar cenas de uma referência | [Watch e análise visual](Analise-de-Video.md) |

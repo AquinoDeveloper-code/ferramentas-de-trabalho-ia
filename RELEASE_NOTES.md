@@ -1,5 +1,5 @@
-# v0.24.0 — Motion tipográfico e geométrico
+# v0.25.0 — Documentário animado
 
-Guia com storyboard original, texto, formas e distinção entre perspectiva plana e 3D. Reel DgneJaMuavx acessado e amostrado visualmente; áudio não analisado e framework não confirmado.
+Guia com fluxo próprio de pesquisa, roteiro, voz e cenas, além de piloto proposto. Reel Dgmxw0aRg6J acessado com transcrição automática e frames amostrados. Motor anunciado não identificado.
 
-README, wiki, catálogo e ZIPs passam a trinta e seis grupos. Sem composição nova ou render próprio; mídia externa não redistribuída.
+README, wiki, catálogo e ZIPs passam a trinta e sete grupos. Sem instalação, narração ou documentário renderizado; mídia externa não redistribuída.

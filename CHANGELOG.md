@@ -1,5 +1,11 @@
 # Changelog
 
+## 06/12/2026 — v0.25.0
+
+- Guia de documentário animado com referência audiovisual acessada e amostrada.
+- Propõe piloto original com pesquisa rastreável, voz e revisão de cenas.
+- Catálogo e pacotes passam a trinta e sete grupos; motor anunciado não identificado ou instalado.
+
 ## 06/12/2026 — v0.24.0
 
 - Guia de motion tipográfico e geométrico com referência visual acessada e amostrada.
