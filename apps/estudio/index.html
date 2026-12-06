@@ -41,6 +41,12 @@
   .hist .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .selo{font-size:13px;font-weight:600}
   .selo.concluida{color:var(--ok)} .selo.falhou,.selo.interrompida{color:var(--erro)}
+  .modelos{display:grid;gap:8px;max-height:320px;overflow:auto;margin-top:8px}
+  .modelos button{font:inherit;text-align:left;background:#fff;border:1px solid var(--borda);border-radius:10px;padding:10px 12px;display:grid;gap:2px;cursor:pointer;color:inherit}
+  .modelos small,.hist small{color:var(--mudo);font-size:14px}
+  #filtro{font:inherit;width:100%;padding:10px 12px;border:1.5px solid var(--borda);border-radius:10px;margin-top:6px}
+  #promptFinal{min-height:46dvh;font:14px/1.5 ui-monospace,Menlo,monospace}
+  .linha{display:grid;grid-template-columns:1fr 1fr;gap:10px}
   [hidden]{display:none!important}
 </style>
 </head>
@@ -63,10 +69,30 @@
     <div style="display:grid;gap:8px">
       <label for="pedido">O que você quer?</label>
       <textarea id="pedido" placeholder="Ex.: um vídeo de 10 s no mesmo ritmo da referência, com o tema “por que postar toda semana”"></textarea>
+      <details id="prontos">
+        <summary>Usar um prompt pronto dos guias</summary>
+        <input id="filtro" type="search" placeholder="Filtrar: motion, capa, stories…" aria-label="Filtrar prompts prontos">
+        <div class="modelos" id="modelos"><p class="mudo">Carregando…</p></div>
+      </details>
     </div>
-    <button class="btn forte" id="executar">Executar</button>
+    <button class="btn forte" id="executar">Ver o prompt</button>
+    <div class="mudo">Você revisa o prompt completo antes de executar.</div>
     <div id="aviso" class="erro" role="alert"></div>
   </form>
+
+  <section id="revisao" hidden>
+    <h2>Prompt que vai para o Claude Code</h2>
+    <div class="cartao">
+      <div class="mudo">É exatamente este texto: instruções do app, o seu pedido e a referência. Pode editar.</div>
+      <textarea id="promptFinal" spellcheck="false" aria-label="Prompt final"></textarea>
+      <div class="linha">
+        <button type="button" class="btn" id="copiarPrompt">Copiar</button>
+        <button type="button" class="btn" id="voltar">Mudar o pedido</button>
+      </div>
+      <button type="button" class="btn forte" id="rodar">Executar</button>
+      <div id="aviso2" class="erro" role="alert"></div>
+    </div>
+  </section>
 
   <section id="painel" hidden>
     <h2 id="painelTitulo">Andamento</h2>
@@ -76,6 +102,8 @@
       <div id="entrega" style="display:grid;gap:12px"></div>
       <div class="resposta" id="resposta"></div>
       <button class="btn" id="parar" hidden>Parar</button>
+      <details id="detPrompt" hidden><summary id="detPromptTitulo">Ver o prompt usado</summary><pre id="promptUsado"></pre>
+        <button type="button" class="btn" id="copiarUsado" style="margin-top:8px">Copiar prompt</button></details>
       <details id="detalhes"><summary>Ver o passo a passo</summary><pre id="log"></pre></details>
     </div>
   </section>
@@ -87,7 +115,7 @@
 <script>
 const $ = (id) => document.getElementById(id);
 const NOMES = { rodando: 'Em andamento', concluida: 'Concluído', falhou: 'Falhou', interrompida: 'Interrompido' };
-let upload = null, enviando = null, acompanhando = null, limiteMB = 95;
+let upload = null, enviando = null, acompanhando = null, limiteMB = 95, rascunho = null, modelos = [];
 
 async function api(metodo, rota, corpo) {
   const r = await fetch(rota, { method: metodo, headers: corpo ? { 'content-type': 'application/json' } : {}, body: corpo ? JSON.stringify(corpo) : undefined });
@@ -101,13 +129,13 @@ const quando = (iso) => new Date(iso).toLocaleString('pt-BR', { day: '2-digit', 
 
 // ---------- referência ----------
 $('escolher').onclick = () => $('file').click();
-$('tirar').onclick = () => { enviando?.abort(); upload = null; $('file').value = ''; $('arquivo').hidden = true; $('prog').hidden = true; $('escolher').hidden = false; };
+$('tirar').onclick = () => { enviando?.abort(); upload = null; rascunho = null; $('file').value = ''; $('arquivo').hidden = true; $('prog').hidden = true; $('escolher').hidden = false; };
 $('file').onchange = () => {
   const f = $('file').files[0];
   if (!f) return;
   $('aviso').textContent = '';
   if (f.size > limiteMB * 1048576) { $('aviso').textContent = `O arquivo tem ${mb(f.size)}; o limite é ${limiteMB} MB.`; $('file').value = ''; return; }
-  upload = null;
+  upload = null; rascunho = null;
   $('escolher').hidden = true; $('arquivo').hidden = false; $('prog').hidden = false; $('prog').value = 0;
   $('arqNome').textContent = `Enviando ${f.name} (${mb(f.size)})`;
   const x = enviando = new XMLHttpRequest();
@@ -125,22 +153,61 @@ $('file').onchange = () => {
   x.send(f);
 };
 
-// ---------- executar ----------
+// ---------- prompts prontos ----------
+function listarModelos() {
+  const q = $('filtro').value.trim().toLowerCase();
+  const l = modelos.filter((m) => !q || (m.nome + ' ' + m.descricao + ' ' + m.texto).toLowerCase().includes(q));
+  $('modelos').replaceChildren(...(l.length ? l.map((m) => {
+    const b = document.createElement('button'); b.type = 'button';
+    b.append(Object.assign(document.createElement('strong'), { textContent: `${m.numero} · ${m.nome}` }), Object.assign(document.createElement('small'), { textContent: m.descricao }));
+    b.onclick = () => {
+      if ($('pedido').value.trim() && !confirm('Substituir o texto que você já escreveu?')) return;
+      $('pedido').value = m.texto; $('prontos').open = false; $('pedido').focus(); $('pedido').scrollIntoView({ block: 'center' });
+    };
+    return b;
+  }) : [Object.assign(document.createElement('p'), { className: 'mudo', textContent: 'Nenhum prompt com esse termo.' })]));
+}
+$('filtro').oninput = listarModelos;
+
+async function copiar(texto, botao) {
+  try { await navigator.clipboard.writeText(texto); }
+  catch { const t = Object.assign(document.createElement('textarea'), { value: texto }); document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); }
+  const antes = botao.textContent; botao.textContent = 'Copiado'; setTimeout(() => { botao.textContent = antes; }, 1500);
+}
+
+// ---------- montar o prompt, revisar e executar ----------
 $('form').onsubmit = async (ev) => {
   ev.preventDefault();
   $('aviso').textContent = '';
   if (enviando) { $('aviso').textContent = 'Espere o envio do arquivo terminar.'; return; }
   const pedido = $('pedido').value.trim(), link = $('link').value.trim();
-  if (!pedido && !upload && !link) { $('aviso').textContent = 'Escreva o que você quer ou envie uma referência.'; return; }
-  $('executar').disabled = true;
+  if (!pedido && !upload && !link && !rascunho) { $('aviso').textContent = 'Escreva o que você quer ou envie uma referência.'; return; }
+  $('executar').disabled = true; $('executar').textContent = 'Montando o prompt…';
   try {
-    const j = await api('POST', '/api/executar', { pedido, link, upload });
-    $('pedido').value = ''; $('link').value = ''; $('tirar').onclick();
+    const j = await api('POST', '/api/previa', rascunho && !upload ? { base: rascunho, pedido, link } : { pedido, link, upload });
+    rascunho = j.id; upload = null;
+    $('promptFinal').value = j.prompt;
+    $('aviso2').textContent = (j.avisos || []).filter((a) => /não consegui/.test(a)).map((a) => a.replace(/^▸\s*/, '')).join(' ');
+    $('form').hidden = true; $('revisao').hidden = false;
+    $('revisao').scrollIntoView({ block: 'start' });
+  } catch (x) { $('aviso').textContent = x.message; }
+  $('executar').disabled = false; $('executar').textContent = 'Ver o prompt';
+};
+$('voltar').onclick = () => { $('revisao').hidden = true; $('form').hidden = false; };
+$('copiarPrompt').onclick = () => copiar($('promptFinal').value, $('copiarPrompt'));
+$('copiarUsado').onclick = () => copiar($('promptUsado').textContent, $('copiarUsado'));
+$('rodar').onclick = async () => {
+  $('aviso2').textContent = ''; $('rodar').disabled = true;
+  try {
+    const j = await api('POST', '/api/executar', { id: rascunho, prompt: $('promptFinal').value });
+    rascunho = null; $('pedido').value = ''; $('link').value = ''; $('tirar').onclick();
+    $('revisao').hidden = true; $('form').hidden = false;
     acompanhar(j.id);
   } catch (x) {
-    $('aviso').textContent = x.message;
-    if (x.dados?.id) acompanhar(x.dados.id); else $('executar').disabled = false;
+    $('aviso2').textContent = x.message;
+    if (x.dados?.id) acompanhar(x.dados.id);
   }
+  $('rodar').disabled = false;
 };
 $('parar').onclick = () => api('POST', '/api/parar').catch((x) => { $('aviso').textContent = x.message; });
 $('sair').onclick = async () => { await fetch('/sair', { method: 'POST' }); location.reload(); };
@@ -155,6 +222,7 @@ function mostrar(j) {
   $('etapa').className = j.estado === 'falhou' || j.estado === 'interrompida' ? 'erro' : '';
   $('resumoPedido').textContent = [j.pedido, j.refNome && 'Referência: ' + j.refNome, j.link].filter(Boolean).join(' · ');
   $('parar').hidden = !rodando;
+  if (j.prompt != null) { $('detPrompt').hidden = false; $('promptUsado').textContent = j.prompt; $('detPromptTitulo').textContent = 'Ver o prompt usado' + (j.editado ? ' (editado por você)' : ''); }
   $('resposta').textContent = rodando ? '' : (j.resposta || '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/`([^`]+)`/g, '$1');
   const ent = $('entrega');
   if (ent.dataset.id !== j.id + j.estado) {
@@ -172,7 +240,7 @@ function mostrar(j) {
 async function acompanhar(id) {
   const eu = acompanhando = {};
   let n = 0;
-  $('log').textContent = ''; $('entrega').dataset.id = '';
+  $('log').textContent = ''; $('entrega').dataset.id = ''; $('detPrompt').hidden = true; $('detPrompt').open = false;
   $('painel').scrollIntoView({ behavior: 'smooth', block: 'start' });
   while (acompanhando === eu) {
     let j;
@@ -180,7 +248,6 @@ async function acompanhar(id) {
     if (acompanhando !== eu) return;
     if (j.linhas.length) { $('log').textContent += j.linhas.join('\n') + '\n'; n = j.total; $('log').scrollTop = $('log').scrollHeight; }
     mostrar(j);
-    $('executar').disabled = j.estado === 'rodando';
     if (j.estado !== 'rodando') { historico(); return; }
     await new Promise((r) => setTimeout(r, 1500));
   }
@@ -206,6 +273,7 @@ async function historico() {
 (async () => {
   try { limiteMB = (await api('GET', '/api/estado')).limiteUploadMB || limiteMB; } catch {}
   $('escolher').textContent = `Enviar vídeo (até ${limiteMB} MB)`;
+  api('GET', '/api/modelos').then((m) => { modelos = m.modelos; listarModelos(); }).catch(() => {});
   const j = await historico().catch(() => null);
   if (j?.rodando) acompanhar(j.rodando.id);
 })();

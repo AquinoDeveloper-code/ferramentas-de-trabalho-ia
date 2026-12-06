@@ -177,35 +177,44 @@ function montarPrompt(e, ref) {
   return p.join('\n');
 }
 
-async function iniciar({ pedido, link, upload }) {
+// Rascunho: prepara a referência e monta o prompt, sem executar. O usuário revisa e só então manda rodar.
+const rascunhos = new Map();
+let preparando = false;
+
+async function rascunhar({ pedido, link, upload }) {
   const id = new Date().toISOString().replace(/[-:T]/g, '').slice(0, 14) + '-' + crypto.randomBytes(2).toString('hex');
   const dir = path.join(PEDIDOS, id);
   fs.mkdirSync(path.join(dir, 'saida'), { recursive: true });
-  const e = { id, dir, inicio: new Date().toISOString(), pedido, link: link || null, linhas: [], estado: 'rodando', etapa: 'Preparando' };
-  atual = e; memoria.set(id, e);
+  const e = { id, dir, inicio: new Date().toISOString(), pedido, link: link || null, linhas: [], estado: 'rascunho', etapa: 'Preparando' };
   fs.writeFileSync(path.join(dir, 'pedido.txt'), `${pedido}\n${link ? '\nLink: ' + link + '\n' : ''}`);
-  preparar(e, upload).catch((err) => encerrar(e, 'falhou', 'Erro interno: ' + err.message));
-  return e;
-}
-
-async function preparar(e, upload) {
-  try {
-    for (const a of prepararWorktree()) registrar(e, '▸ aviso: ' + a);
-  } catch (err) { return encerrar(e, 'falhou', 'Não consegui preparar a worktree: ' + err.message); }
-
   let arq = null;
   if (upload) {
-    arq = path.join(e.dir, 'referencia' + path.extname(upload.arq));
+    arq = path.join(dir, 'referencia' + path.extname(upload.arq));
     fs.renameSync(upload.arq, arq);
     e.refNome = upload.nome;
   } else if (e.link) arq = await baixarLink(e, e.link);
-  if (e.parada) return encerrar(e, 'interrompida');
   let ref = null;
-  if (arq) { e.etapa = 'Amostrando a referência'; e.refArquivo = path.basename(arq); ref = await amostrar(e, arq); }
-  if (e.parada) return encerrar(e, 'interrompida');
+  if (arq) { e.refArquivo = path.basename(arq); ref = await amostrar(e, arq); }
+  e.ref = ref;
+  e.prompt = montarPrompt(e, ref);
+  rascunhos.set(id, e);
+  return e;
+}
 
-  const prompt = montarPrompt(e, ref);
+// Rascunhos não executados somem depois de duas horas.
+setInterval(() => {
+  for (const [id, e] of rascunhos) if (Date.now() - Date.parse(e.inicio) > 2 * 3600_000) { rascunhos.delete(id); fs.rmSync(e.dir, { recursive: true, force: true }); }
+}, 600_000).unref();
+
+function executar(e, prompt) {
+  rascunhos.delete(e.id);
+  e.editado = prompt !== e.prompt;
+  e.prompt = prompt; e.estado = 'rodando'; e.inicio = new Date().toISOString();
+  atual = e; memoria.set(e.id, e);
   fs.writeFileSync(path.join(e.dir, 'prompt.txt'), prompt);
+  try {
+    for (const a of prepararWorktree()) registrar(e, '▸ aviso: ' + a);
+  } catch (err) { return encerrar(e, 'falhou', 'Não consegui preparar a worktree: ' + err.message); }
   e.etapa = 'Claude trabalhando';
   const args = ['-p', prompt, '--output-format', 'stream-json', '--verbose', '--permission-mode', 'acceptEdits',
     '--add-dir', e.dir, '--allowedTools', ...PERMITIDO, '--disallowedTools', ...NEGADO];
@@ -233,6 +242,31 @@ async function preparar(e, upload) {
     const estado = e.parada ? 'interrompida' : (code === 0 && !e.resultado?.erro ? 'concluida' : 'falhou');
     encerrar(e, estado, code === 0 ? null : `Claude Code saiu com código ${code}`);
   });
+  return e;
+}
+
+// Prompts prontos: o PROMPT de cada guia, com o nome e a descrição do catálogo do portal.
+let modelosCache;
+async function modelos() {
+  if (modelosCache) return modelosCache;
+  let cat = {};
+  try { cat = (await import(path.join(REPO, 'apps/portal/src/data/catalogo.js'))).guias || {}; } catch {}
+  const base = path.join(REPO, 'docs/guias');
+  const lista = [];
+  for (const slug of fs.readdirSync(base).sort()) {
+    const dir = path.join(base, slug);
+    if (!fs.statSync(dir).isDirectory()) continue;
+    const titulo = (() => { try { return fs.readFileSync(path.join(dir, 'GUIA.txt'), 'utf8').split('\n')[0].trim(); } catch { return slug; } })();
+    const arqs = fs.readdirSync(dir).filter((f) => /PROMPT.*\.txt$/i.test(f)).sort();
+    for (const f of arqs) {
+      const texto = fs.readFileSync(path.join(dir, f), 'utf8').trim();
+      if (!texto || texto.length > MAX_PROMPT) continue;
+      const m = cat[slug] || {};
+      lista.push({ id: `${slug}/${f}`, numero: slug.slice(0, 2), nome: (m.v || titulo) + (arqs.length > 1 ? ` (${f.replace(/\.txt$/i, '').replaceAll('_', ' ').toLowerCase()})` : ''),
+        descricao: m.paraQue || titulo, texto });
+    }
+  }
+  return (modelosCache = lista);
 }
 
 const TIPOS_SAIDA = { '.mp4': 'video/mp4', '.mov': 'video/quicktime', '.webm': 'video/webm', '.png': 'image/png', '.jpg': 'image/jpeg',
@@ -263,7 +297,7 @@ function encerrar(e, estado, msg) {
   return e;
 }
 
-const publico = (e) => ({ id: e.id, estado: e.estado, etapa: e.etapa, inicio: e.inicio, fim: e.fim, pedido: (e.pedido || '').slice(0, 600),
+const publico = (e) => ({ id: e.id, editado: e.editado || undefined, estado: e.estado, etapa: e.etapa, inicio: e.inicio, fim: e.fim, pedido: (e.pedido || '').slice(0, 600),
   link: e.link, refNome: e.refNome, commit: e.commit, resultado: e.resultado, resposta: e.resposta, saida: e.saida || [] });
 
 // ---------- login ----------
@@ -400,19 +434,44 @@ const servidor = http.createServer(async (req, res) => {
     if (req.method === 'GET' && rota === '/api/execucoes')
       return json(res, 200, { rodando: atual ? publico(atual) : null, historico: lerIndice().reverse().slice(0, 50) });
     if (req.method === 'POST' && rota === '/api/upload') return receberUpload(req, res);
-    if (req.method === 'POST' && rota === '/api/executar') {
-      if (atual) return json(res, 409, { erro: 'Já existe um pedido em andamento.', id: atual.id });
+    if (req.method === 'GET' && rota === '/api/modelos') return json(res, 200, { modelos: await modelos() });
+    if (req.method === 'POST' && (rota === '/api/previa' || rota === '/api/executar')) {
       let b; try { b = await corpoJson(req); } catch { return json(res, 400, { erro: 'Pedido inválido.' }); }
+      // Executar um rascunho já revisado: { id, prompt }.
+      if (rota === '/api/executar' && b.id) {
+        const r = rascunhos.get(String(b.id));
+        if (!r) return json(res, 404, { erro: 'Esse rascunho expirou; monte o prompt de novo.' });
+        const prompt = String(b.prompt ?? r.prompt).trim();
+        if (!prompt) return json(res, 400, { erro: 'O prompt está vazio.' });
+        if (prompt.length > MAX_PROMPT) return json(res, 413, { erro: `O prompt passa de ${MAX_PROMPT} caracteres.` });
+        if (atual) return json(res, 409, { erro: 'Já existe um pedido em andamento.', id: atual.id });
+        return json(res, 202, publico(executar(r, prompt)));
+      }
       const pedido = String(b.pedido ?? b.prompt ?? '').trim();
       const link = String(b.link || '').trim();
+      // Remontar um rascunho com outro texto, aproveitando a referência já preparada: { base, pedido }.
+      const base = rota === '/api/previa' && b.base && !b.upload ? rascunhos.get(String(b.base)) : null;
+      if (base && (base.ref || link === (base.link || ''))) {
+        base.link = link || base.link;
+        if (pedido.length > MAX_PROMPT - 4000) return json(res, 413, { erro: `O pedido passa de ${MAX_PROMPT - 4000} caracteres.` });
+        base.pedido = pedido; base.prompt = montarPrompt(base, base.ref);
+        fs.writeFileSync(path.join(base.dir, 'pedido.txt'), `${pedido}\n${base.link ? '\nLink: ' + base.link + '\n' : ''}`);
+        return json(res, 200, { id: base.id, prompt: base.prompt, refNome: base.refNome, avisos: base.linhas });
+      }
       const upload = b.upload ? pendentes.get(String(b.upload)) : null;
       if (b.upload && !upload) return json(res, 400, { erro: 'O arquivo enviado expirou; envie de novo.' });
       if (!pedido && !upload && !link) return json(res, 400, { erro: 'Escreva o que você quer ou envie uma referência.' });
-      if (pedido.length > MAX_PROMPT) return json(res, 413, { erro: `O pedido passa de ${MAX_PROMPT} caracteres.` });
+      if (pedido.length > MAX_PROMPT - 4000) return json(res, 413, { erro: `O pedido passa de ${MAX_PROMPT - 4000} caracteres.` });
       if (link && !(/^https?:\/\/[^\s]+$/.test(link) && link.length < 500 && URL.canParse(link))) return json(res, 400, { erro: 'O link precisa começar com http:// ou https://.' });
-      if (atual) return json(res, 409, { erro: 'Já existe um pedido em andamento.', id: atual.id });
+      if (rota === '/api/executar' && atual) return json(res, 409, { erro: 'Já existe um pedido em andamento.', id: atual.id });
+      if (preparando || rascunhos.size >= 20) return json(res, 429, { erro: 'Já há um prompt sendo montado; espere um instante.' });
       if (upload) pendentes.delete(String(b.upload));
-      return json(res, 202, publico(await iniciar({ pedido, link, upload })));
+      preparando = true;
+      let r; try { r = await rascunhar({ pedido, link, upload }); } catch (err) { return json(res, 500, { erro: 'Não consegui montar o prompt: ' + err.message }); } finally { preparando = false; }
+      if (rota === '/api/previa') return json(res, 200, { id: r.id, prompt: r.prompt, refNome: r.refNome, avisos: r.linhas });
+      // Sem revisão (uso pelas telas da proposta): monta e já executa.
+      if (atual) return json(res, 409, { erro: 'Já existe um pedido em andamento.', id: atual.id });
+      return json(res, 202, publico(executar(r, r.prompt)));
     }
     if (req.method === 'POST' && rota === '/api/parar') {
       if (!atual) return json(res, 409, { erro: 'Nada em execução.' });
@@ -423,12 +482,13 @@ const servidor = http.createServer(async (req, res) => {
     if (req.method === 'GET' && m) {
       const desde = Number(u.searchParams.get('desde') || 0);
       const e = memoria.get(m[1]);
-      if (e) return json(res, 200, { ...publico(e), linhas: e.linhas.slice(desde), total: e.linhas.length });
+      if (e) return json(res, 200, { ...publico(e), prompt: desde ? undefined : e.prompt, linhas: e.linhas.slice(desde), total: e.linhas.length });
       const h = lerIndice().find((x) => x.id === m[1]);
       const log = path.join(PEDIDOS, m[1], 'andamento.log');
       if (!h) return json(res, 404, { erro: 'Pedido não encontrado.' });
       const linhas = fs.existsSync(log) ? fs.readFileSync(log, 'utf8').split('\n').filter(Boolean) : [];
-      return json(res, 200, { ...h, linhas: linhas.slice(desde), total: linhas.length });
+      const pr = path.join(PEDIDOS, m[1], 'prompt.txt');
+      return json(res, 200, { ...h, prompt: !desde && fs.existsSync(pr) ? fs.readFileSync(pr, 'utf8') : undefined, linhas: linhas.slice(desde), total: linhas.length });
     }
     return json(res, 404, { erro: 'Rota não encontrada.' });
   }

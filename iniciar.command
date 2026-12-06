@@ -13,7 +13,12 @@ command -v claude >/dev/null || falta "o Claude Code" "Instale e faça login: ht
 command -v ffmpeg >/dev/null || falta "o FFmpeg" "Instale com: brew install ffmpeg"
 [ -n "$FALTOU" ] && { echo; read -r -p "Enter para fechar. " _; exit 1; }
 
-./parar.command --quieto
+# Se o endereço público já está no ar, ele é mantido: só o servidor reinicia.
+if [ "$1" != "--local" ] && [ -f "$DADOS/tunel.pid" ] && kill -0 "$(cat "$DADOS/tunel.pid")" 2>/dev/null && [ -s "$DADOS/url.txt" ]; then
+  URL="$(cat "$DADOS/url.txt")"; ./parar.command --so-servidor
+else
+  URL=""; ./parar.command --quieto
+fi
 
 if [ ! -d tools/motion-remotion/node_modules ]; then
   echo "Instalando o Remotion (só na primeira vez)…"
@@ -30,8 +35,7 @@ echo $! > "$DADOS/servidor.pid"
 for _ in $(seq 1 40); do curl -s -o /dev/null "http://127.0.0.1:$PORT/" && break; sleep 0.25; done
 if ! curl -s -o /dev/null "http://127.0.0.1:$PORT/"; then echo "✗ O servidor não subiu. Veja $DADOS/servidor.log"; cat "$DADOS/servidor.log"; exit 1; fi
 
-URL=""
-if [ "$1" != "--local" ]; then
+if [ "$1" != "--local" ] && [ -z "$URL" ]; then
   if command -v cloudflared >/dev/null; then
     nohup cloudflared tunnel --no-autoupdate --url "http://127.0.0.1:$PORT" > "$DADOS/tunel.log" 2>&1 &
     echo $! > "$DADOS/tunel.pid"
