@@ -2,6 +2,12 @@
 
 [Wiki inicial](../../README.md)
 
+## 06/12/2026 — v0.21.0
+
+- Guia de planejamento de Stories com referência audiovisual acessada e amostrada.
+- Acrescenta CSV próprio com sessenta rascunhos, em vinte sequências, com datas vazias.
+- Catálogo e pacotes passam a trinta e três grupos; sem skill privada, produção visual ou agendamento.
+
 ## 05/12/2026 — v0.20.0
 
 - Guia de comercial conceitual de açaí com storyboard e prompt originais.

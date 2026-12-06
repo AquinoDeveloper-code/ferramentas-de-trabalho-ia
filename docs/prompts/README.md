@@ -34,3 +34,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [30-openmotion](./30-openmotion/)
 - [31-modo-editor-ia](./31-modo-editor-ia/)
 - [32-comercial-acai](./32-comercial-acai/)
+- [33-planejamento-stories](./33-planejamento-stories/)

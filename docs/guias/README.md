@@ -1,6 +1,6 @@
 # Guias e referências
 
-Trinta e dois grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+Trinta e três grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -34,3 +34,4 @@ Trinta e dois grupos de análises e instruções próprias. Confira a base de ev
 - [30 - OpenMotion](./30-openmotion/README.md)
 - [31 - Modo Editor IA](./31-modo-editor-ia/README.md)
 - [32 - Comercial conceitual acai](./32-comercial-acai/README.md)
+- [33 - Planejamento sessenta Stories](./33-planejamento-stories/README.md)
