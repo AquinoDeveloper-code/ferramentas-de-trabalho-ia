@@ -1,0 +1,44 @@
+{
+  "fps": 30,
+  "duracaoFrames": 180,
+  "inicioFrame": 6,
+  "fimFrame": 112,
+  "fechoFrame": 118,
+  "x0": 80,
+  "x1": 1000,
+  "metaAltura": 260,
+  "legenda": "QUEM CHEGA PRIMEIRO?",
+  "meta": "Objetivo",
+  "cores": {"fundo": "#0E1A2B", "linha": "#F4EFE6", "destaque": "#FF8A3D"},
+  "fecho": {
+    "linhas": ["Talento dá a largada.", "Constância cruza a linha."],
+    "destaque": "Apareça todo dia.",
+    "cta": "SALVE PARA LEMBRAR AMANHÃ"
+  },
+  "trilhas": [
+    {
+      "titulo": "Só talento",
+      "icone": "raio",
+      "explica": "Começa voando. Some quando cansa.",
+      "explicaEm": 330,
+      "topo": 250,
+      "base": 840,
+      "marca": "+ inspiração",
+      "marcas": [80],
+      "dias": false,
+      "arcos": [[210,235],[140,110],[95,45],[65,16],[45,5],[365,0]]
+    },
+    {
+      "titulo": "Só constância",
+      "icone": "agenda",
+      "explica": "Pouco todo dia. Nunca para.",
+      "explicaEm": 520,
+      "topo": 990,
+      "base": 1580,
+      "marca": "",
+      "marcas": [],
+      "dias": true,
+      "arcos": [[57.5,14],[57.5,17],[57.5,21],[57.5,27],[57.5,35],[57.5,45],[57.5,57],[57.5,72],[57.5,89],[57.5,109],[57.5,132],[57.5,158],[57.5,188],[57.5,222],[57.5,265],[57.5,300]]
+    }
+  ]
+}
