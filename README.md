@@ -17,7 +17,7 @@ Um comando sobe tudo: a página de pedidos, os guias e um endereço público tem
 ./parar.command            # derruba tudo
 ```
 
-O script mostra os endereços e a senha (fica em `apps/estudio/.senha`). Na página: envie um vídeo de referência ou cole um link, escreva o que quer (ou escolha um prompt pronto dos guias) e toque em **Ver o prompt**. O app mostra o texto completo que vai para o Claude Code, editável e com botão de copiar; só então você toca em **Executar**. O prompt usado fica guardado em cada pedido do histórico. O Claude Code deste Mac faz o trabalho, e o resultado aparece na própria página com player, botão de baixar e histórico.
+O script mostra os endereços e a senha (fica em `apps/estudio/.senha`). Na página: envie um vídeo de referência ou cole um link, escreva o que quer (ou escolha um prompt pronto dos guias) escolha a engine (Motion com Remotion, capa ou imagem, edição com FFmpeg, roteiro pelos guias, código do repo, ou Automático, em que o agente escolhe e o app mostra qual foi e por quê) e toque em **Ver o prompt**. O app mostra o texto completo que vai para o Claude Code, editável e com botão de copiar; só então você toca em **Executar**. O prompt usado fica guardado em cada pedido do histórico. O Claude Code deste Mac faz o trabalho, e o resultado aparece na própria página com player, botão de baixar e histórico.
 
 Precisa de Node 22+, Claude Code com login feito, FFmpeg e Google Chrome (render do Remotion). `cloudflared` é opcional, para o endereço público; `yt-dlp` é opcional, para baixar o vídeo de um link.
 
