@@ -316,7 +316,7 @@
     <h3>Forma 2 — executar daqui</h3>
     <p class="mut">O servidor no Mac roda o Claude Code numa cópia separada do repo (branch <code>exec/telas</code>), uma execução por vez. Funciona pelo celular na mesma rede.</p>
     <label class="lbl" for="tok">Senha</label>
-    <input class="cmp" id="tok" type="password" autocomplete="off" placeholder="senha do executor">
+    <input class="cmp" id="tok" type="password" autocomplete="off" placeholder="senha do Estúdio">
     <div class="acoes">
       <button class="b p" id="run">Executar</button>
       <button class="b x" id="stop" hidden>Parar</button>
@@ -397,7 +397,7 @@ $('copyp').onclick=e=>copiar(e.target,montar());
 
 // ---------- Forma 2: executor ----------
 const semServidor=location.protocol==='file:';
-if(semServidor){$('exec').querySelector('p').textContent='Disponível só quando a página é aberta pelo servidor do executor (http://IP-do-Mac:4323), não como arquivo.';$('run').disabled=true;}
+if(semServidor){$('exec').querySelector('p').textContent='Disponível só quando a página é aberta pelo Estúdio (./iniciar.command, em /proposta/telas.html), não como arquivo.';$('run').disabled=true;}
 let poll=null;
 async function api(m,p,body){
   const r=await fetch(p,{method:m,headers:{authorization:'Bearer '+$('tok').value.trim(),'content-type':'application/json'},body:body?JSON.stringify(body):undefined});

@@ -55,7 +55,7 @@
     <div style="display:grid;gap:8px">
       <label for="file">Referência (opcional)</label>
       <input id="file" type="file" accept="video/*,image/*" hidden>
-      <button type="button" class="btn" id="escolher">Enviar vídeo de referência</button>
+      <button type="button" class="btn" id="escolher">Enviar vídeo</button>
       <div id="arquivo" hidden><span id="arqNome"></span><button type="button" id="tirar">remover</button></div>
       <progress id="prog" max="100" value="0" hidden></progress>
       <input id="link" type="url" inputmode="url" placeholder="ou cole um link" aria-label="Link da referência">
@@ -155,7 +155,7 @@ function mostrar(j) {
   $('etapa').className = j.estado === 'falhou' || j.estado === 'interrompida' ? 'erro' : '';
   $('resumoPedido').textContent = [j.pedido, j.refNome && 'Referência: ' + j.refNome, j.link].filter(Boolean).join(' · ');
   $('parar').hidden = !rodando;
-  $('resposta').textContent = rodando ? '' : (j.resposta || '');
+  $('resposta').textContent = rodando ? '' : (j.resposta || '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/`([^`]+)`/g, '$1');
   const ent = $('entrega');
   if (ent.dataset.id !== j.id + j.estado) {
     ent.dataset.id = j.id + j.estado; ent.replaceChildren();
@@ -205,7 +205,7 @@ async function historico() {
 
 (async () => {
   try { limiteMB = (await api('GET', '/api/estado')).limiteUploadMB || limiteMB; } catch {}
-  $('escolher').textContent = `Enviar vídeo de referência (até ${limiteMB} MB)`;
+  $('escolher').textContent = `Enviar vídeo (até ${limiteMB} MB)`;
   const j = await historico().catch(() => null);
   if (j?.rodando) acompanhar(j.rodando.id);
 })();
