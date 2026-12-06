@@ -1,5 +1,11 @@
 # Changelog
 
+## 06/12/2026 — v0.23.0
+
+- Guia de anúncio com apresentadora virtual, com referência audiovisual acessada e amostrada.
+- Acrescenta roteiro próprio e critérios de revisão de personagem, voz, produto e oferta.
+- Catálogo e pacotes passam a trinta e cinco grupos; sem geração de assets ou anúncio novo.
+
 ## 06/12/2026 — v0.22.0
 
 - Guia de avaliação do Pulso, associado por correspondência à legenda do Reel.

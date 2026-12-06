@@ -1,5 +1,5 @@
-# v0.22.0 — Pulso para clínicas
+# v0.23.0 — Apresentadora virtual para veículos
 
-Guia documental com requisitos, piloto fictício, Pix manual e verificações de acesso propostas. Associação ao Reel DgnIK4DxelD inferida pela legenda, sem verificação audiovisual.
+Guia com roteiro original e fluxo proposto de personagem, cenas, voz e montagem. Reel Dfr-TYPpTfO acessado com transcrição automática e frames amostrados; modelos não confirmados.
 
-README, wiki, catálogo e ZIPs passam a trinta e quatro grupos. Sem instalação, testes funcionais, dados reais ou validação clínica/regulatória. Projeto distinto do demo audiovisual PULSO da coleção.
+README, wiki, catálogo e ZIPs passam a trinta e cinco grupos. Sem personagem/voz nova ou anúncio renderizado. Mídia externa não redistribuída.

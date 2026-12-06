@@ -36,3 +36,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [32-comercial-acai](./32-comercial-acai/)
 - [33-planejamento-stories](./33-planejamento-stories/)
 - [34-pulso-clinicas](./34-pulso-clinicas/)
+- [35-apresentadora-virtual-veiculos](./35-apresentadora-virtual-veiculos/)

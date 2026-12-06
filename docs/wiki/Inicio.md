@@ -26,6 +26,7 @@
 | Planejar um comercial de açaí próprio | [Comercial conceitual](Comercial-Acai.md) |
 | Planejar sequências de Stories | [Planejamento de Stories](Planejamento-Stories.md) |
 | Avaliar um sistema administrativo de clínica | [Pulso para clínicas](Pulso-Clinicas.md) |
+| Planejar anúncio com apresentadora virtual | [Apresentadora virtual](Apresentadora-Virtual.md) |
 | Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
 | Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
 | Analisar cenas de uma referência | [Watch e análise visual](Analise-de-Video.md) |
