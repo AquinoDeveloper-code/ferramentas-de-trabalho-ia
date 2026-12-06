@@ -1,5 +1,11 @@
 # Changelog
 
+## 06/12/2026 — v0.22.0
+
+- Guia de avaliação do Pulso, associado por correspondência à legenda do Reel.
+- Distingue Pix manual, funções de acesso e atualização de código; propõe apenas piloto fictício.
+- Catálogo e pacotes passam a trinta e quatro grupos; sem instalação, auditoria ou validação clínica.
+
 ## 06/12/2026 — v0.21.0
 
 - Guia de planejamento de Stories com referência audiovisual acessada e amostrada.

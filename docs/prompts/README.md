@@ -35,3 +35,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [31-modo-editor-ia](./31-modo-editor-ia/)
 - [32-comercial-acai](./32-comercial-acai/)
 - [33-planejamento-stories](./33-planejamento-stories/)
+- [34-pulso-clinicas](./34-pulso-clinicas/)

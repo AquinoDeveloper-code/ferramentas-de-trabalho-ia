@@ -1,5 +1,5 @@
-# v0.21.0 — Planejamento de sessenta Stories
+# v0.22.0 — Pulso para clínicas
 
-Guia e CSV originais com vinte sequências de três telas para tecnologia/software. Referência Dgi8DX6IqSJ acessada, com transcrição automática e frames amostrados.
+Guia documental com requisitos, piloto fictício, Pix manual e verificações de acesso propostas. Associação ao Reel DgnIK4DxelD inferida pela legenda, sem verificação audiovisual.
 
-README, wiki, catálogo e ZIPs passam a trinta e três grupos. CSV verificado: sessenta linhas e identificadores únicos, datas vazias. São rascunhos, não peças visuais prontas ou posts agendados. Skill privada não incluída.
+README, wiki, catálogo e ZIPs passam a trinta e quatro grupos. Sem instalação, testes funcionais, dados reais ou validação clínica/regulatória. Projeto distinto do demo audiovisual PULSO da coleção.
