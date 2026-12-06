@@ -1,5 +1,65 @@
 # Changelog
 
+## 06/12/2026 — v0.23.0
+
+- Guia de anúncio com apresentadora virtual, com referência audiovisual acessada e amostrada.
+- Acrescenta roteiro próprio e critérios de revisão de personagem, voz, produto e oferta.
+- Catálogo e pacotes passam a trinta e cinco grupos; sem geração de assets ou anúncio novo.
+
+## 06/12/2026 — v0.22.0
+
+- Guia de avaliação do Pulso, associado por correspondência à legenda do Reel.
+- Distingue Pix manual, funções de acesso e atualização de código; propõe apenas piloto fictício.
+- Catálogo e pacotes passam a trinta e quatro grupos; sem instalação, auditoria ou validação clínica.
+
+## 06/12/2026 — v0.21.0
+
+- Guia de planejamento de Stories com referência audiovisual acessada e amostrada.
+- Acrescenta CSV próprio com sessenta rascunhos, em vinte sequências, com datas vazias.
+- Catálogo e pacotes passam a trinta e três grupos; sem skill privada, produção visual ou agendamento.
+
+## 05/12/2026 — v0.20.0
+
+- Guia de comercial conceitual de açaí com storyboard e prompt originais.
+- Declara limite da análise baseada na legenda e separa proposta própria de cenas não verificadas.
+- Catálogo e pacotes passam a trinta e dois grupos; sem geração de assets ou render novo.
+
+## 05/12/2026 — v0.19.0
+
+- Guia de avaliação da oferta Modo Editor IA, com página pública conferida.
+- Propõe fluxo independente e diferencia ferramentas existentes de integração não implementada.
+- Catálogo e pacotes passam a trinta e um grupos; sem acesso ao produto pago ou novo render.
+
+## 05/12/2026 — v0.18.0
+
+- Guia OpenMotion com requisitos, caminhos de conexão e piloto de adaptação proposto.
+- Distingue skills, runtime, MCP, serviços externos e verificação da exportação.
+- Catálogo e pacotes passam a trinta grupos; sem instalação, geração ou render externo.
+
+## 05/12/2026 — v0.17.0
+
+- Guia de Virality Predictor com integração oficial e experimento comparativo proposto.
+- Distingue previsões do modelo, visualização cerebral e métricas reais de público.
+- Catálogo e pacotes passam a vinte e nove grupos; sem upload, pontuação ou validação preditiva.
+
+## 05/12/2026 — v0.16.0
+
+- Guia OpenCut com identificação audiovisual e fontes oficiais.
+- Separa classic arquivada e reescrita em desenvolvimento, sem confundir roadmap com entrega.
+- Catálogo e pacotes passam a vinte e oito grupos; editor não instalado ou testado funcionalmente.
+
+## 05/12/2026 — v0.15.0
+
+- Guia de storyboard para motion de interface com referência visual acessada e amostrada.
+- Inclui storyboard original, contrato de cenas e proposta em Remotion sem atribuir framework ao autor.
+- Catálogo e pacotes passam a vinte e sete grupos; sem nova composição ou vídeo próprio renderizado.
+
+## 04/12/2026 — v0.14.0
+
+- Guia de giro Basic 3D/Drop Shadow e zoom Transform com motion blur.
+- Referência audiovisual acessada, com transcrição automática e frames amostrados; parâmetros próprios diferenciados dos observados.
+- Catálogo e pacotes passam a vinte e seis grupos; sem execução do Premiere ou mídia externa redistribuída.
+
 ## 04/12/2026 — v0.13.0
 
 - Guia de avaliação do ZapFlow com instalação documentada e piloto fictício proposto.

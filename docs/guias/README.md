@@ -1,6 +1,6 @@
 # Guias e referências
 
-Vinte e cinco grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+Trinta e cinco grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -27,3 +27,13 @@ Vinte e cinco grupos de análises e instruções próprias. Confira a base de ev
 - [23 - WhatsApp Muse Claude](./23-whatsapp-muse-claude/README.md)
 - [24 - Curtas threejs Remotion](./24-curtas-three-remotion/README.md)
 - [25 - ZapFlow CRM WhatsApp](./25-zapflow-crm/README.md)
+- [26 - Premiere giro e motion blur](./26-premiere-giro-motion-blur/README.md)
+- [27 - Storyboard motion interface](./27-storyboard-motion-interface/README.md)
+- [28 - OpenCut editor](./28-opencut-editor/README.md)
+- [29 - Virality Predictor](./29-virality-predictor/README.md)
+- [30 - OpenMotion](./30-openmotion/README.md)
+- [31 - Modo Editor IA](./31-modo-editor-ia/README.md)
+- [32 - Comercial conceitual acai](./32-comercial-acai/README.md)
+- [33 - Planejamento sessenta Stories](./33-planejamento-stories/README.md)
+- [34 - Pulso clinicas](./34-pulso-clinicas/README.md)
+- [35 - Apresentadora virtual veiculos](./35-apresentadora-virtual-veiculos/README.md)

@@ -1,0 +1,61 @@
+sequencia,tela,objetivo,tema,texto,visual_sugerido,chamada,data_proposta,estado
+S01,1,esclarecer,Briefing,Seu projeto começa com uma tela ou com um problema?,Título sobre fundo próprio,,,rascunho
+S01,2,esclarecer,Briefing,"Escreva quem usa, qual tarefa importa e como reconhecer uma solução útil.",Diagrama ou exemplo fictício próprio,,,rascunho
+S01,3,esclarecer,Briefing,Que tarefa você quer melhorar?,Pergunta com espaço de respiro,Que tarefa você quer melhorar?,,rascunho
+S02,1,mostrar processo,Protótipo,Uma ideia pode ser testada antes de virar produto.,Título sobre fundo próprio,,,rascunho
+S02,2,mostrar processo,Protótipo,Um protótipo simples ajuda a discutir fluxo e linguagem antes de programar tudo.,Diagrama ou exemplo fictício próprio,,,rascunho
+S02,3,mostrar processo,Protótipo,Qual fluxo você gostaria de testar?,Pergunta com espaço de respiro,Qual fluxo você gostaria de testar?,,rascunho
+S03,1,esclarecer,Escopo,Tudo parece urgente no começo de um projeto?,Título sobre fundo próprio,,,rascunho
+S03,2,esclarecer,Escopo,Separe o essencial para testar a hipótese do que pode esperar por feedback.,Diagrama ou exemplo fictício próprio,,,rascunho
+S03,3,esclarecer,Escopo,Qual função é essencial na primeira versão?,Pergunta com espaço de respiro,Qual função é essencial na primeira versão?,,rascunho
+S04,1,esclarecer,Integrações,Conectar dois sistemas exige mais que copiar uma chave.,Título sobre fundo próprio,,,rascunho
+S04,2,esclarecer,Integrações,"Defina dados, permissões, limites e o que fazer se uma chamada falhar.",Diagrama ou exemplo fictício próprio,,,rascunho
+S04,3,esclarecer,Integrações,Onde seu processo precisa de integração?,Pergunta com espaço de respiro,Onde seu processo precisa de integração?,,rascunho
+S05,1,mostrar processo,Automação,Qual tarefa repetida mais interrompe seu dia?,Título sobre fundo próprio,,,rascunho
+S05,2,mostrar processo,Automação,"Liste entrada, decisão e resultado esperado antes de escolher uma automação.",Diagrama ou exemplo fictício próprio,,,rascunho
+S05,3,mostrar processo,Automação,Conte um exemplo sem dados privados.,Pergunta com espaço de respiro,Conte um exemplo sem dados privados.,,rascunho
+S06,1,esclarecer,Qualidade,Abrir a tela não prova que o fluxo funciona.,Título sobre fundo próprio,,,rascunho
+S06,2,esclarecer,Qualidade,"Teste uma tarefa completa, incluindo erros e retomada, com dados fictícios.",Diagrama ou exemplo fictício próprio,,,rascunho
+S06,3,esclarecer,Qualidade,Qual erro vale testar primeiro?,Pergunta com espaço de respiro,Qual erro vale testar primeiro?,,rascunho
+S07,1,mostrar processo,Design,Uma interface bonita também precisa ser compreensível.,Título sobre fundo próprio,,,rascunho
+S07,2,mostrar processo,Design,Observe se as pessoas encontram a próxima ação sem explicações extras.,Diagrama ou exemplo fictício próprio,,,rascunho
+S07,3,mostrar processo,Design,Que parte da sua interface gera dúvida?,Pergunta com espaço de respiro,Que parte da sua interface gera dúvida?,,rascunho
+S08,1,esclarecer,Agenda,Data escrita num arquivo não é evento criado.,Título sobre fundo próprio,,,rascunho
+S08,2,esclarecer,Agenda,"Uma integração deve confirmar calendário, fuso e resultado antes de declarar sucesso.",Diagrama ou exemplo fictício próprio,,,rascunho
+S08,3,esclarecer,Agenda,Seu processo usa mais de um fuso?,Pergunta com espaço de respiro,Seu processo usa mais de um fuso?,,rascunho
+S09,1,esclarecer,IA,Uma resposta convincente ainda precisa de evidência.,Título sobre fundo próprio,,,rascunho
+S09,2,esclarecer,IA,"Peça fontes e preserve a diferença entre observação, hipótese e ação executada.",Diagrama ou exemplo fictício próprio,,,rascunho
+S09,3,esclarecer,IA,Que saída você costuma revisar primeiro?,Pergunta com espaço de respiro,Que saída você costuma revisar primeiro?,,rascunho
+S10,1,mostrar processo,Dados,Você sabe de onde veio cada número do painel?,Título sobre fundo próprio,,,rascunho
+S10,2,mostrar processo,Dados,"Registre fonte, período e definição para que duas pessoas interpretem a métrica do mesmo jeito.",Diagrama ou exemplo fictício próprio,,,rascunho
+S10,3,mostrar processo,Dados,Qual métrica precisa de definição?,Pergunta com espaço de respiro,Qual métrica precisa de definição?,,rascunho
+S11,1,esclarecer,Arquivos,Qual versão foi aprovada para entregar?,Título sobre fundo próprio,,,rascunho
+S11,2,esclarecer,Arquivos,Nomeie a versão e mantenha o arquivo final ligado à revisão correspondente.,Diagrama ou exemplo fictício próprio,,,rascunho
+S11,3,esclarecer,Arquivos,Como sua equipe registra aprovação?,Pergunta com espaço de respiro,Como sua equipe registra aprovação?,,rascunho
+S12,1,mostrar processo,Feedback,Um comentário vago é difícil de transformar em mudança.,Título sobre fundo próprio,,,rascunho
+S12,2,mostrar processo,Feedback,"Descreva o que aconteceu, o que esperava e em qual contexto observou.",Diagrama ou exemplo fictício próprio,,,rascunho
+S12,3,mostrar processo,Feedback,Qual ajuste você consegue explicar assim?,Pergunta com espaço de respiro,Qual ajuste você consegue explicar assim?,,rascunho
+S13,1,esclarecer,MVP,MVP não é uma lista de todas as funções desejadas.,Título sobre fundo próprio,,,rascunho
+S13,2,esclarecer,MVP,Escolha uma hipótese e o menor fluxo que permita aprendê-la com usuários.,Diagrama ou exemplo fictício próprio,,,rascunho
+S13,3,esclarecer,MVP,Que hipótese seu produto precisa testar?,Pergunta com espaço de respiro,Que hipótese seu produto precisa testar?,,rascunho
+S14,1,esclarecer,Custos,Código aberto e operação gratuita são coisas diferentes.,Título sobre fundo próprio,,,rascunho
+S14,2,esclarecer,Custos,"Considere manutenção, armazenamento, processamento e serviços externos.",Diagrama ou exemplo fictício próprio,,,rascunho
+S14,3,esclarecer,Custos,Que custo você precisa estimar?,Pergunta com espaço de respiro,Que custo você precisa estimar?,,rascunho
+S15,1,mostrar processo,Conteúdo,Seu roteiro tem uma mensagem central?,Título sobre fundo próprio,,,rascunho
+S15,2,mostrar processo,Conteúdo,"Uma sequência curta pode abrir uma questão, mostrar um exemplo e propor próximo passo.",Diagrama ou exemplo fictício próprio,,,rascunho
+S15,3,mostrar processo,Conteúdo,Qual assunto cabe numa sequência?,Pergunta com espaço de respiro,Qual assunto cabe numa sequência?,,rascunho
+S16,1,esclarecer,Render,Prévia pronta não significa arquivo final conferido.,Título sobre fundo próprio,,,rascunho
+S16,2,esclarecer,Render,"Assista ao exportado e revise áudio, duração, texto e reprodução no destino.",Diagrama ou exemplo fictício próprio,,,rascunho
+S16,3,esclarecer,Render,Você revisa o arquivo ou só a timeline?,Pergunta com espaço de respiro,Você revisa o arquivo ou só a timeline?,,rascunho
+S17,1,esclarecer,CRM,Contato cadastrado e oportunidade qualificada são estados diferentes.,Título sobre fundo próprio,,,rascunho
+S17,2,esclarecer,CRM,Defina critérios para avançar no funil e preserve o histórico do atendimento.,Diagrama ou exemplo fictício próprio,,,rascunho
+S17,3,esclarecer,CRM,Qual etapa do seu funil está pouco clara?,Pergunta com espaço de respiro,Qual etapa do seu funil está pouco clara?,,rascunho
+S18,1,mostrar processo,Recuperação,O que acontece se uma tarefa parar pela metade?,Título sobre fundo próprio,,,rascunho
+S18,2,mostrar processo,Recuperação,Registre estados e confirme resultados antes de repetir ações externas.,Diagrama ou exemplo fictício próprio,,,rascunho
+S18,3,mostrar processo,Recuperação,Qual processo precisa de retomada?,Pergunta com espaço de respiro,Qual processo precisa de retomada?,,rascunho
+S19,1,mostrar processo,Documentação,Uma instrução útil pode ser testada por outra pessoa.,Título sobre fundo próprio,,,rascunho
+S19,2,mostrar processo,Documentação,"Inclua pré-requisitos, passos, resultado esperado e limites conhecidos.",Diagrama ou exemplo fictício próprio,,,rascunho
+S19,3,mostrar processo,Documentação,Que procedimento merece um guia?,Pergunta com espaço de respiro,Que procedimento merece um guia?,,rascunho
+S20,1,convidar conversa,Próximo passo,Quer organizar uma ideia de software?,Título sobre fundo próprio,,,rascunho
+S20,2,convidar conversa,Próximo passo,"Descreva problema, público e resultado desejado, sem compartilhar credenciais ou dados privados.",Diagrama ou exemplo fictício próprio,,,rascunho
+S20,3,convidar conversa,Próximo passo,"Se fizer sentido, responda com uma frase sobre a ideia.",Pergunta com espaço de respiro,"Se fizer sentido, responda com uma frase sobre a ideia.",,rascunho

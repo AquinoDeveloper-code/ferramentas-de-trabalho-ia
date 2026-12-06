@@ -2,7 +2,7 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
-Atualização documental **v0.13.0 · 04/12/2026**: [ZapFlow CRM WhatsApp](docs/guias/25-zapflow-crm/README.md) e [histórico](CHANGELOG.md).
+Atualização documental **v0.23.0 · 06/12/2026**: [apresentadora virtual para veículos](docs/guias/35-apresentadora-virtual-veiculos/README.md) e [histórico](CHANGELOG.md).
 
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
@@ -35,7 +35,7 @@ Requer Node 22.12 ou superior. Para publicar em subpasta, defina `BASE_PATH` (po
 | [Editor de capas](tools/editor-de-capas/README.md) | Foto, textos, cores, profundidade e PNG |
 | [Vídeos com Remotion](tools/motion-remotion/README.md) | Prévia, configuração e renderização MP4 |
 | [NPC Memory Lab](tools/npc-memory-lab/README.md) | Memória, relações e encontros persistentes |
-| [Catálogo de guias](docs/guias/README.md) | Vinte e cinco grupos de estudos com PDF, TXT e prompts |
+| [Catálogo de guias](docs/guias/README.md) | Trinta e cinco grupos de estudos com PDF, TXT e prompts |
 | [Biblioteca de prompts](docs/prompts/README.md) | Pedidos por assunto e ferramenta |
 | [Arquitetura e integração](docs/wiki/Arquitetura.md) | O que se conecta hoje e o que ainda é proposta |
 | [Estado e limitações](docs/wiki/Estado.md) | Entregue, testado e pendente |
@@ -52,6 +52,16 @@ Requer Node 22.12 ou superior. Para publicar em subpasta, defina `BASE_PATH` (po
 | [Recados para tarefas](docs/wiki/Recados-para-Tarefas.md) | Captura, classificação e deduplicação |
 | [Curtas 2D em 3D](docs/wiki/Curtas-Three-Remotion.md) | Templates, projeto de render e piloto próprio |
 | [CRM de WhatsApp](docs/wiki/ZapFlow-CRM.md) | Piloto local, canais e IA com revisão |
+| [Giro e motion blur](docs/wiki/Premiere-Giro-Motion-Blur.md) | Basic 3D, sombra e zoom com Transform |
+| [Storyboard e interface](docs/wiki/Storyboard-Motion-Interface.md) | Estados, cursor e apresentação comparativa |
+| [OpenCut](docs/wiki/OpenCut.md) | Avaliação do editor e distinção de versões |
+| [Avaliação de ganchos](docs/wiki/Virality-Predictor.md) | Previsão, comparação e métricas reais |
+| [OpenMotion](docs/wiki/OpenMotion.md) | Referência, marca e projeto editável |
+| [Edição assistida](docs/wiki/Modo-Editor-IA.md) | Oferta comercial e piloto independente |
+| [Comercial de açaí](docs/wiki/Comercial-Acai.md) | Roteiro próprio e produção proposta |
+| [Planejamento de Stories](docs/wiki/Planejamento-Stories.md) | 60 rascunhos em CSV e fluxo de revisão |
+| [Pulso para clínicas](docs/wiki/Pulso-Clinicas.md) | Piloto fictício, acessos e limites documentais |
+| [Apresentadora virtual](docs/wiki/Apresentadora-Virtual.md) | Personagem própria, assets e revisão comercial |
 | [Atualizações](docs/wiki/Atualizacoes.md) | Novidades por versão |
 | [Perguntas frequentes](docs/wiki/FAQ.md) | Conta, internet, chaves, custos e privacidade |
 | [Downloads](downloads/README.md) | Pacotes locais e geração de ZIPs |
