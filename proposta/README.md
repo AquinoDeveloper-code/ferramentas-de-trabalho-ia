@@ -6,7 +6,7 @@ A proposta foi aprovada em 04/12/2026 e a fase 1 (Portal) está em `apps/portal`
 |---|---|
 | [01-inventario.md](01-inventario.md) | O que o repo tem, duplicações medidas e o agrupamento em 12 funcionalidades com variações |
 | [02-opcoes-produto-arquitetura.md](02-opcoes-produto-arquitetura.md) | Três definições de produto (Portal, Estúdio, Kit para agentes), stack, estrutura, prós e contras |
-| [telas.html](telas.html) | Wireframes das telas com as opções lado a lado; abra no navegador, marque e copie o resumo |
+| [telas.html](telas.html) | Wireframes das telas com as opções lado a lado; abra no navegador, marque e copie o resumo. Pelo Estúdio (`./iniciar.command`), fica em `/proposta/telas.html` |
 
 ## Em uma frase
 

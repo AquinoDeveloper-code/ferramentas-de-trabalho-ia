@@ -8,6 +8,27 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 
 > Comece por uma ferramenta. Os programas de terceiros citados nos guias precisam de instalação própria; não formam uma suíte integrada. Não há geração por IA habilitada apenas por baixar esta pasta.
 
+## Estúdio (app pronto para usar)
+
+Um comando sobe tudo: a página de pedidos, os guias e um endereço público temporário para usar pelo celular.
+
+```bash
+./iniciar.command          # ou duplo clique no Finder; --local não abre endereço público
+./parar.command            # derruba tudo
+```
+
+O script mostra os endereços e a senha (fica em `apps/estudio/.senha`). Na página: envie um vídeo de referência ou cole um link, escreva o que quer e toque em **Executar**. O Claude Code deste Mac faz o trabalho, e o resultado aparece na própria página com player, botão de baixar e histórico.
+
+Precisa de Node 22+, Claude Code com login feito, FFmpeg e Google Chrome (render do Remotion). `cloudflared` é opcional, para o endereço público; `yt-dlp` é opcional, para baixar o vídeo de um link.
+
+| Pergunta | Resposta |
+|---|---|
+| Como funcionava? | Portal, telas da proposta e executor subiam separados, cada um com seu comando, e o executor só aceitava texto. |
+| Como está funcionando? | `apps/estudio/server.mjs` serve tudo numa porta (4323), recebe upload de até 95 MB, amostra quadros da referência com FFmpeg e roda o Claude Code numa worktree à parte (`../ferramentas-de-trabalho-ia-estudio`, branch `exec/estudio`). O vídeo sai por `apps/estudio/render.mjs`, que usa o Chrome instalado. |
+| Por que está assim agora? | Para funcionar sem montagem manual e fora de casa. Como o endereço público executa o Claude Code, nada é servido sem senha, só roda um pedido por vez, não há push e o shell do agente fica restrito ao render e a comandos de leitura. |
+
+Limites: o agente não acessa a web; links do Instagram normalmente não baixam sem login (envie o arquivo); o áudio usa só as trilhas de `tools/motion-remotion/public`; o endereço da Cloudflare muda a cada vez que o app sobe.
+
 ## Portal
 
 O portal em `apps/portal` reúne os guias e as ferramentas numa navegação só. Ele lê `docs/guias`, `tools/` e `examples/` no build; nada é copiado para dentro dele no Git.
