@@ -1,5 +1,5 @@
-# v0.23.0 — Apresentadora virtual para veículos
+# v0.24.0 — Motion tipográfico e geométrico
 
-Guia com roteiro original e fluxo proposto de personagem, cenas, voz e montagem. Reel Dfr-TYPpTfO acessado com transcrição automática e frames amostrados; modelos não confirmados.
+Guia com storyboard original, texto, formas e distinção entre perspectiva plana e 3D. Reel DgneJaMuavx acessado e amostrado visualmente; áudio não analisado e framework não confirmado.
 
-README, wiki, catálogo e ZIPs passam a trinta e cinco grupos. Sem personagem/voz nova ou anúncio renderizado. Mídia externa não redistribuída.
+README, wiki, catálogo e ZIPs passam a trinta e seis grupos. Sem composição nova ou render próprio; mídia externa não redistribuída.

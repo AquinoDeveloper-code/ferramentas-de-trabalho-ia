@@ -2,6 +2,12 @@
 
 [Wiki inicial](../../README.md)
 
+## 06/12/2026 — v0.24.0
+
+- Guia de motion tipográfico e geométrico com referência visual acessada e amostrada.
+- Inclui storyboard próprio e proposta Remotion, sem atribuir framework ao autor.
+- Catálogo e pacotes passam a trinta e seis grupos; sem composição nova ou render próprio.
+
 ## 06/12/2026 — v0.23.0
 
 - Guia de anúncio com apresentadora virtual, com referência audiovisual acessada e amostrada.

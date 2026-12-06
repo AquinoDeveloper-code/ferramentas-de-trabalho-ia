@@ -1,6 +1,6 @@
 # Guias e referências
 
-Trinta e cinco grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+Trinta e seis grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -37,3 +37,4 @@ Trinta e cinco grupos de análises e instruções próprias. Confira a base de e
 - [33 - Planejamento sessenta Stories](./33-planejamento-stories/README.md)
 - [34 - Pulso clinicas](./34-pulso-clinicas/README.md)
 - [35 - Apresentadora virtual veiculos](./35-apresentadora-virtual-veiculos/README.md)
+- [36 - Motion tipografico geometrico](./36-motion-tipografico-geometrico/README.md)

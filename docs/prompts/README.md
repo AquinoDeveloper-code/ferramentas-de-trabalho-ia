@@ -37,3 +37,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [33-planejamento-stories](./33-planejamento-stories/)
 - [34-pulso-clinicas](./34-pulso-clinicas/)
 - [35-apresentadora-virtual-veiculos](./35-apresentadora-virtual-veiculos/)
+- [36-motion-tipografico-geometrico](./36-motion-tipografico-geometrico/)
