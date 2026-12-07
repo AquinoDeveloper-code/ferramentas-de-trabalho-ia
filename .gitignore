@@ -15,3 +15,14 @@ modelos/
 save*.json
 npc-memory-save.json
 tools/motion-remotion/output/
+
+# Runtime e segredos dos apps locais
+.senha
+*.pid
+apps/estudio/.senha
+apps/estudio/dados/
+apps/portal/dist/
+apps/portal/.astro/
+apps/portal/public/arquivos/
+apps/portal/public/tools/
+apps/portal/public/exemplos/

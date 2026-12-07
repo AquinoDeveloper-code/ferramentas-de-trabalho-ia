@@ -31,6 +31,25 @@ npm run render:nichos
 
 Se o render fechar com `Target closed`, use o Chrome instalado: `npm run render:nichos -- --chrome-mode=chrome-for-testing --browser-executable="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`.
 
+## Shorts de marketing, orgânico e comunidade
+
+Seis composições de 18 segundos em `src/marketing/`, cada uma no estilo de um guia diferente. Vídeos prontos em [`examples/motion-remotion/marketing`](../../examples/motion-remotion/marketing/01-organico-nao-e-de-graca.mp4). Os exemplos são fictícios e não há números de resultado.
+
+| Vídeo | Arquivo | Estilo aplicado |
+|---|---|---|
+| Tráfego orgânico não é de graça | `azul.jsx` | [09 · motion azul e branco](../../docs/guias/09-motion-azul-e-branco/README.md) |
+| Seu perfil é uma vitrine | `promo.jsx` | [10 · motion promocional](../../docs/guias/10-motion-promocional/README.md) |
+| Gancho, valor, convite | `tipo.jsx` | [36 · tipográfico e geométrico](../../docs/guias/36-motion-tipografico-geometrico/README.md) |
+| Comunidade em 4 gestos | `interface.jsx` | [27 · storyboard e motion de interface](../../docs/guias/27-storyboard-motion-interface/README.md) |
+| Mesmo post, outra conversa | `antesdepois.jsx` | [12 · antes e depois](../../docs/guias/12-antes-e-depois/README.md) |
+| De desconhecido a membro | `linhas.jsx` | [11 · um tema, quatro estilos](../../docs/guias/11-um-tema-quatro-estilos/README.md) (linhas e pontos) |
+
+As técnicas do [guia 16](../../docs/guias/16-vocabulario-motion/README.md) usadas (easing, mask reveal, split text, wipe, match cut, pullback, parallax e grain) ficam em `src/marketing/comum.jsx`. O vídeo de antes e depois usa a serifa Georgia do sistema.
+
+```bash
+npm run render:marketing
+```
+
 ## Personalizar
 
 | Arquivo | Responsabilidade |
