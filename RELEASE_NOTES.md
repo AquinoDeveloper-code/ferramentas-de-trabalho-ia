@@ -1,5 +1,5 @@
-# v0.30.0 — Cinco repositórios para agentes
+# v0.31.0 — Find-skills
 
-Guia e catálogo de links para Obsidian skills, Nod, Stitch skills, ffmpeg-skill e last30days. Baseado na legenda do Reel DgdlMj_h_Gr e READMEs atuais. Ranking histórico e vídeo/áudio não verificados.
+Guia próprio de descoberta, avaliação e escopo, com documentação oficial consultada. Referência baseada na legenda do Reel DgpkDr6xfJy, sem verificação audiovisual ou das cifras anunciadas.
 
-README, wiki, catálogo e ZIPs passam a quarenta e dois grupos. Sem instalação, conexão ou teste funcional; código e READMEs externos não redistribuídos.
+README, wiki, catálogo e ZIPs passam a quarenta e três grupos. Nenhuma skill instalada ou busca CLI executada; código externo não redistribuído.

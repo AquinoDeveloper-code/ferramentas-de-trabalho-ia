@@ -208,5 +208,10 @@
     "title": "42 - Cinco repositorios agentes",
     "path": "docs/guias/42-cinco-repos-agentes",
     "files": 5
+  },
+  {
+    "title": "43 - Find Skills",
+    "path": "docs/guias/43-find-skills",
+    "files": 4
   }
 ]

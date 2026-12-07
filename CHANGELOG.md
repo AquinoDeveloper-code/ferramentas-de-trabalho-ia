@@ -1,5 +1,11 @@
 # Changelog
 
+## 07/12/2026 — v0.31.0
+
+- Guia find-skills com documentação oficial, pesquisa e escopo de instalação explicados.
+- Separa descoberta, inspeção e execução; números promocionais não validados.
+- Catálogo e pacotes passam a quarenta e três grupos, sem pacote instalado ou busca CLI executada.
+
 ## 07/12/2026 — v0.30.0
 
 - Guia e catálogo CSV de cinco projetos para agentes, com READMEs atuais consultados.

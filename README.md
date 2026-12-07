@@ -2,7 +2,7 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
-Atualização documental **v0.30.0 · 07/12/2026**: [cinco repositórios para agentes](docs/guias/42-cinco-repos-agentes/README.md) e [histórico](CHANGELOG.md).
+Atualização documental **v0.31.0 · 07/12/2026**: [find-skills](docs/guias/43-find-skills/README.md) e [histórico](CHANGELOG.md).
 
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
@@ -17,7 +17,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Editor de capas](tools/editor-de-capas/README.md) | Foto, textos, cores, profundidade e PNG |
 | [Vídeos com Remotion](tools/motion-remotion/README.md) | Prévia, configuração e renderização MP4 |
 | [NPC Memory Lab](tools/npc-memory-lab/README.md) | Memória, relações e encontros persistentes |
-| [Catálogo de guias](docs/guias/README.md) | Quarenta e dois grupos de estudos com PDF, TXT e prompts |
+| [Catálogo de guias](docs/guias/README.md) | Quarenta e três grupos de estudos com PDF, TXT e prompts |
 | [Biblioteca de prompts](docs/prompts/README.md) | Pedidos por assunto e ferramenta |
 | [Arquitetura e integração](docs/wiki/Arquitetura.md) | O que se conecta hoje e o que ainda é proposta |
 | [Estado e limitações](docs/wiki/Estado.md) | Entregue, testado e pendente |
@@ -51,6 +51,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [MoneyPrinterTurbo](docs/wiki/MoneyPrinterTurbo.md) | Instalação e revisão editorial |
 | [Animação Buzzy](docs/wiki/Buzzy-Animacao.md) | Personagens, imagens, clipes e piloto original |
 | [Cinco repositórios](docs/wiki/Cinco-Repos-Agentes.md) | Escolha por tarefa e pilotos propostos |
+| [Descobrir skills](docs/wiki/Find-Skills.md) | Busca, escopo e teste de candidatas |
 | [Atualizações](docs/wiki/Atualizacoes.md) | Novidades por versão |
 | [Perguntas frequentes](docs/wiki/FAQ.md) | Conta, internet, chaves, custos e privacidade |
 | [Downloads](downloads/README.md) | Pacotes locais e geração de ZIPs |
