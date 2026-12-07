@@ -1,5 +1,35 @@
 # Changelog
 
+## 07/12/2026 — v0.31.0
+
+- Guia find-skills com documentação oficial, pesquisa e escopo de instalação explicados.
+- Separa descoberta, inspeção e execução; números promocionais não validados.
+- Catálogo e pacotes passam a quarenta e três grupos, sem pacote instalado ou busca CLI executada.
+
+## 07/12/2026 — v0.30.0
+
+- Guia e catálogo CSV de cinco projetos para agentes, com READMEs atuais consultados.
+- Distingue notas, automação, interface, edição e pesquisa, sem validar ranking semanal.
+- Catálogo e pacotes passam a quarenta e dois grupos; nenhum projeto externo instalado ou testado.
+
+## 07/12/2026 — v0.29.0
+
+- Kit de pré-produção para animação 3D estilizada na Buzzy, com referência visual acessada.
+- Acrescenta história original substituível de trinta segundos, prompts e storyboard JSON de seis planos.
+- Catálogo e pacotes passam a quarenta e um grupos; sem geração, compra ou vídeo renderizado.
+
+## 07/12/2026 — v0.28.0
+
+- Guia MoneyPrinterTurbo com identificação audiovisual e documentação oficial conferida.
+- Descreve pacote mpt, caminhos no Mac e usos com revisão editorial.
+- Catálogo e pacotes passam a quarenta grupos; sem instalação ou vídeo gerado.
+
+## 07/12/2026 — v0.27.0
+
+- Guia de prompts para comercial com referência visual acessada e amostrada.
+- Roteiro próprio e critérios de continuidade; separa prompts, geração e filme final.
+- Catálogo e pacotes passam a trinta e nove grupos; sem skill privada ou mídia gerada.
+
 ## 07/12/2026 — v0.26.0
 
 - Guia de escolha de nicho com referência visual acessada e políticas oficiais consultadas.

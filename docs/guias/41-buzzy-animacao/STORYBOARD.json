@@ -1,0 +1,66 @@
+{
+  "title": "A luz do caminho",
+  "status": "planned_not_generated",
+  "duration_target_seconds": 30,
+  "aspect_ratio": "a_definir",
+  "characters": [
+    "Nina: cabelo castanho curto, jardineira azul, camiseta coral",
+    "Tico: tatu fantástico arredondado azul-petróleo, orelhas curtas"
+  ],
+  "shots": [
+    {
+      "id": 1,
+      "start_target_seconds": 0,
+      "duration_target_seconds": 5,
+      "title": "descoberta",
+      "image_brief": "Nina observa uma luz sob uma folha",
+      "animation_brief": "Aproximação lenta; brilho pulsa; gesto mínimo",
+      "asset_status": "not_generated"
+    },
+    {
+      "id": 2,
+      "start_target_seconds": 5,
+      "duration_target_seconds": 5,
+      "title": "encontro",
+      "image_brief": "Tico surge ao lado de Nina",
+      "animation_brief": "Câmera estável; Tico inclina a cabeça",
+      "asset_status": "not_generated"
+    },
+    {
+      "id": 3,
+      "start_target_seconds": 10,
+      "duration_target_seconds": 5,
+      "title": "trilha",
+      "image_brief": "Nina e Tico observam a trilha iluminada",
+      "animation_brief": "Travelling curto; luz flutua lentamente",
+      "asset_status": "not_generated"
+    },
+    {
+      "id": 4,
+      "start_target_seconds": 15,
+      "duration_target_seconds": 5,
+      "title": "arvore",
+      "image_brief": "Árvore com espaço brilhante no tronco",
+      "animation_brief": "Revelação lenta; personagens param",
+      "asset_status": "not_generated"
+    },
+    {
+      "id": 5,
+      "start_target_seconds": 20,
+      "duration_target_seconds": 5,
+      "title": "devolucao",
+      "image_brief": "Luz aproxima-se do tronco",
+      "animation_brief": "Movimento simples da luz; copa ilumina suavemente",
+      "asset_status": "not_generated"
+    },
+    {
+      "id": 6,
+      "start_target_seconds": 25,
+      "duration_target_seconds": 5,
+      "title": "encerramento",
+      "image_brief": "Nina e Tico contemplam a árvore",
+      "animation_brief": "Plano aberto; câmera recua lentamente",
+      "asset_status": "not_generated"
+    }
+  ]
+}

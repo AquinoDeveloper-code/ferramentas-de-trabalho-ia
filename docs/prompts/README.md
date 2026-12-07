@@ -40,3 +40,8 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [36-motion-tipografico-geometrico](./36-motion-tipografico-geometrico/)
 - [37-documentario-animado](./37-documentario-animado/)
 - [38-nichos-canal-sem-rosto](./38-nichos-canal-sem-rosto/)
+- [39-prompts-comercial](./39-prompts-comercial/)
+- [40-moneyprinterturbo](./40-moneyprinterturbo/)
+- [41-buzzy-animacao](./41-buzzy-animacao/)
+- [42-cinco-repos-agentes](./42-cinco-repos-agentes/)
+- [43-find-skills](./43-find-skills/)

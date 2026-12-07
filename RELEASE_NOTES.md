@@ -1,5 +1,5 @@
-# v0.26.0 — Nichos para canal sem aparecer
+# v0.31.0 — Find-skills
 
-Guia e matriz editorial próprios, com cinco direções de tecnologia e piloto proposto. Reel DgnVGbCptLT acessado e amostrado; áudio não analisado. Políticas oficiais de monetização consultadas, sem projeção de renda ou medição de concorrência.
+Guia próprio de descoberta, avaliação e escopo, com documentação oficial consultada. Referência baseada na legenda do Reel DgpkDr6xfJy, sem verificação audiovisual ou das cifras anunciadas.
 
-README, wiki, catálogo e ZIPs passam a trinta e oito grupos. Nenhum canal criado ou vídeo novo renderizado.
+README, wiki, catálogo e ZIPs passam a quarenta e três grupos. Nenhuma skill instalada ou busca CLI executada; código externo não redistribuído.
