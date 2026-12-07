@@ -42,3 +42,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [38-nichos-canal-sem-rosto](./38-nichos-canal-sem-rosto/)
 - [39-prompts-comercial](./39-prompts-comercial/)
 - [40-moneyprinterturbo](./40-moneyprinterturbo/)
+- [41-buzzy-animacao](./41-buzzy-animacao/)

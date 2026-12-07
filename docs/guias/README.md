@@ -1,6 +1,6 @@
 # Guias e referências
 
-Quarenta grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+Quarenta e um grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -42,3 +42,4 @@ Quarenta grupos de análises e instruções próprias. Confira a base de evidên
 - [38 - Nichos canal sem rosto](./38-nichos-canal-sem-rosto/README.md)
 - [39 - Prompts para comercial](./39-prompts-comercial/README.md)
 - [40 - MoneyPrinterTurbo](./40-moneyprinterturbo/README.md)
+- [41 - Buzzy animacao original](./41-buzzy-animacao/README.md)

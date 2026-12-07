@@ -2,6 +2,12 @@
 
 [Wiki inicial](../../README.md)
 
+## 07/12/2026 — v0.29.0
+
+- Kit de pré-produção para animação 3D estilizada na Buzzy, com referência visual acessada.
+- Acrescenta história original substituível de trinta segundos, prompts e storyboard JSON de seis planos.
+- Catálogo e pacotes passam a quarenta e um grupos; sem geração, compra ou vídeo renderizado.
+
 ## 07/12/2026 — v0.28.0
 
 - Guia MoneyPrinterTurbo com identificação audiovisual e documentação oficial conferida.
