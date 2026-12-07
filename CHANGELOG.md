@@ -1,5 +1,11 @@
 # Changelog
 
+## 07/12/2026 — v0.32.0
+
+- Guia de resumo e perguntas com timestamps, com referência audiovisual acessada e amostrada.
+- Acrescenta cinco flashcards próprios e distinção entre modalidades e cobertura.
+- Catálogo e pacotes passam a quarenta e quatro grupos; sem novo serviço de chat/indexação.
+
 ## 07/12/2026 — v0.31.0
 
 - Guia find-skills com documentação oficial, pesquisa e escopo de instalação explicados.

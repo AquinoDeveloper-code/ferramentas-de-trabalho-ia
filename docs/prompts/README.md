@@ -45,3 +45,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [41-buzzy-animacao](./41-buzzy-animacao/)
 - [42-cinco-repos-agentes](./42-cinco-repos-agentes/)
 - [43-find-skills](./43-find-skills/)
+- [44-resumo-chat-video](./44-resumo-chat-video/)
