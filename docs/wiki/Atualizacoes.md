@@ -2,6 +2,12 @@
 
 [Wiki inicial](../../README.md)
 
+## 07/12/2026 — v0.28.0
+
+- Guia MoneyPrinterTurbo com identificação audiovisual e documentação oficial conferida.
+- Descreve pacote mpt, caminhos no Mac e usos com revisão editorial.
+- Catálogo e pacotes passam a quarenta grupos; sem instalação ou vídeo gerado.
+
 ## 07/12/2026 — v0.27.0
 
 - Guia de prompts para comercial com referência visual acessada e amostrada.

@@ -1,5 +1,5 @@
-# v0.27.0 — Prompts para comercial
+# v0.28.0 — MoneyPrinterTurbo
 
-Guia original de briefing, identidade, cenas e prompts, com roteiro fictício próprio. Reel DffSLhdqL5Y acessado e amostrado visualmente; áudio não analisado.
+Guia de instalação documentada e usos editoriais propostos. Reel DdsEeGOCXJ- acessado com transcrição automática e frames amostrados; README e licença oficiais conferidos.
 
-README, wiki, catálogo e ZIPs passam a trinta e nove grupos. Sem acesso à skill privada, geração ou render novo; mídia externa não redistribuída.
+README, wiki, catálogo e ZIPs passam a quarenta grupos. Sem instalação, conexão, geração ou publicação. Código e mídia externos não redistribuídos.

@@ -2,7 +2,7 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
-Atualização documental **v0.27.0 · 07/12/2026**: [prompts para comercial](docs/guias/39-prompts-comercial/README.md) e [histórico](CHANGELOG.md).
+Atualização documental **v0.28.0 · 07/12/2026**: [MoneyPrinterTurbo](docs/guias/40-moneyprinterturbo/README.md) e [histórico](CHANGELOG.md).
 
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
@@ -17,7 +17,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Editor de capas](tools/editor-de-capas/README.md) | Foto, textos, cores, profundidade e PNG |
 | [Vídeos com Remotion](tools/motion-remotion/README.md) | Prévia, configuração e renderização MP4 |
 | [NPC Memory Lab](tools/npc-memory-lab/README.md) | Memória, relações e encontros persistentes |
-| [Catálogo de guias](docs/guias/README.md) | Trinta e nove grupos de estudos com PDF, TXT e prompts |
+| [Catálogo de guias](docs/guias/README.md) | Quarenta grupos de estudos com PDF, TXT e prompts |
 | [Biblioteca de prompts](docs/prompts/README.md) | Pedidos por assunto e ferramenta |
 | [Arquitetura e integração](docs/wiki/Arquitetura.md) | O que se conecta hoje e o que ainda é proposta |
 | [Estado e limitações](docs/wiki/Estado.md) | Entregue, testado e pendente |
@@ -48,6 +48,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Documentário animado](docs/wiki/Documentario-Animado.md) | Pesquisa, voz, cenas e piloto curto |
 | [Escolha de nicho](docs/wiki/Nichos-Canal-Sem-Rosto.md) | Matriz editorial e limites de monetização |
 | [Prompts de comercial](docs/wiki/Prompts-Comercial.md) | Briefing, continuidade e geração por plano |
+| [MoneyPrinterTurbo](docs/wiki/MoneyPrinterTurbo.md) | Instalação e revisão editorial |
 | [Atualizações](docs/wiki/Atualizacoes.md) | Novidades por versão |
 | [Perguntas frequentes](docs/wiki/FAQ.md) | Conta, internet, chaves, custos e privacidade |
 | [Downloads](downloads/README.md) | Pacotes locais e geração de ZIPs |
