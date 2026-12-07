@@ -1,24 +1,24 @@
 ---
 tipo: indice
 area: decisoes
-tags: [indice, area/decisoes, decisao]
+tags: [indice, area/decisoes]
 atualizado: 2026-12-07
 ---
 # Decisões e arquitetura
 
-Voltar para [[Home]]. Arquitetura descrita pelo próprio repositório: [[docs/wiki/Arquitetura|Arquitetura e integração]] e [[docs/wiki/Estado|Estado e limitações]].
+Voltar para [[Home]]. A arquitetura descrita pelo próprio repositório está em `docs/wiki/Arquitetura.md` e `docs/wiki/Estado.md`.
 
 ## Decisões registradas
 
-| Data | Decisão | Por quê |
-|---|---|---|
-| 2026-12-04 | Renderizar o Remotion com o Chrome instalado (`--chrome-mode=chrome-for-testing --browser-executable=…`) | O navegador headless baixado pelo Remotion fecha com `Target closed` neste Mac |
-| 2026-12-04 | Não copiar frases, música nem imagens das referências | Regra do [[docs/guias/19-referencia-video-original/README\|guia 19]] |
-| 2026-12-06 | MP4 prontos ficam em `examples/motion-remotion/`; `output/` é ignorado | `output/` é descartável e sobrescrito a cada render |
-| 2026-12-06 | Sem números ou cases inventados; exemplos fictícios marcados na tela | Pedido do [[docs/guias/38-nichos-canal-sem-rosto/README\|guia 38]] e dos briefings |
-| 2026-12-07 | `.senha`, `*.pid`, `apps/estudio/dados/` e os gerados do portal entram no `.gitignore` | Um `git add -A` chegou a incluir esses arquivos num commit local, desfeito antes de qualquer push |
-| 2026-12-07 | O vault do Obsidian é a raiz do repositório; notas novas em `notas/` | Permite ligar guias, ferramentas e vídeos sem mover nada |
-| 2026-12-07 | `workspace` e cache do Obsidian ficam fora do Git; `app.json`, plugins nativos, modelos e favoritos são versionados | O layout de janelas é de cada máquina; o resto é configuração do projeto |
+| Data | Decisão |
+|---|---|
+| 2026-12-04 | [[Render com o Chrome instalado]] |
+| 2026-12-04 | [[Não copiar a referência]] |
+| 2026-12-06 | [[MP4 prontos em examples]] |
+| 2026-12-06 | [[Sem números inventados]] |
+| 2026-12-07 | [[Segredos e runtime fora do Git]] |
+| 2026-12-07 | [[Vault na raiz do repositório]] |
+| 2026-12-07 | [[Uma nota legível por guia]] |
 
 ## Mapa de branches (07/12/2026, nada enviado ao GitHub)
 

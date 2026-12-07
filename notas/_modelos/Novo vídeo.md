@@ -8,7 +8,7 @@ criado: {{date}}
 # {{title}}
 
 - **Tema:**
-- **Estilo e guia:** [[Guias]]
+- **Guia de origem:**
 - **Composição no Remotion:**
 - **MP4:**
 
@@ -22,4 +22,4 @@ criado: {{date}}
 
 - [ ] Frames conferidos
 - [ ] Assistido no celular com som
-- [ ] Linha adicionada em [[Vídeos produzidos]]
+- [ ] Linha adicionada no índice de vídeos

@@ -6,7 +6,7 @@ atualizado: 2026-12-07
 ---
 # Roadmap e backlog
 
-Voltar para [[Home]]. O roadmap oficial do repositório continua em [[ROADMAP]]; aqui fica o backlog de trabalho do dia a dia.
+Voltar para [[Home]]. O roadmap oficial do repositório continua em `ROADMAP.md`; aqui fica o backlog de trabalho do dia a dia.
 
 ## Publicação
 
@@ -29,10 +29,11 @@ Voltar para [[Home]]. O roadmap oficial do repositório continua em [[ROADMAP]];
 
 ## Repositório
 
-- [ ] Juntar numa branch só: [[Estúdio]] e portal (`feat/app-plug-and-play`) com as levas 2 e 3 e este vault. Há conflito previsto em `tools/motion-remotion` (README, `package.json`, `src/index.jsx`).
+- [ ] Juntar numa branch só: [[Estúdio]] e [[Portal]] (`feat/app-plug-and-play`) com as levas 2 e 3 e este vault. Há conflito previsto em `tools/motion-remotion` (README, `package.json`, `src/index.jsx`).
 - [ ] Enviar ao GitHub o que for aprovado (nada foi enviado até 07/12/2026).
 - [ ] Classificar os guias 36–43 no catálogo do portal (marcados com #revisar em [[Guias]]).
-- [ ] Registrar no README do Remotion a causa da falha do navegador headless, se for encontrada.
+- [ ] Descobrir a causa da falha do navegador headless ([[Render com o Chrome instalado]]).
+- [ ] Criar a nota em `notas/guias/` a cada guia novo ([[Uma nota legível por guia]]).
 
 ## Estúdio
 
@@ -41,4 +42,4 @@ Voltar para [[Home]]. O roadmap oficial do repositório continua em [[ROADMAP]];
 
 ## Do roadmap oficial
 
-Itens de editor de capas, NPC Memory Lab e validação em outros Macs estão em [[ROADMAP]].
+Itens de editor de capas, NPC Memory Lab e validação em outros Macs estão em `ROADMAP.md`.

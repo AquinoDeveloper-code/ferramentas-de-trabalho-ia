@@ -10,4 +10,4 @@ criado: {{date}}
 - **Por quê:**
 - **Consequências:**
 
-Registrar uma linha em [[Decisões e arquitetura]].
+Registrar uma linha no índice de decisões.

@@ -1,7 +1,7 @@
 ---
-tipo: indice
+tipo: app
 area: estudio
-tags: [indice, area/estudio]
+tags: [app, area/app]
 atualizado: 2026-12-07
 ---
 # Estúdio
@@ -37,3 +37,5 @@ App único de pedidos: você envia um vídeo de referência ou um link, escreve 
 - Engines disponíveis: [[Ferramentas]].
 - Prompts prontos vêm dos [[Guias]].
 - Pendências do app: [[Roadmap e backlog]].
+- Render: [[Render com o Chrome instalado]]. Senha e dados fora do Git: [[Segredos e runtime fora do Git]].
+- O [[Portal]] sobe junto.

@@ -6,44 +6,35 @@ atualizado: 2026-12-07
 ---
 # Vídeos produzidos
 
-Voltar para [[Home]]. Todos são verticais 1080×1920, 30 fps, H.264 com áudio sintetizado e sem narração. Nenhum foi publicado ainda; a publicação está em [[Roadmap e backlog]].
+Voltar para [[Home]]. Todos são verticais 1080×1920, 30 fps, H.264 com áudio sintetizado e sem narração. Cada vídeo tem uma nota com o player embutido. Nenhum foi publicado ainda; a publicação está em [[Roadmap e backlog]].
 
-## Leva 3 · Marketing, orgânico e comunidade #video/leva-3
+## Leva 3 · Marketing, orgânico e comunidade (18 s cada)
 
-18 s cada. Código em `tools/motion-remotion/src/marketing/`.
-
-| # | Vídeo | Tema | Estilo |
-|---|---|---|---|
-| 1 | [[examples/motion-remotion/marketing/01-organico-nao-e-de-graca.mp4\|▶ Orgânico não é de graça]] | Você paga com tempo, constância e utilidade | [[docs/guias/09-motion-azul-e-branco/README\|09 · azul e branco]] |
-| 2 | [[examples/motion-remotion/marketing/02-perfil-vitrine.mp4\|▶ Seu perfil é uma vitrine]] | Bio, próximo passo e posts fixados | [[docs/guias/10-motion-promocional/README\|10 · promocional]] |
-| 3 | [[examples/motion-remotion/marketing/03-anatomia-do-post.mp4\|▶ Gancho, valor, convite]] | Estrutura de um post | [[docs/guias/36-motion-tipografico-geometrico/README\|36 · tipográfico e geométrico]] |
-| 4 | [[examples/motion-remotion/marketing/04-comunidade-em-4-gestos.mp4\|▶ Comunidade em 4 gestos]] | Receber, ritual, palco, conexão | [[docs/guias/27-storyboard-motion-interface/README\|27 · motion de interface]] |
-| 5 | [[examples/motion-remotion/marketing/05-audiencia-ou-comunidade.mp4\|▶ Mesmo post, outra conversa]] | Três trocas de texto que puxam resposta | [[docs/guias/12-antes-e-depois/README\|12 · antes e depois]] |
-| 6 | [[examples/motion-remotion/marketing/06-de-desconhecido-a-membro.mp4\|▶ De desconhecido a membro]] | Descobre, volta, confia, participa | [[docs/guias/11-um-tema-quatro-estilos/README\|11 · linhas e pontos]] |
-
-## Leva 2 · Nichos de canal #video/leva-2
-
-20 s cada, um por direção do [[docs/guias/38-nichos-canal-sem-rosto/README|guia 38]]. Código em `tools/motion-remotion/src/nichos.jsx`.
-
-| # | Vídeo | Nicho |
+| Vídeo | Tema | Guia |
 |---|---|---|
-| 1 | [[examples/motion-remotion/nichos/01-engenharia-fila.mp4\|▶ Como uma fila evita a bagunça?]] | Engenharia de software explicada |
-| 2 | [[examples/motion-remotion/nichos/02-historia-interface.mp4\|▶ Uma tela a menos]] | História de produtos digitais |
-| 3 | [[examples/motion-remotion/nichos/03-infra-retentativa.mp4\|▶ Deu erro. Tenta de novo?]] | Infraestrutura por trás dos serviços |
-| 4 | [[examples/motion-remotion/nichos/04-falhas-relatorio.mp4\|▶ O serviço caiu. E depois?]] | Falhas técnicas educativas |
-| 5 | [[examples/motion-remotion/nichos/05-ferramentas-copia.mp4\|▶ Testar sem quebrar nada]] | Ferramentas abertas na prática |
+| [[L3-01 Orgânico não é de graça]] | Você paga com tempo, constância e utilidade; o orgânico chega por busca, recomendação ou envio. | [[09 Azul e branco]] |
+| [[L3-02 Seu perfil é uma vitrine]] | Três ajustes de perfil: bio, próximo passo e posts fixados. | [[10 Promocional vermelho e preto]] |
+| [[L3-03 Gancho, valor, convite]] | A estrutura de um post que funciona. | [[36 Tipográfico e geométrico]] |
+| [[L3-04 Comunidade em 4 gestos]] | Receber pelo nome, criar ritual, dar palco e conectar pessoas. | [[27 Do storyboard ao motion de interface]] |
+| [[L3-05 Mesmo post, outra conversa]] | Três trocas de texto que puxam resposta. | [[12 Antes e depois]] |
+| [[L3-06 De desconhecido a membro]] | O caminho: descobre, volta, confia, participa. | [[11 Um tema, quatro estilos]] |
 
-## Leva 1 · Reel comparativo #video/leva-1
+## Leva 2 · Nichos de canal (20 s cada)
 
-- "Anúncio ou conteúdo?" (quiques), 12 s. O MP4 e o código estão na branch `feat/reel-quiques-comparativo`, em `examples/motion-remotion/quiques.mp4`; não existem nesta branch.
+| Vídeo | Tema | Guia |
+|---|---|---|
+| [[L2-01 Como uma fila evita a bagunça]] | Nicho: engenharia de software explicada. | [[38 Nichos para canal sem rosto]] |
+| [[L2-02 Uma tela a menos]] | Nicho: história de produtos digitais. | [[38 Nichos para canal sem rosto]] |
+| [[L2-03 Deu erro, tenta de novo]] | Nicho: infraestrutura por trás dos serviços. | [[38 Nichos para canal sem rosto]] |
+| [[L2-04 O serviço caiu, e depois]] | Nicho: falhas técnicas educativas. | [[38 Nichos para canal sem rosto]] |
+| [[L2-05 Testar sem quebrar nada]] | Nicho: ferramentas abertas na prática. | [[38 Nichos para canal sem rosto]] |
+
+## Leva 1 · Reel comparativo (12 s)
+
+| Vídeo | Tema | Guia |
+|---|---|---|
+| [[L1-01 Anúncio ou conteúdo (quiques)]] | Só anúncios, só conteúdo e os dois juntos, contra uma linha de meta. | [[19 Da referência ao original]] |
 
 ## Demo original
 
-- [[examples/motion-remotion/mvp.mp4|▶ MotionMVP · PULSO]], 15 s.
-
-## Antes de publicar um vídeo
-
-- [ ] Assistir no celular com som.
-- [ ] Conferir se o texto escapa dos botões e da legenda do app.
-- [ ] Escrever a legenda e a chamada do post.
-- [ ] Registrar data e link do post nesta nota.
+- MotionMVP · PULSO, 15 s, em `examples/motion-remotion/mvp.mp4`. Ver [[Motion Remotion]].

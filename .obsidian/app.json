@@ -12,7 +12,10 @@
     "tools/motion-remotion/output/",
     "apps/portal/node_modules/",
     "apps/portal/dist/",
+    "apps/portal/.astro/",
     "apps/portal/public/",
-    "apps/estudio/dados/"
+    "apps/estudio/dados/",
+    "downloads/",
+    ".github/"
   ]
 }

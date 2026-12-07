@@ -5,29 +5,32 @@ atualizado: 2026-12-07
 ---
 # Ferramentas de trabalho IA — Home
 
-Ponto de entrada do vault. Este repositório inteiro é o vault; as notas de organização ficam em `notas/` e apontam para os arquivos originais, que continuam onde estavam.
+Único ponto de entrada do vault. O repositório inteiro é o vault; as notas de organização ficam em `notas/` e os arquivos originais continuam onde estavam.
 
 ## Áreas
 
 | Área | O que tem | Nota |
 |---|---|---|
-| Guias | 43 estudos com PDF, TXT e prompt | [[Guias]] |
-| Ferramentas e engines | Remotion, editor de capas, NPC Memory Lab e as engines citadas nos guias | [[Ferramentas]] |
-| Estúdio | App de pedidos que roda o Claude Code neste Mac | [[Estúdio]] |
-| Vídeos produzidos | 12 vídeos em 3 levas, com link para cada MP4 | [[Vídeos produzidos]] |
+| Guias | 43 estudos, uma nota legível por guia | [[Guias]] |
+| Ferramentas e engines | Remotion, editor de capas, NPC Memory Lab e engines citadas nos guias | [[Ferramentas]] |
+| App | Estúdio de pedidos e portal | [[Estúdio]] · [[Portal]] |
+| Vídeos produzidos | 12 vídeos em 3 levas, com player | [[Vídeos produzidos]] |
 | Decisões e arquitetura | Por que as coisas estão como estão, e o mapa de branches | [[Decisões e arquitetura]] |
 | Roadmap e backlog | O que falta, em checklists | [[Roadmap e backlog]] |
 
-## Atalhos do repositório
+## Arquivos do repositório
 
-- [[README]] · [[ROADMAP]] · [[CHANGELOG]] · [[RELEASE_NOTES]]
-- Wiki: [[docs/wiki/Inicio|Início]] · [[docs/wiki/Estado|Estado e limitações]] · [[docs/wiki/Arquitetura|Arquitetura]] · [[docs/wiki/Publicacao|Publicação]]
-- Prompts: [[docs/prompts/README|biblioteca de prompts]]
+Ficam fora do grafo de propósito; abra pelo explorador de arquivos ou pelo seletor rápido.
+
+- Raiz: `README.md`, `ROADMAP.md`, `CHANGELOG.md`, `RELEASE_NOTES.md`.
+- Wiki do repositório: `docs/wiki/` (a página `Inicio.md` é a entrada da wiki no GitHub; no Obsidian a entrada é esta nota).
+- Prompts: `docs/prompts/`.
 
 ## Como trabalhar aqui
 
 - **Nota nova:** nasce em `notas/`. Use os modelos em `notas/_modelos` (comando "Inserir modelo").
-- **Vídeo novo:** crie uma nota com o modelo [[Novo vídeo]] e acrescente a linha em [[Vídeos produzidos]].
-- **Decisão nova:** modelo [[Decisão]], com link em [[Decisões e arquitetura]].
-- **Tags em uso:** `#moc`, `#indice`, `#area/…`, `#estado/…`, `#video/leva-N`, `#decisao`, `#revisar`.
+- **Guia novo:** crie a nota em `notas/guias/` com o nome "NN Nome" e acrescente a linha em [[Guias]].
+- **Vídeo novo:** crie a nota em `notas/videos/` e acrescente a linha em [[Vídeos produzidos]].
+- **Decisão nova:** crie a nota em `notas/decisoes/` e acrescente a linha em [[Decisões e arquitetura]].
+- **Tags em uso:** `#moc`, `#indice`, `#guia/…`, `#ferramenta`, `#video/leva-N`, `#decisao`, `#app`, `#estado/…`, `#revisar`.
 - **Não mover:** `docs/`, `tools/`, `examples/` e `apps/` são lidos por scripts e pelo portal; renomear pelo Obsidian quebra esses caminhos.

@@ -1,0 +1,65 @@
+{
+  "collapse-filter": false,
+  "search": "-path:README.md -path:docs/ -path:tools/ -path:apps/ -path:examples/ -path:downloads/ -path:scripts/ -path:node_modules -path:dist/ -path:_modelos -path:CHANGELOG.md -path:NOTICE.md -path:SECURITY.md -path:LICENSE -path:RELEASE_NOTES.md -path:CONTRIBUTING.md -path:ROADMAP.md",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": true,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "file:Home",
+      "color": {
+        "a": 1,
+        "rgb": 15987176
+      }
+    },
+    {
+      "query": "path:notas/guias",
+      "color": {
+        "a": 1,
+        "rgb": 5017087
+      }
+    },
+    {
+      "query": "path:notas/ferramentas",
+      "color": {
+        "a": 1,
+        "rgb": 16752412
+      }
+    },
+    {
+      "query": "path:notas/videos",
+      "color": {
+        "a": 1,
+        "rgb": 3064446
+      }
+    },
+    {
+      "query": "path:notas/decisoes",
+      "color": {
+        "a": 1,
+        "rgb": 11566335
+      }
+    },
+    {
+      "query": "path:notas/app",
+      "color": {
+        "a": 1,
+        "rgb": 16735354
+      }
+    }
+  ],
+  "collapse-display": true,
+  "showArrow": false,
+  "textFadeMultiplier": -0.5,
+  "nodeSizeMultiplier": 1.2,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.5,
+  "repelStrength": 12,
+  "linkStrength": 1,
+  "linkDistance": 180,
+  "scale": 0.8,
+  "close": false
+}
