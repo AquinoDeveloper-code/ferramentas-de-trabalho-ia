@@ -1,0 +1,18 @@
+{
+  "newFileLocation": "folder",
+  "newFileFolderPath": "notas",
+  "attachmentFolderPath": "notas/anexos",
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "showUnsupportedFiles": true,
+  "userIgnoreFilters": [
+    "node_modules/",
+    "tools/motion-remotion/node_modules/",
+    "tools/motion-remotion/output/",
+    "apps/portal/node_modules/",
+    "apps/portal/dist/",
+    "apps/portal/public/",
+    "apps/estudio/dados/"
+  ]
+}

@@ -26,3 +26,11 @@ apps/portal/.astro/
 apps/portal/public/arquivos/
 apps/portal/public/tools/
 apps/portal/public/exemplos/
+
+# Obsidian: layout e cache são de cada máquina; app.json, plugins nativos, modelos e favoritos são versionados
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
