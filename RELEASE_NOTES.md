@@ -1,5 +1,5 @@
-# v0.26.0 — Nichos para canal sem aparecer
+# v0.27.0 — Prompts para comercial
 
-Guia e matriz editorial próprios, com cinco direções de tecnologia e piloto proposto. Reel DgnVGbCptLT acessado e amostrado; áudio não analisado. Políticas oficiais de monetização consultadas, sem projeção de renda ou medição de concorrência.
+Guia original de briefing, identidade, cenas e prompts, com roteiro fictício próprio. Reel DffSLhdqL5Y acessado e amostrado visualmente; áudio não analisado.
 
-README, wiki, catálogo e ZIPs passam a trinta e oito grupos. Nenhum canal criado ou vídeo novo renderizado.
+README, wiki, catálogo e ZIPs passam a trinta e nove grupos. Sem acesso à skill privada, geração ou render novo; mídia externa não redistribuída.

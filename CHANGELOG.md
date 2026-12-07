@@ -1,5 +1,11 @@
 # Changelog
 
+## 07/12/2026 — v0.27.0
+
+- Guia de prompts para comercial com referência visual acessada e amostrada.
+- Roteiro próprio e critérios de continuidade; separa prompts, geração e filme final.
+- Catálogo e pacotes passam a trinta e nove grupos; sem skill privada ou mídia gerada.
+
 ## 07/12/2026 — v0.26.0
 
 - Guia de escolha de nicho com referência visual acessada e políticas oficiais consultadas.

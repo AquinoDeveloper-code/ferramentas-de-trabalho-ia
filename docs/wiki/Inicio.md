@@ -30,6 +30,7 @@
 | Planejar texto e formas em movimento | [Motion tipográfico](Motion-Tipografico.md) |
 | Planejar um documentário animado | [Documentário animado](Documentario-Animado.md) |
 | Escolher tema para canal educativo | [Escolha de nicho](Nichos-Canal-Sem-Rosto.md) |
+| Preparar prompts coerentes por plano | [Prompts de comercial](Prompts-Comercial.md) |
 | Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
 | Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
 | Analisar cenas de uma referência | [Watch e análise visual](Analise-de-Video.md) |
