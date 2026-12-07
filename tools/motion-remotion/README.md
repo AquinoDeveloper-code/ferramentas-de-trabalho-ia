@@ -21,6 +21,16 @@ npm run render
 
 A exportação vai para `output/mvp.mp4`; uma exportação seguinte pode substituí-la.
 
+## Shorts dos nichos (guia 38)
+
+Cinco composições de 20 segundos, uma por direção do [guia de nichos](../../docs/guias/38-nichos-canal-sem-rosto/README.md): gancho, quatro explicações com legenda e fecho com CTA. Os exemplos são fictícios. Vídeos prontos em [`examples/motion-remotion/nichos`](../../examples/motion-remotion/nichos/01-engenharia-fila.mp4). Textos em `src/nichos.data.js`, visuais em `src/nichos.jsx`, trilha em `criar_audio_nichos.py`.
+
+```bash
+npm run render:nichos
+```
+
+Se o render fechar com `Target closed`, use o Chrome instalado: `npm run render:nichos -- --chrome-mode=chrome-for-testing --browser-executable="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`.
+
 ## Personalizar
 
 | Arquivo | Responsabilidade |
