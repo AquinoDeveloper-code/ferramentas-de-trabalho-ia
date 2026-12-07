@@ -1,5 +1,5 @@
-# v0.29.0 — Primeiro projeto de animação
+# v0.30.0 — Cinco repositórios para agentes
 
-Kit original de pré-produção: história de fantasia substituível, personagens descritos, roteiro de trinta segundos, prompts e storyboard JSON. Referência DgXVt23g8he acessada e amostrada visualmente; Buzzy identificada e site consultado.
+Guia e catálogo de links para Obsidian skills, Nod, Stitch skills, ffmpeg-skill e last30days. Baseado na legenda do Reel DgdlMj_h_Gr e READMEs atuais. Ranking histórico e vídeo/áudio não verificados.
 
-README, wiki, catálogo e ZIPs passam a quarenta e um grupos. Sem geração de imagens, áudio ou vídeo, sem login ou compra de serviço. Tema e proporção finais pendentes de escolha.
+README, wiki, catálogo e ZIPs passam a quarenta e dois grupos. Sem instalação, conexão ou teste funcional; código e READMEs externos não redistribuídos.

@@ -33,6 +33,7 @@
 | Preparar prompts coerentes por plano | [Prompts de comercial](Prompts-Comercial.md) |
 | Avaliar montagem automática de vídeos curtos | [MoneyPrinterTurbo](MoneyPrinterTurbo.md) |
 | Produzir meu primeiro desenho animado | [Buzzy e kit de produção](Buzzy-Animacao.md) |
+| Escolher ferramentas por tarefa | [Cinco repositórios](Cinco-Repos-Agentes.md) |
 | Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
 | Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
 | Analisar cenas de uma referência | [Watch e análise visual](Analise-de-Video.md) |

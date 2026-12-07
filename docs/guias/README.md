@@ -1,6 +1,6 @@
 # Guias e referências
 
-Quarenta e um grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+Quarenta e dois grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -43,3 +43,4 @@ Quarenta e um grupos de análises e instruções próprias. Confira a base de ev
 - [39 - Prompts para comercial](./39-prompts-comercial/README.md)
 - [40 - MoneyPrinterTurbo](./40-moneyprinterturbo/README.md)
 - [41 - Buzzy animacao original](./41-buzzy-animacao/README.md)
+- [42 - Cinco repositorios agentes](./42-cinco-repos-agentes/README.md)

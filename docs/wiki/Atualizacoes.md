@@ -2,6 +2,12 @@
 
 [Wiki inicial](../../README.md)
 
+## 07/12/2026 — v0.30.0
+
+- Guia e catálogo CSV de cinco projetos para agentes, com READMEs atuais consultados.
+- Distingue notas, automação, interface, edição e pesquisa, sem validar ranking semanal.
+- Catálogo e pacotes passam a quarenta e dois grupos; nenhum projeto externo instalado ou testado.
+
 ## 07/12/2026 — v0.29.0
 
 - Kit de pré-produção para animação 3D estilizada na Buzzy, com referência visual acessada.

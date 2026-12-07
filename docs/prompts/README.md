@@ -43,3 +43,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [39-prompts-comercial](./39-prompts-comercial/)
 - [40-moneyprinterturbo](./40-moneyprinterturbo/)
 - [41-buzzy-animacao](./41-buzzy-animacao/)
+- [42-cinco-repos-agentes](./42-cinco-repos-agentes/)
