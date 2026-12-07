@@ -2,6 +2,12 @@
 
 [Wiki inicial](../../README.md)
 
+## 07/12/2026 — v0.26.0
+
+- Guia de escolha de nicho com referência visual acessada e políticas oficiais consultadas.
+- Matriz original de cinco direções de tecnologia, sem demanda ou receita inventadas.
+- Catálogo e pacotes passam a trinta e oito grupos; nenhum canal ou vídeo novo criado.
+
 ## 06/12/2026 — v0.25.0
 
 - Guia de documentário animado com referência audiovisual acessada e amostrada.

@@ -1,0 +1,6 @@
+direcao,episodio_piloto,fontes_a_buscar,visual_proprio,risco_editorial,evidencia_demanda,esforco_medido,decisao
+Engenharia de software explicada,Como uma fila evita trabalho desorganizado?,Documentação técnica e experimentos próprios,Diagramas e exemplos fictícios,Confundir simulação com sistema real,,,
+História de produtos digitais,Como uma decisão de interface muda um fluxo?,Documentação e relatos públicos primários,Linha do tempo e protótipo próprio,Atribuir causalidade sem evidência,,,
+Infraestrutura por trás de serviços,O que muda quando um serviço precisa retentar?,Documentação de protocolos e arquitetura,Cartões de estados e fluxos,Expor detalhes privados ou simplificar demais,,,
+Falhas técnicas educativas,Como um relatório público descreve uma indisponibilidade?,Post-mortem oficial e documentação,Reconstrução rotulada e cronologia,Acusar pessoas ou inventar causa,,,
+Ferramentas abertas na prática,Como testar um recurso sem alterar meu projeto?,"README, código e teste local versionado",Captura própria e comparação,Confundir recurso documentado com testado,,,
