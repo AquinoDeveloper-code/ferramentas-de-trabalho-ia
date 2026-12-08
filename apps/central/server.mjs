@@ -1,19 +1,23 @@
 // Central: uma interface só para pedir, assistir/aprovar, consultar os guias e ver o catálogo de tudo o que foi criado.
-// Sem dependências. Não executa nada: os pedidos ficam em fila (dados/pedidos.json).
+// Sem dependências. Os pedidos ficam em fila (dados/pedidos.json) e só rodam com a senha (ver executor.mjs).
 // Variáveis: PORT (padrão 8765), CENTRAL_VIDEOS_EXTRA (pastas extras de MP4, separadas por ":").
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { executar, parar, execucao, conferirSenha, SAIDAS } from './executor.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(AQUI, '..', '..');
 const PORT = Number(process.env.PORT || 8765);
 const DADOS = path.join(AQUI, 'dados');
-const RAIZES = [path.join(REPO, 'examples'), ...(process.env.CENTRAL_VIDEOS_EXTRA || '').split(':').filter(Boolean).map((p) => path.resolve(p))];
-const GRUPOS = { 'dicas-reels': 'Dicas · Reels', 'dicas-stories': 'Dicas · Stories', 'dicas-feed': 'Dicas · Feed', pagguro: 'Paggurotech', cortes: 'Cortes', marketing: 'Marketing e comunidade', nichos: 'Nichos de canal sem rosto', 'motion-remotion': 'Motion', serve: 'Motion', examples: 'Outros' };
+// A última raiz é a pasta onde o executor grava os pedidos prontos (worktree da branch exec/central).
+const RAIZES = [path.join(REPO, 'examples'), ...(process.env.CENTRAL_VIDEOS_EXTRA || '').split(':').filter(Boolean).map((p) => path.resolve(p)), SAIDAS];
+const GRUPOS = { 'dicas-reels': 'Dicas · Reels', 'dicas-stories': 'Dicas · Stories', 'dicas-feed': 'Dicas · Feed', pedidos: 'Pedidos', pagguro: 'Paggurotech', cortes: 'Cortes', marketing: 'Marketing e comunidade', nichos: 'Nichos de canal sem rosto', 'motion-remotion': 'Motion', serve: 'Motion', examples: 'Outros' };
 const MAX_PEDIDOS = 300;
+const ipDe = (req) => String(req.headers['cf-connecting-ip'] || req.socket.remoteAddress || '?');
+const mudarPedido = (id, campos) => { const ps = ler('pedidos.json', []); const p = ps.find((x) => x.id === id); if (p) { Object.assign(p, campos); gravar('pedidos.json', ps); } };
 fs.mkdirSync(DADOS, { recursive: true });
 
 const ler = (nome, padrao) => { try { return JSON.parse(fs.readFileSync(path.join(DADOS, nome), 'utf8')); } catch { return padrao; } };
@@ -47,7 +51,7 @@ function criadoEm(arquivo) {
 }
 
 function videos() {
-  const vistos = new Set(); const lista = [];
+  const vistos = new Set(); const lista = []; const feitos = ler('pedidos.json', []);
   RAIZES.forEach((raiz, i) => {
     const anda = (dir) => {
       let itens = []; try { itens = fs.readdirSync(dir, { withFileTypes: true }); } catch { return; }
@@ -65,6 +69,7 @@ function videos() {
             nome = titulo(pasta.replace(/^[\d-]+_/, '') + '.mp4') + (partes[1] === 'stories' ? ' · ' + titulo(it.name).toLowerCase() : imagem ? ' · imagem ' + Number(it.name.slice(0, 2)) : '') + ' (' + pasta.slice(8, 10) + '/' + pasta.slice(5, 7) + ')';
             pasta = 'dicas-' + partes[1];
           }
+          if (raiz === SAIDAS) { pasta = 'pedidos'; nome = feitos.find((x) => it.name.startsWith(x.id))?.tema || nome; }
           if (vistos.has(chave)) continue; vistos.add(chave);
           const rel = path.relative(raiz, p).split(path.sep).map(encodeURIComponent).join('/');
           lista.push({ id: chave, tipo: imagem ? 'imagem' : 'video', titulo: nome, grupo: GRUPOS[pasta] || pasta, url: `/v/${i}/${rel}`, mb: +(fs.statSync(p).size / 1048576).toFixed(1), ...criadoEm(p) });
@@ -73,7 +78,7 @@ function videos() {
     };
     anda(raiz);
   });
-  const ordem = ['Dicas · Reels', 'Dicas · Stories', 'Dicas · Feed', 'Paggurotech', 'Cortes', 'Marketing e comunidade', 'Nichos de canal sem rosto', 'Motion'];
+  const ordem = ['Pedidos', 'Dicas · Reels', 'Dicas · Stories', 'Dicas · Feed', 'Paggurotech', 'Cortes', 'Marketing e comunidade', 'Nichos de canal sem rosto', 'Motion'];
   return lista.sort((a, b) => (ordem.indexOf(a.grupo) + 99) % 99 - (ordem.indexOf(b.grupo) + 99) % 99);
 }
 
@@ -120,6 +125,9 @@ function corpo(req) {
 let escritas = [];
 const podeEscrever = () => { const agora = Date.now(); escritas = escritas.filter((t) => agora - t < 60000); if (escritas.length >= 30) return false; escritas.push(agora); return true; };
 
+// Pedido que ficou como "rodando" quando o servidor caiu não está mais rodando.
+{ const ps = ler('pedidos.json', []); if (ps.some((p) => p.estado === 'rodando')) { ps.forEach((p) => { if (p.estado === 'rodando') p.estado = 'interrompido'; }); gravar('pedidos.json', ps); } }
+
 http.createServer(async (req, res) => {
   const url = new URL(req.url, 'http://x'); const rota = url.pathname;
   try {
@@ -138,7 +146,18 @@ http.createServer(async (req, res) => {
       return servirArquivo(req, res, path.join(PACOTES, nome), 'application/zip');
     }
     if (req.method === 'GET' && rota === '/api/estado')
-      return json(res, 200, { videos: videos(), pacotes: pacotes(), guias: guias(), pedidos: ler('pedidos.json', []), feedback: ler('feedback.json', {}) });
+      return json(res, 200, { videos: videos(), pacotes: pacotes(), guias: guias(), pedidos: ler('pedidos.json', []), feedback: ler('feedback.json', {}), execucao: execucao() });
+    // Executar e parar pedem a senha em toda chamada: não há sessão nem cookie.
+    if (req.method === 'POST' && (rota === '/api/executar' || rota === '/api/parar')) {
+      const b = await corpo(req);
+      const negado = conferirSenha(ipDe(req), b.senha);
+      if (negado) return json(res, 401, { erro: negado });
+      if (rota === '/api/parar') { const erro = parar(); return erro ? json(res, 409, { erro }) : json(res, 200, { ok: true }); }
+      const p = ler('pedidos.json', []).find((x) => x.id === txt(b.id, 40));
+      if (!p) return json(res, 404, { erro: 'Pedido não encontrado.' });
+      const erro = executar(p, (campos) => mudarPedido(p.id, campos));
+      return erro ? json(res, 409, { erro }) : json(res, 200, { ok: true });
+    }
     if (req.method === 'POST' && (rota === '/api/pedidos' || rota === '/api/feedback')) {
       if (!podeEscrever()) return json(res, 429, { erro: 'Muitos envios. Espere um minuto.' });
       const b = await corpo(req);
