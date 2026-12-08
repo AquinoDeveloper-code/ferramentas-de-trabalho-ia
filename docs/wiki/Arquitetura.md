@@ -6,6 +6,9 @@
 
 ```mermaid
 flowchart LR
+  U[URL ou mídia] --> L[URL Research Lab]
+  L --> D[Evidências, relatório e ZIP]
+  D --> PR[Branch e PR opcionais]
   F[Foto e texto] --> C[Editor de capas]
   C --> P[PNG]
   R[Roteiro e configuração] --> M[Remotion]
@@ -15,7 +18,7 @@ flowchart LR
   S --> J[Save JSON]
 ```
 
-São projetos independentes. Não há backend compartilhado, integração de contas, pipeline automático de pesquisa ou geração visual.
+São projetos independentes. O URL Research Lab implementa coleta e pesquisa limitada de READMEs, com análise multimodal opcional. Não há backend compartilhado ou geração visual integrada entre os projetos.
 
 ## Produção de conteúdo proposta
 
@@ -39,4 +42,4 @@ Separe conteúdo de aparência. Mesmos fatos e roteiro podem receber estilos dif
 
 ## Evidência de vídeo
 
-O [fluxo de análise visual](Analise-de-Video.md) precede a recriação. Uma skill externa pode coletar frames e transcrição; o relatório precisa identificar o que foi de fato inspecionado e os limites da amostragem. Essa integração não foi implementada no editor de capas ou no Remotion.
+O [fluxo de análise visual](Analise-de-Video.md) precede a recriação. O [URL Research Lab](URL-Research-Lab.md) pode coletar frames e transcrição; o relatório precisa identificar o que foi de fato inspecionado e os limites da amostragem. Essa integração não foi implementada no editor de capas ou no Remotion.

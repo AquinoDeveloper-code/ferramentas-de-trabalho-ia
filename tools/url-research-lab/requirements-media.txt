@@ -1,0 +1,5 @@
+# O núcleo funciona somente com a biblioteca padrão do Python 3.10+.
+# Dependências opcionais para download e transcrição (FFmpeg é instalado à parte).
+yt-dlp>=2026.3.3,<2027
+faster-whisper>=1.1,<2
+reportlab>=4,<5

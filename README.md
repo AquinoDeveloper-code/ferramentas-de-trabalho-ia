@@ -2,7 +2,7 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
-Atualização documental **v0.35.0 · 08/12/2026**: [Outliers YouTube](docs/guias/47-outliers-youtube/README.md) e [histórico](CHANGELOG.md).
+Atualização **v0.36.0 · 08/12/2026**: [URL Research Lab](tools/url-research-lab/README.md), ferramenta para análise de links, vídeos e publicação de relatórios. [Histórico](CHANGELOG.md).
 
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
@@ -14,6 +14,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 |---|---|
 | [Início e mapa](docs/wiki/Inicio.md) | Como escolher um caminho e localizar os arquivos |
 | [Primeiros passos no Mac](docs/wiki/MacBook.md) | Download, organização na Mesa e execução local |
+| [URL Research Lab](docs/wiki/URL-Research-Lab.md) | URLs, frames, transcrição, análise opcional e PR no GitHub |
 | [Editor de capas](tools/editor-de-capas/README.md) | Foto, textos, cores, profundidade e PNG |
 | [Vídeos com Remotion](tools/motion-remotion/README.md) | Prévia, configuração e renderização MP4 |
 | [NPC Memory Lab](tools/npc-memory-lab/README.md) | Memória, relações e encontros persistentes |
@@ -66,6 +67,7 @@ Essas páginas vivem no próprio Git: os links funcionam no GitHub e depois do d
 
 | Projeto | Uso | Requisito para começar | Estado |
 |---|---|---|---|
+| [URL Research Lab](tools/url-research-lab/) | Estudar URLs e vídeos; gerar passo a passo e ZIP | Python 3.10+; FFmpeg/Whisper e chave de IA opcionais | CLI utilizável; integrações e limites no manual |
 | [Editor de capas](tools/editor-de-capas/) | Montar capas com foto e texto | Navegador; abrir `index.html` | MVP local; sem geração IA ou recorte automático |
 | [Motion Remotion](tools/motion-remotion/) | Produzir vídeos com código | Node/npm; instalar dependências | Demonstração de 15 s renderizada |
 | [NPC Memory Lab](tools/npc-memory-lab/) | Simular memória e consequências de ações | Navegador; abrir `index.html` | Núcleo testado; integração com engines pendente |

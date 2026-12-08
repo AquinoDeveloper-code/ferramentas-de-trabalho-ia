@@ -1,5 +1,9 @@
-# v0.35.0 — Outliers YouTube
+# v0.36.0 — URL Research Lab
 
-Guia de avaliação, instalação documentada e interpretação de score por mediana. Reel DgDaMhoB09k acessado e amostrado visualmente; áudio não analisado. READMEs oficiais conferidos, incluindo limite de transcrição.
+- Nova ferramenta URL Research Lab: coleta de páginas, frames e áudio; transcrição local e análise multimodal opcionais.
+- Pesquisa READMEs de links GitHub encontrados no texto e aceita referências oficiais adicionais.
+- Relatórios com evidências, falhas explícitas, passos documentados/propostos, ZIP e publicação em branch/PR.
+- Testes de regressão, processamento FFmpeg real, manual Mac e limitações de integração documentadas. Mantidos os 47 grupos anteriores.
 
-README, wiki, catálogo e ZIPs passam a quarenta e sete grupos. Sem instalação, chave, pesquisa ou vídeo gerado.
+
+Código Python utilizável e documentação de instalação no Mac. Coleta pública e FFmpeg testados; API de IA e Whisper não executados de ponta a ponta. Publicação de relatórios validada por simulação. Não inclui chaves nem mídia pessoal.

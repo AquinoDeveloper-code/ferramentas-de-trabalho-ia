@@ -1,4 +1,5 @@
 const fs=require('node:fs');const path=require('node:path');const {execFileSync}=require('node:child_process');const root=path.resolve(__dirname,'..');let failures=[];
+execFileSync('python3',['-m','unittest','discover','-s','tools/url-research-lab','-p','test_*.py'],{cwd:root,stdio:'inherit'});
 execFileSync(process.execPath,['tools/npc-memory-lab/test-engine.cjs'],{cwd:root,stdio:'inherit'});
 for(const f of ['tools/editor-de-capas/app.js','tools/npc-memory-lab/app.js','tools/npc-memory-lab/engine.js'])execFileSync(process.execPath,['--check',f],{cwd:root,stdio:'inherit'});
 function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).filter(x=>!['.git','node_modules','downloads'].includes(x.name)).flatMap(x=>x.isDirectory()?walk(path.join(dir,x.name)):[path.join(dir,x.name)]);}

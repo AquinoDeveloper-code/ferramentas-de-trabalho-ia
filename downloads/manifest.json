@@ -15,13 +15,18 @@
     "sha256": "5fddf25ea7150055fb3e1626b58d9d8d060fe808be3d0781ba44760e67678538"
   },
   {
+    "file": "url-research-lab.zip",
+    "bytes": 16137,
+    "sha256": "b8bec7e0f82418602de53662eeb861b3c0eedc37f7d54ff0112e10357408de72"
+  },
+  {
     "file": "guias-e-prompts.zip",
-    "bytes": 1792721,
-    "sha256": "db1357c9637bfa07e76e927f68cbbbe6b4f8329f0f107d741e3ef44e558f63b2"
+    "bytes": 1794231,
+    "sha256": "ee58b6f4f7d1f71d93aecf30745fcfee4c7834f73e6093697b3c4b72f27c344d"
   },
   {
     "file": "colecao-publica-completa.zip",
-    "bytes": 5723024,
-    "sha256": "4f9ca0e1dd10797f435a6133989035d9c5f9c6c474e578838a55ea42d511821d"
+    "bytes": 5739712,
+    "sha256": "bcd673aa0cdae785f7234b6d9f9e53b2688433cac40e091841e91da6afc94148"
   }
 ]

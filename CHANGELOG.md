@@ -1,5 +1,12 @@
 # Changelog
 
+## 08/12/2026 — v0.36.0
+
+- Nova ferramenta URL Research Lab: coleta de páginas, frames e áudio; transcrição local e análise multimodal opcionais.
+- Pesquisa READMEs de links GitHub encontrados no texto e aceita referências oficiais adicionais.
+- Relatórios com evidências, falhas explícitas, passos documentados/propostos, ZIP e publicação em branch/PR.
+- Testes de regressão, processamento FFmpeg real, manual Mac e limitações de integração documentadas. Mantidos os 47 grupos anteriores.
+
 ## 08/12/2026 — v0.35.0
 
 - Guia Outliers com identificação visual e documentação do projeto conferida.
