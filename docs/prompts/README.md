@@ -50,3 +50,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [46-ferramentas-video-por-etapa](./46-ferramentas-video-por-etapa/)
 - [47-outliers-youtube](./47-outliers-youtube/)
 - [48-equipe-agentes-empresa](./48-equipe-agentes-empresa/)
+- [49-influenciadora-buzzy-mcp](./49-influenciadora-buzzy-mcp/)

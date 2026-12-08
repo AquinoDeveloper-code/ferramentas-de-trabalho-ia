@@ -1,9 +1,9 @@
-# v0.37.0 — Equipe de agentes para empresa
+# v0.38.0 — Influenciadora virtual Buzzy MCP
 
-- Guia de equipe de agentes: vídeo acessado, frames inspecionados e transcrição automática realizada.
-- Distingue a oferta comercial de um piloto independente com cinco fluxos, aprovação e critérios de aceite.
-- Documentação n8n conferida; JSON de especificação, PDF e prompt próprios. Nenhum canal conectado.
-- Catálogo e pacotes passam a 48 grupos, preservando o URL Research Lab.
+- Guia de influenciadora virtual: vídeo acessado, amostragem visual e transcrição automática.
+- Página oficial Buzzy MCP conferida; configuração documentada, sem autorização de conta.
+- Ficha fictícia, dez briefs em CSV, PDF e prompt próprios. Nenhuma imagem ou vídeo gerado.
+- Catálogo e pacotes passam a 49 grupos; demais ferramentas preservadas.
 
 
-Não inclui o produto comercial, mídia do Instagram ou transcrição integral. O plano é uma especificação documental, sem integrações executadas.
+Pacote documental, sem mídia do Instagram ou transcrição integral. Não contém conector instalado nem clipes prontos.

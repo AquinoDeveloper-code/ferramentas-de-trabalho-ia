@@ -1,6 +1,6 @@
 # Guias e referências
 
-48 grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+49 grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -50,3 +50,4 @@
 - [46 - Ferramentas video por etapa](./46-ferramentas-video-por-etapa/README.md)
 - [47 - Outliers YouTube](./47-outliers-youtube/README.md)
 - [48 - Equipe de agentes para empresa](./48-equipe-agentes-empresa/README.md)
+- [49 - Influenciadora virtual Buzzy MCP](./49-influenciadora-buzzy-mcp/README.md)
