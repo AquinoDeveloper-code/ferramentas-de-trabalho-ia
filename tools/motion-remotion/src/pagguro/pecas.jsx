@@ -1,6 +1,7 @@
 // Quatro comerciais da Pagguro Tech (24 s cada), no modelo "número de exemplo → conta → dor → saída → chamada".
 // Todo texto de produto vem de https://paggurotech.github.io/. Contas e telas ilustrativas levam o selo EXEMPLO.
 import React from 'react';
+import {Img, staticFile} from 'remotion';
 import {ci, ease, pop} from '../marketing/comum';
 import {C, T, M, Cena, Rotulo, Titulo, Texto, Cartao, Tag, Chip, Chamada, conta, milhar} from './comum';
 
@@ -154,11 +155,13 @@ const demo = [
 
 /* 4. Prova e oferta: de onde viemos e como contratar */
 const Numero = ({f, atraso, valor, texto}) => (
-  <Cartao f={f} atraso={atraso} style={{marginBottom: 20, padding: '30px 38px', display: 'flex', alignItems: 'center', gap: 34}}>
+  <Cartao f={f} atraso={atraso} style={{marginBottom: 16, padding: '24px 38px', display: 'flex', alignItems: 'center', gap: 34}}>
     <Grande size={104} style={{flex: 'none', width: 380}}>{valor}</Grande>
     <div style={{fontSize: 33, color: C.suave, lineHeight: 1.3}}>{texto}</div>
   </Cartao>
 );
+// Logos do próprio site, na mesma ordem e com o mesmo tratamento (branco, sem distorção).
+const logos = ['rbs.svg', 'atvos.svg', 'esfera.png', 'intercity.svg', 'jolimont.svg', 'safra.svg', 'brb.png', 'siemens.svg'];
 const prova = [
   {dur: 105, R: ({f}) => <Bloco top={440}>
     <Rotulo f={f}>De onde viemos</Rotulo>
@@ -168,10 +171,14 @@ const prova = [
     <Rotulo f={f}>De onde viemos</Rotulo>
     <div style={{marginTop: 40}}>
       <Numero f={f} atraso={6} valor="9+" texto="anos em tecnologia, dados e IA" />
-      <Numero f={f} atraso={40} valor={milhar(conta(f, 44, 84, 19751))} texto="matérias com vídeo migradas em um grupo de mídia, 96% sem falha" />
-      <Numero f={f} atraso={80} valor={milhar(conta(f, 84, 120, 1519))} texto="fazendas em uma plataforma do agro integrada ao SAP" />
+      <Numero f={f} atraso={30} valor={milhar(conta(f, 34, 70, 19751))} texto="matérias com vídeo migradas em um grupo de mídia, 96% sem falha" />
+      <Numero f={f} atraso={60} valor={milhar(conta(f, 64, 100, 1519))} texto="fazendas em uma plataforma do agro integrada ao SAP" />
     </div>
-    <Texto f={f} atraso={120} size={30} cor={C.cinza} style={{marginTop: 24}}>Projetos em que Lucas Aquino, fundador da Pagguro Tech, atuou diretamente ou por meio de consultorias.</Texto>
+    <Rotulo f={f} atraso={116} style={{marginTop: 44, color: C.cinza, fontSize: 26}}>Empresas atendidas</Rotulo>
+    <div style={{display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '40px 36px', alignItems: 'center', marginTop: 34}}>
+      {logos.map((l, i) => <Img key={l} src={staticFile(`pagguro/${l}`)} style={{height: 48, maxWidth: '100%', objectFit: 'contain', objectPosition: 'left', filter: 'brightness(0) invert(1)', opacity: ease(f, 122 + i * 4, 136 + i * 4) * .7}} />)}
+    </div>
+    <Texto f={f} atraso={150} size={28} cor={C.cinza} style={{marginTop: 34}}>Projetos em que Lucas Aquino, fundador da Pagguro Tech, atuou diretamente ou por meio de consultorias.</Texto>
   </Bloco>},
   {dur: 165, R: ({f}) => <Bloco top={300}>
     <Rotulo f={f}>Como contratar</Rotulo>

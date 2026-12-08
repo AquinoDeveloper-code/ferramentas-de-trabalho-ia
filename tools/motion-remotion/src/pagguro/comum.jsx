@@ -78,25 +78,25 @@ export const Marca = ({f, atraso = 0, style}) => (
 
 // Chamada final, igual nas quatro peças. Textos do bloco "Comece por aqui" do site.
 export const Chamada = ({f, dur}) => {
-  const palavra = 'DIAGNÓSTICO';
-  const n = Math.floor(ci(f, 34, 34 + palavra.length * 3, 0, palavra.length));
+  const palavra = 'DIAGNÓSTICO PARCIAL';
+  const n = Math.floor(ci(f, 34, 34 + palavra.length * 2, 0, palavra.length));
   return (
     <Cena f={f} dur={dur + 40}>
       <div style={{position: 'absolute', left: M, right: M, top: 250, bottom: 430, display: 'flex', flexDirection: 'column', justifyContent: 'center'}}><div>
         <Titulo f={f} atraso={2} size={80} linhas={['Onde seu time', 'perde tempo *hoje?*']} />
         <Texto f={f} atraso={22} size={46} cor={C.papel} style={{marginTop: 70, fontWeight: 600}}>Manda no WhatsApp:</Texto>
         <div style={{marginTop: 26, display: 'flex', justifyContent: 'flex-end', opacity: ease(f, 28, 38)}}>
-          <div style={{background: C.lar, color: C.bg, fontFamily: T, fontWeight: 700, fontSize: 74, letterSpacing: -1, padding: '30px 44px', borderRadius: '36px 36px 8px 36px', minWidth: 300, minHeight: 150, boxSizing: 'border-box'}}>
+          <div style={{background: C.lar, color: C.bg, fontFamily: T, fontWeight: 700, fontSize: 64, letterSpacing: -1, padding: '32px 40px', borderRadius: '36px 36px 8px 36px', minWidth: 300, minHeight: 146, whiteSpace: 'nowrap', boxSizing: 'border-box'}}>
             {palavra.slice(0, n)}<span style={{opacity: Math.floor(f / 12) % 2 ? 0 : 1}}>|</span>
           </div>
         </div>
-        <Texto f={f} atraso={66} size={36} style={{marginTop: 30}}>O botão do WhatsApp está no site.</Texto>
-        {['Você conta em uma mensagem', 'A gente responde com o que dá para automatizar primeiro'].map((t, i) => (
-          <Texto key={t} f={f} atraso={76 + i * 8} size={40} cor={C.papel} style={{marginTop: i ? 22 : 50, fontWeight: 600, display: 'flex', gap: 22}}>
+        <Texto f={f} atraso={76} size={36} style={{marginTop: 30}}>O botão do WhatsApp está no site.</Texto>
+        {['Gratuito', 'A gente responde com o que dá para automatizar primeiro'].map((t, i) => (
+          <Texto key={t} f={f} atraso={84 + i * 8} size={40} cor={C.papel} style={{marginTop: i ? 22 : 50, fontWeight: 600, display: 'flex', gap: 22}}>
             <span style={{flex: 'none', width: 18, height: 18, borderRadius: 18, background: C.lar, marginTop: 18}} /><span>{t}</span>
           </Texto>
         ))}
-        <Marca f={f} atraso={96} style={{marginTop: 110}} />
+        <Marca f={f} atraso={104} style={{marginTop: 110}} />
       </div></div>
     </Cena>
   );
