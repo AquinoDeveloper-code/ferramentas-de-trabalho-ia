@@ -76,6 +76,9 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--painel);border:1
 /* Folha de opções */
 #veu{position:fixed;inset:0;background:#000a;z-index:10;display:flex;align-items:flex-end;justify-content:center}
 #veu[hidden]{display:none}
+#veu.topo{align-items:flex-start}
+#veu.topo #folha{border-radius:0 0 22px 22px;padding-top:calc(18px + env(safe-area-inset-top));max-height:60dvh}
+#veu.topo #folha::before{display:none}
 #folha{width:100%;max-width:640px;max-height:82dvh;overflow-y:auto;background:var(--painel);border-radius:22px 22px 0 0;padding:10px 16px calc(18px + env(safe-area-inset-bottom))}
 #folha::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--linha);margin:0 auto 12px}
 #folha h2{font-size:18px;margin:0 0 12px}
@@ -169,19 +172,22 @@ function folha(titulo, opcoes, atual, escolher, livre) {
   const f = $('folha'); f.replaceChildren(el('h2', { textContent: titulo }));
   const fecha = () => { $('veu').hidden = true; };
   if (livre) {
-    const inp = el('input', { className: 'campo', placeholder: livre, value: opcoes.some((o) => o.v === atual) ? '' : atual, enterKeyHint: 'done' });
+    const inp = el('input', { className: 'campo', type: 'text', autocomplete: 'off', placeholder: livre, value: opcoes.some((o) => o.v === atual) ? '' : atual, enterKeyHint: 'done' });
     const ok = el('button', { className: 'btn forte', textContent: 'Usar', style: 'margin-bottom:14px' });
     const usa = () => { if (inp.value.trim()) { escolher(inp.value.trim()); fecha(); } };
     ok.onclick = usa; inp.onkeydown = (e) => e.key === 'Enter' && usa();
     f.append(inp, ok);
-    if (!opcoes.length) setTimeout(() => inp.focus(), 50);
   }
+  // Com campo de texto, a folha fica no topo: no iPhone o teclado cobre o que está embaixo.
+  $('veu').classList.toggle('topo', !!livre);
   opcoes.forEach((o) => {
     const b = el('button', { className: 'opcao' }, el('b', { textContent: o.rotulo }), o.desc ? el('span', { textContent: o.desc }) : null);
     b.setAttribute('aria-selected', o.v === atual); b.onclick = () => { escolher(o.v); fecha(); };
     f.append(b);
   });
   $('veu').hidden = false; f.scrollTop = 0;
+  // Foco no mesmo toque que abriu a folha, senão o iOS não abre o teclado.
+  if (livre && !opcoes.length) f.querySelector('input').focus();
 }
 $('veu').onclick = (e) => { if (e.target === $('veu')) $('veu').hidden = true; };
 

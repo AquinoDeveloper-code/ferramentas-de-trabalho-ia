@@ -68,3 +68,13 @@ Frases maiores podem exigir ajuste de fonte e enquadramento. Mudar 15 para 20 se
 Não é um formulário de geração de vídeos nem editor automático de gravações. O trabalho é feito em código ou com um agente. Os guias de novos estilos são propostas; não estão todos implementados neste projeto.
 
 Remotion, React e demais dependências mantêm suas próprias licenças. Consulte os termos do [Remotion](https://www.remotion.dev/license) antes de uso comercial.
+
+## Comerciais da Pagguro Tech
+
+Quatro comerciais verticais de 24 s (`src/pagguro/`), no modelo de anúncio "número de exemplo → conta → dor → saída → chamada", com a identidade de https://paggurotech.github.io/ (cores, logo, Space Grotesk e Inter). Ângulos: dor, benefício, demonstração e prova com formas de contratar.
+
+- Renderizar: `npm run render:pagguro` (saída em `output/pagguro/`; cópias prontas em `examples/motion-remotion/pagguro/`).
+- Trilha: `python3 criar_audio_pagguro.py`.
+- Todo texto de produto e todo número de prova vêm do site. Contas e telas ilustrativas levam o selo "Exemplo", "Ilustração" ou "Dados de demonstração".
+- As fontes são carregadas do Google Fonts no render; sem rede, o vídeo sai na MotionSans.
+- Guias usados: 10 (motion promocional), 15 e 32 (estrutura de comercial), 39 (briefing sem fato inventado) e 19 (da referência ao original).

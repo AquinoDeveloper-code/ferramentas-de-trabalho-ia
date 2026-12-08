@@ -11,7 +11,7 @@ const REPO = path.resolve(AQUI, '..', '..');
 const PORT = Number(process.env.PORT || 8765);
 const DADOS = path.join(AQUI, 'dados');
 const RAIZES = [path.join(REPO, 'examples'), ...(process.env.CENTRAL_VIDEOS_EXTRA || '').split(':').filter(Boolean).map((p) => path.resolve(p))];
-const GRUPOS = { cortes: 'Cortes', marketing: 'Marketing e comunidade', nichos: 'Nichos de canal sem rosto', 'motion-remotion': 'Motion', serve: 'Motion', examples: 'Outros' };
+const GRUPOS = { pagguro: 'Paggurotech', cortes: 'Cortes', marketing: 'Marketing e comunidade', nichos: 'Nichos de canal sem rosto', 'motion-remotion': 'Motion', serve: 'Motion', examples: 'Outros' };
 const MAX_PEDIDOS = 300;
 fs.mkdirSync(DADOS, { recursive: true });
 
@@ -43,7 +43,7 @@ function videos() {
     };
     anda(raiz);
   });
-  const ordem = ['Cortes', 'Marketing e comunidade', 'Nichos de canal sem rosto', 'Motion'];
+  const ordem = ['Paggurotech', 'Cortes', 'Marketing e comunidade', 'Nichos de canal sem rosto', 'Motion'];
   return lista.sort((a, b) => (ordem.indexOf(a.grupo) + 99) % 99 - (ordem.indexOf(b.grupo) + 99) % 99);
 }
 
