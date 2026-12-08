@@ -51,3 +51,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [47-outliers-youtube](./47-outliers-youtube/)
 - [48-equipe-agentes-empresa](./48-equipe-agentes-empresa/)
 - [49-influenciadora-buzzy-mcp](./49-influenciadora-buzzy-mcp/)
+- [50-dashboard-por-conversa](./50-dashboard-por-conversa/)

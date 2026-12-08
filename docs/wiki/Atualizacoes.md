@@ -2,6 +2,13 @@
 
 [Wiki inicial](../../README.md)
 
+## 08/12/2026 — v0.39.0
+
+- Estudo parcial de dashboard por conversa: apenas capa e legenda acessadas; quinta imagem pendente.
+- Roteiro de briefing, prompt, PDF e seis registros fictícios próprios para planejar validação.
+- Não atribui ferramenta ou instruções ao carrossel não acessado. Nenhum dashboard executável ou API conectada.
+- Catálogo e pacotes passam a 50 grupos; demais ferramentas preservadas.
+
 ## 08/12/2026 — v0.38.0
 
 - Guia de influenciadora virtual: vídeo acessado, amostragem visual e transcrição automática.

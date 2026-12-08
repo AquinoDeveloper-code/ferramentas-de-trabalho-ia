@@ -1,9 +1,9 @@
-# v0.38.0 — Influenciadora virtual Buzzy MCP
+# v0.39.0 — Dashboard por conversa, estudo parcial
 
-- Guia de influenciadora virtual: vídeo acessado, amostragem visual e transcrição automática.
-- Página oficial Buzzy MCP conferida; configuração documentada, sem autorização de conta.
-- Ficha fictícia, dez briefs em CSV, PDF e prompt próprios. Nenhuma imagem ou vídeo gerado.
-- Catálogo e pacotes passam a 49 grupos; demais ferramentas preservadas.
+- Estudo parcial de dashboard por conversa: apenas capa e legenda acessadas; quinta imagem pendente.
+- Roteiro de briefing, prompt, PDF e seis registros fictícios próprios para planejar validação.
+- Não atribui ferramenta ou instruções ao carrossel não acessado. Nenhum dashboard executável ou API conectada.
+- Catálogo e pacotes passam a 50 grupos; demais ferramentas preservadas.
 
 
-Pacote documental, sem mídia do Instagram ou transcrição integral. Não contém conector instalado nem clipes prontos.
+Pendente obter a quinta imagem para completar a análise. Apenas documentos e dados fictícios próprios no pacote, sem mídia do Instagram.

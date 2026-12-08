@@ -1,0 +1,7 @@
+﻿publication_id,account,published_at,collected_at,format,reach,likes,comments,saves,shares,link_clicks
+demo-01,conta_exemplo,2026-11-01T12:00:00Z,2026-11-08T12:00:00Z,reel,1000,60,5,12,8,7
+demo-02,conta_exemplo,2026-11-02T12:00:00Z,2026-11-08T12:00:00Z,carousel,500,35,3,15,5,4
+demo-03,conta_exemplo,2026-11-03T12:00:00Z,2026-11-08T12:00:00Z,image,250,10,1,2,1,0
+demo-04,conta_exemplo,2026-11-04T12:00:00Z,2026-11-08T12:00:00Z,reel,0,0,0,0,0,0
+demo-05,outra_conta_ficticia,2026-11-05T12:00:00Z,2026-11-08T12:00:00Z,carousel,,8,1,2,0,1
+demo-06,outra_conta_ficticia,2026-11-06T12:00:00Z,2026-11-08T12:00:00Z,reel,2000,80,8,15,12,10
