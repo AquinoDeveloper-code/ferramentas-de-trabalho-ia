@@ -8,3 +8,7 @@ done
 npx remotion still src/index.jsx Pagguro-img-projeto output/pagguro/05-anuncio-projeto-01.png --frame=0 "$@"
 npx remotion still src/index.jsx Pagguro-img-projeto output/pagguro/06-anuncio-projeto-02.png --frame=1 "$@"
 npx remotion still src/index.jsx Pagguro-img-oferta output/pagguro/07-anuncio-oferta-diagnostico.png --height=1350 "$@"
+# Os mesmos anúncios em vídeo vertical de 18 s.
+for par in Pagguro-anuncio-projeto-01:05-anuncio-projeto-01 Pagguro-anuncio-projeto-02:06-anuncio-projeto-02 Pagguro-anuncio-oferta:07-anuncio-oferta-diagnostico; do
+  npx remotion render src/index.jsx "${par%%:*}" "output/pagguro/${par##*:}.mp4" --codec=h264 --pixel-format=yuv420p "$@"
+done
