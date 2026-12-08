@@ -1,0 +1,125 @@
+// Central: uma interface só para pedir, assistir/aprovar e consultar os guias.
+// Sem dependências. Não executa nada: os pedidos ficam em fila (dados/pedidos.json).
+// Variáveis: PORT (padrão 8765), CENTRAL_VIDEOS_EXTRA (pastas extras de MP4, separadas por ":").
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const AQUI = path.dirname(fileURLToPath(import.meta.url));
+const REPO = path.resolve(AQUI, '..', '..');
+const PORT = Number(process.env.PORT || 8765);
+const DADOS = path.join(AQUI, 'dados');
+const RAIZES = [path.join(REPO, 'examples'), ...(process.env.CENTRAL_VIDEOS_EXTRA || '').split(':').filter(Boolean).map((p) => path.resolve(p))];
+const GRUPOS = { cortes: 'Cortes', marketing: 'Marketing e comunidade', nichos: 'Nichos de canal sem rosto', 'motion-remotion': 'Motion', serve: 'Motion', examples: 'Outros' };
+const MAX_PEDIDOS = 300;
+fs.mkdirSync(DADOS, { recursive: true });
+
+const ler = (nome, padrao) => { try { return JSON.parse(fs.readFileSync(path.join(DADOS, nome), 'utf8')); } catch { return padrao; } };
+const gravar = (nome, v) => { const a = path.join(DADOS, nome); fs.writeFileSync(a + '.tmp', JSON.stringify(v, null, 2)); fs.renameSync(a + '.tmp', a); };
+const txt = (v, max) => String(v ?? '').replace(/[\u0000-\u0008\u000b-\u001f]/g, '').trim().slice(0, max);
+
+function titulo(arquivo) {
+  const t = path.basename(arquivo, '.mp4').replace(/^\d+[-_]/, '').replace(/[-_]+/g, ' ');
+  return t.charAt(0).toUpperCase() + t.slice(1);
+}
+
+function videos() {
+  const vistos = new Set(); const lista = [];
+  RAIZES.forEach((raiz, i) => {
+    const anda = (dir) => {
+      let itens = []; try { itens = fs.readdirSync(dir, { withFileTypes: true }); } catch { return; }
+      for (const it of itens.sort((a, b) => a.name.localeCompare(b.name))) {
+        const p = path.join(dir, it.name);
+        if (it.isDirectory()) anda(p);
+        else if (it.name.endsWith('.mp4') && it.name !== 'mvp.mp4') {
+          const pasta = path.basename(path.dirname(p));
+          const chave = pasta + '/' + it.name;
+          if (vistos.has(chave)) continue; vistos.add(chave);
+          const rel = path.relative(raiz, p).split(path.sep).map(encodeURIComponent).join('/');
+          lista.push({ id: chave, titulo: titulo(it.name), grupo: GRUPOS[pasta] || pasta, url: `/v/${i}/${rel}`, mb: +(fs.statSync(p).size / 1048576).toFixed(1) });
+        }
+      }
+    };
+    anda(raiz);
+  });
+  const ordem = ['Cortes', 'Marketing e comunidade', 'Nichos de canal sem rosto', 'Motion'];
+  return lista.sort((a, b) => (ordem.indexOf(a.grupo) + 99) % 99 - (ordem.indexOf(b.grupo) + 99) % 99);
+}
+
+function guias() {
+  const dir = path.join(REPO, 'notas', 'guias'); let arqs = [];
+  try { arqs = fs.readdirSync(dir).filter((f) => f.endsWith('.md')).sort(); } catch { return []; }
+  return arqs.map((f) => {
+    const c = fs.readFileSync(path.join(dir, f), 'utf8');
+    const campo = (k) => (c.match(new RegExp('^' + k + ':\\s*(.+)$', 'm')) || [])[1]?.trim() || '';
+    const resumo = (c.match(/^>\s*(.+)$/m) || [])[1] || '';
+    return { numero: Number(campo('numero')), nome: f.replace(/\.md$/, ''), area: campo('area'), pasta: campo('pasta'), resumo: resumo.slice(0, 240) };
+  });
+}
+
+function servirArquivo(req, res, arq, tipo) {
+  let st; try { st = fs.statSync(arq); } catch { res.writeHead(404).end('Não encontrado'); return; }
+  const h = { 'content-type': tipo, 'accept-ranges': 'bytes', 'cache-control': tipo.startsWith('video') ? 'public, max-age=300' : 'no-store' };
+  const m = /^bytes=(\d*)-(\d*)$/.exec(req.headers.range || '');
+  if (m && (m[1] || m[2])) {
+    let ini = m[1] ? Number(m[1]) : st.size - Number(m[2]); let fim = m[1] && m[2] ? Number(m[2]) : st.size - 1;
+    ini = Math.max(0, ini); fim = Math.min(fim, st.size - 1);
+    if (ini > fim) { res.writeHead(416, { 'content-range': `bytes */${st.size}` }).end(); return; }
+    res.writeHead(206, { ...h, 'content-range': `bytes ${ini}-${fim}/${st.size}`, 'content-length': fim - ini + 1 });
+    if (req.method === 'HEAD') return res.end();
+    return fs.createReadStream(arq, { start: ini, end: fim }).pipe(res);
+  }
+  res.writeHead(200, { ...h, 'content-length': st.size });
+  if (req.method === 'HEAD') return res.end();
+  fs.createReadStream(arq).pipe(res);
+}
+
+const json = (res, cod, v) => { res.writeHead(cod, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }); res.end(JSON.stringify(v)); };
+function corpo(req) {
+  return new Promise((ok, erro) => {
+    let b = ''; req.on('data', (c) => { b += c; if (b.length > 16384) { erro(new Error('grande')); req.destroy(); } });
+    req.on('end', () => { try { ok(JSON.parse(b || '{}')); } catch (e) { erro(e); } });
+  });
+}
+let escritas = [];
+const podeEscrever = () => { const agora = Date.now(); escritas = escritas.filter((t) => agora - t < 60000); if (escritas.length >= 30) return false; escritas.push(agora); return true; };
+
+http.createServer(async (req, res) => {
+  const url = new URL(req.url, 'http://x'); const rota = url.pathname;
+  try {
+    if (req.method === 'GET' && rota === '/') return servirArquivo(req, res, path.join(AQUI, 'index.html'), 'text/html; charset=utf-8');
+    if ((req.method === 'GET' || req.method === 'HEAD') && rota.startsWith('/v/')) {
+      const [, , i, ...resto] = rota.split('/'); const raiz = RAIZES[Number(i)];
+      if (!raiz) return json(res, 404, { erro: 'Não encontrado' });
+      const arq = path.resolve(raiz, resto.map(decodeURIComponent).join('/'));
+      if (!arq.startsWith(raiz + path.sep) || !arq.endsWith('.mp4')) return json(res, 404, { erro: 'Não encontrado' });
+      return servirArquivo(req, res, arq, 'video/mp4');
+    }
+    if (req.method === 'GET' && rota === '/api/estado')
+      return json(res, 200, { videos: videos(), guias: guias(), pedidos: ler('pedidos.json', []), feedback: ler('feedback.json', {}) });
+    if (req.method === 'POST' && (rota === '/api/pedidos' || rota === '/api/feedback')) {
+      if (!podeEscrever()) return json(res, 429, { erro: 'Muitos envios. Espere um minuto.' });
+      const b = await corpo(req);
+      if (rota === '/api/pedidos') {
+        const tema = txt(b.tema, 300);
+        if (tema.length < 3) return json(res, 400, { erro: 'Diga sobre o que é o pedido.' });
+        const pedidos = ler('pedidos.json', []);
+        if (pedidos.length >= MAX_PEDIDOS) return json(res, 400, { erro: 'Fila cheia.' });
+        const p = { id: new Date().toISOString().replace(/\D/g, '').slice(0, 14) + '-' + Math.random().toString(16).slice(2, 6), quando: new Date().toISOString(), estado: 'na fila',
+          tipo: txt(b.tipo, 40), tema, estilo: txt(b.estilo, 120), duracao: txt(b.duracao, 20), formato: txt(b.formato, 60), cta: txt(b.cta, 120),
+          referencia: txt(b.referencia, 500), detalhes: txt(b.detalhes, 2000), refazer: txt(b.refazer, 200), prompt: txt(b.prompt, 6000) };
+        pedidos.unshift(p); gravar('pedidos.json', pedidos);
+        return json(res, 200, { pedido: p });
+      }
+      const id = txt(b.id, 200);
+      if (!videos().some((v) => v.id === id)) return json(res, 400, { erro: 'Vídeo desconhecido.' });
+      const fb = ler('feedback.json', {});
+      const estado = ['aprovado', 'refazer'].includes(b.estado) ? b.estado : null;
+      if (!estado && !txt(b.nota, 1)) delete fb[id]; else fb[id] = { estado, nota: txt(b.nota, 1000), quando: new Date().toISOString() };
+      gravar('feedback.json', fb);
+      return json(res, 200, { feedback: fb });
+    }
+    json(res, 404, { erro: 'Não encontrado' });
+  } catch (e) { json(res, 400, { erro: 'Pedido inválido.' }); }
+}).listen(PORT, '0.0.0.0', () => console.log(`Central em http://localhost:${PORT} · vídeos: ${RAIZES.join(', ')}`));

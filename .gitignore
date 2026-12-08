@@ -34,3 +34,6 @@ apps/portal/public/exemplos/
 .obsidian/cache
 .obsidian/plugins/*/data.json
 .trash/
+
+# Central: fila de pedidos e avaliações (runtime)
+apps/central/dados/

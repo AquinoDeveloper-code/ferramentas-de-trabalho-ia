@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0f14">
+<title>Central</title>
+<style>
+:root{--fundo:#0d0f14;--painel:#171a22;--painel2:#1f2430;--linha:#2b3140;--texto:#f1f3f7;--fraco:#9aa3b5;--acento:#7cf0c0;--acento-t:#08261b;--alerta:#ffb86b;--nav:60px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:var(--fundo);color:var(--texto);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+main{height:calc(100dvh - var(--nav) - env(safe-area-inset-bottom));overflow:hidden}
+.tela{height:100%;overflow-y:auto;padding:20px 18px 28px;max-width:640px;margin:auto}
+.tela[hidden]{display:none}
+h1{font-size:26px;line-height:1.15;margin:4px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--fraco);margin:0 0 20px;font-size:15px}
+nav{position:fixed;left:0;right:0;bottom:0;height:calc(var(--nav) + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);display:flex;background:var(--painel);border-top:1px solid var(--linha);z-index:5}
+nav button{flex:1;color:var(--fraco);font-size:13px;font-weight:600;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+nav button i{width:22px;height:4px;border-radius:2px;background:transparent}
+nav button[aria-current=true]{color:var(--texto)}
+nav button[aria-current=true] i{background:var(--acento)}
+nav .conta{font-style:normal;background:var(--acento);color:var(--acento-t);border-radius:9px;padding:0 6px;font-size:11px;margin-left:4px}
+
+/* Pedir: a frase que se monta */
+.frase{font-size:25px;line-height:1.75;font-weight:600;letter-spacing:-.01em;margin:0 0 18px}
+.vaga{display:inline;border-radius:10px;padding:3px 9px;background:var(--painel2);border-bottom:2px solid var(--acento);color:var(--acento);font-weight:700;font-size:inherit;text-align:left;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.vaga.vazia{color:var(--alerta);border-color:var(--alerta);border-bottom-style:dashed}
+.campo{display:block;width:100%;background:var(--painel);border:1px solid var(--linha);border-radius:14px;padding:13px 14px;margin:0 0 10px;outline:none}
+.campo:focus{border-color:var(--acento)}
+textarea.campo{min-height:76px;resize:vertical}
+.rotulo{display:block;color:var(--fraco);font-size:13px;margin:14px 0 6px}
+.ficha{display:flex;align-items:center;gap:10px;background:var(--painel);border:1px solid var(--linha);border-radius:14px;padding:12px 14px;margin:16px 0;font-size:14px;color:var(--fraco)}
+.ficha b{color:var(--texto)}
+.barra{flex:0 0 64px;height:6px;border-radius:3px;background:var(--linha);overflow:hidden}
+.barra span{display:block;height:100%;background:var(--acento);transition:width .25s}
+.btn{display:block;width:100%;border-radius:14px;padding:15px;font-weight:700;background:var(--painel2);border:1px solid var(--linha)}
+.btn.forte{background:var(--acento);color:var(--acento-t);border-color:transparent}
+.btn:disabled{opacity:.45}
+.dupla{display:flex;gap:10px}.dupla .btn{flex:1}
+pre{white-space:pre-wrap;word-break:break-word;background:var(--painel);border:1px solid var(--linha);border-radius:14px;padding:14px;font:13px/1.5 ui-monospace,Menlo,monospace;color:#cfd6e4;margin:10px 0}
+
+/* Assistir */
+#assistir{padding:0;max-width:none;position:relative;overflow:hidden}
+#filtros{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;gap:8px;overflow-x:auto;padding:12px 14px;background:linear-gradient(#000a,#0000);scrollbar-width:none}
+.chip{flex:none;border-radius:999px;padding:7px 13px;font-size:13px;font-weight:600;background:#0009;border:1px solid #fff3;color:#fff;backdrop-filter:blur(8px)}
+.chip[aria-pressed=true]{background:var(--acento);color:var(--acento-t);border-color:transparent}
+#feed{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none;background:#000}
+.slide{height:100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;display:flex;justify-content:center;background:#000}
+.slide video{height:100%;max-width:100%;object-fit:contain}
+.capa{position:absolute;left:0;right:0;bottom:0;padding:60px 16px 16px;background:linear-gradient(#0000,#000d);pointer-events:none}
+.capa>*{pointer-events:auto}
+.capa small{color:#fffc;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.capa h3{margin:2px 0 10px;font-size:18px}
+.acoes{display:flex;gap:8px}
+.acoes button{flex:1;border-radius:12px;padding:12px 6px;font-weight:700;font-size:14px;background:#fff2;border:1px solid #fff3;color:#fff;backdrop-filter:blur(8px)}
+.acoes button.on{background:var(--acento);color:var(--acento-t);border-color:transparent}
+.acoes button.on.re{background:var(--alerta);color:#2b1800}
+.nota{margin:8px 0 0;font-size:13px;color:#ffd9a8}
+.som{position:absolute;top:58px;right:14px;z-index:2}
+.vazio{color:var(--fraco);text-align:center;padding:60px 20px}
+
+/* Listas */
+.chips{display:flex;gap:8px;overflow-x:auto;margin:0 -18px 14px;padding:0 18px;scrollbar-width:none}
+.chips .chip{background:var(--painel);border-color:var(--linha);color:var(--texto);backdrop-filter:none}
+.chips .chip[aria-pressed=true]{background:var(--acento);color:var(--acento-t)}
+.cartao{background:var(--painel);border:1px solid var(--linha);border-radius:16px;padding:14px;margin:0 0 10px}
+.cartao h3{margin:0 0 4px;font-size:16px}
+.cartao p{margin:0;color:var(--fraco);font-size:14px}
+.cartao .linha{display:flex;gap:8px;margin-top:12px}
+.cartao .linha>*{flex:1;text-align:center;border-radius:10px;padding:9px;font-size:14px;font-weight:600;background:var(--painel2);border:1px solid var(--linha);color:var(--texto);text-decoration:none}
+.selo{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:6px;padding:2px 7px;background:var(--painel2);color:var(--fraco);margin-right:6px}
+.selo.fila{background:#3a2c12;color:var(--alerta)}.selo.ok{background:var(--acento-t);color:var(--acento)}
+
+/* Folha de opções */
+#veu{position:fixed;inset:0;background:#000a;z-index:10;display:flex;align-items:flex-end;justify-content:center}
+#veu[hidden]{display:none}
+#folha{width:100%;max-width:640px;max-height:82dvh;overflow-y:auto;background:var(--painel);border-radius:22px 22px 0 0;padding:10px 16px calc(18px + env(safe-area-inset-bottom))}
+#folha::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--linha);margin:0 auto 12px}
+#folha h2{font-size:18px;margin:0 0 12px}
+.opcao{display:block;width:100%;text-align:left;border-radius:14px;padding:13px 14px;margin:0 0 8px;background:var(--painel2);border:1px solid var(--linha)}
+.opcao b{display:block}.opcao span{display:block;color:var(--fraco);font-size:13px;margin-top:2px}
+.opcao[aria-selected=true]{border-color:var(--acento)}
+#aviso{position:fixed;left:50%;bottom:calc(var(--nav) + 18px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--texto);color:var(--fundo);border-radius:999px;padding:10px 18px;font-weight:700;font-size:14px;z-index:20;max-width:90vw;text-align:center}
+#aviso[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+  <section class="tela" id="pedir">
+    <h1>O que você quer?</h1>
+    <p class="sub">Toque nas partes destacadas da frase. Quando ela disser o que você quer, envie.</p>
+    <p class="frase" id="frase"></p>
+    <label class="rotulo" for="referencia">Tem referência? Cole o link (opcional)</label>
+    <input class="campo" id="referencia" type="url" inputmode="url" placeholder="https://…">
+    <label class="rotulo" for="detalhes">Mais algum detalhe? (opcional)</label>
+    <textarea class="campo" id="detalhes" placeholder="Ex.: tom direto, sem gírias, cores da minha marca…"></textarea>
+    <div class="ficha"><div class="barra"><span id="barra"></span></div><div id="falta"></div></div>
+    <div class="dupla"><button class="btn" id="verPrompt">Ver o pedido completo</button><button class="btn forte" id="enviar">Enviar pedido</button></div>
+    <div id="previa" hidden><pre id="promptTxt"></pre><button class="btn" id="copiar">Copiar texto</button></div>
+  </section>
+
+  <section class="tela" id="assistir" hidden>
+    <div id="filtros"></div>
+    <div id="feed"></div>
+  </section>
+
+  <section class="tela" id="guias" hidden>
+    <h1>Guias</h1>
+    <p class="sub">Procure um guia e use como estilo do seu pedido.</p>
+    <input class="campo" id="busca" type="search" placeholder="Buscar: motion, corte, stories…">
+    <div class="chips" id="areas"></div>
+    <div id="listaGuias"></div>
+  </section>
+
+  <section class="tela" id="pedidos" hidden>
+    <h1>Pedidos</h1>
+    <p class="sub">Tudo o que você pediu ou mandou refazer.</p>
+    <div id="listaPedidos"></div>
+  </section>
+</main>
+
+<nav id="nav">
+  <button data-tela="pedir"><i></i>Pedir</button>
+  <button data-tela="assistir"><i></i>Assistir</button>
+  <button data-tela="guias"><i></i>Guias</button>
+  <button data-tela="pedidos"><i></i><span>Pedidos<em class="conta" id="conta" hidden></em></span></button>
+</nav>
+
+<div id="veu" hidden><div id="folha" role="dialog" aria-modal="true"></div></div>
+<div id="aviso" role="status" hidden></div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const el = (tag, props = {}, ...filhos) => { const e = Object.assign(document.createElement(tag), props); filhos.flat().forEach((f) => f != null && e.append(f)); return e; };
+const REPO_URL = 'https://github.com/AquinoDeveloper-code/ferramentas-de-trabalho-ia/tree/main/';
+let E = { videos: [], guias: [], pedidos: [], feedback: {} };
+
+const TIPOS = [
+  { v: 'video', rotulo: 'um vídeo animado', desc: 'Motion feito por código (Remotion), com legendas e trilha.', areas: ['motion'] },
+  { v: 'corte', rotulo: 'um corte de vídeo', desc: 'Pega um vídeo longo seu e entrega o melhor trecho, legendado.', areas: ['edicao'] },
+  { v: 'capa', rotulo: 'uma capa', desc: 'Imagem de capa ou thumbnail para um vídeo.', areas: ['assets', 'motion'] },
+];
+const DURACOES = ['10 s', '15 s', '20 s', '30 s', '45 s', '60 s'].map((v) => ({ v, rotulo: v }));
+const FORMATOS = [
+  { v: 'Reels, Shorts e TikTok', rotulo: 'Reels, Shorts e TikTok', desc: 'Vertical 9:16' },
+  { v: 'Stories', rotulo: 'Stories', desc: 'Vertical 9:16, com área segura' },
+  { v: 'feed quadrado', rotulo: 'Feed quadrado', desc: '1:1' },
+  { v: 'YouTube horizontal', rotulo: 'YouTube horizontal', desc: '16:9' },
+];
+const CTAS = ['seguir o perfil', 'comentar uma palavra', 'salvar o vídeo', 'mandar mensagem', 'clicar no link da bio', 'nenhuma chamada'].map((v) => ({ v, rotulo: v }));
+
+const PADRAO = { tipo: 'video', tema: '', estilo: '', duracao: '20 s', formato: 'Reels, Shorts e TikTok', cta: 'seguir o perfil', referencia: '', detalhes: '', refazer: '' };
+let P = { ...PADRAO, ...JSON.parse(localStorage.getItem('central.rascunho') || '{}') };
+const guarda = () => localStorage.setItem('central.rascunho', JSON.stringify(P));
+
+function aviso(t) { const a = $('aviso'); a.textContent = t; a.hidden = false; clearTimeout(aviso.t); aviso.t = setTimeout(() => (a.hidden = true), 2600); }
+async function api(rota, corpo) {
+  const r = await fetch(rota, corpo ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(corpo) } : {});
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(j.erro || 'Falhou. Tente de novo.');
+  return j;
+}
+
+/* Folha de opções */
+function folha(titulo, opcoes, atual, escolher, livre) {
+  const f = $('folha'); f.replaceChildren(el('h2', { textContent: titulo }));
+  const fecha = () => { $('veu').hidden = true; };
+  if (livre) {
+    const inp = el('input', { className: 'campo', placeholder: livre, value: opcoes.some((o) => o.v === atual) ? '' : atual, enterKeyHint: 'done' });
+    const ok = el('button', { className: 'btn forte', textContent: 'Usar', style: 'margin-bottom:14px' });
+    const usa = () => { if (inp.value.trim()) { escolher(inp.value.trim()); fecha(); } };
+    ok.onclick = usa; inp.onkeydown = (e) => e.key === 'Enter' && usa();
+    f.append(inp, ok);
+    if (!opcoes.length) setTimeout(() => inp.focus(), 50);
+  }
+  opcoes.forEach((o) => {
+    const b = el('button', { className: 'opcao' }, el('b', { textContent: o.rotulo }), o.desc ? el('span', { textContent: o.desc }) : null);
+    b.setAttribute('aria-selected', o.v === atual); b.onclick = () => { escolher(o.v); fecha(); };
+    f.append(b);
+  });
+  $('veu').hidden = false; f.scrollTop = 0;
+}
+$('veu').onclick = (e) => { if (e.target === $('veu')) $('veu').hidden = true; };
+
+/* Pedir */
+const tipoAtual = () => TIPOS.find((t) => t.v === P.tipo) || TIPOS[0];
+function estilos() {
+  const t = tipoAtual();
+  return [{ v: '', rotulo: 'que você achar melhor', desc: 'O estilo é escolhido pelo conteúdo.' },
+    ...E.guias.filter((g) => t.areas.includes(g.area)).map((g) => ({ v: g.nome, rotulo: g.nome, desc: g.resumo }))];
+}
+function vaga(texto, vazia, abrir) { const b = el('button', { className: 'vaga' + (vazia ? ' vazia' : ''), textContent: texto }); b.onclick = abrir; return b; }
+function muda(k, v) { P[k] = v; guarda(); pintaPedir(); }
+
+function pintaPedir() {
+  const t = tipoAtual(); const f = $('frase');
+  const partes = ['Quero ',
+    vaga(t.rotulo, false, () => folha('O que você quer?', TIPOS, P.tipo, (v) => { P.estilo = ''; muda('tipo', v); })),
+    P.tipo === 'corte' ? ' com o melhor trecho sobre ' : ' sobre ',
+    vaga(P.tema || 'escreva o assunto', !P.tema, () => folha('Sobre o quê?', [], P.tema, (v) => muda('tema', v), 'Ex.: por que postar toda semana')),
+    ' no estilo ',
+    vaga(P.estilo || 'que você achar melhor', false, () => folha('Qual estilo?', estilos(), P.estilo, (v) => muda('estilo', v)))];
+  if (P.tipo !== 'capa') partes.push(' com ', vaga(P.duracao, false, () => folha('Quanto tempo?', DURACOES, P.duracao, (v) => muda('duracao', v))));
+  partes.push(' para ', vaga(P.formato, false, () => folha('Onde vai ser publicado?', FORMATOS, P.formato, (v) => muda('formato', v))));
+  if (P.tipo !== 'capa') partes.push(', terminando com a chamada para ', vaga(P.cta, false, () => folha('Como termina?', CTAS, P.cta, (v) => muda('cta', v), 'Outra chamada…')));
+  partes.push('.');
+  f.replaceChildren(...partes);
+  if (P.refazer) f.prepend(el('span', { className: 'selo fila', textContent: 'Refazer: ' + P.refazer }), el('br'));
+
+  const faltas = [];
+  if (P.tema.trim().length < 3) faltas.push('o assunto');
+  if (P.tipo === 'corte' && !P.referencia.trim()) faltas.push('o link do vídeo original');
+  const opcionais = [P.estilo, P.referencia, P.detalhes].filter((x) => x.trim()).length;
+  $('barra').style.width = (faltas.length ? 35 : 70 + opcionais * 10) + '%';
+  $('falta').replaceChildren(...(faltas.length ? ['Falta ', el('b', { textContent: faltas.join(' e ') }), '.'] : [el('b', { textContent: 'Pedido claro.' }), opcionais < 3 ? ' Estilo, referência e detalhes deixam mais preciso.' : ' Completo.']));
+  $('enviar').disabled = faltas.length > 0;
+  $('promptTxt').textContent = prompt();
+}
+function prompt() {
+  const t = tipoAtual(); const g = E.guias.find((x) => x.nome === P.estilo);
+  return [
+    P.refazer ? `REFAZER: ${P.refazer}` : null,
+    `Tipo: ${t.rotulo.replace(/^uma? /, '')}`,
+    `Assunto: ${P.tema || '(falta)'}`,
+    `Estilo: ${g ? `guia ${g.nome} (${g.pasta})` : 'a escolher pelo conteúdo'}`,
+    P.tipo !== 'capa' ? `Duração: ${P.duracao}` : null,
+    `Formato: ${P.formato}`,
+    P.tipo !== 'capa' ? `Chamada final: ${P.cta}` : null,
+    P.referencia ? `Referência: ${P.referencia}` : null,
+    P.detalhes ? `Detalhes: ${P.detalhes}` : null,
+    '',
+    'Regras do repositório: não copiar frases, música ou imagens da referência; sem números ou casos inventados; exemplo fictício vem rotulado; gancho nos primeiros segundos e legendas; entregar o arquivo em examples/ para aparecer em Assistir.',
+  ].filter((x) => x !== null).join('\n');
+}
+['referencia', 'detalhes'].forEach((k) => { $(k).value = P[k]; $(k).oninput = (e) => { P[k] = e.target.value; guarda(); pintaPedir(); }; });
+$('verPrompt').onclick = () => { $('previa').hidden = !$('previa').hidden; if (!$('previa').hidden) $('previa').scrollIntoView({ behavior: 'smooth' }); };
+$('copiar').onclick = async () => { try { await navigator.clipboard.writeText(prompt()); aviso('Copiado'); } catch { aviso('Não deu para copiar'); } };
+$('enviar').onclick = async () => {
+  $('enviar').disabled = true;
+  try {
+    const { pedido } = await api('/api/pedidos', { ...P, tipo: tipoAtual().rotulo, prompt: prompt() });
+    E.pedidos.unshift(pedido); P = { ...PADRAO, tipo: P.tipo, formato: P.formato }; guarda();
+    $('referencia').value = ''; $('detalhes').value = ''; $('previa').hidden = true;
+    pintaPedir(); pintaPedidos(); ir('pedidos'); aviso('Pedido na fila');
+  } catch (e) { aviso(e.message); $('enviar').disabled = false; }
+};
+
+/* Assistir */
+let filtro = 'Todos';
+const observador = new IntersectionObserver((itens) => itens.forEach((i) => {
+  const v = i.target.querySelector('video'); if (!v) return;
+  if (i.isIntersecting && !$('assistir').hidden) { if (!v.src) v.src = v.dataset.src; v.play().catch(() => { v.muted = true; v.play().catch(() => {}); }); }
+  else v.pause();
+}), { threshold: 0.6 });
+
+function pintaAssistir() {
+  const grupos = ['Todos', 'A avaliar', ...new Set(E.videos.map((v) => v.grupo))];
+  $('filtros').replaceChildren(...grupos.map((g) => { const b = el('button', { className: 'chip', textContent: g }); b.setAttribute('aria-pressed', g === filtro); b.onclick = () => { filtro = g; pintaAssistir(); }; return b; }));
+  const lista = E.videos.filter((v) => filtro === 'Todos' || (filtro === 'A avaliar' ? !E.feedback[v.id]?.estado : v.grupo === filtro));
+  observador.disconnect();
+  const feed = $('feed');
+  feed.replaceChildren(...(lista.length ? lista.map(slide) : [el('p', { className: 'vazio', textContent: filtro === 'A avaliar' ? 'Tudo avaliado.' : 'Nenhum vídeo aqui ainda.' })]));
+  feed.scrollTop = 0;
+  feed.querySelectorAll('.slide').forEach((s) => observador.observe(s));
+}
+function slide(v) {
+  const fb = E.feedback[v.id] || {};
+  const video = el('video', { loop: true, playsInline: true, preload: 'none' }); video.dataset.src = v.url; video.setAttribute('playsinline', '');
+  video.onclick = () => (video.paused ? video.play() : video.pause());
+  const som = el('button', { className: 'chip som', textContent: 'Ligar som', hidden: true });
+  video.onvolumechange = video.onplaying = () => { som.hidden = !video.muted; };
+  som.onclick = () => { video.muted = false; };
+  const ok = el('button', { textContent: fb.estado === 'aprovado' ? 'Aprovado' : 'Aprovar', className: fb.estado === 'aprovado' ? 'on' : '' });
+  const re = el('button', { textContent: fb.estado === 'refazer' ? 'Refazer pedido' : 'Refazer', className: fb.estado === 'refazer' ? 'on re' : '' });
+  const nt = el('button', { textContent: 'Nota' });
+  const salva = async (estado, nota) => { try { E.feedback = (await api('/api/feedback', { id: v.id, estado, nota })).feedback; pintaAssistir.manter(v.id); } catch (e) { aviso(e.message); } };
+  ok.onclick = () => salva(fb.estado === 'aprovado' ? null : 'aprovado', fb.nota || '');
+  nt.onclick = () => folha('Nota sobre este vídeo', [], fb.nota || '', (n) => salva(fb.estado || null, n), 'O que você achou?');
+  re.onclick = () => folha('O que mudar?', [], fb.nota || '', async (n) => {
+    await salva('refazer', n);
+    P = { ...P, tema: n, refazer: v.titulo, detalhes: '' }; guarda(); $('detalhes').value = ''; pintaPedir(); ir('pedir'); aviso('Ajuste a frase e envie');
+  }, 'Ex.: trocar a cena 2, legenda maior…');
+  return el('div', { className: 'slide' }, video, som,
+    el('div', { className: 'capa' }, el('small', { textContent: v.grupo }), el('h3', { textContent: v.titulo }), el('div', { className: 'acoes' }, ok, re, nt),
+      fb.nota ? el('p', { className: 'nota', textContent: 'Nota: ' + fb.nota }) : null));
+}
+pintaAssistir.manter = (id) => {
+  const feed = $('feed'); const pos = feed.scrollTop; pintaAssistir(); feed.scrollTop = pos; pintaPedidos();
+};
+
+/* Guias */
+let area = 'todas';
+const AREAS = { motion: 'Motion', edicao: 'Edição', agentes: 'Agentes', pauta: 'Pauta', assets: 'Assets', producao: 'Produção', referencia: 'Referência', whatsapp: 'WhatsApp', mac: 'Mac' };
+function pintaGuias() {
+  const areas = ['todas', ...new Set(E.guias.map((g) => g.area))];
+  $('areas').replaceChildren(...areas.map((a) => { const b = el('button', { className: 'chip', textContent: a === 'todas' ? 'Todas' : AREAS[a] || a }); b.setAttribute('aria-pressed', a === area); b.onclick = () => { area = a; pintaGuias(); }; return b; }));
+  const q = $('busca').value.trim().toLowerCase();
+  const lista = E.guias.filter((g) => (area === 'todas' || g.area === area) && (!q || (g.nome + ' ' + g.resumo + ' ' + g.area).toLowerCase().includes(q)));
+  $('listaGuias').replaceChildren(...(lista.length ? lista.map((g) => {
+    const tipo = TIPOS.find((t) => t.areas[0] === g.area);
+    const usar = tipo ? el('button', { textContent: 'Usar como estilo' }) : null;
+    if (usar) usar.onclick = () => { P.tipo = tipo.v; P.estilo = g.nome; guarda(); pintaPedir(); ir('pedir'); aviso('Estilo aplicado'); };
+    return el('div', { className: 'cartao' }, el('span', { className: 'selo', textContent: AREAS[g.area] || g.area }), el('h3', { textContent: g.nome }), el('p', { textContent: g.resumo }),
+      el('div', { className: 'linha' }, usar, el('a', { href: REPO_URL + g.pasta, target: '_blank', rel: 'noopener', textContent: 'Abrir guia' })));
+  }) : [el('p', { className: 'vazio', textContent: 'Nenhum guia com essa busca.' })]));
+}
+$('busca').oninput = pintaGuias;
+
+/* Pedidos */
+function pintaPedidos() {
+  const fila = E.pedidos.filter((p) => p.estado === 'na fila').length;
+  $('conta').hidden = !fila; $('conta').textContent = fila;
+  $('listaPedidos').replaceChildren(...(E.pedidos.length ? E.pedidos.map((p) => {
+    const d = el('details', {}, el('summary', { textContent: 'Ver pedido completo', style: 'color:var(--fraco);font-size:14px;margin-top:10px' }), el('pre', { textContent: p.prompt }));
+    return el('div', { className: 'cartao' }, el('span', { className: 'selo ' + (p.estado === 'na fila' ? 'fila' : 'ok'), textContent: p.estado }),
+      el('span', { className: 'selo', textContent: new Date(p.quando).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) }),
+      el('h3', { textContent: (p.refazer ? 'Refazer ' + p.refazer + ': ' : '') + p.tema, style: 'margin-top:8px' }),
+      el('p', { textContent: [p.tipo, p.estilo, p.duracao, p.formato].filter(Boolean).join(' · ') }), d);
+  }) : [el('p', { className: 'vazio', textContent: 'Nenhum pedido ainda. Comece em Pedir.' })]));
+}
+
+/* Navegação */
+function ir(tela) {
+  document.querySelectorAll('.tela').forEach((t) => (t.hidden = t.id !== tela));
+  document.querySelectorAll('#nav button').forEach((b) => b.setAttribute('aria-current', b.dataset.tela === tela));
+  document.querySelectorAll('video').forEach((v) => v.pause());
+  if (tela === 'assistir') pintaAssistir();
+  history.replaceState(null, '', '#' + tela);
+}
+document.querySelectorAll('#nav button').forEach((b) => (b.onclick = () => ir(b.dataset.tela)));
+
+(async () => {
+  pintaPedir();
+  try { E = await api('/api/estado'); } catch { aviso('Sem conexão com a Central'); }
+  pintaPedir(); pintaGuias(); pintaPedidos();
+  const inicio = location.hash.slice(1); ir(['pedir', 'assistir', 'guias', 'pedidos'].includes(inicio) ? inicio : 'pedir');
+})();
+</script>
+</body>
+</html>
