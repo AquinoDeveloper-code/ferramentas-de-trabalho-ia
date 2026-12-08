@@ -1,6 +1,6 @@
 # Guias e referências
 
-51 grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+52 grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -53,3 +53,4 @@
 - [49 - Influenciadora virtual Buzzy MCP](./49-influenciadora-buzzy-mcp/README.md)
 - [50 - Dashboard por conversa (estudo parcial)](./50-dashboard-por-conversa/README.md)
 - [51 - Story Loop original e aberturas](./51-story-loop-roteiros/README.md)
+- [52 - Dez ajustes CSS e UI Polish Lab](./52-dez-ajustes-css/README.md)

@@ -2,6 +2,13 @@
 
 [Wiki inicial](../../README.md)
 
+## 08/12/2026 — v0.41.0
+
+- Novo UI Polish Lab com dez exemplos próprios, temas, raio ajustável e exportação CSS.
+- Estudo do Reel, PDF, checklist e prompt; três referências MDN consultadas.
+- Teste Chromium real para controles, snippets, movimento reduzido e mobile; Safari/iOS não testados.
+- Catálogo passa a 52 grupos; novo ZIP da ferramenta e demais pacotes atualizados.
+
 ## 08/12/2026 — v0.40.0
 
 - Estudo de Story Loop com vídeo acessado, frames inspecionados e transcrição automática.

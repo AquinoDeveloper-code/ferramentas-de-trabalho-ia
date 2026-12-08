@@ -53,3 +53,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [49-influenciadora-buzzy-mcp](./49-influenciadora-buzzy-mcp/)
 - [50-dashboard-por-conversa](./50-dashboard-por-conversa/)
 - [51-story-loop-roteiros](./51-story-loop-roteiros/)
+- [52-dez-ajustes-css](./52-dez-ajustes-css/)

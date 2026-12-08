@@ -10,6 +10,7 @@
 | Planejar clipes de uma influenciadora fictícia | [Buzzy MCP](Influenciadora-Buzzy-MCP.md) |
 | Estruturar briefing para dashboard | [Dashboard por conversa — estudo parcial](Dashboard-Conversa.md) |
 | Revisar roteiro e comparar três aberturas | [Story Loop original](Story-Loop-Roteiros.md) |
+| Explorar e copiar ajustes de CSS | [UI Polish Lab](UI-Polish-Lab.md) |
 | Analisar um link ou vídeo e gerar um pacote | [URL Research Lab](URL-Research-Lab.md) |
 | Montar uma capa com foto | [Editor de capas](../../tools/editor-de-capas/README.md) |
 | Aprender a pedir movimentos precisos | [Vocabulário de motion](Vocabulario-Motion.md) |
