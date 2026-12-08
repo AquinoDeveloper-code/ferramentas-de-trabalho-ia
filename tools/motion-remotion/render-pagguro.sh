@@ -12,3 +12,7 @@ npx remotion still src/index.jsx Pagguro-img-oferta output/pagguro/07-anuncio-of
 for par in Pagguro-anuncio-projeto-01:05-anuncio-projeto-01 Pagguro-anuncio-projeto-02:06-anuncio-projeto-02 Pagguro-anuncio-oferta:07-anuncio-oferta-diagnostico; do
   npx remotion render src/index.jsx "${par%%:*}" "output/pagguro/${par##*:}.mp4" --codec=h264 --pixel-format=yuv420p "$@"
 done
+# Tipografia cinética (08 a 10).
+for par in Pagguro-cinetico-rotina:08-cinetico-rotina Pagguro-cinetico-crescer:09-cinetico-crescer-sem-inchar Pagguro-cinetico-prova:10-cinetico-prova; do
+  npx remotion render src/index.jsx "${par%%:*}" "output/pagguro/${par##*:}.mp4" --codec=h264 --pixel-format=yuv420p "$@"
+done

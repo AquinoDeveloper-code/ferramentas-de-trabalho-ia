@@ -1,8 +1,8 @@
-# Trilha sintetizada (24 s) para os comerciais da Pagguro Tech. Apenas biblioteca padrão do Python.
+# Trilhas sintetizadas para os comerciais da Pagguro Tech. Apenas biblioteca padrão do Python.
 import math,random,struct,wave
 from pathlib import Path
-sr=44100;duration=24
-def gerar(nome,passo,raiz,notas):
+sr=44100
+def gerar(nome,passo,raiz,notas,duration=24):
  random.seed(11);buf=[0.0]*(sr*duration)
  def add(start,length,fn,gain=1):
   for i in range(int(length*sr)):
@@ -21,3 +21,5 @@ def gerar(nome,passo,raiz,notas):
   w.setparams((1,2,sr,0,'NONE','not compressed'))
   w.writeframes(b''.join(struct.pack('<h',int(max(-1,min(1,v))*min(1,(duration-i/sr)/.8)*26000)) for i,v in enumerate(buf)))
 gerar('pagguro',.5,98,[294,370,392,440])
+# Tipografia cinética: pulso de 0,4 s (12 quadros), o mesmo passo das batidas.
+gerar('pagguro-cinetico',.4,110,[330,392,440,494],27)
