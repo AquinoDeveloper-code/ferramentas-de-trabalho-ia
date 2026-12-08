@@ -49,3 +49,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [45-tres-formatos-narrativos](./45-tres-formatos-narrativos/)
 - [46-ferramentas-video-por-etapa](./46-ferramentas-video-por-etapa/)
 - [47-outliers-youtube](./47-outliers-youtube/)
+- [48-equipe-agentes-empresa](./48-equipe-agentes-empresa/)

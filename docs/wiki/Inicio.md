@@ -6,6 +6,7 @@
 
 | Quero… | Comece por… |
 |---|---|
+| Planejar funções de IA para uma empresa individual | [Equipe de agentes](Equipe-Agentes-Empresa.md) |
 | Analisar um link ou vídeo e gerar um pacote | [URL Research Lab](URL-Research-Lab.md) |
 | Montar uma capa com foto | [Editor de capas](../../tools/editor-de-capas/README.md) |
 | Aprender a pedir movimentos precisos | [Vocabulário de motion](Vocabulario-Motion.md) |

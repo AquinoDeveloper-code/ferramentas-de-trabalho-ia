@@ -1,9 +1,9 @@
-# v0.36.0 — URL Research Lab
+# v0.37.0 — Equipe de agentes para empresa
 
-- Nova ferramenta URL Research Lab: coleta de páginas, frames e áudio; transcrição local e análise multimodal opcionais.
-- Pesquisa READMEs de links GitHub encontrados no texto e aceita referências oficiais adicionais.
-- Relatórios com evidências, falhas explícitas, passos documentados/propostos, ZIP e publicação em branch/PR.
-- Testes de regressão, processamento FFmpeg real, manual Mac e limitações de integração documentadas. Mantidos os 47 grupos anteriores.
+- Guia de equipe de agentes: vídeo acessado, frames inspecionados e transcrição automática realizada.
+- Distingue a oferta comercial de um piloto independente com cinco fluxos, aprovação e critérios de aceite.
+- Documentação n8n conferida; JSON de especificação, PDF e prompt próprios. Nenhum canal conectado.
+- Catálogo e pacotes passam a 48 grupos, preservando o URL Research Lab.
 
 
-Código Python utilizável e documentação de instalação no Mac. Coleta pública e FFmpeg testados; API de IA e Whisper não executados de ponta a ponta. Publicação de relatórios validada por simulação. Não inclui chaves nem mídia pessoal.
+Não inclui o produto comercial, mídia do Instagram ou transcrição integral. O plano é uma especificação documental, sem integrações executadas.

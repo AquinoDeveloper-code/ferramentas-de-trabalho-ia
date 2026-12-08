@@ -1,5 +1,12 @@
 # Changelog
 
+## 08/12/2026 — v0.37.0
+
+- Guia de equipe de agentes: vídeo acessado, frames inspecionados e transcrição automática realizada.
+- Distingue a oferta comercial de um piloto independente com cinco fluxos, aprovação e critérios de aceite.
+- Documentação n8n conferida; JSON de especificação, PDF e prompt próprios. Nenhum canal conectado.
+- Catálogo e pacotes passam a 48 grupos, preservando o URL Research Lab.
+
 ## 08/12/2026 — v0.36.0
 
 - Nova ferramenta URL Research Lab: coleta de páginas, frames e áudio; transcrição local e análise multimodal opcionais.
