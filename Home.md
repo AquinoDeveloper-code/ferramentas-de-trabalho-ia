@@ -1,7 +1,7 @@
 ---
 tipo: moc
 tags: [moc]
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 # Ferramentas de trabalho IA — Home
 
@@ -12,11 +12,16 @@ atualizado: 2026-12-07
 | Área | O que tem | Nota |
 |---|---|---|
 | Guias | 43 estudos, uma nota legível por guia | [[Guias]] |
-| Ferramentas e engines | Remotion, editor de capas, NPC Memory Lab e engines citadas nos guias | [[Ferramentas]] |
-| App | Estúdio de pedidos e portal | [[Estúdio]] · [[Portal]] |
-| Vídeos produzidos | 12 vídeos em 3 levas, com player | [[Vídeos produzidos]] |
+| Ferramentas e engines | Remotion, editor de capas, NPC Memory Lab, a técnica de [[Tipografia cinética]] e engines citadas nos guias | [[Ferramentas]] |
+| App | Central (em uso), Estúdio de pedidos e portal | [[Central]] · [[Estúdio]] · [[Portal]] |
+| Vídeos produzidos | 5 levas (28 peças com nota) e 1 corte de gravação, com player | [[Vídeos produzidos]] |
+| Referências | 4 posts analisados e o que se aprendeu de cada um | [[Referências]] |
 | Decisões e arquitetura | Por que as coisas estão como estão, e o mapa de branches | [[Decisões e arquitetura]] |
 | Roadmap e backlog | O que falta, em checklists | [[Roadmap e backlog]] |
+
+## Onde está tudo isto
+
+O vault completo está na branch `feat/dicas-marketing-pacote`, que é a que está em checkout nesta pasta. O mapa das outras branches fica em [[Decisões e arquitetura]].
 
 ## Arquivos do repositório
 
@@ -31,6 +36,7 @@ Ficam fora do grafo de propósito; abra pelo explorador de arquivos ou pelo sele
 - **Nota nova:** nasce em `notas/`. Use os modelos em `notas/_modelos` (comando "Inserir modelo").
 - **Guia novo:** crie a nota em `notas/guias/` com o nome "NN Nome" e acrescente a linha em [[Guias]].
 - **Vídeo novo:** crie a nota em `notas/videos/` e acrescente a linha em [[Vídeos produzidos]].
+- **Referência nova:** crie a nota em `notas/referencias/` com o nome "Referência Marca" e acrescente a linha em [[Referências]].
 - **Decisão nova:** crie a nota em `notas/decisoes/` e acrescente a linha em [[Decisões e arquitetura]].
-- **Tags em uso:** `#moc`, `#indice`, `#guia/…`, `#ferramenta`, `#video/leva-N`, `#decisao`, `#app`, `#estado/…`, `#revisar`.
+- **Tags em uso:** `#moc`, `#indice`, `#guia/…`, `#ferramenta`, `#video/leva-N`, `#video/corte`, `#referencia`, `#tecnica`, `#decisao`, `#app`, `#estado/…`, `#revisar`.
 - **Não mover:** `docs/`, `tools/`, `examples/` e `apps/` são lidos por scripts e pelo portal; renomear pelo Obsidian quebra esses caminhos.

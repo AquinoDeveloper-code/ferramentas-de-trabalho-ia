@@ -11,6 +11,7 @@ tags: [guia, guia/producao]
 > Encadear pesquisa, roteiro, montagem, revisão e publicação. Exige: Integrações e credenciais por serviço.
 
 - **Área:** Produção com aprovação, em [[Guias]]
+- **Usado em:** [[L5-05 Vídeo toda semana pede rotina, não inspiração]]
 - **Arquivos:** [[docs/guias/17-producao-semanal-agentes/GUIA.txt|GUIA.txt]] · [[docs/guias/17-producao-semanal-agentes/Guia_Producao_Semanal.pdf|Guia_Producao_Semanal.pdf]] · [[docs/guias/17-producao-semanal-agentes/PROMPT.txt|PROMPT.txt]]
 
 ## Conteúdo

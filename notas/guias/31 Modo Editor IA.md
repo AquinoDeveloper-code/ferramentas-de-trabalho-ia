@@ -11,6 +11,7 @@ tags: [guia, guia/edicao]
 > Avaliar a oferta comercial e montar um fluxo próprio equivalente. Exige: Compra opcional; fluxo próprio usa FFmpeg e agente.
 
 - **Área:** Edição de gravações, em [[Guias]]
+- **Usado em:** [[L5-03 Corte o vídeo sem mudar o que foi dito]] · [[C-01 Corte de 30 s da nutricionista]]
 - **Arquivos:** [[docs/guias/31-modo-editor-ia/GUIA.txt|GUIA.txt]] · [[docs/guias/31-modo-editor-ia/Guia_Modo_Editor_IA.pdf|Guia_Modo_Editor_IA.pdf]] · [[docs/guias/31-modo-editor-ia/PROMPT.txt|PROMPT.txt]]
 
 ## Conteúdo

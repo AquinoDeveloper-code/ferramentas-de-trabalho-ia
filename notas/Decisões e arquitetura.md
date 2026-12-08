@@ -2,7 +2,7 @@
 tipo: indice
 area: decisoes
 tags: [indice, area/decisoes]
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 # Decisões e arquitetura
 
@@ -19,18 +19,28 @@ Voltar para [[Home]]. A arquitetura descrita pelo próprio repositório está em
 | 2026-12-07 | [[Segredos e runtime fora do Git]] |
 | 2026-12-07 | [[Vault na raiz do repositório]] |
 | 2026-12-07 | [[Uma nota legível por guia]] |
+| 2026-12-07 | [[Regras de marca da Pagguro Tech]] |
+| 2026-12-07 | [[Corte só entre frases e sem duplicar legenda]] |
+| 2026-12-08 | [[Senha a cada execução na Central]] |
+| 2026-12-08 | [[Vault completo na branch em uso]] |
 
-## Mapa de branches (07/12/2026, nada enviado ao GitHub)
+## Mapa de branches (08/12/2026, nada enviado ao GitHub)
+
+**Em uso: `feat/dicas-marketing-pacote`.** É a branch em checkout na pasta do repositório, a que o Obsidian mostra e a que a [[Central]] serve. Tem o vault completo ([[Vault completo na branch em uso]]).
 
 | Branch | O que tem | Situação |
 |---|---|---|
-| `main` | Guias até o 43 | igual ao GitHub |
-| `feat/portal-fase-1` | Portal estático, proposta de plataforma, executor | local |
-| `feat/reel-quiques-comparativo` | Leva 1 (quiques) | local, parte da branch do portal |
-| `feat/app-plug-and-play` | Portal + quiques + [[Estúdio]] | local |
-| `exec/estudio`, `exec/telas` | Worktrees onde o Estúdio e o executor rodam pedidos | locais, não mexer à mão |
-| `feat/shorts-nichos-canal` | Leva 2 | local |
-| `feat/shorts-marketing-comunidade` | Leva 2 + leva 3 + `.gitignore` | local |
-| `feat/obsidian-vault` | Tudo da anterior + `main` atual + este vault | local |
+| `main` | Guias até o 43 | igual ao GitHub; já contida na branch em uso |
+| `feat/shorts-nichos-canal` | Leva 2 | contida na branch em uso |
+| `feat/shorts-marketing-comunidade` | Leva 2 + leva 3 + `.gitignore` | contida na branch em uso |
+| `feat/obsidian-vault` | Anterior + `main` + primeira versão do vault | contida na branch em uso |
+| `feat/central` | Anterior + primeira versão da [[Central]] | contida na branch em uso |
+| `feat/dicas-marketing-pacote` | Tudo acima + comerciais da Pagguro Tech (leva 4) + dicas (leva 5) + catálogo e executor da Central + vault completo | **em uso**, local |
+| `feat/comerciais-pagguro` | Central inicial + leva 4, sem a leva 5 e com o vault antigo | local; os mesmos commits da leva 4 já estão na branch em uso |
+| `feat/portal-fase-1` | Portal estático, proposta de plataforma, executor | local, **fora** da branch em uso |
+| `feat/reel-quiques-comparativo` | Leva 1 (quiques) | local, **fora** da branch em uso |
+| `feat/app-plug-and-play` | Portal + quiques + [[Estúdio]] | local, **fora** da branch em uso |
+| `exec/central` | Worktree onde a Central roda os pedidos; tem o resultado do primeiro pedido | local, não mexer à mão |
+| `exec/estudio`, `exec/telas` | Worktrees onde o Estúdio e o executor antigo rodam pedidos | locais, não mexer à mão |
 
-O Estúdio, o portal e a leva 1 ainda não estão juntos com as levas 2 e 3 em nenhuma branch. A integração está em [[Roadmap e backlog]].
+O [[Estúdio]], o [[Portal]] e a leva 1 continuam fora da branch em uso. A integração está em [[Roadmap e backlog]].

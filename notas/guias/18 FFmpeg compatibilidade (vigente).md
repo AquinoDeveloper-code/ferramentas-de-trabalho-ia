@@ -11,6 +11,7 @@ tags: [guia, guia/edicao]
 > Diagnosticar a instalação e migrar scripts antigos. Exige: FFmpeg instalado; testado no 7.1.5.
 
 - **Área:** Edição de gravações, em [[Guias]]
+- **Usado em:** [[C-01 Corte de 30 s da nutricionista]]
 - **Arquivos:** [[docs/guias/18-ffmpeg-compatibilidade/GUIA.txt|GUIA.txt]] · [[docs/guias/18-ffmpeg-compatibilidade/Guia_FFmpeg_Compatibilidade.pdf|Guia_FFmpeg_Compatibilidade.pdf]] · [[docs/guias/18-ffmpeg-compatibilidade/PROMPT.txt|PROMPT.txt]]
 
 ## Conteúdo

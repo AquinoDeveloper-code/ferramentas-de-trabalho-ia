@@ -12,7 +12,7 @@ tags: [guia, guia/motion]
 
 - **Área:** Motion, em [[Guias]]
 - **Ferramenta:** [[Motion Remotion]]
-- **Usado em:** [[L3-05 Mesmo post, outra conversa]]
+- **Usado em:** [[L3-05 Mesmo post, outra conversa]] · [[L5-03 Corte o vídeo sem mudar o que foi dito]]
 - **Arquivos:** [[docs/guias/12-antes-e-depois/GUIA.txt|GUIA.txt]] · [[docs/guias/12-antes-e-depois/Guia_Antes_e_Depois.pdf|Guia_Antes_e_Depois.pdf]] · [[docs/guias/12-antes-e-depois/PROMPT.txt|PROMPT.txt]] · [[docs/guias/12-antes-e-depois/storyboard.json|storyboard.json]]
 
 ## Conteúdo

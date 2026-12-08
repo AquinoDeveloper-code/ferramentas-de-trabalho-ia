@@ -12,7 +12,7 @@ tags: [guia, guia/motion]
 
 - **Área:** Motion, em [[Guias]]
 - **Ferramenta:** [[Motion Remotion]]
-- **Usado em:** [[L3-06 De desconhecido a membro]]
+- **Usado em:** [[L3-06 De desconhecido a membro]] · [[L5-06 Inspire-se na estrutura, não nas frases]]
 - **Arquivos:** [[docs/guias/11-um-tema-quatro-estilos/GUIA.txt|GUIA.txt]] · [[docs/guias/11-um-tema-quatro-estilos/Guia_Um_Tema_Quatro_Estilos.pdf|Guia_Um_Tema_Quatro_Estilos.pdf]] · [[docs/guias/11-um-tema-quatro-estilos/PROMPT.txt|PROMPT.txt]] · [[docs/guias/11-um-tema-quatro-estilos/estilos_propostos.json|estilos_propostos.json]]
 
 ## Conteúdo

@@ -1,0 +1,23 @@
+---
+tipo: indice
+area: referencias
+tags: [indice, area/referencias]
+atualizado: 2026-12-08
+---
+# Referências
+
+Voltar para [[Home]]. Posts de terceiros analisados para tirar a **estrutura**, nunca as frases, a música ou as imagens ([[Não copiar a referência]]). Cada nota registra o que foi visto, o que se aprendeu e o que não deu para conferir.
+
+| Referência | Formato | O que ficou | Peças |
+|---|---|---|---|
+| [[Referência Difback]] | Vídeo, 44 s | Ordem número → conta → dor → saída → chamada | L4-01 a L4-04 |
+| [[Referência Prometheus]] | Imagem 9:16 | Portfólio em série numerada, um projeto por post | L4-05 e L4-06 |
+| [[Referência Syntixx]] | Imagem 4:5 | Anúncio de oferta: marca, promessa, botão, rodapé | L4-07 |
+| [[Referência Squad (Waz)]] | Vídeo, 37 s | Uma ideia por batida, no pulso da trilha | L4-08 a L4-10 |
+
+## Como registrar uma referência nova
+
+1. Abrir o post no Chrome e anotar só o que foi visto (formato, duração, sequência).
+2. Separar estrutura de conteúdo, pelo método de [[19 Da referência ao original]].
+3. Criar a nota em `notas/referencias/` com o nome "Referência Marca" e acrescentar a linha aqui.
+4. Ligar a nota às peças feitas em [[Vídeos produzidos]].

@@ -6,11 +6,13 @@ atualizado: 2026-12-08
 ---
 # Vídeos produzidos
 
-Voltar para [[Home]]. Os vídeos são verticais 1080×1920, 30 fps, H.264 com áudio sintetizado e sem narração; a leva 5 tem também carrosséis 1080×1350. Cada vídeo tem uma nota com o player embutido. Nenhum foi publicado ainda; a publicação está em [[Roadmap e backlog]].
+Voltar para [[Home]]. Os vídeos de motion são verticais 1080×1920, 30 fps, H.264 com áudio sintetizado e sem narração; a leva 4 tem também três imagens e a leva 5, carrosséis 1080×1350. Cada vídeo tem uma nota com o player embutido. Nenhum foi publicado ainda; a publicação está em [[Roadmap e backlog]].
 
 ## Leva 5 · Dicas de marketing em três formatos (pacote de postagem)
 
-Cada tema tem Reels (18 s), Stories (2 telas de 8 s) e carrossel de feed (5 imagens 4:5), com legendas, texto alternativo e `calendario.csv` para 08 a 21/12/2026 em `examples/dicas-2026-12/`. O ZIP é gerado por `tools/motion-remotion/montar_pacote_dicas.py` em `examples/pacotes/` e fica fora do Git.
+Cada tema tem Reels (18 s), Stories (2 telas de 8 s) e carrossel de feed (5 imagens 4:5), com legendas, texto alternativo e `calendario.csv` (18 linhas, de 08 a 21/12/2026) e `LEIA-ME.txt` em `examples/dicas-2026-12/`. O ZIP `dicas-marketing-2026-12.zip` é gerado por `npm run render:dicas` (que chama `montar_pacote_dicas.py`) em `examples/pacotes/` e fica fora do Git.
+
+Antes de postar: os horários do calendário (09:00, 12:00 e 18:30) são um ponto de partida e as peças não levam @ nem logo. As duas pendências estão em [[Roadmap e backlog]].
 
 | Vídeo | Tema | Guias (conteúdo · estilo) |
 |---|---|---|
@@ -21,9 +23,22 @@ Cada tema tem Reels (18 s), Stories (2 telas de 8 s) e carrossel de feed (5 imag
 | [[L5-05 Vídeo toda semana pede rotina, não inspiração]] | Um caminho fixo · Revise antes de aprovar · Só sai o que foi aprovado. | [[17 Produção semanal com aprovação]] · [[36 Tipográfico e geométrico]] |
 | [[L5-06 Inspire-se na estrutura, não nas frases]] | Anote como o vídeo funciona · Troque o conteúdo · Não leve o que não é seu. | [[19 Da referência ao original]] · [[11 Um tema, quatro estilos]] |
 
-## Leva 4 · Comerciais da Pagguro Tech (24 s cada)
+## Leva 4 · Comerciais da Pagguro Tech
 
-Quatro comerciais em `examples/motion-remotion/pagguro/`: dor (a conta das horas), benefício (crescer sem inchar o time), demonstração (agente na rotina) e prova com formas de contratar. Estrutura dos guias [[10 Promocional vermelho e preto]], [[15 Comercial de produto]], [[32 Comercial de açaí]] e [[39 Prompts para comercial]]. Ainda sem nota por vídeo.
+Dez peças em `examples/motion-remotion/pagguro/`, em três modelos: comercial em cenas (24 s), anúncio de projeto e de oferta (imagem e vídeo de 18 s) e [[Tipografia cinética]] (23 a 26 s). Todas seguem as [[Regras de marca da Pagguro Tech]] e terminam em "Diagnóstico Parcial" gratuito. As análises dos modelos estão em [[Referências]]. Os comerciais 01 a 04 usam também a estrutura dos guias [[10 Promocional vermelho e preto]], [[15 Comercial de produto]], [[32 Comercial de açaí]] e [[39 Prompts para comercial]].
+
+| Peça | Formato | Tema | Modelo |
+|---|---|---|---|
+| [[L4-01 A conta das horas]] | Comercial, 24 s | Dor: quanto tempo o time gasta em rotina repetida, mostrado como uma conta. | [[Referência Difback]] |
+| [[L4-02 Crescer sem inchar o time]] | Comercial, 24 s | Benefício: atender mais sem contratar na mesma proporção. | [[Referência Difback]] |
+| [[L4-03 O agente na rotina]] | Comercial, 24 s | Demonstração: um agente assumindo uma tarefa repetida, passo a passo. | [[Referência Difback]] |
+| [[L4-04 Prova e como contratar]] | Comercial, 24 s | Prova com os números do site (9+ anos, 19.751 matérias, 1.519 fazendas), logos das empresas atendidas e as formas de contratar. | [[Referência Difback]] |
+| [[L4-05 Anúncio do projeto 01 (grupo de mídia)]] | Anúncio (imagem e vídeo), 18 s | Anúncio de projeto: 19.751 matérias com vídeo migradas, 96% sem falha. | [[Referência Prometheus]] |
+| [[L4-06 Anúncio do projeto 02 (plataforma do agro)]] | Anúncio (imagem e vídeo), 18 s | Anúncio de projeto: 1.519 fazendas em uma plataforma integrada ao SAP. | [[Referência Prometheus]] |
+| [[L4-07 Anúncio da oferta do diagnóstico]] | Anúncio (imagem e vídeo), 18 s | Oferta: "Descubra o que dá para automatizar primeiro", com o botão "Chamar no WhatsApp". | [[Referência Syntixx]] |
+| [[L4-08 Cinético da rotina]] | Cinético, 24 s | Tipografia cinética sobre rotina repetida que trava a entrega. | [[Referência Squad (Waz)]] |
+| [[L4-09 Cinético de crescer sem inchar]] | Cinético, 26 s | Tipografia cinética sobre crescer sem aumentar o time na mesma proporção. | [[Referência Squad (Waz)]] |
+| [[L4-10 Cinético da prova]] | Cinético, 23 s | Tipografia cinética com 9+ anos, 19.751 matérias, 1.519 fazendas e os logos das empresas atendidas. | [[Referência Squad (Waz)]] |
 
 ## Leva 3 · Marketing, orgânico e comunidade (18 s cada)
 
@@ -51,6 +66,18 @@ Quatro comerciais em `examples/motion-remotion/pagguro/`: dor (a conta das horas
 | Vídeo | Tema | Guia |
 |---|---|---|
 | [[L1-01 Anúncio ou conteúdo (quiques)]] | Só anúncios, só conteúdo e os dois juntos, contra uma linha de meta. | [[19 Da referência ao original]] |
+
+## Cortes de gravação
+
+Edição de vídeo gravado, sem [[Motion Remotion]].
+
+| Vídeo | Tema | Guias |
+|---|---|---|
+| [[C-01 Corte de 30 s da nutricionista]] | Anúncio de 108,7 s reduzido a 29,8 s, sem alterar falas. | [[08 Edit IA Pro]] · [[31 Modo Editor IA]] · [[18 FFmpeg compatibilidade (vigente)]] |
+
+## Pedidos da Central
+
+Vídeos feitos por pedido na [[Central]] ficam na branch `exec/central`, em `examples/pedidos/`, e aparecem no grupo "Pedidos" da própria Central. O primeiro foi um teste de 20 s ("Um cavalo com dor no pé", com o selo "Exemplo · personagem fictício"). Não têm nota por vídeo.
 
 ## Demo original
 

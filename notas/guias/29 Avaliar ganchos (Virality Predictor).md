@@ -11,6 +11,7 @@ tags: [guia, guia/pauta]
 > Comparar ganchos antes de gravar, conhecendo os limites da previsão. Exige: Roteiros ou ganchos escritos.
 
 - **Área:** Pesquisa e pauta, em [[Guias]]
+- **Usado em:** [[L5-01 Teste a abertura antes de postar]]
 - **Arquivos:** [[docs/guias/29-virality-predictor/GUIA.txt|GUIA.txt]] · [[docs/guias/29-virality-predictor/Guia_Virality_Predictor.pdf|Guia_Virality_Predictor.pdf]] · [[docs/guias/29-virality-predictor/PROMPT.txt|PROMPT.txt]]
 
 ## Conteúdo
