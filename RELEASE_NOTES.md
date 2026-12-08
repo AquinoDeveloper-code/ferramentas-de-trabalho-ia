@@ -1,9 +1,9 @@
-# v0.39.0 — Dashboard por conversa, estudo parcial
+# v0.40.0 — Story Loop original e teste de aberturas
 
-- Estudo parcial de dashboard por conversa: apenas capa e legenda acessadas; quinta imagem pendente.
-- Roteiro de briefing, prompt, PDF e seis registros fictícios próprios para planejar validação.
-- Não atribui ferramenta ou instruções ao carrossel não acessado. Nenhum dashboard executável ou API conectada.
-- Catálogo e pacotes passam a 50 grupos; demais ferramentas preservadas.
+- Estudo de Story Loop com vídeo acessado, frames inspecionados e transcrição automática.
+- Skill textual própria, independente da oferta do autor; exemplo de roteiro e plano de três aberturas.
+- Resumo científico conferido via Crossref, sem extrapolar curiosidade para retenção garantida.
+- Catálogo passa a 51 grupos. Novo ZIP da skill, sem instalação ou experimento de público realizado.
 
 
-Pendente obter a quinta imagem para completar a análise. Apenas documentos e dados fictícios próprios no pacote, sem mídia do Instagram.
+Material original sem mídia do Instagram ou transcrição integral. Não inclui a skill privada do autor, métricas ou promessa de desempenho.

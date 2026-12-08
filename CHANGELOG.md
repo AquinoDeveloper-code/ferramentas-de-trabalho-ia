@@ -1,5 +1,12 @@
 # Changelog
 
+## 08/12/2026 — v0.40.0
+
+- Estudo de Story Loop com vídeo acessado, frames inspecionados e transcrição automática.
+- Skill textual própria, independente da oferta do autor; exemplo de roteiro e plano de três aberturas.
+- Resumo científico conferido via Crossref, sem extrapolar curiosidade para retenção garantida.
+- Catálogo passa a 51 grupos. Novo ZIP da skill, sem instalação ou experimento de público realizado.
+
 ## 08/12/2026 — v0.39.0
 
 - Estudo parcial de dashboard por conversa: apenas capa e legenda acessadas; quinta imagem pendente.

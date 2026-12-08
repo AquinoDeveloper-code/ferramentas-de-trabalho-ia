@@ -2,7 +2,7 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
-Atualização **v0.39.0 · 08/12/2026**: [Dashboard por conversa](docs/guias/50-dashboard-por-conversa/README.md), estudo parcial e briefing próprio. [Histórico](CHANGELOG.md).
+Atualização **v0.40.0 · 08/12/2026**: [Story Loop original](tools/story-loop-original/README.md) e [estudo de roteiros](docs/guias/51-story-loop-roteiros/README.md). [Histórico](CHANGELOG.md).
 
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
@@ -18,7 +18,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Editor de capas](tools/editor-de-capas/README.md) | Foto, textos, cores, profundidade e PNG |
 | [Vídeos com Remotion](tools/motion-remotion/README.md) | Prévia, configuração e renderização MP4 |
 | [NPC Memory Lab](tools/npc-memory-lab/README.md) | Memória, relações e encontros persistentes |
-| [Catálogo de guias](docs/guias/README.md) | 50 grupos de estudos com PDF, TXT e prompts |
+| [Catálogo de guias](docs/guias/README.md) | 51 grupos de estudos com PDF, TXT e prompts |
 | [Biblioteca de prompts](docs/prompts/README.md) | Pedidos por assunto e ferramenta |
 | [Arquitetura e integração](docs/wiki/Arquitetura.md) | O que se conecta hoje e o que ainda é proposta |
 | [Estado e limitações](docs/wiki/Estado.md) | Entregue, testado e pendente |
@@ -60,6 +60,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Equipe de agentes](docs/wiki/Equipe-Agentes-Empresa.md) | Ciclos, aprovação e piloto independente |
 | [Influenciadora Buzzy MCP](docs/wiki/Influenciadora-Buzzy-MCP.md) | Referência visual, conexão e clipes em lote |
 | [Dashboard por conversa](docs/wiki/Dashboard-Conversa.md) | Estudo parcial, briefing e dados fictícios |
+| [Roteiros e aberturas](docs/wiki/Story-Loop-Roteiros.md) | Skill original, revisão e comparação exploratória |
 | [Atualizações](docs/wiki/Atualizacoes.md) | Novidades por versão |
 | [Perguntas frequentes](docs/wiki/FAQ.md) | Conta, internet, chaves, custos e privacidade |
 | [Downloads](downloads/README.md) | Pacotes locais e geração de ZIPs |
@@ -70,6 +71,7 @@ Essas páginas vivem no próprio Git: os links funcionam no GitHub e depois do d
 
 | Projeto | Uso | Requisito para começar | Estado |
 |---|---|---|---|
+| [Story Loop original](tools/story-loop-original/) | Revisar roteiros e propor aberturas | Assistente que aceite instruções ou documentos | Skill textual; sem experimento de retenção |
 | [URL Research Lab](tools/url-research-lab/) | Estudar URLs e vídeos; gerar passo a passo e ZIP | Python 3.10+; FFmpeg/Whisper e chave de IA opcionais | CLI utilizável; integrações e limites no manual |
 | [Editor de capas](tools/editor-de-capas/) | Montar capas com foto e texto | Navegador; abrir `index.html` | MVP local; sem geração IA ou recorte automático |
 | [Motion Remotion](tools/motion-remotion/) | Produzir vídeos com código | Node/npm; instalar dependências | Demonstração de 15 s renderizada |

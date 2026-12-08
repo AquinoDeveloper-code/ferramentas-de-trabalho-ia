@@ -4,6 +4,7 @@
 
 | Entrega | Disponível | Validação | Pendente |
 |---|---|---|---|
+| Story Loop original | Skill textual, exemplo e plano de comparação | Documentos conferidos; sem resultados inventados | Instalação em cliente e teste de eficácia com público |
 | URL Research Lab | CLI, evidências, frames, PDF/ZIP e PR opcional | 8 testes, FFmpeg e coleta HTTP/PDF reais | IA, Whisper e PR reais não executados de ponta a ponta nesta entrega |
 | Editor de capas | Foto, texto, recorte fornecido, PNG e configurações | Sintaxe | Teste interativo completo; IA e recorte automático |
 | Remotion | Projeto e demo original de 15 s | MP4 renderizado, frames conferidos e arquivo decodificado | Novos estilos dos guias e edição de gravações reais |
