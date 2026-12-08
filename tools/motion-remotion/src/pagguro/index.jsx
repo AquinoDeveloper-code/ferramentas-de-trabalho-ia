@@ -3,7 +3,11 @@ import React from 'react';
 import {AbsoluteFill, Audio, staticFile, useCurrentFrame, delayRender, continueRender} from 'remotion';
 import {Grao} from '../marketing/comum';
 import {Fundo} from './comum';
-import {pecas, Roteiro, FRAMES} from './pecas';
+import {pecas as videos, Roteiro, FRAMES} from './pecas';
+import {Projeto, Oferta} from './imagens';
+
+// As imagens entram como composições de 1080×1920; a oferta 4:5 é exportada com --height=1350.
+const pecas = [...videos, {id: 'Pagguro-img-projeto', imagem: 'projeto'}, {id: 'Pagguro-img-oferta', imagem: 'oferta'}];
 
 // Fontes do site (Space Grotesk + Inter) pelo mesmo endereço que ele usa. Sem rede, cai na MotionSans.
 if (typeof document !== 'undefined') {
@@ -20,6 +24,7 @@ if (typeof document !== 'undefined') {
 export {pecas, FRAMES};
 export const Pagguro = ({id}) => {
   const f = useCurrentFrame();
-  const {cenas} = pecas.find((p) => p.id === id);
+  const {cenas, imagem} = pecas.find((p) => p.id === id);
+  if (imagem) return imagem === 'oferta' ? <Oferta /> : <Projeto n={f} />;
   return <AbsoluteFill><Fundo f={f} /><Roteiro f={f} cenas={cenas} /><Grao o={.035} /><Audio src={staticFile('trilha-pagguro.wav')} volume={.55} /></AbsoluteFill>;
 };
