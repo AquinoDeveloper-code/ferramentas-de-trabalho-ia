@@ -1,5 +1,11 @@
 # Changelog
 
+## 08/12/2026 — v0.35.0
+
+- Guia Outliers com identificação visual e documentação do projeto conferida.
+- Explica score por mediana, limites da amostra e truncamento de transcrição documentado.
+- Catálogo e pacotes passam a quarenta e sete grupos; sem instalação ou pesquisa YouTube executada.
+
 ## 08/12/2026 — v0.34.0
 
 - Guia de ferramentas por etapa e CSV com vinte nomes observados na referência visual.

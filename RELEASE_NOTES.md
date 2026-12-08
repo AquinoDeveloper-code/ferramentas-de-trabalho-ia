@@ -1,5 +1,5 @@
-# v0.34.0 — Ferramentas de vídeo por etapa
+# v0.35.0 — Outliers YouTube
 
-Guia original e CSV com vinte nomes visuais citados no Reel DgqWDLrp4LW, acessado e amostrado. Áudio não analisado; versões, preços e recursos não conferidos individualmente.
+Guia de avaliação, instalação documentada e interpretação de score por mediana. Reel DgDaMhoB09k acessado e amostrado visualmente; áudio não analisado. READMEs oficiais conferidos, incluindo limite de transcrição.
 
-README, wiki, catálogo e ZIPs passam a quarenta e seis grupos. Sem instalação, contratação ou geração; mídia externa não redistribuída.
+README, wiki, catálogo e ZIPs passam a quarenta e sete grupos. Sem instalação, chave, pesquisa ou vídeo gerado.

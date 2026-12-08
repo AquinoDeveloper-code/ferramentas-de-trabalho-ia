@@ -38,6 +38,7 @@
 | Resumir vídeos e estudar com evidências | [Resumo e perguntas](Resumo-Chat-Video.md) |
 | Escolher uma estrutura de episódio | [Três formatos narrativos](Tres-Formatos-Narrativos.md) |
 | Escolher ferramentas para cada etapa do vídeo | [Ferramentas por etapa](Ferramentas-Video-Etapas.md) |
+| Avaliar vídeos acima da mediana | [Outliers YouTube](Outliers-YouTube.md) |
 | Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
 | Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
 | Analisar cenas de uma referência | [Watch e análise visual](Analise-de-Video.md) |
