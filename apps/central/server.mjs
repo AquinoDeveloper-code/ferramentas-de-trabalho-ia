@@ -1,10 +1,11 @@
-// Central: uma interface só para pedir, assistir/aprovar e consultar os guias.
+// Central: uma interface só para pedir, assistir/aprovar, consultar os guias e ver o catálogo de tudo o que foi criado.
 // Sem dependências. Não executa nada: os pedidos ficam em fila (dados/pedidos.json).
 // Variáveis: PORT (padrão 8765), CENTRAL_VIDEOS_EXTRA (pastas extras de MP4, separadas por ":").
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(AQUI, '..', '..');
@@ -22,6 +23,27 @@ const txt = (v, max) => String(v ?? '').replace(/[\u0000-\u0008\u000b-\u001f]/g,
 function titulo(arquivo) {
   const t = path.basename(arquivo).replace(/\.(mp4|png)$/, '').replace(/^\d+[-_]/, '').replace(/[-_]+/g, ' ');
   return t.charAt(0).toUpperCase() + t.slice(1);
+}
+
+// Data de criação: a do primeiro commit que adicionou o arquivo (a data do disco muda a cada troca de branch).
+// Arquivo ainda sem commit usa a data do disco. Só leitura do histórico; refeito no máximo uma vez por minuto.
+let datas = { em: 0, mapa: new Map() };
+function criadoEm(arquivo) {
+  if (Date.now() - datas.em > 60000) {
+    const mapa = new Map();
+    try {
+      const saida = execFileSync('git', ['-c', 'core.quotepath=false', 'log', '--diff-filter=A', '--name-only', '--format=%x00%aI', '--', 'examples'], { cwd: REPO, encoding: 'utf8', maxBuffer: 32 * 1048576 });
+      for (const bloco of saida.split('\0')) {
+        const [data, ...arqs] = bloco.split('\n').map((l) => l.trim()).filter(Boolean);
+        arqs.forEach((a) => mapa.set(a, data)); // o log vem do mais novo para o mais antigo: fica a primeira vez
+      }
+    } catch { /* sem git: fica a data do disco */ }
+    datas = { em: Date.now(), mapa };
+  }
+  const git = datas.mapa.get(path.relative(REPO, arquivo).split(path.sep).join('/'));
+  if (git) return { criado: git, fonte: 'commit' };
+  const st = fs.statSync(arquivo);
+  return { criado: new Date(Math.min(st.birthtimeMs || st.mtimeMs, st.mtimeMs)).toISOString(), fonte: 'arquivo' };
 }
 
 function videos() {
@@ -45,7 +67,7 @@ function videos() {
           }
           if (vistos.has(chave)) continue; vistos.add(chave);
           const rel = path.relative(raiz, p).split(path.sep).map(encodeURIComponent).join('/');
-          lista.push({ id: chave, tipo: imagem ? 'imagem' : 'video', titulo: nome, grupo: GRUPOS[pasta] || pasta, url: `/v/${i}/${rel}`, mb: +(fs.statSync(p).size / 1048576).toFixed(1) });
+          lista.push({ id: chave, tipo: imagem ? 'imagem' : 'video', titulo: nome, grupo: GRUPOS[pasta] || pasta, url: `/v/${i}/${rel}`, mb: +(fs.statSync(p).size / 1048576).toFixed(1), ...criadoEm(p) });
         }
       }
     };

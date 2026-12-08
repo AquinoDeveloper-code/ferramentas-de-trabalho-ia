@@ -87,6 +87,14 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--painel);border:1
 .opcao[aria-selected=true]{border-color:var(--acento)}
 #aviso{position:fixed;left:50%;bottom:calc(var(--nav) + 18px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--texto);color:var(--fundo);border-radius:999px;padding:10px 18px;font-weight:700;font-size:14px;z-index:20;max-width:90vw;text-align:center}
 #aviso[hidden]{display:none}
+#grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+#grade h2{grid-column:1/-1;font-size:14px;color:var(--fraco);margin:12px 0 0;font-weight:600}
+.peca{background:var(--painel);border:1px solid var(--linha);border-radius:14px;overflow:hidden;text-align:left;padding:0;color:var(--texto);display:flex;flex-direction:column}
+.peca .mini{aspect-ratio:9/16;background:#000;width:100%;object-fit:cover;display:block}
+.peca b{display:block;font-size:14px;padding:9px 10px 2px;line-height:1.25}
+.peca span{display:block;font-size:12px;color:var(--fraco);padding:0 10px 2px}
+.peca span:last-child{padding-bottom:10px}
+#folha video,#folha img.ver{display:block;max-height:52dvh;max-width:100%;margin:0 auto 12px;border-radius:12px;background:#000}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -110,6 +118,15 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--painel);border:1
     <div id="feed"></div>
   </section>
 
+  <section class="tela" id="catalogo" hidden>
+    <h1>Catálogo</h1>
+    <p class="sub" id="resumoCat"></p>
+    <input class="campo" id="buscaCat" type="search" placeholder="Buscar pelo nome…">
+    <div class="chips" id="ordemCat"></div>
+    <div class="chips" id="gruposCat"></div>
+    <div id="grade"></div>
+  </section>
+
   <section class="tela" id="guias" hidden>
     <h1>Guias</h1>
     <p class="sub">Procure um guia e use como estilo do seu pedido.</p>
@@ -128,6 +145,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--painel);border:1
 <nav id="nav">
   <button data-tela="pedir"><i></i>Pedir</button>
   <button data-tela="assistir"><i></i>Assistir</button>
+  <button data-tela="catalogo"><i></i>Catálogo</button>
   <button data-tela="guias"><i></i>Guias</button>
   <button data-tela="pedidos"><i></i><span>Pedidos<em class="conta" id="conta" hidden></em></span></button>
 </nav>
@@ -190,7 +208,7 @@ function folha(titulo, opcoes, atual, escolher, livre) {
   // Foco no mesmo toque que abriu a folha, senão o iOS não abre o teclado.
   if (livre && !opcoes.length) f.querySelector('input').focus();
 }
-$('veu').onclick = (e) => { if (e.target === $('veu')) $('veu').hidden = true; };
+$('veu').onclick = (e) => { if (e.target === $('veu')) { $('veu').hidden = true; $('folha').querySelectorAll('video').forEach((v) => v.pause()); } };
 
 /* Pedir */
 const tipoAtual = () => TIPOS.find((t) => t.v === P.tipo) || TIPOS[0];
@@ -301,6 +319,45 @@ pintaAssistir.manter = (id) => {
   const feed = $('feed'); const pos = feed.scrollTop; pintaAssistir(); feed.scrollTop = pos; pintaPedidos();
 };
 
+/* Catálogo: tudo o que foi criado, com data */
+let ordemCat = 'novos', grupoCat = 'Todos';
+const dia = (iso) => new Date(iso).toLocaleDateString('pt-BR', { day: '2-digit', month: 'long', year: 'numeric' });
+const hora = (iso) => new Date(iso).toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+const miniaturas = new IntersectionObserver((es) => es.forEach((i) => { if (i.isIntersecting) { i.target.src = i.target.dataset.src; miniaturas.unobserve(i.target); } }), { rootMargin: '300px' });
+function pintaCatalogo() {
+  const chips = (onde, itens, atual, escolhe) => $(onde).replaceChildren(...itens.map(([v, r]) => { const b = el('button', { className: 'chip', textContent: r }); b.setAttribute('aria-pressed', v === atual); b.onclick = () => { escolhe(v); pintaCatalogo(); }; return b; }));
+  chips('ordemCat', [['novos', 'Mais novos'], ['antigos', 'Mais antigos'], ['nome', 'Por nome']], ordemCat, (v) => (ordemCat = v));
+  chips('gruposCat', ['Todos', ...new Set(E.videos.map((v) => v.grupo))].map((g) => [g, g]), grupoCat, (v) => (grupoCat = v));
+  const q = $('buscaCat').value.trim().toLowerCase();
+  const lista = E.videos.filter((v) => (grupoCat === 'Todos' || v.grupo === grupoCat) && (!q || (v.titulo + ' ' + v.grupo).toLowerCase().includes(q)))
+    .sort((a, b) => ordemCat === 'nome' ? a.titulo.localeCompare(b.titulo) : (ordemCat === 'novos' ? -1 : 1) * (a.criado || '').localeCompare(b.criado || ''));
+  const nv = lista.filter((v) => v.tipo === 'video').length;
+  $('resumoCat').textContent = `${nv} vídeos e ${lista.length - nv} imagens. Toque em uma peça para abrir.`;
+  miniaturas.disconnect();
+  const nos = []; let ultimo = '';
+  lista.forEach((v) => {
+    if (ordemCat !== 'nome' && dia(v.criado) !== ultimo) { ultimo = dia(v.criado); nos.push(el('h2', { textContent: 'Criado em ' + ultimo })); }
+    const mini = v.tipo === 'imagem' ? el('img', { className: 'mini', alt: '', loading: 'lazy', src: v.url }) : el('video', { className: 'mini', muted: true, preload: 'metadata', playsInline: true });
+    if (v.tipo === 'video') { mini.dataset.src = v.url + '#t=1.5'; miniaturas.observe(mini); }
+    const fb = E.feedback[v.id]?.estado;
+    const b = el('button', { className: 'peca' }, mini, el('b', { textContent: v.titulo }), el('span', { textContent: v.grupo }),
+      el('span', { textContent: `${ordemCat === 'nome' ? new Date(v.criado).toLocaleDateString('pt-BR') + ' ' : ''}${hora(v.criado)} · ${v.mb} MB${fb ? ' · ' + (fb === 'aprovado' ? 'aprovado' : 'refazer') : ''}` }));
+    b.onclick = () => abrePeca(v);
+    nos.push(b);
+  });
+  $('grade').replaceChildren(...(nos.length ? nos : [el('p', { className: 'vazio', textContent: 'Nada encontrado.' })]));
+}
+function abrePeca(v) {
+  folha(v.titulo, [], '', () => {});
+  const f = $('folha'); const link = location.origin + v.url;
+  const copia = el('button', { className: 'btn', textContent: 'Copiar link' });
+  copia.onclick = async () => { try { await navigator.clipboard.writeText(link); aviso('Link copiado'); } catch { aviso('Não deu para copiar'); } };
+  f.append(v.tipo === 'imagem' ? el('img', { className: 'ver', src: v.url, alt: v.titulo }) : el('video', { src: v.url, controls: true, autoplay: true, playsInline: true }),
+    el('p', { className: 'sub', textContent: `${v.grupo} · criado em ${dia(v.criado)} às ${hora(v.criado)} (${v.fonte === 'commit' ? 'data do primeiro commit' : 'data do arquivo, ainda sem commit'}) · ${v.mb} MB` }),
+    el('div', { className: 'dupla' }, copia, el('a', { className: 'btn forte', href: v.url, download: '', textContent: 'Baixar', style: 'text-decoration:none;text-align:center' })));
+}
+$('buscaCat').oninput = pintaCatalogo;
+
 /* Guias */
 let area = 'todas';
 const AREAS = { motion: 'Motion', edicao: 'Edição', agentes: 'Agentes', pauta: 'Pauta', assets: 'Assets', producao: 'Produção', referencia: 'Referência', whatsapp: 'WhatsApp', mac: 'Mac' };
@@ -338,6 +395,7 @@ function ir(tela) {
   document.querySelectorAll('#nav button').forEach((b) => b.setAttribute('aria-current', b.dataset.tela === tela));
   document.querySelectorAll('video').forEach((v) => v.pause());
   if (tela === 'assistir') pintaAssistir();
+  if (tela === 'catalogo') pintaCatalogo();
   history.replaceState(null, '', '#' + tela);
 }
 document.querySelectorAll('#nav button').forEach((b) => (b.onclick = () => ir(b.dataset.tela)));
@@ -346,7 +404,7 @@ document.querySelectorAll('#nav button').forEach((b) => (b.onclick = () => ir(b.
   pintaPedir();
   try { E = await api('/api/estado'); } catch { aviso('Sem conexão com a Central'); }
   pintaPedir(); pintaGuias(); pintaPedidos();
-  const inicio = location.hash.slice(1); ir(['pedir', 'assistir', 'guias', 'pedidos'].includes(inicio) ? inicio : 'pedir');
+  const inicio = location.hash.slice(1); ir(['pedir', 'assistir', 'catalogo', 'guias', 'pedidos'].includes(inicio) ? inicio : 'pedir');
 })();
 </script>
 </body>
