@@ -46,3 +46,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [42-cinco-repos-agentes](./42-cinco-repos-agentes/)
 - [43-find-skills](./43-find-skills/)
 - [44-resumo-chat-video](./44-resumo-chat-video/)
+- [45-tres-formatos-narrativos](./45-tres-formatos-narrativos/)

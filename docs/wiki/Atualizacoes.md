@@ -2,6 +2,12 @@
 
 [Wiki inicial](../../README.md)
 
+## 08/12/2026 — v0.33.0
+
+- Guia de três formatos narrativos, baseado na legenda, com propostas próprias para tecnologia.
+- Inclui piloto original e critérios de evidência, sem validar cifras dos canais.
+- Catálogo e pacotes passam a quarenta e cinco grupos; sem episódio novo ou pesquisa de mercado.
+
 ## 07/12/2026 — v0.32.0
 
 - Guia de resumo e perguntas com timestamps, com referência audiovisual acessada e amostrada.

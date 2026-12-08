@@ -1,6 +1,6 @@
 # Guias e referências
 
-Quarenta e quatro grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+Quarenta e cinco grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -46,3 +46,4 @@ Quarenta e quatro grupos de análises e instruções próprias. Confira a base d
 - [42 - Cinco repositorios agentes](./42-cinco-repos-agentes/README.md)
 - [43 - Find Skills](./43-find-skills/README.md)
 - [44 - Resumo e perguntas sobre video](./44-resumo-chat-video/README.md)
+- [45 - Tres formatos narrativos](./45-tres-formatos-narrativos/README.md)

@@ -36,6 +36,7 @@
 | Escolher ferramentas por tarefa | [Cinco repositórios](Cinco-Repos-Agentes.md) |
 | Encontrar e avaliar uma skill | [Find-skills](Find-Skills.md) |
 | Resumir vídeos e estudar com evidências | [Resumo e perguntas](Resumo-Chat-Video.md) |
+| Escolher uma estrutura de episódio | [Três formatos narrativos](Tres-Formatos-Narrativos.md) |
 | Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
 | Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
 | Analisar cenas de uma referência | [Watch e análise visual](Analise-de-Video.md) |
