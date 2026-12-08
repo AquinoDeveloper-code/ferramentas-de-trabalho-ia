@@ -175,7 +175,8 @@ function folha(titulo, opcoes, atual, escolher, livre) {
     const inp = el('input', { className: 'campo', type: 'text', autocomplete: 'off', placeholder: livre, value: opcoes.some((o) => o.v === atual) ? '' : atual, enterKeyHint: 'done' });
     const ok = el('button', { className: 'btn forte', textContent: 'Usar', style: 'margin-bottom:14px' });
     const usa = () => { if (inp.value.trim()) { escolher(inp.value.trim()); fecha(); } };
-    ok.onclick = usa; inp.onkeydown = (e) => e.key === 'Enter' && usa();
+    ok.onclick = usa; // Com chaves: um onkeydown que devolve false cancela a tecla e nada é digitado.
+    inp.onkeydown = (e) => { if (e.key === 'Enter') usa(); };
     f.append(inp, ok);
   }
   // Com campo de texto, a folha fica no topo: no iPhone o teclado cobre o que está embaixo.
