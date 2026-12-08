@@ -5,12 +5,15 @@ import {Grao} from '../marketing/comum';
 import {Fundo} from './comum';
 import {pecas as videos, Roteiro, FRAMES} from './pecas';
 import {Projeto, Oferta} from './imagens';
+import {cineticos, Cinetico} from './cinetico';
 
 // As imagens entram como composições de 1080×1920; a oferta 4:5 é exportada com --height=1350.
 const ANUNCIO = 540; // 18 s
 const pecas = [...videos, {id: 'Pagguro-img-projeto', imagem: 'projeto'}, {id: 'Pagguro-img-oferta', imagem: 'oferta'},
   // Os mesmos anúncios em vídeo vertical, com entrada animada.
-  {id: 'Pagguro-anuncio-projeto-01', anuncio: 'projeto', n: 0, frames: ANUNCIO}, {id: 'Pagguro-anuncio-projeto-02', anuncio: 'projeto', n: 1, frames: ANUNCIO}, {id: 'Pagguro-anuncio-oferta', anuncio: 'oferta', frames: ANUNCIO}];
+  {id: 'Pagguro-anuncio-projeto-01', anuncio: 'projeto', n: 0, frames: ANUNCIO}, {id: 'Pagguro-anuncio-projeto-02', anuncio: 'projeto', n: 1, frames: ANUNCIO}, {id: 'Pagguro-anuncio-oferta', anuncio: 'oferta', frames: ANUNCIO},
+  // Tipografia cinética (uma ideia por batida).
+  ...cineticos];
 
 // Fontes do site (Space Grotesk + Inter) pelo mesmo endereço que ele usa. Sem rede, cai na MotionSans.
 if (typeof document !== 'undefined') {
@@ -27,7 +30,8 @@ if (typeof document !== 'undefined') {
 export {pecas, FRAMES};
 export const Pagguro = ({id}) => {
   const f = useCurrentFrame();
-  const {cenas, imagem, anuncio, n} = pecas.find((p) => p.id === id);
+  const {cenas, imagem, anuncio, n, batidas, frames} = pecas.find((p) => p.id === id);
+  if (batidas) return <AbsoluteFill><Cinetico f={f} batidas={batidas} /><Audio src={staticFile('trilha-pagguro-cinetico.wav')} volume={(t) => .6 * Math.min(1, (frames - t) / 30)} /></AbsoluteFill>;
   if (anuncio) return <AbsoluteFill>{anuncio === 'oferta' ? <Oferta a={f} /> : <Projeto n={n} a={f} />}<Audio src={staticFile('trilha-pagguro.wav')} volume={(t) => .55 * Math.min(1, (ANUNCIO - t) / 30)} /></AbsoluteFill>;
   if (imagem) return imagem === 'oferta' ? <Oferta /> : <Projeto n={f} />;
   return <AbsoluteFill><Fundo f={f} /><Roteiro f={f} cenas={cenas} /><Grao o={.035} /><Audio src={staticFile('trilha-pagguro.wav')} volume={.55} /></AbsoluteFill>;
