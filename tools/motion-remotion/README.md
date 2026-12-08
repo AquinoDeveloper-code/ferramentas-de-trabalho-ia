@@ -78,3 +78,11 @@ Quatro comerciais verticais de 24 s (`src/pagguro/`), no modelo de anúncio "nú
 - Todo texto de produto e todo número de prova vêm do site. Contas e telas ilustrativas levam o selo "Exemplo", "Ilustração" ou "Dados de demonstração".
 - As fontes são carregadas do Google Fonts no render; sem rede, o vídeo sai na MotionSans.
 - Guias usados: 10 (motion promocional), 15 e 32 (estrutura de comercial), 39 (briefing sem fato inventado) e 19 (da referência ao original).
+
+## Dicas de marketing em três formatos (pacote de postagem)
+
+Seis dicas (`src/dicas/dados.json`), cada uma em Reels (18 s), Stories (2 telas de 8 s, com espaço para sticker) e carrossel de feed (5 imagens 1080×1350). O conteúdo vem dos guias 02, 17, 19, 29, 31 e 33; cada dica usa a paleta de um guia de estilo (09, 10, 11, 12, 27 e 36).
+
+- Renderizar e empacotar: `npm run render:dicas` (render em `output/dicas/`, pacote em `examples/dicas-2026-12/`).
+- `montar_pacote_dicas.py` gera as legendas, o texto alternativo, as sugestões de sticker, o `calendario.csv` e o ZIP em `examples/pacotes/` (fora do Git).
+- Para outra quinzena, troque as datas no início de `montar_pacote_dicas.py`.

@@ -2,11 +2,28 @@
 tipo: indice
 area: videos
 tags: [indice, area/videos]
-atualizado: 2026-12-07
+atualizado: 2026-12-08
 ---
 # Vídeos produzidos
 
-Voltar para [[Home]]. Todos são verticais 1080×1920, 30 fps, H.264 com áudio sintetizado e sem narração. Cada vídeo tem uma nota com o player embutido. Nenhum foi publicado ainda; a publicação está em [[Roadmap e backlog]].
+Voltar para [[Home]]. Os vídeos são verticais 1080×1920, 30 fps, H.264 com áudio sintetizado e sem narração; a leva 5 tem também carrosséis 1080×1350. Cada vídeo tem uma nota com o player embutido. Nenhum foi publicado ainda; a publicação está em [[Roadmap e backlog]].
+
+## Leva 5 · Dicas de marketing em três formatos (pacote de postagem)
+
+Cada tema tem Reels (18 s), Stories (2 telas de 8 s) e carrossel de feed (5 imagens 4:5), com legendas, texto alternativo e `calendario.csv` para 08 a 21/12/2026 em `examples/dicas-2026-12/`. O ZIP é gerado por `tools/motion-remotion/montar_pacote_dicas.py` em `examples/pacotes/` e fica fora do Git.
+
+| Vídeo | Tema | Guias (conteúdo · estilo) |
+|---|---|---|
+| [[L5-01 Teste a abertura antes de postar]] | Grave duas aberturas · Compare do mesmo jeito · Nota não é promessa. | [[29 Avaliar ganchos (Virality Predictor)]] · [[10 Promocional vermelho e preto]] |
+| [[L5-02 Stories em três telas, uma ideia só]] | Tela 1: abertura · Tela 2: desenvolvimento · Tela 3: convite. | [[33 Sessenta Stories planejados]] · [[27 Do storyboard ao motion de interface]] |
+| [[L5-03 Corte o vídeo sem mudar o que foi dito]] | Transcreva e revise · Liste os cortes com motivo · Assista às junções. | [[31 Modo Editor IA]] · [[12 Antes e depois]] |
+| [[L5-04 Sua próxima pauta já foi perguntada por alguém]] | Procure conversas recentes · Anote a fonte · Popular não é demanda. | [[02 Tendências dos últimos 30 dias]] · [[09 Azul e branco]] |
+| [[L5-05 Vídeo toda semana pede rotina, não inspiração]] | Um caminho fixo · Revise antes de aprovar · Só sai o que foi aprovado. | [[17 Produção semanal com aprovação]] · [[36 Tipográfico e geométrico]] |
+| [[L5-06 Inspire-se na estrutura, não nas frases]] | Anote como o vídeo funciona · Troque o conteúdo · Não leve o que não é seu. | [[19 Da referência ao original]] · [[11 Um tema, quatro estilos]] |
+
+## Leva 4 · Comerciais da Pagguro Tech (24 s cada)
+
+Quatro comerciais em `examples/motion-remotion/pagguro/`: dor (a conta das horas), benefício (crescer sem inchar o time), demonstração (agente na rotina) e prova com formas de contratar. Estrutura dos guias [[10 Promocional vermelho e preto]], [[15 Comercial de produto]], [[32 Comercial de açaí]] e [[39 Prompts para comercial]]. Ainda sem nota por vídeo.
 
 ## Leva 3 · Marketing, orgânico e comunidade (18 s cada)
 

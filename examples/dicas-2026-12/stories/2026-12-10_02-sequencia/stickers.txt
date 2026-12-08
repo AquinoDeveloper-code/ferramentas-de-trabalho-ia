@@ -1,0 +1,12 @@
+STORIES · Stories em três telas, uma ideia só
+Data sugerida: 2026-12-10 às 09:00
+
+STICKERS (coloque no espaço vazio abaixo da seta)
+- Tela 1: enquete.
+  Pergunta: Seus Stories de hoje contam uma ideia só?
+  Opções: Uma ideia / Vários assuntos
+- Tela 2: Caixinha de perguntas: “Qual tema você quer ver em três telas?”
+  Alternativa: sticker de link para o Reel do dia.
+
+TEXTO ALTERNATIVO
+Duas telas de Stories com texto. A primeira pergunta “Seus Stories de hoje contam uma ideia só?”. A segunda resume: abertura: uma pergunta; desenvolvimento: o porquê; convite: peça uma resposta.

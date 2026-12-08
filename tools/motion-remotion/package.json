@@ -7,7 +7,8 @@
     "render": "remotion render src/index.jsx MotionMVP output/mvp.mp4 --codec=h264 --pixel-format=yuv420p",
     "render:nichos": "sh render-nichos.sh",
     "render:marketing": "sh render-marketing.sh",
-    "render:pagguro": "sh render-pagguro.sh"
+    "render:pagguro": "sh render-pagguro.sh",
+    "render:dicas": "bash render-dicas.sh && python3 montar_pacote_dicas.py"
   },
   "dependencies": {
     "@remotion/cli": "4.0.543",

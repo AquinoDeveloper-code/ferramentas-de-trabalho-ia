@@ -1,0 +1,12 @@
+STORIES · Teste a abertura antes de postar
+Data sugerida: 2026-12-08 às 09:00
+
+STICKERS (coloque no espaço vazio abaixo da seta)
+- Tela 1: enquete.
+  Pergunta: Você testa mais de uma abertura antes de postar?
+  Opções: Sempre testo / Nunca testei
+- Tela 2: Caixinha de perguntas: “Me conta o tema do seu próximo vídeo”
+  Alternativa: sticker de link para o Reel do dia.
+
+TEXTO ALTERNATIVO
+Duas telas de Stories com texto. A primeira pergunta “Você testa mais de uma abertura antes de postar?”. A segunda resume: grave duas aberturas; compare do mesmo jeito; trate a nota como hipótese.

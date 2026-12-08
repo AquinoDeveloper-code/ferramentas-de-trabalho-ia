@@ -11,7 +11,7 @@ const REPO = path.resolve(AQUI, '..', '..');
 const PORT = Number(process.env.PORT || 8765);
 const DADOS = path.join(AQUI, 'dados');
 const RAIZES = [path.join(REPO, 'examples'), ...(process.env.CENTRAL_VIDEOS_EXTRA || '').split(':').filter(Boolean).map((p) => path.resolve(p))];
-const GRUPOS = { pagguro: 'Paggurotech', cortes: 'Cortes', marketing: 'Marketing e comunidade', nichos: 'Nichos de canal sem rosto', 'motion-remotion': 'Motion', serve: 'Motion', examples: 'Outros' };
+const GRUPOS = { 'dicas-reels': 'Dicas · Reels', 'dicas-stories': 'Dicas · Stories', pagguro: 'Paggurotech', cortes: 'Cortes', marketing: 'Marketing e comunidade', nichos: 'Nichos de canal sem rosto', 'motion-remotion': 'Motion', serve: 'Motion', examples: 'Outros' };
 const MAX_PEDIDOS = 300;
 fs.mkdirSync(DADOS, { recursive: true });
 
@@ -33,18 +33,30 @@ function videos() {
         const p = path.join(dir, it.name);
         if (it.isDirectory()) anda(p);
         else if (it.name.endsWith('.mp4') && it.name !== 'mvp.mp4') {
-          const pasta = path.basename(path.dirname(p));
+          let pasta = path.basename(path.dirname(p));
           const chave = pasta + '/' + it.name;
+          let nome = titulo(it.name);
+          // Pacotes de dicas: examples/dicas-AAAA-MM/<formato>/<data>_<n>-<tema>/arquivo.mp4
+          const partes = path.relative(raiz, p).split(path.sep);
+          if (partes[0].startsWith('dicas-')) {
+            nome = titulo(pasta.replace(/^[\d-]+_/, '') + '.mp4') + (partes[1] === 'stories' ? ' · ' + titulo(it.name).toLowerCase() : '') + ' (' + pasta.slice(8, 10) + '/' + pasta.slice(5, 7) + ')';
+            pasta = 'dicas-' + partes[1];
+          }
           if (vistos.has(chave)) continue; vistos.add(chave);
           const rel = path.relative(raiz, p).split(path.sep).map(encodeURIComponent).join('/');
-          lista.push({ id: chave, titulo: titulo(it.name), grupo: GRUPOS[pasta] || pasta, url: `/v/${i}/${rel}`, mb: +(fs.statSync(p).size / 1048576).toFixed(1) });
+          lista.push({ id: chave, titulo: nome, grupo: GRUPOS[pasta] || pasta, url: `/v/${i}/${rel}`, mb: +(fs.statSync(p).size / 1048576).toFixed(1) });
         }
       }
     };
     anda(raiz);
   });
-  const ordem = ['Paggurotech', 'Cortes', 'Marketing e comunidade', 'Nichos de canal sem rosto', 'Motion'];
+  const ordem = ['Dicas · Reels', 'Dicas · Stories', 'Paggurotech', 'Cortes', 'Marketing e comunidade', 'Nichos de canal sem rosto', 'Motion'];
   return lista.sort((a, b) => (ordem.indexOf(a.grupo) + 99) % 99 - (ordem.indexOf(b.grupo) + 99) % 99);
+}
+
+const PACOTES = path.join(REPO, 'examples', 'pacotes');
+function pacotes() {
+  try { return fs.readdirSync(PACOTES).filter((f) => /^[\w.-]+\.zip$/.test(f)).map((f) => ({ nome: f, url: '/pacotes/' + f, mb: +(fs.statSync(path.join(PACOTES, f)).size / 1048576).toFixed(1) })); } catch { return []; }
 }
 
 function guias() {
@@ -96,8 +108,14 @@ http.createServer(async (req, res) => {
       if (!arq.startsWith(raiz + path.sep) || !arq.endsWith('.mp4')) return json(res, 404, { erro: 'Não encontrado' });
       return servirArquivo(req, res, arq, 'video/mp4');
     }
+    if ((req.method === 'GET' || req.method === 'HEAD') && rota.startsWith('/pacotes/')) {
+      const nome = path.basename(rota);
+      if (!/^[\w.-]+\.zip$/.test(nome)) return json(res, 404, { erro: 'Não encontrado' });
+      res.setHeader('content-disposition', `attachment; filename="${nome}"`);
+      return servirArquivo(req, res, path.join(PACOTES, nome), 'application/zip');
+    }
     if (req.method === 'GET' && rota === '/api/estado')
-      return json(res, 200, { videos: videos(), guias: guias(), pedidos: ler('pedidos.json', []), feedback: ler('feedback.json', {}) });
+      return json(res, 200, { videos: videos(), pacotes: pacotes(), guias: guias(), pedidos: ler('pedidos.json', []), feedback: ler('feedback.json', {}) });
     if (req.method === 'POST' && (rota === '/api/pedidos' || rota === '/api/feedback')) {
       if (!podeEscrever()) return json(res, 429, { erro: 'Muitos envios. Espere um minuto.' });
       const b = await corpo(req);
