@@ -1,5 +1,5 @@
-# v0.33.0 — Três formatos narrativos
+# v0.34.0 — Ferramentas de vídeo por etapa
 
-Guia original de causa/consequência, investigação e exploração, com piloto proposto para tecnologia. Referência baseada somente na legenda do Reel DgrxsOTuir1; cifras, canais e audiovisual não verificados.
+Guia original e CSV com vinte nomes visuais citados no Reel DgqWDLrp4LW, acessado e amostrado. Áudio não analisado; versões, preços e recursos não conferidos individualmente.
 
-README, wiki, catálogo e ZIPs passam a quarenta e cinco grupos. Sem episódio gerado, pesquisa de mercado ou publicação.
+README, wiki, catálogo e ZIPs passam a quarenta e seis grupos. Sem instalação, contratação ou geração; mídia externa não redistribuída.

@@ -1,5 +1,11 @@
 # Changelog
 
+## 08/12/2026 — v0.34.0
+
+- Guia de ferramentas por etapa e CSV com vinte nomes observados na referência visual.
+- Distingue modelos, serviços, edição, agentes e infraestrutura; produtos não testados individualmente.
+- Catálogo e pacotes passam a quarenta e seis grupos, sem instalação ou contratação.
+
 ## 08/12/2026 — v0.33.0
 
 - Guia de três formatos narrativos, baseado na legenda, com propostas próprias para tecnologia.

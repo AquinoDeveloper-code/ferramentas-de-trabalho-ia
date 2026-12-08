@@ -2,7 +2,7 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
-Atualização documental **v0.33.0 · 08/12/2026**: [três formatos narrativos](docs/guias/45-tres-formatos-narrativos/README.md) e [histórico](CHANGELOG.md).
+Atualização documental **v0.34.0 · 08/12/2026**: [ferramentas de vídeo por etapa](docs/guias/46-ferramentas-video-por-etapa/README.md) e [histórico](CHANGELOG.md).
 
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
@@ -17,7 +17,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Editor de capas](tools/editor-de-capas/README.md) | Foto, textos, cores, profundidade e PNG |
 | [Vídeos com Remotion](tools/motion-remotion/README.md) | Prévia, configuração e renderização MP4 |
 | [NPC Memory Lab](tools/npc-memory-lab/README.md) | Memória, relações e encontros persistentes |
-| [Catálogo de guias](docs/guias/README.md) | Quarenta e cinco grupos de estudos com PDF, TXT e prompts |
+| [Catálogo de guias](docs/guias/README.md) | Quarenta e seis grupos de estudos com PDF, TXT e prompts |
 | [Biblioteca de prompts](docs/prompts/README.md) | Pedidos por assunto e ferramenta |
 | [Arquitetura e integração](docs/wiki/Arquitetura.md) | O que se conecta hoje e o que ainda é proposta |
 | [Estado e limitações](docs/wiki/Estado.md) | Entregue, testado e pendente |
@@ -54,6 +54,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Descobrir skills](docs/wiki/Find-Skills.md) | Busca, escopo e teste de candidatas |
 | [Resumo e chat com vídeo](docs/wiki/Resumo-Chat-Video.md) | Evidências, timestamps e flashcards |
 | [Formatos narrativos](docs/wiki/Tres-Formatos-Narrativos.md) | Causa, investigação e exploração |
+| [Ferramentas por etapa](docs/wiki/Ferramentas-Video-Etapas.md) | Modelos, serviços, agentes e infraestrutura |
 | [Atualizações](docs/wiki/Atualizacoes.md) | Novidades por versão |
 | [Perguntas frequentes](docs/wiki/FAQ.md) | Conta, internet, chaves, custos e privacidade |
 | [Downloads](downloads/README.md) | Pacotes locais e geração de ZIPs |
