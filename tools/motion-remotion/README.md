@@ -86,3 +86,5 @@ Seis dicas (`src/dicas/dados.json`), cada uma em Reels (18 s), Stories (2 telas 
 - Renderizar e empacotar: `npm run render:dicas` (render em `output/dicas/`, pacote em `examples/dicas-2026-12/`).
 - `montar_pacote_dicas.py` gera as legendas, o texto alternativo, as sugestões de sticker, o `calendario.csv` e o ZIP em `examples/pacotes/` (fora do Git).
 - Para outra quinzena, troque as datas no início de `montar_pacote_dicas.py`.
+
+Anúncios estáticos da Pagguro Tech (`src/pagguro/imagens.jsx`, também gerados por `npm run render:pagguro`): dois "projetos" em 1080×1920, com tela ilustrativa e números do site, e uma oferta 1080×1350 com a chamada do Diagnóstico Parcial gratuito. Seguem o guia 19 (estrutura da referência, conteúdo e visual próprios).

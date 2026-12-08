@@ -11,7 +11,7 @@ const REPO = path.resolve(AQUI, '..', '..');
 const PORT = Number(process.env.PORT || 8765);
 const DADOS = path.join(AQUI, 'dados');
 const RAIZES = [path.join(REPO, 'examples'), ...(process.env.CENTRAL_VIDEOS_EXTRA || '').split(':').filter(Boolean).map((p) => path.resolve(p))];
-const GRUPOS = { 'dicas-reels': 'Dicas · Reels', 'dicas-stories': 'Dicas · Stories', pagguro: 'Paggurotech', cortes: 'Cortes', marketing: 'Marketing e comunidade', nichos: 'Nichos de canal sem rosto', 'motion-remotion': 'Motion', serve: 'Motion', examples: 'Outros' };
+const GRUPOS = { 'dicas-reels': 'Dicas · Reels', 'dicas-stories': 'Dicas · Stories', 'dicas-feed': 'Dicas · Feed', pagguro: 'Paggurotech', cortes: 'Cortes', marketing: 'Marketing e comunidade', nichos: 'Nichos de canal sem rosto', 'motion-remotion': 'Motion', serve: 'Motion', examples: 'Outros' };
 const MAX_PEDIDOS = 300;
 fs.mkdirSync(DADOS, { recursive: true });
 
@@ -20,7 +20,7 @@ const gravar = (nome, v) => { const a = path.join(DADOS, nome); fs.writeFileSync
 const txt = (v, max) => String(v ?? '').replace(/[\u0000-\u0008\u000b-\u001f]/g, '').trim().slice(0, max);
 
 function titulo(arquivo) {
-  const t = path.basename(arquivo, '.mp4').replace(/^\d+[-_]/, '').replace(/[-_]+/g, ' ');
+  const t = path.basename(arquivo).replace(/\.(mp4|png)$/, '').replace(/^\d+[-_]/, '').replace(/[-_]+/g, ' ');
   return t.charAt(0).toUpperCase() + t.slice(1);
 }
 
@@ -32,25 +32,26 @@ function videos() {
       for (const it of itens.sort((a, b) => a.name.localeCompare(b.name))) {
         const p = path.join(dir, it.name);
         if (it.isDirectory()) anda(p);
-        else if (it.name.endsWith('.mp4') && it.name !== 'mvp.mp4') {
+        else if (/\.(mp4|png)$/.test(it.name) && it.name !== 'mvp.mp4') {
+          const imagem = it.name.endsWith('.png');
           let pasta = path.basename(path.dirname(p));
           const chave = pasta + '/' + it.name;
           let nome = titulo(it.name);
           // Pacotes de dicas: examples/dicas-AAAA-MM/<formato>/<data>_<n>-<tema>/arquivo.mp4
           const partes = path.relative(raiz, p).split(path.sep);
           if (partes[0].startsWith('dicas-')) {
-            nome = titulo(pasta.replace(/^[\d-]+_/, '') + '.mp4') + (partes[1] === 'stories' ? ' · ' + titulo(it.name).toLowerCase() : '') + ' (' + pasta.slice(8, 10) + '/' + pasta.slice(5, 7) + ')';
+            nome = titulo(pasta.replace(/^[\d-]+_/, '') + '.mp4') + (partes[1] === 'stories' ? ' · ' + titulo(it.name).toLowerCase() : imagem ? ' · imagem ' + Number(it.name.slice(0, 2)) : '') + ' (' + pasta.slice(8, 10) + '/' + pasta.slice(5, 7) + ')';
             pasta = 'dicas-' + partes[1];
           }
           if (vistos.has(chave)) continue; vistos.add(chave);
           const rel = path.relative(raiz, p).split(path.sep).map(encodeURIComponent).join('/');
-          lista.push({ id: chave, titulo: nome, grupo: GRUPOS[pasta] || pasta, url: `/v/${i}/${rel}`, mb: +(fs.statSync(p).size / 1048576).toFixed(1) });
+          lista.push({ id: chave, tipo: imagem ? 'imagem' : 'video', titulo: nome, grupo: GRUPOS[pasta] || pasta, url: `/v/${i}/${rel}`, mb: +(fs.statSync(p).size / 1048576).toFixed(1) });
         }
       }
     };
     anda(raiz);
   });
-  const ordem = ['Dicas · Reels', 'Dicas · Stories', 'Paggurotech', 'Cortes', 'Marketing e comunidade', 'Nichos de canal sem rosto', 'Motion'];
+  const ordem = ['Dicas · Reels', 'Dicas · Stories', 'Dicas · Feed', 'Paggurotech', 'Cortes', 'Marketing e comunidade', 'Nichos de canal sem rosto', 'Motion'];
   return lista.sort((a, b) => (ordem.indexOf(a.grupo) + 99) % 99 - (ordem.indexOf(b.grupo) + 99) % 99);
 }
 
@@ -105,8 +106,8 @@ http.createServer(async (req, res) => {
       const [, , i, ...resto] = rota.split('/'); const raiz = RAIZES[Number(i)];
       if (!raiz) return json(res, 404, { erro: 'Não encontrado' });
       const arq = path.resolve(raiz, resto.map(decodeURIComponent).join('/'));
-      if (!arq.startsWith(raiz + path.sep) || !arq.endsWith('.mp4')) return json(res, 404, { erro: 'Não encontrado' });
-      return servirArquivo(req, res, arq, 'video/mp4');
+      if (!arq.startsWith(raiz + path.sep) || !/\.(mp4|png)$/.test(arq)) return json(res, 404, { erro: 'Não encontrado' });
+      return servirArquivo(req, res, arq, arq.endsWith('.png') ? 'image/png' : 'video/mp4');
     }
     if ((req.method === 'GET' || req.method === 'HEAD') && rota.startsWith('/pacotes/')) {
       const nome = path.basename(rota);

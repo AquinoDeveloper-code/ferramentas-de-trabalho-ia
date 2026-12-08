@@ -48,7 +48,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--painel);border:1
 .chip[aria-pressed=true]{background:var(--acento);color:var(--acento-t);border-color:transparent}
 #feed{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none;background:#000}
 .slide{height:100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;display:flex;justify-content:center;background:#000}
-.slide video{height:100%;max-width:100%;object-fit:contain}
+.slide video,.slide img{height:100%;max-width:100%;object-fit:contain}
 .capa{position:absolute;left:0;right:0;bottom:0;padding:60px 16px 16px;background:linear-gradient(#0000,#000d);pointer-events:none}
 .capa>*{pointer-events:auto}
 .capa small{color:#fffc;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.06em}
@@ -276,8 +276,9 @@ function pintaAssistir() {
 }
 function slide(v) {
   const fb = E.feedback[v.id] || {};
-  const video = el('video', { loop: true, playsInline: true, preload: 'none' }); video.dataset.src = v.url; video.setAttribute('playsinline', '');
-  video.onclick = () => (video.paused ? video.play() : video.pause());
+  const imagem = v.tipo === 'imagem';
+  const video = imagem ? el('img', { src: v.url, alt: v.titulo, loading: 'lazy' }) : el('video', { loop: true, playsInline: true, preload: 'none' });
+  if (!imagem) { video.dataset.src = v.url; video.setAttribute('playsinline', ''); video.onclick = () => (video.paused ? video.play() : video.pause()); }
   const som = el('button', { className: 'chip som', textContent: 'Ligar som', hidden: true });
   video.onvolumechange = video.onplaying = () => { som.hidden = !video.muted; };
   som.onclick = () => { video.muted = false; };
