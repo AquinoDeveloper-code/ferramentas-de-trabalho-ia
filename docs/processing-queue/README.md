@@ -7,7 +7,7 @@ Pedidos recuperados das capturas e URLs recebidas em 09/12/2026. Um Reel repetid
 | ID | Pedido | Foco | Situação no snapshot desta entrega |
 |---|---|---|---|
 | 1 | [Reel DgubCiEBJUt](https://www.instagram.com/reel/DgubCiEBJUt/) | Transcrever/analisar | [Análise documental concluída](resultados/001-alto-esforco.md) |
-| 2 | [Reel DgscXLIAUWS](https://www.instagram.com/reel/DgscXLIAUWS/) | Transcrever/analisar | Encaminhado à análise (analyzing) |
+| 2 | [Reel DgscXLIAUWS](https://www.instagram.com/reel/DgscXLIAUWS/) | Transcrever/analisar | [Análise documental concluída](resultados/002-davinci-grade.md) |
 | 3 | [Post DgY0sVDkbhc](https://www.instagram.com/p/DgY0sVDkbhc/?img_index=6) | Imagem 6 e contexto | Pendente |
 | 4 | [Perfil radaropensource](https://www.instagram.com/radaropensource/) | Análise inicial do perfil e suas publicações acessíveis | Pendente |
 | 5 | [Reel DgsST1TOBcO](https://www.instagram.com/reel/DgsST1TOBcO/) | Transcrever/analisar | Pendente |
