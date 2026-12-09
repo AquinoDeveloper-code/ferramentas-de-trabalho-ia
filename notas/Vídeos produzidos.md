@@ -39,6 +39,9 @@ Dez peças em `examples/motion-remotion/pagguro/`, em três modelos: comercial e
 | [[L4-08 Cinético da rotina]] | Cinético, 24 s | Tipografia cinética sobre rotina repetida que trava a entrega. | [[Referência Squad (Waz)]] |
 | [[L4-09 Cinético de crescer sem inchar]] | Cinético, 26 s | Tipografia cinética sobre crescer sem aumentar o time na mesma proporção. | [[Referência Squad (Waz)]] |
 | [[L4-10 Cinético da prova]] | Cinético, 23 s | Tipografia cinética com 9+ anos, 19.751 matérias, 1.519 fazendas e os logos das empresas atendidas. | [[Referência Squad (Waz)]] |
+| [[L4-12 Agenda Pagguro (Story)]] | Story estático 1080×1920 | Agenda Pagguro: Imagem para Story patrocinado, com o rodapé livre (360 px) para o sticker de link. | Story de produto descrito no pedido |
+| [[L4-13 Agenda Pagguro (vídeo)]] | Vídeo 1080×1920, 18 s | Agenda Pagguro: A agenda se preenche, os eventos sincronizam com os três calendários e o link do Meet aparece; termina na chamada. | Story de produto descrito no pedido |
+| [[L4-14 Agenda Pagguro (feed)]] | Imagem de feed 1080×1350 (4:5) | Agenda Pagguro: A mesma arte em 4:5, sem a reserva do sticker. | Story de produto descrito no pedido |
 
 ## Leva 3 · Marketing, orgânico e comunidade (18 s cada)
 

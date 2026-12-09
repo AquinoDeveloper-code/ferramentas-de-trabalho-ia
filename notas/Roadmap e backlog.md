@@ -26,6 +26,7 @@ Voltar para [[Home]]. O roadmap oficial do repositório continua em `ROADMAP.md`
 
 - [ ] Assistir às levas 2 a 5 com som e ajustar as trilhas. Nenhum vídeo das levas 4 e 5 foi ouvido.
 - [ ] **Série de projetos da Pagguro Tech ([[Referência Prometheus]]):** levantar mais projetos reais, com número e, se houver, telas de verdade. Hoje só existem dois ([[L4-05 Anúncio do projeto 01 (grupo de mídia)]] e [[L4-06 Anúncio do projeto 02 (plataforma do agro)]]).
+- [ ] **Agenda Pagguro:** confirmar o nome do produto e a lista real de integrações antes de anunciar ([[L4-12 Agenda Pagguro (Story)]], [[L4-13 Agenda Pagguro (vídeo)]], [[L4-14 Agenda Pagguro (feed)]]).
 - [ ] Decidir se as peças L4-05 a L4-07 ficam como imagem, como vídeo ou nos dois (hoje aparecem duas vezes na Central).
 - [ ] Embutir Space Grotesk e Inter no projeto, para o render da leva 4 não depender do Google Fonts.
 - [ ] Tornar a paleta um parâmetro da [[Tipografia cinética]], para servir a outras marcas.

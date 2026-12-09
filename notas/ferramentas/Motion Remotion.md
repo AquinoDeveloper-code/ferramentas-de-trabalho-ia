@@ -20,6 +20,7 @@ tags: [ferramenta, area/ferramentas]
 - **[[Tipografia cinética]]:** motor de batidas em `src/pagguro/cinetico.jsx`, com trilha própria de pulso de 0,4 s.
 - **Imagens:** a mesma composição serve de imagem (`remotion still`) e de vídeo; a oferta 4:5 sai com `--height=1350`.
 - **Pedidos da [[Central]]:** o agente cria composições em `src/pedidos/`, na branch `exec/central`.
+- **Anúncio de produto com tela ilustrativa:** `src/pagguro/agenda.jsx` gera Story, vídeo e feed da mesma arte ([[L4-12 Agenda Pagguro (Story)]]).
 - **Estilos já implementados:** [[09 Azul e branco]], [[10 Promocional vermelho e preto]], [[11 Um tema, quatro estilos]], [[12 Antes e depois]], [[27 Do storyboard ao motion de interface]], [[36 Tipográfico e geométrico]].
 - **Trilhas:** os scripts `criar_audio*.py` geram os `.wav` de `public/`.
 - **Render neste Mac:** ver [[Render com o Chrome instalado]].
