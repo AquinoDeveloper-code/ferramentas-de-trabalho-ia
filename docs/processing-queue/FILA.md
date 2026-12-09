@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 09/12/2026 18:49 (Brasília)
+Atualização: 09/12/2026 18:56 (Brasília)
 
-Em análise: 1 · Concluído: 7 · Pendente: 2
+Bloqueado: 1 · Concluído: 9
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -13,8 +13,8 @@ Em análise: 1 · Concluído: 7 · Pendente: 2
 | 5 | [Abrir fonte](https://www.instagram.com/reel/DgsST1TOBcO/) | — | Concluído | [Relatório](resultados/005-roteiro-em-niveis.md) |
 | 6 | [Abrir fonte](https://www.instagram.com/p/DgdqDpZEUZY/?img_index=4) | 4 | Concluído | [Relatório](resultados/006-claude-octopus-imagem4.md) |
 | 7 | [Abrir fonte](https://www.instagram.com/p/Dgig5N6sqvu/) | — | Concluído | [Relatório](resultados/007-diagnostico-presenca-marca.md) |
-| 8 | [Abrir fonte](https://www.instagram.com/reel/DfcxXSKFHfz/) | — | Em análise | — |
-| 9 | [Abrir fonte](https://www.instagram.com/reel/Df-4HVxgegw/) | — | Pendente | — |
-| 10 | [Abrir fonte](https://www.instagram.com/reel/DgvPpEdSJSY/) | — | Pendente | — |
+| 8 | [Abrir fonte](https://www.instagram.com/reel/DfcxXSKFHfz/) | — | Concluído | [Relatório](resultados/008-cinco-skills-claude-code.md) |
+| 9 | [Abrir fonte](https://www.instagram.com/reel/Df-4HVxgegw/) | — | Bloqueado | [Relatório](resultados/009-animacoes-texto-parcial.md) |
+| 10 | [Abrir fonte](https://www.instagram.com/reel/DgvPpEdSJSY/) | — | Concluído | [Relatório](resultados/010-temas-canais-sem-apresentador.md) |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.
