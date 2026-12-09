@@ -137,6 +137,9 @@ http.createServer(async (req, res) => {
       if (!raiz) return json(res, 404, { erro: 'Não encontrado' });
       const arq = path.resolve(raiz, resto.map(decodeURIComponent).join('/'));
       if (!arq.startsWith(raiz + path.sep) || !/\.(mp4|png)$/.test(arq)) return json(res, 404, { erro: 'Não encontrado' });
+      // ?baixar=nome.mp4 faz o navegador salvar o arquivo em vez de abrir.
+      const baixar = url.searchParams.get('baixar');
+      if (baixar !== null) res.setHeader('content-disposition', `attachment; filename="${/^[\w.-]+\.(mp4|png)$/.test(baixar) ? baixar : path.basename(arq)}"`);
       return servirArquivo(req, res, arq, arq.endsWith('.png') ? 'image/png' : 'video/mp4');
     }
     if ((req.method === 'GET' || req.method === 'HEAD') && rota.startsWith('/pacotes/')) {
