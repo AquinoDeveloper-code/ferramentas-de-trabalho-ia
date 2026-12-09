@@ -2,14 +2,15 @@
 
 [Catálogo](../../README.md) · [Gestor](AGENTE_GESTOR.md) · [Como executar](../../tools/processing-queue/README.md) · [Estado registrado](estado.json)
 
-Pedidos recuperados das capturas em 09/12/2026. Um Reel repetido foi deduplicado; o post foi confirmado com zero em `DgY0sVDkbhc`.
+Pedidos recuperados das capturas e URLs recebidas em 09/12/2026. Um Reel repetido foi deduplicado; o post foi confirmado com zero em `DgY0sVDkbhc`.
 
 | ID | Pedido | Foco | Situação no snapshot desta entrega |
 |---|---|---|---|
 | 1 | [Reel DgubCiEBJUt](https://www.instagram.com/reel/DgubCiEBJUt/) | Transcrever/analisar | [Análise documental concluída](resultados/001-alto-esforco.md) |
-| 2 | [Reel DgscXLIAUWS](https://www.instagram.com/reel/DgscXLIAUWS/) | Transcrever/analisar | Pendente |
+| 2 | [Reel DgscXLIAUWS](https://www.instagram.com/reel/DgscXLIAUWS/) | Transcrever/analisar | Encaminhado à análise (analyzing) |
 | 3 | [Post DgY0sVDkbhc](https://www.instagram.com/p/DgY0sVDkbhc/?img_index=6) | Imagem 6 e contexto | Pendente |
 | 4 | [Perfil radaropensource](https://www.instagram.com/radaropensource/) | Análise inicial do perfil e suas publicações acessíveis | Pendente |
+| 5 | [Reel DgsST1TOBcO](https://www.instagram.com/reel/DgsST1TOBcO/) | Transcrever/analisar | Pendente |
 
 A tabela registra os pedidos recuperados; o JSON tem o estado na hora de sua exportação. Não é dashboard atualizado em tempo real. O banco privado é a fonte operacional. As 55 análises históricas do catálogo continuam separadas e não foram importadas como tarefas novas.
 
