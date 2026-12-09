@@ -2,6 +2,13 @@
 
 [Wiki inicial](../../README.md)
 
+## 09/12/2026 — v0.44.0
+
+- Auditoria das nove imagens de um carrossel, incluindo a segunda indicada.
+- 42 cartões e 41 endereços únicos: 18 públicos e 23 com HTTP 404 na consulta; n8n repetido.
+- Catálogo próprio em CSV/JSON e tabela, com tipo, escopo e alternativas oficiais separadas; PDF e prompt.
+- Nenhum recurso externo instalado ou executado. Catálogo da coleção passa a 55 grupos.
+
 ## 09/12/2026 — v0.43.0
 
 - Novo Three Tornado Lab original com Three.js 0.187.0 MIT, cena temporal, controles e PNG.

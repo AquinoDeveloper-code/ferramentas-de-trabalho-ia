@@ -1,9 +1,9 @@
-# v0.43.0 — Three Tornado Lab e animação 3D
+# v0.44.0 — Auditoria de 42 recursos para Claude
 
-- Novo Three Tornado Lab original com Three.js 0.187.0 MIT, cena temporal, controles e PNG.
-- Captura opcional verificada e MP4 próprio de seis segundos renderizado/decodificado; sem áudio.
-- Estudo do Reel em inglês, PDF, prompt e distinção entre prévia web e exportação.
-- Catálogo passa a 54 grupos; novo ZIP da ferramenta e dependência com licença e integridade preservadas.
+- Auditoria das nove imagens de um carrossel, incluindo a segunda indicada.
+- 42 cartões e 41 endereços únicos: 18 públicos e 23 com HTTP 404 na consulta; n8n repetido.
+- Catálogo próprio em CSV/JSON e tabela, com tipo, escopo e alternativas oficiais separadas; PDF e prompt.
+- Nenhum recurso externo instalado ou executado. Catálogo da coleção passa a 55 grupos.
 
 
-Cena artística independente, sem simulação física, conta Claude ou assets do Reel. MP4 de demonstração na coleção completa; ZIP isolado da ferramenta contém código e dependência vendorizada.
+HTTP 404 significa não encontrado publicamente naquela consulta. Metadados públicos não comprovam função ou integração. Sem imagens, READMEs integrais, instaladores ou código de terceiros no novo estudo. Ferramentas anteriores preservadas.

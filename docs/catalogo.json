@@ -268,5 +268,10 @@
     "title": "54 - Animacao Three.js e Claude",
     "path": "docs/guias/54-threejs-animacao-claude",
     "files": 4
+  },
+  {
+    "title": "55 - Auditoria de 42 recursos Claude",
+    "path": "docs/guias/55-auditoria-42-recursos-claude",
+    "files": 7
   }
 ]

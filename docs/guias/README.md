@@ -1,6 +1,6 @@
 # Guias e referências
 
-54 grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+55 grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -56,3 +56,4 @@
 - [52 - Dez ajustes CSS e UI Polish Lab](./52-dez-ajustes-css/README.md)
 - [53 - Toca do coelho editorial](./53-toca-coelho-editorial/README.md)
 - [54 - Animacao Three.js e Claude](./54-threejs-animacao-claude/README.md)
+- [55 - Auditoria de 42 recursos Claude](./55-auditoria-42-recursos-claude/README.md)

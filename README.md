@@ -2,7 +2,7 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
-Atualização **v0.43.0 · 09/12/2026**: [Three Tornado Lab](tools/three-tornado-lab/README.md), cena 3D original com controles e captura MP4. [Histórico](CHANGELOG.md).
+Atualização **v0.44.0 · 09/12/2026**: [Auditoria de 42 recursos Claude](docs/guias/55-auditoria-42-recursos-claude/README.md), com verificação de 41 endereços únicos e alternativas separadas. [Histórico](CHANGELOG.md).
 
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
@@ -18,7 +18,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Editor de capas](tools/editor-de-capas/README.md) | Foto, textos, cores, profundidade e PNG |
 | [Vídeos com Remotion](tools/motion-remotion/README.md) | Prévia, configuração e renderização MP4 |
 | [NPC Memory Lab](tools/npc-memory-lab/README.md) | Memória, relações e encontros persistentes |
-| [Catálogo de guias](docs/guias/README.md) | 54 grupos de estudos com PDF, TXT e prompts |
+| [Catálogo de guias](docs/guias/README.md) | 55 grupos de estudos com PDF, TXT e prompts |
 | [Biblioteca de prompts](docs/prompts/README.md) | Pedidos por assunto e ferramenta |
 | [Arquitetura e integração](docs/wiki/Arquitetura.md) | O que se conecta hoje e o que ainda é proposta |
 | [Estado e limitações](docs/wiki/Estado.md) | Entregue, testado e pendente |
@@ -64,6 +64,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Dez ajustes CSS](docs/wiki/UI-Polish-Lab.md) | Demonstrações, snippets e limites de aplicação |
 | [Toca do coelho editorial](docs/wiki/Toca-Coelho-Editorial.md) | Núcleo, variações e avaliação de resultados |
 | [Animação com Three.js](docs/wiki/Threejs-Animacao-Claude.md) | Cena original, captura e MP4 demonstrativo |
+| [Auditoria de 42 recursos](docs/wiki/Auditoria-42-Recursos-Claude.md) | Endereços, tipos e alternativas oficiais |
 | [Atualizações](docs/wiki/Atualizacoes.md) | Novidades por versão |
 | [Perguntas frequentes](docs/wiki/FAQ.md) | Conta, internet, chaves, custos e privacidade |
 | [Downloads](downloads/README.md) | Pacotes locais e geração de ZIPs |

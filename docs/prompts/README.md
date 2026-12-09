@@ -56,3 +56,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [52-dez-ajustes-css](./52-dez-ajustes-css/)
 - [53-toca-coelho-editorial](./53-toca-coelho-editorial/)
 - [54-threejs-animacao-claude](./54-threejs-animacao-claude/)
+- [55-auditoria-42-recursos-claude](./55-auditoria-42-recursos-claude/)
