@@ -52,11 +52,11 @@ const Tela = ({a, rh}) => {
               const meet = e && e[3] ? k(a, T_MEET + (i ? 14 : 0), 14) : 0;
               return (
                 <div key={c} style={{height: rh, borderTop: `2px solid ${C.borda}`, boxSizing: 'border-box', padding: '6px 0', position: 'relative'}}>
-                  <div style={{position: 'absolute', inset: '6px 0', borderRadius: 14, border: `2px dashed ${C.borda}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 21, color: C.cinza, opacity: 1 - p}}>Disponível</div>
+                  <div style={{position: 'absolute', inset: '6px 0', borderRadius: 14, border: `2px dashed ${C.borda}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 21, fontWeight: 500, color: C.cinza, opacity: 1 - p}}>Disponível</div>
                   {e && (
                     <div style={{position: 'absolute', inset: '6px 0', borderRadius: 14, background: e[3] ? C.lar : '#2A2F38', color: e[3] ? C.bg : C.papel, borderLeft: e[3] ? 'none' : `6px solid ${C.lar}`, padding: '0 14px', boxSizing: 'border-box', display: 'flex', flexDirection: 'column', justifyContent: 'center', opacity: p, transform: `scale(${.86 + .14 * p})`}}>
                       <div style={{fontWeight: 600, fontSize: 23, lineHeight: 1.15, whiteSpace: 'nowrap'}}>{e[2]}</div>
-                      <div style={{fontSize: 18, lineHeight: 1.2, opacity: .8, display: 'flex', alignItems: 'center', gap: 8, marginTop: 3}}>
+                      <div style={{fontSize: 19, fontWeight: 500, lineHeight: 1.2, opacity: .9, display: 'flex', alignItems: 'center', gap: 8, marginTop: 3}}>
                         {e[3] ? <span style={{display: 'inline-flex', alignItems: 'center', gap: 6, fontWeight: 600, opacity: meet, transform: `scale(${.7 + .3 * meet})`, transformOrigin: 'left center'}}><Camera s={20} />Link do Meet</span> : e[4] || 'Cliente demonstrativo'}
                       </div>
                       <span style={{position: 'absolute', right: 10, top: 9, opacity: sinc, transform: `scale(${.4 + .6 * sinc})`}}><Visto s={22} cor={e[3] ? C.lar : C.bg} fundo={e[3] ? C.bg : C.lar} /></span>
@@ -112,7 +112,7 @@ export const Agenda = ({a, formato = 'story'}) => {
         </div>
         <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', opacity: k(a, T_CTA), transform: `translateY(${(1 - k(a, T_CTA)) * 30}px)`}}>
           <div style={{background: C.lar, color: C.bg, fontFamily: T, fontWeight: 700, fontSize: 36, letterSpacing: -.5, padding: feed ? '22px 34px' : '26px 36px', borderRadius: 100, whiteSpace: 'nowrap', transformOrigin: 'left center', transform: `scale(${pulso(a, T_CTA + 20)})`}}>Diagnóstico Parcial gratuito ›</div>
-          <div style={{textAlign: 'right', fontSize: 25, lineHeight: 1.35, color: C.suave}}><div style={{fontWeight: 600, color: C.papel}}>pelo WhatsApp</div><div>paggurotech.github.io</div></div>
+          <div style={{textAlign: 'right', fontSize: 25, fontWeight: 500, lineHeight: 1.35, color: C.suave}}><div style={{fontWeight: 600, color: C.papel}}>pelo WhatsApp</div><div>paggurotech.github.io</div></div>
         </div>
       </div>
     </AbsoluteFill>

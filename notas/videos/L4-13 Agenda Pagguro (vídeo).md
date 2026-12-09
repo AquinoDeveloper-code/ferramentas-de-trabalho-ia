@@ -30,3 +30,7 @@ tags: [video, video/leva-4]
 - [ ] Assistido no celular com som
 - [ ] Nome do produto e lista de integrações confirmados
 - [ ] Publicado (anotar data e link)
+
+## Versão para o Instagram
+
+`13-agenda-video-ig.mp4`: exportada com `tools/motion-remotion/render-instagram.sh` (master ProRes de quadros PNG, depois H.264 High `yuv420p` Rec.709 a cerca de 14 Mbps, GOP de 2 s, AAC 48 kHz 192 kbps e grão leve). Feita porque a primeira versão (0,65 Mbps de vídeo) perdeu qualidade ao subir para o Instagram. Usar esse script nos próximos vídeos que vão para o Instagram.
