@@ -1,9 +1,9 @@
-# v0.42.0 — Toca do coelho editorial
+# v0.43.0 — Three Tornado Lab e animação 3D
 
-- Estudo de aprofundamento editorial com vídeo acessado, frames e transcrição automática.
-- Mapa próprio com dez variações de um núcleo e CSV de planejamento sem resultados inventados.
-- Critérios de comparação, continuidade e pausa, sem promessa de crescimento ou automação executada.
-- Catálogo e pacotes passam a 53 grupos; ferramentas anteriores preservadas.
+- Novo Three Tornado Lab original com Three.js 0.187.0 MIT, cena temporal, controles e PNG.
+- Captura opcional verificada e MP4 próprio de seis segundos renderizado/decodificado; sem áudio.
+- Estudo do Reel em inglês, PDF, prompt e distinção entre prévia web e exportação.
+- Catálogo passa a 54 grupos; novo ZIP da ferramenta e dependência com licença e integridade preservadas.
 
 
-Plano documental original, sem mídia do Instagram, transcrição integral ou métricas de conta. Não inclui novos conectores ou publicações automáticas.
+Cena artística independente, sem simulação física, conta Claude ou assets do Reel. MP4 de demonstração na coleção completa; ZIP isolado da ferramenta contém código e dependência vendorizada.

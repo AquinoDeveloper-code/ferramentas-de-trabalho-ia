@@ -6,6 +6,7 @@
 |---|---|---|---|
 | Story Loop original | Skill textual, exemplo e plano de comparação | Documentos conferidos; sem resultados inventados | Instalação em cliente e teste de eficácia com público |
 | UI Polish Lab | Dez exemplos, temas, ajuste de raio e exportação CSS | Chromium real, controles, download e viewport de 390 px | Safari/iOS, auditoria completa de acessibilidade e aplicação no projeto de destino |
+| Three Tornado Lab | Cena 3D, controles, PNG e captura MP4 | Chromium/WebGL e exportação de seis segundos reais | Safari/iOS, GPUs diferentes e narrativa/áudio |
 | URL Research Lab | CLI, evidências, frames, PDF/ZIP e PR opcional | 8 testes, FFmpeg e coleta HTTP/PDF reais | IA, Whisper e PR reais não executados de ponta a ponta nesta entrega |
 | Editor de capas | Foto, texto, recorte fornecido, PNG e configurações | Sintaxe | Teste interativo completo; IA e recorte automático |
 | Remotion | Projeto e demo original de 15 s | MP4 renderizado, frames conferidos e arquivo decodificado | Novos estilos dos guias e edição de gravações reais |

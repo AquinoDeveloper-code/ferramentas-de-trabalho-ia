@@ -2,7 +2,7 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
-Atualização **v0.42.0 · 09/12/2026**: [Toca do coelho editorial](docs/guias/53-toca-coelho-editorial/README.md), plano de aprofundamento de mensagens com dez variações próprias. [Histórico](CHANGELOG.md).
+Atualização **v0.43.0 · 09/12/2026**: [Three Tornado Lab](tools/three-tornado-lab/README.md), cena 3D original com controles e captura MP4. [Histórico](CHANGELOG.md).
 
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
@@ -18,7 +18,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Editor de capas](tools/editor-de-capas/README.md) | Foto, textos, cores, profundidade e PNG |
 | [Vídeos com Remotion](tools/motion-remotion/README.md) | Prévia, configuração e renderização MP4 |
 | [NPC Memory Lab](tools/npc-memory-lab/README.md) | Memória, relações e encontros persistentes |
-| [Catálogo de guias](docs/guias/README.md) | 53 grupos de estudos com PDF, TXT e prompts |
+| [Catálogo de guias](docs/guias/README.md) | 54 grupos de estudos com PDF, TXT e prompts |
 | [Biblioteca de prompts](docs/prompts/README.md) | Pedidos por assunto e ferramenta |
 | [Arquitetura e integração](docs/wiki/Arquitetura.md) | O que se conecta hoje e o que ainda é proposta |
 | [Estado e limitações](docs/wiki/Estado.md) | Entregue, testado e pendente |
@@ -63,6 +63,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Roteiros e aberturas](docs/wiki/Story-Loop-Roteiros.md) | Skill original, revisão e comparação exploratória |
 | [Dez ajustes CSS](docs/wiki/UI-Polish-Lab.md) | Demonstrações, snippets e limites de aplicação |
 | [Toca do coelho editorial](docs/wiki/Toca-Coelho-Editorial.md) | Núcleo, variações e avaliação de resultados |
+| [Animação com Three.js](docs/wiki/Threejs-Animacao-Claude.md) | Cena original, captura e MP4 demonstrativo |
 | [Atualizações](docs/wiki/Atualizacoes.md) | Novidades por versão |
 | [Perguntas frequentes](docs/wiki/FAQ.md) | Conta, internet, chaves, custos e privacidade |
 | [Downloads](downloads/README.md) | Pacotes locais e geração de ZIPs |
@@ -73,6 +74,7 @@ Essas páginas vivem no próprio Git: os links funcionam no GitHub e depois do d
 
 | Projeto | Uso | Requisito para começar | Estado |
 |---|---|---|---|
+| [Three Tornado Lab](tools/three-tornado-lab/) | Explorar cena 3D e capturar quadros/MP4 | Python para servidor; navegador WebGL; captura opcional Node/FFmpeg | App Chromium verificado e MP4 próprio renderizado |
 | [UI Polish Lab](tools/ui-polish-lab/) | Explorar dez técnicas de CSS e exportar snippets | Navegador atual; abrir index.html | Interface local verificada em Chromium; iOS/Safari pendentes |
 | [Story Loop original](tools/story-loop-original/) | Revisar roteiros e propor aberturas | Assistente que aceite instruções ou documentos | Skill textual; sem experimento de retenção |
 | [URL Research Lab](tools/url-research-lab/) | Estudar URLs e vídeos; gerar passo a passo e ZIP | Python 3.10+; FFmpeg/Whisper e chave de IA opcionais | CLI utilizável; integrações e limites no manual |

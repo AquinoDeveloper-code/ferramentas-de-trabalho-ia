@@ -1,42 +1,47 @@
 [
   {
     "file": "editor-de-capas.zip",
-    "bytes": 7190,
-    "sha256": "23969c2b66e0041e822bdfa398f680b3800441f248c07d8f4fd2c1479d66c4e1"
+    "bytes": 7330,
+    "sha256": "fd13c7c7be6985766876512e2857af8875716544d82b9f9ddf6549b1b464adb5"
   },
   {
     "file": "motion-remotion.zip",
-    "bytes": 1032172,
-    "sha256": "57efe0d16464a761c74f96c0d6ec442c61908159d869d5ea7880d8faea8c631a"
+    "bytes": 1032312,
+    "sha256": "51406f37d95d3311b4b15a6d570279144341d20be5239162bb45aae5fa13e3c0"
   },
   {
     "file": "npc-memory-lab.zip",
-    "bytes": 17459,
-    "sha256": "5fddf25ea7150055fb3e1626b58d9d8d060fe808be3d0781ba44760e67678538"
+    "bytes": 17599,
+    "sha256": "7c6655cf4df3f4b28806ee977b3e8acbc424643970bb90859ef0176c619b7bef"
   },
   {
     "file": "story-loop-original.zip",
-    "bytes": 4142,
-    "sha256": "3aef75f81dbe55e2ad4d3475dce486ea1b7ae508edd54a1c337b60279d966a09"
+    "bytes": 4282,
+    "sha256": "bf648d1b06d4122c6fffb710cea9ab5ac88a093d3a474756b0c839202dba660f"
+  },
+  {
+    "file": "three-tornado-lab.zip",
+    "bytes": 433818,
+    "sha256": "faaf1d07293cd193412c7add0c24d355587b5479aa4b693991029a2815e4c93b"
   },
   {
     "file": "ui-polish-lab.zip",
-    "bytes": 12214,
-    "sha256": "c6cb3e572b028f893221d9fded5598c4a97b8456ce447a42ebbe22117d3d687c"
+    "bytes": 12354,
+    "sha256": "5f696f1329f19286347a311615bb42c1437e48f22b377dd766c6a4ea19c5c39e"
   },
   {
     "file": "url-research-lab.zip",
-    "bytes": 16137,
-    "sha256": "b8bec7e0f82418602de53662eeb861b3c0eedc37f7d54ff0112e10357408de72"
+    "bytes": 16277,
+    "sha256": "d80c04cb394c631fcd3d7316d6473c770429a41031f9c6c4443c92d07e5d17a7"
   },
   {
     "file": "guias-e-prompts.zip",
-    "bytes": 2064568,
-    "sha256": "4a13208f45a7a33dd9c250b345515290c8422ac10973bfcbf23c0d1a6185d97c"
+    "bytes": 2107275,
+    "sha256": "5eb7cf3cca3b569c388a0dbe4cc72fdf44961a0443c2c85aef148c474d5b087c"
   },
   {
     "file": "colecao-publica-completa.zip",
-    "bytes": 6024229,
-    "sha256": "5855e217cd3b585d133661e45553f8dc62f24f36a8e8c0476a3a54019e64e7ee"
+    "bytes": 6788298,
+    "sha256": "4257d84bcf7a98b4d7d253a298eeb23a457b73329c9bfe2faffea1b8e81a60ea"
   }
 ]

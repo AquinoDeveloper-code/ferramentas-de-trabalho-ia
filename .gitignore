@@ -15,3 +15,5 @@ modelos/
 save*.json
 npc-memory-save.json
 tools/motion-remotion/output/
+
+tools/three-tornado-lab/output/

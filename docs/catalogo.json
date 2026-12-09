@@ -263,5 +263,10 @@
     "title": "53 - Toca do coelho editorial",
     "path": "docs/guias/53-toca-coelho-editorial",
     "files": 6
+  },
+  {
+    "title": "54 - Animacao Three.js e Claude",
+    "path": "docs/guias/54-threejs-animacao-claude",
+    "files": 4
   }
 ]

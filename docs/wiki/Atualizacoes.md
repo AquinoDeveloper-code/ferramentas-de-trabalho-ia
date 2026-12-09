@@ -2,6 +2,13 @@
 
 [Wiki inicial](../../README.md)
 
+## 09/12/2026 — v0.43.0
+
+- Novo Three Tornado Lab original com Three.js 0.187.0 MIT, cena temporal, controles e PNG.
+- Captura opcional verificada e MP4 próprio de seis segundos renderizado/decodificado; sem áudio.
+- Estudo do Reel em inglês, PDF, prompt e distinção entre prévia web e exportação.
+- Catálogo passa a 54 grupos; novo ZIP da ferramenta e dependência com licença e integridade preservadas.
+
 ## 09/12/2026 — v0.42.0
 
 - Estudo de aprofundamento editorial com vídeo acessado, frames e transcrição automática.
