@@ -4,6 +4,7 @@ O processador não depende de nova mensagem do usuário. A automação **Process
 
 ## Uma rodada real
 
+0. Antes da consulta, confira URLs novas em mensagens humanas recentes da conversa, inclusive as que ficaram entre acionamentos automáticos. Ignore corpos de automação e exemplos citados em instruções. Registre o que ainda não está no banco; não reimporte análises históricas documentadas nem reabra done. Se o histórico recente não estiver disponível à rodada, declare esse limite.
 1. Abra o banco privado `/workspace/.state/ferramentas-ia/queue.sqlite3`. Restaure pendências do snapshot se estiver ausente. Consulte a fila; a própria CLI recupera leases vencidos.
 2. Se houver `dispatched` ou `analyzing` com reserva válida, não crie outro analista. Se existir relatório pronto deixado por esse trabalhador, o coordenador pode revisá-lo e encerrar usando o token privado correspondente; nunca invente o token ou tome a reserva de um agente ainda trabalhando.
 3. Gestor faz `claim` e entrega o handoff privado a UM analista. O analista executa `start`, reúne evidências e devolve relatório. Coordenador revisa se o foco pedido foi atendido.

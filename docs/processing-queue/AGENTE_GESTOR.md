@@ -12,7 +12,7 @@ Responsabilidade exclusiva: receber, registrar, deduplicar, priorizar e encaminh
 
 ## Protocolo de cada rodada
 
-1. Persistir cada URL recebida com `add` antes de tentar acessar conteúdo. Tracking é descartado; índices de imagens são preservados e reunidos. O mesmo endereço não gera múltiplos itens por ter sido repetido numa captura.
+1. Reconciliar URLs humanas novas que tenham chegado entre acionamentos; ignorar corpos de automação e referências históricas já analisadas. Persistir cada URL recebida com `add` antes de tentar acessar conteúdo. Tracking é descartado; índices de imagens são preservados e reunidos. O mesmo endereço não gera múltiplos itens por ter sido repetido numa captura.
 2. Se o banco tiver sido perdido, usar `restore --snapshot docs/processing-queue/estado.json` para recuperar pedidos não concluídos. Não copiar leases/tokens antigos para uma execução nova. Restore não sobrescreve estados atuais nem reabre automaticamente itens concluídos.
 3. Consultar `list`. Só pode existir um item `dispatched` ou `analyzing` por banco. A restrição SQLite e a transação fazem a reserva, não uma checagem informal em memória.
 4. Executar `claim --worker gestor-fila`. Persistir a saída em handoff privado e enviar esse handoff a um agente de análise. Se retornar active_job, não lançar outro analista.
