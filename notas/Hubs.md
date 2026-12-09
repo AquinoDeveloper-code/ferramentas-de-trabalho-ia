@@ -11,7 +11,7 @@ Voltar para [[Home]]. Nichos e mercados que a Pagguro Tech pode atacar com marke
 | Hub | De onde veio | Estado | Peças |
 |---|---|---|---|
 | [[Hub Agentes de IA com segurança]] | [[Referência Samuel Martinez (cuidados com agente de IA)]] | Primeiro kit pronto | L4-19 a L4-22 |
-| [[Hub Clínicas (atendimento fora do horário)]] | [[Referência Ventture Health (pacientes depois das 18h)]] | Primeiro kit pronto | L4-23 e L4-24 |
+| [[Hub Clínicas (atendimento fora do horário)]] | [[Referência Ventture Health (pacientes depois das 18h)]] e [[Referência Tiago Cardoso (prompts para clínica de estética)]] | Dois kits prontos | L4-23 a L4-26 |
 
 ## Como abrir um hub novo
 

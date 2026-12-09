@@ -19,7 +19,7 @@ const pecas = [...videos, {id: 'Pagguro-img-projeto', imagem: 'projeto'}, {id: '
   // Agenda Pagguro: Story (imagem), vídeo de 18 s e feed 4:5 (exportar com --height=1350).
   {id: 'Pagguro-agenda-story', agenda: 'story'}, {id: 'Pagguro-agenda-video', agenda: 'story', animado: true, frames: ANUNCIO}, {id: 'Pagguro-agenda-feed', agenda: 'feed'},
   // Carrossel de feed (um slide por quadro; exportar com --height=1350).
-  {id: 'Pagguro-carrossel-repetir', carrossel: 'repetir'}, {id: 'Pagguro-carrossel-ia', carrossel: 'ia'}, {id: 'Pagguro-carrossel-agente', carrossel: 'agente'}, {id: 'Pagguro-carrossel-clinica', carrossel: 'clinica'},
+  {id: 'Pagguro-carrossel-repetir', carrossel: 'repetir'}, {id: 'Pagguro-carrossel-ia', carrossel: 'ia'}, {id: 'Pagguro-carrossel-agente', carrossel: 'agente'}, {id: 'Pagguro-carrossel-clinica', carrossel: 'clinica'}, {id: 'Pagguro-carrossel-pauta', carrossel: 'pauta'},
   // Story estático do hub agentes de IA (quadro 0 = arte final; quadro 1 = com a guia da figurinha).
   {id: 'Pagguro-story-agente', story: 'agente'}];
 

@@ -52,6 +52,8 @@ Dez peças em `examples/motion-remotion/pagguro/`, em três modelos: comercial e
 | [[L4-22 Agente de IA é funcionário novo (carrossel)]] | Carrossel de feed, 5 imagens | Quatro combinados antes de o agente começar. | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
 | [[L4-23 A clínica fechou, as mensagens não (Reel)]] | Cinético com cenas de celular, 24 s | Hub clínicas: mensagens sem resposta à noite e o agente que responde e marca. | [[Referência Ventture Health (pacientes depois das 18h)]] |
 | [[L4-24 A clínica fechou, as mensagens não (carrossel)]] | Carrossel de feed, 9 imagens | Hub clínicas: problema, custo, o que o agente faz e o que fica com a equipe. | [[Referência Ventture Health (pacientes depois das 18h)]] |
+| [[L4-25 Clínica sem pauta (Reel)]] | Cinético, 18 s | Hub clínicas: cinco pedidos para a IA ajudar na pauta; quem assina é você. | [[Referência Tiago Cardoso (prompts para clínica de estética)]] |
+| [[L4-26 Clínica sem pauta (carrossel)]] | Carrossel de feed, 7 imagens | Hub clínicas: os cinco pedidos prontos para copiar. | [[Referência Tiago Cardoso (prompts para clínica de estética)]] |
 
 ## Leva 3 · Marketing, orgânico e comunidade (18 s cada)
 

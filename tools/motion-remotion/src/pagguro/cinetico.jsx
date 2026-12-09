@@ -229,6 +229,17 @@ const clinica = [
   cta,
 ];
 
+/* 9. Hub clínicas: cinco pedidos para um assistente de IA ajudar no conteúdo da clínica (os textos completos estão no carrossel 26) */
+const pauta = [
+  {d: 4 * P, obj: 'cartoes', linhas: [['Sua clínica', 'p'], ['sem pauta', 'm'], ['de novo?', 'g']]},
+  {d: 3 * P, tema: 'frio', linhas: [['A IA ajuda', 'p'], ['a começar.', 'm']]},
+  {d: 3 * P, tema: 'claro', linhas: [['Cinco pedidos', 'p'], ['para copiar.', 'g', 130]]},
+  {d: 13 * P, lista: ['Ideias da semana.', 'Dúvida vira roteiro.', 'Legenda sem exagero.', 'Procedimento explicado.', 'Revisão final.'], check: true, passo: 2 * P, size: 58},
+  {d: 4 * P, obj: 'anel', linhas: [['A IA', 'p'], ['rascunha.', 'g']]},
+  {d: 4 * P, tema: 'claro', linhas: [['Quem assina', 'p'], ['é você.', 'g']]},
+  cta,
+];
+
 const total = (bs) => bs.reduce((s, b) => s + b.d, 0);
 export const cineticos = [
   {id: 'Pagguro-cinetico-rotina', arquivo: '08-cinetico-rotina', batidas: rotina},
@@ -239,6 +250,7 @@ export const cineticos = [
   {id: 'Pagguro-cinetico-agente-novo', arquivo: '19-cinetico-agente-de-ia-funcionario-novo', batidas: agenteNovo},
   {id: 'Pagguro-cinetico-delegar', arquivo: '20-cinetico-o-que-delegar-ao-agente', batidas: delegar},
   {id: 'Pagguro-cinetico-clinica', arquivo: '23-cinetico-a-clinica-fechou-as-mensagens-nao', batidas: clinica},
+  {id: 'Pagguro-cinetico-pauta', arquivo: '25-cinetico-clinica-sem-pauta', batidas: pauta},
 ].map((p) => ({...p, frames: total(p.batidas)}));
 
 export const Cinetico = ({f, batidas}) => {

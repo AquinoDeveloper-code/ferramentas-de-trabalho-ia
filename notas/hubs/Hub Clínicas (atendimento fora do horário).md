@@ -12,6 +12,7 @@ tags: [hub]
 - **Índice:** [[Hubs]]
 - **De onde veio:** [[Referência Ventture Health (pacientes depois das 18h)]], a capa de um carrossel para clínicas sobre pacientes perdidos à noite. O tamanho desse mercado e o tamanho da perda não foram medidos.
 - **Primeiro kit:** [[L4-23 A clínica fechou, as mensagens não (Reel)]] · [[L4-24 A clínica fechou, as mensagens não (carrossel)]]
+- **Segundo kit (conteúdo com IA):** [[L4-25 Clínica sem pauta (Reel)]] · [[L4-26 Clínica sem pauta (carrossel)]], a partir de [[Referência Tiago Cardoso (prompts para clínica de estética)]]
 - **Hub vizinho:** [[Hub Agentes de IA com segurança]] (os mesmos cuidados de função, limite e conferência valem aqui)
 - **Regras:** [[Regras de marca da Pagguro Tech]] · [[Sem números inventados]] · [[Não copiar a referência]]
 
@@ -29,6 +30,7 @@ Isso é hipótese de trabalho, tirada da referência e do que a Pagguro vende. F
 - **Perda que ninguém vê:** quem desiste não avisa, então não aparece em relatório.
 - **Recepção sobrecarregada de manhã:** começa o dia respondendo a noite anterior.
 - **As mesmas dúvidas o dia todo:** horário, endereço, convênio, forma de pagamento.
+- **Falta de pauta:** não saber o que postar e não ter tempo para pensar nisso.
 - **Agenda espalhada:** horários em mais de um lugar, o que atrasa a confirmação.
 
 ## Como a Pagguro resolve
@@ -49,6 +51,7 @@ Não prometer: número de pacientes recuperados, aumento de faturamento, tempo d
 3. **Faça a conta:** quantas mensagens chegaram fora do horário e quantas viraram consulta.
 4. **A recepção começa o dia com a agenda marcada,** em vez de responder a noite anterior.
 5. **O agente marca; a equipe cuida:** o limite claro do que a IA faz.
+6. **A IA rascunha, quem assina é você:** pedidos prontos para a pauta da clínica, com revisão profissional. (Reel 25, carrossel 26)
 
 ## Pautas orgânicas
 

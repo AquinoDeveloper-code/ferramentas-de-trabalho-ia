@@ -1,4 +1,4 @@
-// Carrosséis de feed 1080×1350 da Pagguro Tech, um por série: 'repetir', 'ia', 'agente' (5 slides cada) e 'clinica' (9 slides).
+// Carrosséis de feed 1080×1350 da Pagguro Tech, um por série: 'repetir', 'ia', 'agente' (5 slides cada) 'clinica' (9 slides) e 'pauta' (7 slides).
 // Um slide por quadro; renderizar com --height=1350. Dica de conteúdo sem números: o gráfico é ilustração e leva selo.
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
@@ -177,7 +177,43 @@ const agente = [
 // Série 'clinica' (hub clínicas): 9 slides; os oito primeiros vêm de clinica.jsx.
 const clinica = [...slidesClinica, () => <FechoClinica><Cta pergunta="Agente de atendimento e agenda sob medida." /></FechoClinica>];
 
-const SERIES = {repetir: {rotulo: 'Conteúdo', slides: repetir}, ia: {rotulo: 'Presença digital', slides: ia}, agente: {rotulo: 'Agentes de IA', slides: agente}, clinica: {rotulo: 'Clínicas', slides: clinica}};
+// Série 'pauta' (hub clínicas): cinco pedidos prontos para um assistente de IA ajudar no conteúdo da clínica. Os campos entre colchetes são do leitor.
+const PEDIDOS = [
+  ['Ideias da semana', 'Sou [especialidade] em [cidade]. Liste 10 ideias de posts que respondam às dúvidas mais comuns de quem pensa em fazer [procedimento]. Sem promessa de resultado.'],
+  ['Dúvida vira roteiro', 'Transforme esta dúvida de paciente em um roteiro de Reel de 30 segundos, com abertura, explicação simples e convite para agendar uma avaliação: [dúvida].'],
+  ['Legenda sem exagero', 'Escreva uma legenda curta para este post: [descreva o post]. Tom acolhedor, linguagem simples, sem termos de venda e sem prometer resultado.'],
+  ['Procedimento explicado', 'Explique [procedimento] para um leigo em 5 tópicos: o que é, para quem é indicado, como é a sessão, cuidados depois e quando procurar avaliação.'],
+  ['Revisão final', 'Revise este texto e aponte promessa de resultado, exagero ou termo que possa confundir o paciente: [texto].'],
+];
+const Pedido = ({i}) => (
+  <>
+    <div style={{display: 'flex', alignItems: 'baseline', gap: 26}}><span style={{fontFamily: T, fontWeight: 700, fontSize: 150, lineHeight: 1, color: C.lar, letterSpacing: -5}}>{i + 1}</span><span style={{fontFamily: T, fontWeight: 700, fontSize: 70, lineHeight: 1.06, letterSpacing: -2.2}}>{PEDIDOS[i][0]}</span></div>
+    <div style={{background: C.papel, color: '#16181D', borderRadius: 28, padding: '36px 40px 40px', marginTop: 40}}>
+      <div style={{...caps, fontSize: 21, letterSpacing: 3, color: C.escuro}}>Copie e troque os colchetes</div>
+      <div style={{fontSize: 39, lineHeight: 1.38, fontWeight: 500, marginTop: 22}}>{PEDIDOS[i][1].split(/(\[[^\]]+\])/).map((x, k) => x[0] === '[' ? <b key={k} style={{color: C.escuro, fontWeight: 600}}>{x}</b> : x)}</div>
+    </div>
+  </>
+);
+const pauta = [
+  () => (
+    <>
+      <div style={{...caps, fontSize: 26, color: C.claro}}>Clínicas · conteúdo com IA</div>
+      <div style={{fontFamily: T, fontWeight: 700, fontSize: 104, lineHeight: 1.03, letterSpacing: -3.4, marginTop: 30}}>5 pedidos para a sua clínica <span style={{color: C.lar, display: 'block'}}>nunca ficar sem pauta.</span></div>
+      <div style={{fontSize: 40, lineHeight: 1.4, color: C.suave, marginTop: 40}}>Copie, troque o que está entre colchetes e use no assistente de IA que preferir.</div>
+    </>
+  ),
+  ...PEDIDOS.map((_, i) => () => <Pedido i={i} />),
+  () => (
+    <>
+      <div style={{...caps, fontSize: 26, color: C.claro}}>A regra</div>
+      <div style={{fontFamily: T, fontWeight: 700, fontSize: 96, lineHeight: 1.04, letterSpacing: -3, marginTop: 24}}>A IA rascunha. <span style={{color: C.lar, display: 'block'}}>Quem assina é você.</span></div>
+      <div style={{fontSize: 36, lineHeight: 1.4, color: C.suave, marginTop: 28, marginBottom: 44}}>Revise tudo com olhar profissional e confira as regras de publicidade do seu conselho antes de publicar.</div>
+      <Cta pergunta="Quer organizar o conteúdo da sua clínica?" />
+    </>
+  ),
+];
+
+const SERIES = {repetir: {rotulo: 'Conteúdo', slides: repetir}, ia: {rotulo: 'Presença digital', slides: ia}, agente: {rotulo: 'Agentes de IA', slides: agente}, clinica: {rotulo: 'Clínicas', slides: clinica}, pauta: {rotulo: 'Clínicas', slides: pauta}};
 
 // Story estático 1080×1920 do hub agentes de IA: pergunta para a figurinha de enquete. A faixa tracejada some na arte final (sticker={false} é o padrão);
 // o espaço entre a pergunta e o rodapé fica vazio para a figurinha, e os 360 px de baixo ficam livres para a barra de resposta.
