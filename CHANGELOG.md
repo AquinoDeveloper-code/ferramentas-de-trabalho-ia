@@ -1,5 +1,15 @@
 # Changelog
 
+## 09/12/2026 — v0.46.0
+
+- Corrige a parada por rodada: advance conclui ou bloqueia e reserva o próximo elegível imediatamente.
+- Processador real do ChatGPT agendado a cada10min; coletor @radaropensource às06h agora somente adiciona novidades.
+- Reservas de encaminhamento padrão180s e análise900s renováveis; arquivo de handoff privado gravado atomicamente.
+- Tabela pública gerada da mesma fonte do snapshot, com relatórios vinculados sem caminhos privados.
+- Drenagem real desta correção concluiu os três pedidos restantes; seis análises documentais disponíveis e nenhum pendente ao publicar.
+- Treze testes da fila passam, incluindo drenagem de três jobs sem novas mensagens e avanço após bloqueio.
+- Mantidos os55 grupos de estudos e relatórios da fila separados. Não é daemon no Mac nem correção do servidor Codex.
+
 ## 09/12/2026 — v0.45.0
 
 - Fila persistente SQLite com quatro pedidos recuperados, tracking deduplicado e foco no carrossel preservado.

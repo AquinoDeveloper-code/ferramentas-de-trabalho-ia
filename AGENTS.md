@@ -7,3 +7,7 @@ Não inicie mais de uma análise por vez nesse banco. Use reserva atômica, não
 Banco privado neste Cloud: /workspace/.state/ferramentas-ia/queue.sqlite3. Se ausente, restaure não concluídos do snapshot docs/processing-queue/estado.json antes de adicionar. Nunca versione SQLite, leases, tokens de handoff, credenciais ou capturas pessoais.
 
 O gestor organiza e encaminha, o analista reúne evidências e produz relatório, e o coordenador verifica e publica. Se o usuário solicitar apenas enfileirar, preserve os itens até encaminhamento autorizado. Não altere análises históricas para done apenas por existirem documentos parciais.
+
+## Avanço contínuo obrigatório
+
+O usuário corrigiu o fluxo: a fila deve andar sem depender de novas mensagens. Quando uma análise for revisada/concluída ou bloqueada, encaminhe imediatamente o próximo elegível, um por vez. Não pare a rodada apenas porque processou um item. Leia docs/processing-queue/EXECUCAO_CONTINUA.md. O processador agendado verifica a fila a cada 10 minutos; a coleta do perfil às 06h é separada e só adiciona novidades. Bloqueios de um item não impedem os demais. A preferência atual de avanço automático substitui a antiga prática de um encaminhamento por mensagem/rodada.

@@ -77,4 +77,43 @@ class QueueTests(unittest.TestCase):
             self.assertEqual(job['status'],'pending');self.assertEqual(job['requested_images'],[6]);self.assertEqual(job['attempts'],0)
         finally:restored.db.close()
 
+    def test_drain_three_jobs_without_new_message(self):
+        for name in ['AAAAA123456','BBBBB123456','CCCCC123456']:self.add(name)
+        ticket=self.q.claim('gestor');processed=[]
+        while ticket['claimed']:
+            self.q.start(ticket['id'],ticket['token'])
+            report=Path(self.tmp.name)/('report-'+str(ticket['id'])+'.md');report.write_text('Reviewed result')
+            result=self.q.advance(ticket['id'],ticket['token'],'gestor',result=report)
+            processed.append(result['settled']['id']);ticket=result['next']
+        self.assertEqual(len(processed),3)
+        self.assertEqual(ticket['reason'],'no_ready_job')
+        self.assertTrue(all(j['status']=='done' for j in self.q.snapshot()['jobs']))
+
+    def test_blocked_item_does_not_stop_next(self):
+        first=self.add();second=self.add('BBBBB123456');ticket=self.q.claim('gestor')
+        report=Path(self.tmp.name)/'partial.md';report.write_text('Source unavailable; no invented content')
+        result=self.q.advance(first,ticket['token'],'gestor',outcome='blocked',result=report,reason='source_unavailable')
+        self.assertEqual(result['settled']['status'],'blocked');self.assertEqual(result['next']['id'],second)
+        self.assertTrue(self.q.snapshot()['jobs'][0]['result_available'])
+
+    def test_dispatch_lease_short_and_start_extends_analysis(self):
+        self.add();ticket=self.q.claim('gestor');self.assertEqual(ticket['lease_until'],1180)
+        self.now=1100;self.q.start(ticket['id'],ticket['token']);self.now=1190
+        self.assertEqual(self.q.snapshot()['jobs'][0]['status'],'analyzing')
+        self.assertEqual(self.q.snapshot()['jobs'][0]['lease_until'],mod.stamp(2000))
+
+    def test_cli_advance_writes_private_handoff_without_token_stdout(self):
+        import json,subprocess,sys
+        real=mod.Queue(Path(self.tmp.name)/'real.sqlite3')
+        try:
+            real.add('https://www.instagram.com/reel/AAAAA123456/');real.add('https://www.instagram.com/reel/BBBBB123456/')
+            old=real.claim('gestor');report=Path(self.tmp.name)/'done.md';report.write_text('Reviewed')
+            handoff=Path(self.tmp.name)/'private'/'next.json'
+            proc=subprocess.run([sys.executable,str(Path(__file__).with_name('manager.py')),'--db',str(real.path),'advance','--id',str(old['id']),'--token',old['token'],'--worker','gestor','--result',str(report),'--handoff',str(handoff)],text=True,capture_output=True)
+            self.assertEqual(proc.returncode,0,proc.stderr)
+            public=json.loads(proc.stdout);private=json.loads(handoff.read_text())
+            self.assertTrue(private['claimed']);self.assertIn('token',private);self.assertNotIn('token',public['next'])
+            self.assertEqual(handoff.stat().st_mode & 0o777,0o600)
+        finally:real.db.close()
+
 if __name__=='__main__':unittest.main()

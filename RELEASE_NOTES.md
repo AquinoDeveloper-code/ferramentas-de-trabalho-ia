@@ -1,11 +1,12 @@
-# v0.45.0 — Fila de processamento e agente gestor
+# v0.46.0 — Fila com avanço contínuo
 
-- Fila persistente SQLite com quatro pedidos recuperados, tracking deduplicado e foco no carrossel preservado.
-- Gestor exclusivo de organização e encaminhamento, com análise separada e limite de uma tarefa ativa por banco.
-- Reserva atômica, lease, recuperação de abandono, retentativa crescente, artefato obrigatório e snapshot sanitizado.
-- Rotina @radaropensource configurada às 06h de America/Sao_Paulo na automação do ChatGPT; não é daemon incluído no ZIP.
-- Primeiro item encaminhado ao analista e concluído após revisão documental; outros três preservados como pendentes.
-- Nove testes de fila e verificações existentes passam. Mantidos os 55 grupos de estudos.
+- Corrige a parada por rodada: advance conclui ou bloqueia e reserva o próximo elegível imediatamente.
+- Processador real do ChatGPT agendado a cada 10 minutos; coletor @radaropensource às 06h agora somente adiciona novidades.
+- Reservas de encaminhamento padrão de 180 s e análise de 900 s renováveis; arquivo de handoff privado gravado atomicamente.
+- Tabela pública gerada da mesma fonte do snapshot, com relatórios vinculados sem caminhos privados.
+- Drenagem real desta correção concluiu os três pedidos restantes; seis análises documentais disponíveis e nenhum pendente ao publicar.
+- Treze testes da fila passam, incluindo drenagem de três jobs sem novas mensagens e avanço após bloqueio.
+- Mantidos os55 grupos de estudos e relatórios da fila separados. Não é daemon no Mac nem correção do servidor Codex.
 
 
-A fila preserva os pedidos recebidos e organiza reenvios; não corrige o erro de servidor turn already active. Nenhum banco, lease, token, captura pessoal ou credencial no pacote. Snapshot é estado exportado, não painel em tempo real.
+A agenda foi criada no ChatGPT; a CLI não chama modelo sozinha. Estados e impedimentos são preservados, sem bancos, tokens, capturas pessoais ou mídia externa nos ZIPs.

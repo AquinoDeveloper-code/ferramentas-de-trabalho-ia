@@ -2,7 +2,7 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
-Atualização **v0.45.0 · 09/12/2026**: [Fila de processamento](docs/processing-queue/README.md), gestor separado da análise, deduplicação e recuperação de falhas. [Histórico](CHANGELOG.md).
+Atualização **v0.46.0 · 09/12/2026**: [Processamento contínuo](docs/processing-queue/EXECUCAO_CONTINUA.md), drenagem serial e acionamento automático a cada 10 minutos. [Histórico](CHANGELOG.md).
 
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
