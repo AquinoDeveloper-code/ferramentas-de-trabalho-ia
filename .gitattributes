@@ -1,0 +1,3 @@
+
+# Preserve upstream bytes; keep vendored code out of normal review statistics.
+tools/three-tornado-lab/vendor/*.js -whitespace linguist-vendored
