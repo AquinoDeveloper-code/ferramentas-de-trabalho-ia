@@ -132,5 +132,67 @@ const ia = [
   ),
 ];
 
-const SERIES = {repetir: {rotulo: 'Conteúdo', slides: repetir}, ia: {rotulo: 'Presença digital', slides: ia}};
+// Série 'agente' (hub agentes de IA): o agente como funcionário novo. Sem números; os cartões são ilustração do raciocínio.
+const Fichas = ({itens, ativo = 0}) => (
+  <div style={{display: 'flex', gap: 18}}>
+    {itens.map((x, i) => <div key={x} style={{flex: 1, textAlign: 'center', padding: '30px 10px', borderRadius: 24, fontSize: 30, fontWeight: 600, background: i === ativo ? C.lar : C.card, color: i === ativo ? C.bg : C.papel, border: `2px solid ${i === ativo ? C.lar : C.borda}`}}>{x}</div>)}
+  </div>
+);
+const agente = [
+  () => (
+    <>
+      <div style={{...caps, fontSize: 26, color: C.claro}}>Agentes de IA</div>
+      <div style={{fontFamily: T, fontWeight: 700, fontSize: 104, lineHeight: 1.03, letterSpacing: -3.4, marginTop: 30}}>Agente de IA é funcionário novo. <span style={{color: C.lar, display: 'block'}}>Você daria todas as chaves no primeiro dia?</span></div>
+      <div style={{fontSize: 40, lineHeight: 1.4, color: C.suave, marginTop: 40}}>Quatro combinados antes de ele começar.</div>
+    </>
+  ),
+  () => (
+    <Passo num="1" titulo="Dê uma função clara." texto="Uma tarefa por vez, escrita em uma frase: o que ele faz, com quais dados e até onde vai. Função vaga vira acesso demais.">
+      <div style={{background: C.papel, color: '#16181D', borderRadius: 28, padding: '34px 38px'}}>
+        <div style={{...caps, fontSize: 21, letterSpacing: 3, color: C.escuro}}>A função do agente</div>
+        <div style={{height: 14, borderRadius: 7, background: '#16181D', opacity: .85, marginTop: 24, width: '88%'}} />
+        <div style={{height: 14, borderRadius: 7, background: '#16181D', opacity: .35, marginTop: 18, width: '54%'}} />
+      </div>
+    </Passo>
+  ),
+  () => (
+    <Passo num="2" titulo="Entregue só as chaves necessárias." texto="Conecte apenas as contas e os sistemas que a função usa. O que não entra na tarefa fica desligado.">
+      <Fichas itens={['Agenda', 'E-mail', 'Financeiro']} />
+    </Passo>
+  ),
+  () => (
+    <Passo num="3" titulo="Faça um período de experiência." texto="No começo ele lê, organiza e sugere; quem envia, apaga ou paga é você. A autonomia aumenta conforme o trabalho se mostra certo.">
+      <Fichas itens={['Lê e sugere', 'Faz com aprovação', 'Faz sozinho']} />
+    </Passo>
+  ),
+  () => (
+    <>
+      <Passo num="4" titulo="Deixe alguém conferindo." texto="Combine quem olha o histórico do que o agente fez e com que frequência. Delegar a tarefa não delega a responsabilidade." />
+      <Cta pergunta="Quer um agente de IA sob medida para a sua operação?" />
+    </>
+  ),
+];
+
+const SERIES = {repetir: {rotulo: 'Conteúdo', slides: repetir}, ia: {rotulo: 'Presença digital', slides: ia}, agente: {rotulo: 'Agentes de IA', slides: agente}};
+
+// Story estático 1080×1920 do hub agentes de IA: pergunta para a figurinha de enquete. A faixa tracejada some na arte final (sticker={false} é o padrão);
+// o espaço entre a pergunta e o rodapé fica vazio para a figurinha, e os 360 px de baixo ficam livres para a barra de resposta.
+export const StoryAgente = ({guia = false}) => (
+  <AbsoluteFill style={{background: C.bg, color: C.papel, fontFamily: B}}>
+    <svg width="1080" height="1920" style={{position: 'absolute'}}><circle cx={940} cy={300} r={460} fill="none" stroke={C.lar} strokeOpacity=".16" strokeWidth="2" /><circle cx={90} cy={1560} r={520} fill="none" stroke="#fff" strokeOpacity=".06" strokeWidth="2" /></svg>
+    <div style={{position: 'absolute', left: 70, right: 70, top: 250}}>
+      <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
+        <div style={{display: 'flex', alignItems: 'center', gap: 12}}><Logo size={66} /><div style={{fontFamily: T, fontWeight: 700, fontSize: 42, letterSpacing: -1.2, lineHeight: 1}}>pagguro<span style={{fontWeight: 500}}>tech</span></div></div>
+        <div style={{...caps, fontSize: 23, color: C.claro}}>Agentes de IA</div>
+      </div>
+      <div style={{height: 2, background: C.lar, opacity: .7, marginTop: 26}} />
+      <div style={{fontFamily: T, fontWeight: 700, fontSize: 96, lineHeight: 1.04, letterSpacing: -3, marginTop: 44}}>Você deixaria um agente de IA <span style={{color: C.lar}}>cuidar da agenda da sua empresa?</span></div>
+      <div style={{fontSize: 38, lineHeight: 1.4, color: C.suave, marginTop: 30}}>Vote na enquete aqui embaixo. Dá para fazer com segurança, e a gente mostra como.</div>
+    </div>
+    {guia && <div style={{position: 'absolute', left: 150, right: 150, top: 1010, height: 300, border: `3px dashed ${C.borda}`, borderRadius: 30, display: 'flex', alignItems: 'center', justifyContent: 'center', ...caps, fontSize: 24, color: C.cinza}}>Figurinha de enquete</div>}
+    <div style={{position: 'absolute', left: 70, right: 70, top: 1400, display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: 30, color: C.suave}}>
+      <span>Diagnóstico Parcial <b style={{color: C.papel}}>gratuito</b></span><span style={{fontWeight: 600, color: C.papel}}>paggurotech.github.io</span>
+    </div>
+  </AbsoluteFill>
+);
 export const Carrossel = ({n, serie = 'repetir'}) => { const {rotulo, slides} = SERIES[serie], i = Math.min(n, TOTAL - 1), S = slides[i]; return <Moldura n={i} rotulo={rotulo}><S /></Moldura>; };

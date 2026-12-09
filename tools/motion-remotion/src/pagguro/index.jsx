@@ -7,7 +7,7 @@ import {pecas as videos, Roteiro, FRAMES} from './pecas';
 import {Projeto, Oferta} from './imagens';
 import {cineticos, Cinetico} from './cinetico';
 import {Agenda} from './agenda';
-import {Carrossel} from './carrossel';
+import {Carrossel, StoryAgente} from './carrossel';
 
 // As imagens entram como composições de 1080×1920; a oferta 4:5 é exportada com --height=1350.
 const ANUNCIO = 540; // 18 s
@@ -19,7 +19,9 @@ const pecas = [...videos, {id: 'Pagguro-img-projeto', imagem: 'projeto'}, {id: '
   // Agenda Pagguro: Story (imagem), vídeo de 18 s e feed 4:5 (exportar com --height=1350).
   {id: 'Pagguro-agenda-story', agenda: 'story'}, {id: 'Pagguro-agenda-video', agenda: 'story', animado: true, frames: ANUNCIO}, {id: 'Pagguro-agenda-feed', agenda: 'feed'},
   // Carrossel de feed (um slide por quadro; exportar com --height=1350).
-  {id: 'Pagguro-carrossel-repetir', carrossel: 'repetir'}, {id: 'Pagguro-carrossel-ia', carrossel: 'ia'}];
+  {id: 'Pagguro-carrossel-repetir', carrossel: 'repetir'}, {id: 'Pagguro-carrossel-ia', carrossel: 'ia'}, {id: 'Pagguro-carrossel-agente', carrossel: 'agente'},
+  // Story estático do hub agentes de IA (quadro 0 = arte final; quadro 1 = com a guia da figurinha).
+  {id: 'Pagguro-story-agente', story: 'agente'}];
 
 // Fontes do site (Space Grotesk + Inter) pelo mesmo endereço que ele usa. Sem rede, cai na MotionSans.
 if (typeof document !== 'undefined') {
@@ -39,6 +41,7 @@ export const Pagguro = ({id}) => {
   const {cenas, imagem, anuncio, n, batidas, frames, agenda, animado} = pecas.find((p) => p.id === id);
   const serie = pecas.find((p) => p.id === id).carrossel;
   if (serie) return <Carrossel n={f} serie={serie} />;
+  if (pecas.find((p) => p.id === id).story) return <StoryAgente guia={f === 1} />;
   if (agenda) return animado ? <AbsoluteFill><Agenda a={f} formato={agenda} /><Audio src={staticFile('trilha-pagguro.wav')} volume={(t) => .55 * Math.min(1, (ANUNCIO - t) / 30)} /></AbsoluteFill> : <Agenda formato={agenda} />;
   if (batidas) return <AbsoluteFill><Cinetico f={f} batidas={batidas} /><Audio src={staticFile('trilha-pagguro-cinetico.wav')} volume={(t) => .6 * Math.min(1, (frames - t) / 30)} /></AbsoluteFill>;
   if (anuncio) return <AbsoluteFill>{anuncio === 'oferta' ? <Oferta a={f} /> : <Projeto n={n} a={f} />}<Audio src={staticFile('trilha-pagguro.wav')} volume={(t) => .55 * Math.min(1, (ANUNCIO - t) / 30)} /></AbsoluteFill>;

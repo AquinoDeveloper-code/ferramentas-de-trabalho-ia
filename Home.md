@@ -15,7 +15,8 @@ atualizado: 2026-12-08
 | Ferramentas e engines | Remotion, editor de capas, NPC Memory Lab, a técnica de [[Tipografia cinética]] e engines citadas nos guias | [[Ferramentas]] |
 | App | Central (em uso), Estúdio de pedidos e portal | [[Central]] · [[Estúdio]] · [[Portal]] |
 | Vídeos produzidos | 5 levas (28 peças com nota) e 1 corte de gravação, com player | [[Vídeos produzidos]] |
-| Referências | 5 posts analisados e o que se aprendeu de cada um | [[Referências]] |
+| Referências | 7 posts analisados e o que se aprendeu de cada um | [[Referências]] |
+| Hubs | Nichos que a Pagguro pode atacar, com público, dores, ângulos e kit de peças | [[Hubs]] |
 | Decisões e arquitetura | Por que as coisas estão como estão, e o mapa de branches | [[Decisões e arquitetura]] |
 | Roadmap e backlog | O que falta, em checklists | [[Roadmap e backlog]] |
 

@@ -26,3 +26,8 @@ for i in 0 1 2 3 4; do npx remotion still src/index.jsx Pagguro-carrossel-repeti
 # Presença digital "A IA indicou a sua empresa?" (17 e 18): Reel cinético no preset do Instagram e carrossel de feed.
 ./render-instagram.sh Pagguro-cinetico-ia output/pagguro/17-cinetico-a-ia-indicou-a-sua-empresa.mp4 "$@"
 for i in 0 1 2 3 4; do npx remotion still src/index.jsx Pagguro-carrossel-ia "output/pagguro/18-carrossel-a-ia-indicou-a-sua-empresa-$((i + 1)).png" --frame=$i --height=1350 "$@"; done
+# Hub agentes de IA (19 a 22): dois Reels cinéticos no preset do Instagram, Story de enquete e carrossel de feed.
+./render-instagram.sh Pagguro-cinetico-agente-novo output/pagguro/19-cinetico-agente-de-ia-funcionario-novo.mp4 "$@"
+./render-instagram.sh Pagguro-cinetico-delegar output/pagguro/20-cinetico-o-que-delegar-ao-agente.mp4 "$@"
+npx remotion still src/index.jsx Pagguro-story-agente output/pagguro/21-story-agente-de-ia-enquete.png --frame=0 "$@"
+for i in 0 1 2 3 4; do npx remotion still src/index.jsx Pagguro-carrossel-agente "output/pagguro/22-carrossel-agente-de-ia-funcionario-novo-$((i + 1)).png" --frame=$i --height=1350 "$@"; done

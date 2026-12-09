@@ -46,6 +46,10 @@ Dez peças em `examples/motion-remotion/pagguro/`, em três modelos: comercial e
 | [[L4-16 Repita o que funcionou (carrossel)]] | Carrossel de feed, 5 imagens | A mesma dica em quatro passos, com legenda pronta. | [[Referência Félix Machado (toca do coelho)]] |
 | [[L4-17 A IA indicou a sua empresa (Reel)]] | Cinético, 22 s | Presença digital: o cliente perguntou à IA; a sua empresa apareceu? | [[Referência Hello Search Marketing (SEO maior que o Google)]] |
 | [[L4-18 A IA indicou a sua empresa (carrossel)]] | Carrossel de feed, 5 imagens | Um teste e três cuidados, com legenda pronta. | [[Referência Hello Search Marketing (SEO maior que o Google)]] |
+| [[L4-19 Agente de IA é funcionário novo (Reel)]] | Cinético, 19 s | Hub agentes de IA: você daria todas as chaves no primeiro dia? | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
+| [[L4-20 O que delegar ao agente (Reel)]] | Cinético, 19 s | Hub agentes de IA: comece pelo repetitivo; a decisão continua com você. | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
+| [[L4-21 Enquete do agente de IA (Story)]] | Story estático | Pergunta para a figurinha de enquete. | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
+| [[L4-22 Agente de IA é funcionário novo (carrossel)]] | Carrossel de feed, 5 imagens | Quatro combinados antes de o agente começar. | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
 
 ## Leva 3 · Marketing, orgânico e comunidade (18 s cada)
 

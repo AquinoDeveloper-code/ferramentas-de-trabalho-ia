@@ -16,6 +16,7 @@ Voltar para [[Home]]. Posts de terceiros analisados para tirar a **estrutura**, 
 | [[Referência Squad (Waz)]] | Vídeo, 37 s | Uma ideia por batida, no pulso da trilha | L4-08 a L4-10 |
 | [[Referência Félix Machado (toca do coelho)]] | Reel falado, 51 s | Insistir na mensagem que foi acima da média, em versões novas | L4-15 e L4-16 |
 | [[Referência Hello Search Marketing (SEO maior que o Google)]] | Reel falado, 107 s | Um teste e o básico para ser citado por assistentes de IA | L4-17 e L4-18 |
+| [[Referência Samuel Martinez (cuidados com agente de IA)]] | Reel em animação, 69 s | Checklist de cuidados antes de dar acesso a um agente de IA; abriu o [[Hub Agentes de IA com segurança]] | L4-19 a L4-22 |
 
 ## Como registrar uma referência nova
 

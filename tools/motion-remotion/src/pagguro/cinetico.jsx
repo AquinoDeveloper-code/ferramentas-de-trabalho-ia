@@ -194,6 +194,30 @@ const ia = [
   cta,
 ];
 
+/* 6. Hub agentes de IA: o agente como funcionário novo (função, chaves, experiência, conferência) */
+const agenteNovo = [
+  {d: 4 * P, obj: 'cartoes', linhas: [['Um agente de IA', 'p'], ['vai entrar', 'm'], ['na sua empresa.', 'm', 92]]},
+  {d: 3 * P, tema: 'frio', linhas: [['Você daria', 'p'], ['todas as chaves', 'm', 96]]},
+  {d: 4 * P, tema: 'frio', vidro: true, linhas: [['no primeiro', 'p'], ['dia?', 'g']]},
+  {d: 4 * P, tema: 'claro', linhas: [['Trate como', 'p'], ['funcionário', 'g', 132], ['novo.', 'g', 132]]},
+  {d: 11 * P, lista: ['Uma função clara.', 'Só as chaves necessárias.', 'Período de experiência.', 'Alguém que confere.'], check: true, passo: 2 * P, size: 62},
+  {d: 4 * P, obj: 'anel', linhas: [['Quem executa', 'p'], ['precisa de', 'm'], ['limite.', 'g']]},
+  {d: 4 * P, tema: 'claro', linhas: [['E quem delega', 'p'], ['continua', 'm'], ['responsável.', 'g', 124]]},
+  cta,
+];
+
+/* 7. Hub agentes de IA: o que delegar primeiro (o repetitivo), com a decisão na mão do dono */
+const delegar = [
+  {d: 4 * P, obj: 'cartoes', linhas: [['Agente de IA', 'p'], ['não é para', 'm'], ['tudo.', 'g']]},
+  {d: 3 * P, tema: 'claro', linhas: [['Comece pelo', 'p'], ['repetitivo.', 'g', 140]]},
+  {d: 11 * P, lista: ['Responder a mesma dúvida.', 'Marcar e remarcar horário.', 'Lembrar o cliente.', 'Passar dados entre sistemas.'], check: true, passo: 2 * P, size: 54},
+  {d: 4 * P, tema: 'frio', linhas: [['O que pede', 'p'], ['julgamento', 'g', 140]]},
+  {d: 4 * P, tema: 'frio', vidro: true, linhas: [['fica com', 'p'], ['gente.', 'g']]},
+  {d: 4 * P, tema: 'claro', linhas: [['A rotina', 'p'], ['vai para o agente.', 'm', 92]]},
+  {d: 4 * P, obj: 'anel', linhas: [['A decisão', 'p'], ['continua', 'm'], ['com você.', 'g', 150]]},
+  cta,
+];
+
 const total = (bs) => bs.reduce((s, b) => s + b.d, 0);
 export const cineticos = [
   {id: 'Pagguro-cinetico-rotina', arquivo: '08-cinetico-rotina', batidas: rotina},
@@ -201,6 +225,8 @@ export const cineticos = [
   {id: 'Pagguro-cinetico-prova', arquivo: '10-cinetico-prova', batidas: prova},
   {id: 'Pagguro-cinetico-repetir', arquivo: '15-cinetico-repita-o-que-funcionou', batidas: repetir},
   {id: 'Pagguro-cinetico-ia', arquivo: '17-cinetico-a-ia-indicou-a-sua-empresa', batidas: ia},
+  {id: 'Pagguro-cinetico-agente-novo', arquivo: '19-cinetico-agente-de-ia-funcionario-novo', batidas: agenteNovo},
+  {id: 'Pagguro-cinetico-delegar', arquivo: '20-cinetico-o-que-delegar-ao-agente', batidas: delegar},
 ].map((p) => ({...p, frames: total(p.batidas)}));
 
 export const Cinetico = ({f, batidas}) => {
