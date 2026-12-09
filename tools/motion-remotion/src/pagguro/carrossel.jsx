@@ -1,14 +1,15 @@
-// Carrosséis de feed 1080×1350 da Pagguro Tech, um por série: 'repetir' ("Seu melhor post merece uma segunda versão") e 'ia' ("A IA indicou a sua empresa?").
-// Um slide por quadro (0 a 4); renderizar com --height=1350. Dica de conteúdo sem números: o gráfico é ilustração e leva selo.
+// Carrosséis de feed 1080×1350 da Pagguro Tech, um por série: 'repetir', 'ia', 'agente' (5 slides cada) e 'clinica' (9 slides).
+// Um slide por quadro; renderizar com --height=1350. Dica de conteúdo sem números: o gráfico é ilustração e leva selo.
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
 import {C, T, B, Logo} from './comum';
+import {slidesClinica, FechoClinica} from './clinica';
 
 const caps = {fontFamily: B, fontWeight: 600, letterSpacing: 5, textTransform: 'uppercase'};
-const M = 80, TOTAL = 5;
+const M = 80;
 const Selo = ({children}) => <span style={{...caps, letterSpacing: 3, fontSize: 20, color: C.cinza, border: `2px solid ${C.borda}`, borderRadius: 100, padding: '8px 18px'}}>{children}</span>;
 
-const Moldura = ({n, rotulo, children}) => (
+const Moldura = ({n, rotulo, TOTAL, children}) => (
   <AbsoluteFill style={{background: C.bg, color: C.papel, fontFamily: B}}>
     <svg width="1080" height="1350" style={{position: 'absolute'}}><circle cx={n % 2 ? 140 : 940} cy={n % 2 ? 1200 : 160} r={480} fill="none" stroke={C.lar} strokeOpacity=".14" strokeWidth="2" /></svg>
     <div style={{position: 'absolute', left: M, right: M, top: 70, display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
@@ -173,7 +174,10 @@ const agente = [
   ),
 ];
 
-const SERIES = {repetir: {rotulo: 'Conteúdo', slides: repetir}, ia: {rotulo: 'Presença digital', slides: ia}, agente: {rotulo: 'Agentes de IA', slides: agente}};
+// Série 'clinica' (hub clínicas): 9 slides; os oito primeiros vêm de clinica.jsx.
+const clinica = [...slidesClinica, () => <FechoClinica><Cta pergunta="Agente de atendimento e agenda sob medida." /></FechoClinica>];
+
+const SERIES = {repetir: {rotulo: 'Conteúdo', slides: repetir}, ia: {rotulo: 'Presença digital', slides: ia}, agente: {rotulo: 'Agentes de IA', slides: agente}, clinica: {rotulo: 'Clínicas', slides: clinica}};
 
 // Story estático 1080×1920 do hub agentes de IA: pergunta para a figurinha de enquete. A faixa tracejada some na arte final (sticker={false} é o padrão);
 // o espaço entre a pergunta e o rodapé fica vazio para a figurinha, e os 360 px de baixo ficam livres para a barra de resposta.
@@ -195,4 +199,4 @@ export const StoryAgente = ({guia = false}) => (
     </div>
   </AbsoluteFill>
 );
-export const Carrossel = ({n, serie = 'repetir'}) => { const {rotulo, slides} = SERIES[serie], i = Math.min(n, TOTAL - 1), S = slides[i]; return <Moldura n={i} rotulo={rotulo}><S /></Moldura>; };
+export const Carrossel = ({n, serie = 'repetir'}) => { const {rotulo, slides} = SERIES[serie], i = Math.min(n, slides.length - 1), S = slides[i]; return <Moldura n={i} rotulo={rotulo} TOTAL={slides.length}><S /></Moldura>; };

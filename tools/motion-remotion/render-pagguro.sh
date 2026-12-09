@@ -31,3 +31,6 @@ for i in 0 1 2 3 4; do npx remotion still src/index.jsx Pagguro-carrossel-ia "ou
 ./render-instagram.sh Pagguro-cinetico-delegar output/pagguro/20-cinetico-o-que-delegar-ao-agente.mp4 "$@"
 npx remotion still src/index.jsx Pagguro-story-agente output/pagguro/21-story-agente-de-ia-enquete.png --frame=0 "$@"
 for i in 0 1 2 3 4; do npx remotion still src/index.jsx Pagguro-carrossel-agente "output/pagguro/22-carrossel-agente-de-ia-funcionario-novo-$((i + 1)).png" --frame=$i --height=1350 "$@"; done
+# Hub clínicas (23 e 24): Reel no preset do Instagram e carrossel de feed com 9 imagens.
+./render-instagram.sh Pagguro-cinetico-clinica output/pagguro/23-cinetico-a-clinica-fechou-as-mensagens-nao.mp4 "$@"
+for i in 0 1 2 3 4 5 6 7 8; do npx remotion still src/index.jsx Pagguro-carrossel-clinica "output/pagguro/24-carrossel-a-clinica-fechou-as-mensagens-nao-$((i + 1)).png" --frame=$i --height=1350 "$@"; done

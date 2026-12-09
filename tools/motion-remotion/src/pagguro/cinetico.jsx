@@ -4,6 +4,7 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {ci, ease, pop, Grao} from '../marketing/comum';
 import {C, T, B, Logo, milhar} from './comum';
+import {cenaNoite, cenaChat} from './clinica';
 
 const P = 12; // um pulso da trilha (0,4 s)
 const TEMAS = {
@@ -96,7 +97,7 @@ const Batida = ({b, f, i}) => {
       <Fundo f={f} tema={b.tema ?? 'escuro'} i={i} />
       {b.obj === 'cartoes' && <AbsoluteFill style={{opacity: .9 - sai}}><Cartoes f={f} t={t} /></AbsoluteFill>}
       {b.obj === 'anel' && <Anel f={f} t={t} />}
-      {b.cta ? <Chamada f={f} /> : (
+      {b.cena ? <AbsoluteFill style={{opacity: 1 - sai}}>{b.cena(f)}</AbsoluteFill> : b.cta ? <Chamada f={f} /> : (
         <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', paddingBottom: 200, textAlign: 'center', opacity: 1 - sai, filter: sai > 0 ? `blur(${sai * 14}px)` : 'none',
           transform: `perspective(1400px) rotateY(${dir * (1 - e) * 22}deg) rotateZ(${dir * (b.giro ?? 1.5)}deg) scale(${1 + f / b.d * .05 + sai * .35})`}}>
           {b.obj === 'marca' && <Marca f={f} />}
@@ -218,6 +219,16 @@ const delegar = [
   cta,
 ];
 
+/* 8. Hub clínicas: mensagens sem resposta depois do expediente → agente de atendimento que responde e marca (cenas em clinica.jsx) */
+const clinica = [
+  {d: 18 * P, tema: 'frio', cena: cenaNoite},
+  {d: 4 * P, tema: 'frio', linhas: [['Sem resposta,', 'p'], ['a paciente', 'm'], ['foi embora.', 'g', 140]]},
+  {d: 3 * P, tema: 'claro', linhas: [['E se alguém', 'p'], ['respondesse', 'm'], ['na hora?', 'g']]},
+  {d: 18 * P, cena: cenaChat},
+  {d: 4 * P, tema: 'claro', linhas: [['A avaliação', 'p'], ['continua com', 'm'], ['a sua equipe.', 'g', 118]]},
+  cta,
+];
+
 const total = (bs) => bs.reduce((s, b) => s + b.d, 0);
 export const cineticos = [
   {id: 'Pagguro-cinetico-rotina', arquivo: '08-cinetico-rotina', batidas: rotina},
@@ -227,6 +238,7 @@ export const cineticos = [
   {id: 'Pagguro-cinetico-ia', arquivo: '17-cinetico-a-ia-indicou-a-sua-empresa', batidas: ia},
   {id: 'Pagguro-cinetico-agente-novo', arquivo: '19-cinetico-agente-de-ia-funcionario-novo', batidas: agenteNovo},
   {id: 'Pagguro-cinetico-delegar', arquivo: '20-cinetico-o-que-delegar-ao-agente', batidas: delegar},
+  {id: 'Pagguro-cinetico-clinica', arquivo: '23-cinetico-a-clinica-fechou-as-mensagens-nao', batidas: clinica},
 ].map((p) => ({...p, frames: total(p.batidas)}));
 
 export const Cinetico = ({f, batidas}) => {

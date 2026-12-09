@@ -50,6 +50,8 @@ Dez peças em `examples/motion-remotion/pagguro/`, em três modelos: comercial e
 | [[L4-20 O que delegar ao agente (Reel)]] | Cinético, 19 s | Hub agentes de IA: comece pelo repetitivo; a decisão continua com você. | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
 | [[L4-21 Enquete do agente de IA (Story)]] | Story estático | Pergunta para a figurinha de enquete. | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
 | [[L4-22 Agente de IA é funcionário novo (carrossel)]] | Carrossel de feed, 5 imagens | Quatro combinados antes de o agente começar. | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
+| [[L4-23 A clínica fechou, as mensagens não (Reel)]] | Cinético com cenas de celular, 24 s | Hub clínicas: mensagens sem resposta à noite e o agente que responde e marca. | [[Referência Ventture Health (pacientes depois das 18h)]] |
+| [[L4-24 A clínica fechou, as mensagens não (carrossel)]] | Carrossel de feed, 9 imagens | Hub clínicas: problema, custo, o que o agente faz e o que fica com a equipe. | [[Referência Ventture Health (pacientes depois das 18h)]] |
 
 ## Leva 3 · Marketing, orgânico e comunidade (18 s cada)
 
