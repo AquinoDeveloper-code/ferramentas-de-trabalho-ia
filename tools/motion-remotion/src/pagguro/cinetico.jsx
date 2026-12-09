@@ -164,11 +164,28 @@ const prova = [
   cta,
 ];
 
+/* 4. Repita o que funcionou: dica de conteúdo (mesma mensagem, outra versão) */
+const repetir = [
+  {d: 4 * P, obj: 'cartoes', linhas: [['Um post', 'p'], ['foi bem?', 'g']]},
+  {d: 3 * P, tema: 'frio', linhas: [['E você já foi', 'p'], ['atrás de', 'm']]},
+  {d: 3 * P, tema: 'frio', vidro: true, linhas: [['outro', 'p'], ['assunto.', 'g']]},
+  {d: 3 * P, tema: 'claro', linhas: [['Volta lá.', 'g']]},
+  {d: 4 * P, linhas: [['Ele mostrou', 'p'], ['o que o seu público', 'p'], ['quer ouvir.', 'g', 150]], passo: 7},
+  {d: 4 * P, tema: 'claro', linhas: [['Mesma mensagem,', 'm', 96], ['outra versão.', 'g', 124]]},
+  {d: 9 * P, lista: ['Outra abertura.', 'Outro exemplo.', 'Outro formato.'], check: true, passo: 2 * P, size: 80},
+  {d: 4 * P, obj: 'anel', linhas: [['Mude', 'p'], ['uma coisa', 'm'], ['por vez.', 'g']]},
+  {d: 4 * P, tema: 'claro', linhas: [['Compare com', 'p'], ['a sua média.', 'g', 130]]},
+  {d: 4 * P, tema: 'frio', linhas: [['Não garante', 'p'], ['resultado.', 'm']]},
+  {d: 4 * P, vidro: true, linhas: [['Mostra', 'p'], ['o caminho.', 'g', 150]]},
+  cta,
+];
+
 const total = (bs) => bs.reduce((s, b) => s + b.d, 0);
 export const cineticos = [
   {id: 'Pagguro-cinetico-rotina', arquivo: '08-cinetico-rotina', batidas: rotina},
   {id: 'Pagguro-cinetico-crescer', arquivo: '09-cinetico-crescer-sem-inchar', batidas: crescer},
   {id: 'Pagguro-cinetico-prova', arquivo: '10-cinetico-prova', batidas: prova},
+  {id: 'Pagguro-cinetico-repetir', arquivo: '15-cinetico-repita-o-que-funcionou', batidas: repetir},
 ].map((p) => ({...p, frames: total(p.batidas)}));
 
 export const Cinetico = ({f, batidas}) => {

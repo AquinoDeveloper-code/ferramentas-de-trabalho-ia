@@ -9,7 +9,7 @@ tags: [ferramenta, area/ferramentas, tecnica]
 
 - **Onde está:** `tools/motion-remotion/src/pagguro/cinetico.jsx`, dentro do [[Motion Remotion]].
 - **De onde veio a estrutura:** [[Referência Squad (Waz)]].
-- **Vídeos feitos:** [[L4-08 Cinético da rotina]] · [[L4-09 Cinético de crescer sem inchar]] · [[L4-10 Cinético da prova]].
+- **Vídeos feitos:** [[L4-08 Cinético da rotina]] · [[L4-09 Cinético de crescer sem inchar]] · [[L4-10 Cinético da prova]] · [[L4-15 Repita o que funcionou (Reel)]].
 - **Leituras próximas:** [[16 Vocabulário de motion]] e [[36 Tipográfico e geométrico]].
 
 ## Como funciona

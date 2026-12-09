@@ -14,6 +14,7 @@ Voltar para [[Home]]. Posts de terceiros analisados para tirar a **estrutura**, 
 | [[Referência Prometheus]] | Imagem 9:16 | Portfólio em série numerada, um projeto por post | L4-05 e L4-06 |
 | [[Referência Syntixx]] | Imagem 4:5 | Anúncio de oferta: marca, promessa, botão, rodapé | L4-07 |
 | [[Referência Squad (Waz)]] | Vídeo, 37 s | Uma ideia por batida, no pulso da trilha | L4-08 a L4-10 |
+| [[Referência Félix Machado (toca do coelho)]] | Reel falado, 51 s | Insistir na mensagem que foi acima da média, em versões novas | L4-15 e L4-16 |
 
 ## Como registrar uma referência nova
 

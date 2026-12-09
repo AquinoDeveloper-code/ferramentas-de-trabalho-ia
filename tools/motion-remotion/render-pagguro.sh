@@ -20,3 +20,6 @@ done
 npx remotion still src/index.jsx Pagguro-agenda-story output/pagguro/12-agenda-story.png --frame=0 "$@"
 npx remotion render src/index.jsx Pagguro-agenda-video output/pagguro/13-agenda-video.mp4 --codec=h264 --pixel-format=yuv420p "$@"
 npx remotion still src/index.jsx Pagguro-agenda-feed output/pagguro/14-agenda-feed.png --frame=0 --height=1350 "$@"
+# Dica de conteúdo "Repita o que funcionou" (15 e 16): Reel cinético e carrossel de feed com 5 imagens.
+npx remotion render src/index.jsx Pagguro-cinetico-repetir output/pagguro/15-cinetico-repita-o-que-funcionou.mp4 --codec=h264 --pixel-format=yuv420p "$@"
+for i in 0 1 2 3 4; do npx remotion still src/index.jsx Pagguro-carrossel-repetir "output/pagguro/16-carrossel-repita-o-que-funcionou-$((i + 1)).png" --frame=$i --height=1350 "$@"; done

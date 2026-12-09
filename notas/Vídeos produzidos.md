@@ -42,6 +42,8 @@ Dez peças em `examples/motion-remotion/pagguro/`, em três modelos: comercial e
 | [[L4-12 Agenda Pagguro (Story)]] | Story estático 1080×1920 | Agenda Pagguro: Imagem para Story patrocinado, com o rodapé livre (360 px) para o sticker de link. | Story de produto descrito no pedido |
 | [[L4-13 Agenda Pagguro (vídeo)]] | Vídeo 1080×1920, 18 s | Agenda Pagguro: A agenda se preenche, os eventos sincronizam com os três calendários e o link do Meet aparece; termina na chamada. | Story de produto descrito no pedido |
 | [[L4-14 Agenda Pagguro (feed)]] | Imagem de feed 1080×1350 (4:5) | Agenda Pagguro: A mesma arte em 4:5, sem a reserva do sticker. | Story de produto descrito no pedido |
+| [[L4-15 Repita o que funcionou (Reel)]] | Cinético, 24 s | Dica de conteúdo: um post foi bem? Mesma mensagem, outra versão. | [[Referência Félix Machado (toca do coelho)]] |
+| [[L4-16 Repita o que funcionou (carrossel)]] | Carrossel de feed, 5 imagens | A mesma dica em quatro passos, com legenda pronta. | [[Referência Félix Machado (toca do coelho)]] |
 
 ## Leva 3 · Marketing, orgânico e comunidade (18 s cada)
 
