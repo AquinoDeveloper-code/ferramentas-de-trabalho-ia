@@ -41,12 +41,12 @@
   },
   {
     "file": "guias-e-prompts.zip",
-    "bytes": 2172581,
-    "sha256": "eff58144794ab62135cce02edf6950124e679b6ad38e9392165ea059f249527d"
+    "bytes": 2172579,
+    "sha256": "bc2148be77c82be4eadd43e57f4d93fcf39d84cd31b5aed85486f530b0b1fe2e"
   },
   {
     "file": "colecao-publica-completa.zip",
-    "bytes": 6864738,
-    "sha256": "db501ccf619dc0455db89b3c3f72f02818d03f950bc8be18ac2872aea1e1dd9f"
+    "bytes": 6864736,
+    "sha256": "e1d1458704f8ece791ec1de89a5a608d82cac45298263159f0920fc67413e1e3"
   }
 ]

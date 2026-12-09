@@ -2,9 +2,9 @@
 
 **Estado:** análise documental revisada pelo coordenador em 09/12/2026. Não inclui criação de vídeo ou teste de desempenho.
 
-**Fonte:** https://www.instagram.com/reel/DgubCiEBJUt/  
-**Perfil indicado pela página pública:** @agencia.classifik  
-**Legenda:** “O conteúdo fácil ficou pra trás.”  
+**Fonte:** https://www.instagram.com/reel/DgubCiEBJUt/
+**Perfil indicado pela página pública:** @agencia.classifik
+**Legenda:** “O conteúdo fácil ficou pra trás.”
 **Data indicada:** 08/12/2026. Consulta em 09/12/2026.
 
 ## Evidências e limites
