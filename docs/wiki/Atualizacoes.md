@@ -2,6 +2,15 @@
 
 [Wiki inicial](../../README.md)
 
+## 09/12/2026 — v0.45.0
+
+- Fila persistente SQLite com quatro pedidos recuperados, tracking deduplicado e foco no carrossel preservado.
+- Gestor exclusivo de organização e encaminhamento, com análise separada e limite de uma tarefa ativa por banco.
+- Reserva atômica, lease, recuperação de abandono, retentativa crescente, artefato obrigatório e snapshot sanitizado.
+- Rotina @radaropensource configurada às 06h de America/Sao_Paulo na automação do ChatGPT; não é daemon incluído no ZIP.
+- Primeiro item encaminhado ao analista e concluído após revisão documental; outros três preservados como pendentes.
+- Nove testes de fila e verificações existentes passam. Mantidos os 55 grupos de estudos.
+
 ## 09/12/2026 — v0.44.0
 
 - Auditoria das nove imagens de um carrossel, incluindo a segunda indicada.

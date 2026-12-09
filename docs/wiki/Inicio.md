@@ -14,6 +14,7 @@
 | Aprofundar um tema com variações úteis | [Toca do coelho editorial](Toca-Coelho-Editorial.md) |
 | Explorar uma cena 3D e capturar MP4 | [Three Tornado Lab](Threejs-Animacao-Claude.md) |
 | Conferir uma lista de ferramentas para Claude | [Auditoria de 42 recursos](Auditoria-42-Recursos-Claude.md) |
+| Acompanhar pedidos pendentes | [Fila de processamento](../processing-queue/README.md) |
 | Analisar um link ou vídeo e gerar um pacote | [URL Research Lab](URL-Research-Lab.md) |
 | Montar uma capa com foto | [Editor de capas](../../tools/editor-de-capas/README.md) |
 | Aprender a pedir movimentos precisos | [Vocabulário de motion](Vocabulario-Motion.md) |

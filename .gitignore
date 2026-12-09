@@ -17,3 +17,10 @@ npc-memory-save.json
 tools/motion-remotion/output/
 
 tools/three-tornado-lab/output/
+
+# Estado operacional privado da fila
+.state/
+handoffs/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm

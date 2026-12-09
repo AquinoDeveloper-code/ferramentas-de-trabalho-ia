@@ -15,6 +15,11 @@
     "sha256": "7c6655cf4df3f4b28806ee977b3e8acbc424643970bb90859ef0176c619b7bef"
   },
   {
+    "file": "processing-queue.zip",
+    "bytes": 10858,
+    "sha256": "4949ed9c37152f287539fc3025afd7c0f75dbeb8c1acf592cbf0ecde2214475a"
+  },
+  {
     "file": "story-loop-original.zip",
     "bytes": 4282,
     "sha256": "bf648d1b06d4122c6fffb710cea9ab5ac88a093d3a474756b0c839202dba660f"
@@ -36,12 +41,12 @@
   },
   {
     "file": "guias-e-prompts.zip",
-    "bytes": 2164011,
-    "sha256": "5f699f50d7b3002503fa94cfd3ec019d2407c0bd613caaf3483e9b43e9a8ca9c"
+    "bytes": 2172581,
+    "sha256": "eff58144794ab62135cce02edf6950124e679b6ad38e9392165ea059f249527d"
   },
   {
     "file": "colecao-publica-completa.zip",
-    "bytes": 6845581,
-    "sha256": "a006863e94d3e4dfded44b4e9e1f5f01ff8b1565f06a37167bb5cee3cee751d8"
+    "bytes": 6864738,
+    "sha256": "db501ccf619dc0455db89b3c3f72f02818d03f950bc8be18ac2872aea1e1dd9f"
   }
 ]

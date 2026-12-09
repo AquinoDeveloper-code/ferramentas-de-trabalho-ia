@@ -2,7 +2,7 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
-Atualização **v0.44.0 · 09/12/2026**: [Auditoria de 42 recursos Claude](docs/guias/55-auditoria-42-recursos-claude/README.md), com verificação de 41 endereços únicos e alternativas separadas. [Histórico](CHANGELOG.md).
+Atualização **v0.45.0 · 09/12/2026**: [Fila de processamento](docs/processing-queue/README.md), gestor separado da análise, deduplicação e recuperação de falhas. [Histórico](CHANGELOG.md).
 
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
@@ -65,6 +65,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Toca do coelho editorial](docs/wiki/Toca-Coelho-Editorial.md) | Núcleo, variações e avaliação de resultados |
 | [Animação com Three.js](docs/wiki/Threejs-Animacao-Claude.md) | Cena original, captura e MP4 demonstrativo |
 | [Auditoria de 42 recursos](docs/wiki/Auditoria-42-Recursos-Claude.md) | Endereços, tipos e alternativas oficiais |
+| [Lista de processamento](docs/processing-queue/README.md) | Pedidos, gestor e encaminhamento individual |
 | [Atualizações](docs/wiki/Atualizacoes.md) | Novidades por versão |
 | [Perguntas frequentes](docs/wiki/FAQ.md) | Conta, internet, chaves, custos e privacidade |
 | [Downloads](downloads/README.md) | Pacotes locais e geração de ZIPs |
@@ -75,6 +76,7 @@ Essas páginas vivem no próprio Git: os links funcionam no GitHub e depois do d
 
 | Projeto | Uso | Requisito para começar | Estado |
 |---|---|---|---|
+| [Processing Queue](tools/processing-queue/) | Persistir pedidos e reservar uma análise por vez | Python 3.10+ | SQLite e concorrência testados; encaminhamento feito por agente |
 | [Three Tornado Lab](tools/three-tornado-lab/) | Explorar cena 3D e capturar quadros/MP4 | Python para servidor; navegador WebGL; captura opcional Node/FFmpeg | App Chromium verificado e MP4 próprio renderizado |
 | [UI Polish Lab](tools/ui-polish-lab/) | Explorar dez técnicas de CSS e exportar snippets | Navegador atual; abrir index.html | Interface local verificada em Chromium; iOS/Safari pendentes |
 | [Story Loop original](tools/story-loop-original/) | Revisar roteiros e propor aberturas | Assistente que aceite instruções ou documentos | Skill textual; sem experimento de retenção |
