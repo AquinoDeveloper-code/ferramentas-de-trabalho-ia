@@ -44,6 +44,8 @@ Dez peças em `examples/motion-remotion/pagguro/`, em três modelos: comercial e
 | [[L4-14 Agenda Pagguro (feed)]] | Imagem de feed 1080×1350 (4:5) | Agenda Pagguro: A mesma arte em 4:5, sem a reserva do sticker. | Story de produto descrito no pedido |
 | [[L4-15 Repita o que funcionou (Reel)]] | Cinético, 24 s | Dica de conteúdo: um post foi bem? Mesma mensagem, outra versão. | [[Referência Félix Machado (toca do coelho)]] |
 | [[L4-16 Repita o que funcionou (carrossel)]] | Carrossel de feed, 5 imagens | A mesma dica em quatro passos, com legenda pronta. | [[Referência Félix Machado (toca do coelho)]] |
+| [[L4-17 A IA indicou a sua empresa (Reel)]] | Cinético, 22 s | Presença digital: o cliente perguntou à IA; a sua empresa apareceu? | [[Referência Hello Search Marketing (SEO maior que o Google)]] |
+| [[L4-18 A IA indicou a sua empresa (carrossel)]] | Carrossel de feed, 5 imagens | Um teste e três cuidados, com legenda pronta. | [[Referência Hello Search Marketing (SEO maior que o Google)]] |
 
 ## Leva 3 · Marketing, orgânico e comunidade (18 s cada)
 

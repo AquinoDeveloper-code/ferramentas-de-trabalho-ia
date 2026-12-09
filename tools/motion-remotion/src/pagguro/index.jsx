@@ -19,7 +19,7 @@ const pecas = [...videos, {id: 'Pagguro-img-projeto', imagem: 'projeto'}, {id: '
   // Agenda Pagguro: Story (imagem), vídeo de 18 s e feed 4:5 (exportar com --height=1350).
   {id: 'Pagguro-agenda-story', agenda: 'story'}, {id: 'Pagguro-agenda-video', agenda: 'story', animado: true, frames: ANUNCIO}, {id: 'Pagguro-agenda-feed', agenda: 'feed'},
   // Carrossel de feed (um slide por quadro; exportar com --height=1350).
-  {id: 'Pagguro-carrossel-repetir', carrossel: true}];
+  {id: 'Pagguro-carrossel-repetir', carrossel: 'repetir'}, {id: 'Pagguro-carrossel-ia', carrossel: 'ia'}];
 
 // Fontes do site (Space Grotesk + Inter) pelo mesmo endereço que ele usa. Sem rede, cai na MotionSans.
 if (typeof document !== 'undefined') {
@@ -37,7 +37,8 @@ export {pecas, FRAMES};
 export const Pagguro = ({id}) => {
   const f = useCurrentFrame();
   const {cenas, imagem, anuncio, n, batidas, frames, agenda, animado} = pecas.find((p) => p.id === id);
-  if (pecas.find((p) => p.id === id).carrossel) return <Carrossel n={f} />;
+  const serie = pecas.find((p) => p.id === id).carrossel;
+  if (serie) return <Carrossel n={f} serie={serie} />;
   if (agenda) return animado ? <AbsoluteFill><Agenda a={f} formato={agenda} /><Audio src={staticFile('trilha-pagguro.wav')} volume={(t) => .55 * Math.min(1, (ANUNCIO - t) / 30)} /></AbsoluteFill> : <Agenda formato={agenda} />;
   if (batidas) return <AbsoluteFill><Cinetico f={f} batidas={batidas} /><Audio src={staticFile('trilha-pagguro-cinetico.wav')} volume={(t) => .6 * Math.min(1, (frames - t) / 30)} /></AbsoluteFill>;
   if (anuncio) return <AbsoluteFill>{anuncio === 'oferta' ? <Oferta a={f} /> : <Projeto n={n} a={f} />}<Audio src={staticFile('trilha-pagguro.wav')} volume={(t) => .55 * Math.min(1, (ANUNCIO - t) / 30)} /></AbsoluteFill>;

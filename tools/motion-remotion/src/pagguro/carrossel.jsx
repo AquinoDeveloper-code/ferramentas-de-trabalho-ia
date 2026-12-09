@@ -1,4 +1,4 @@
-// Carrossel de feed 1080×1350 da Pagguro Tech: "Seu melhor post merece uma segunda versão".
+// Carrosséis de feed 1080×1350 da Pagguro Tech, um por série: 'repetir' ("Seu melhor post merece uma segunda versão") e 'ia' ("A IA indicou a sua empresa?").
 // Um slide por quadro (0 a 4); renderizar com --height=1350. Dica de conteúdo sem números: o gráfico é ilustração e leva selo.
 import React from 'react';
 import {AbsoluteFill} from 'remotion';
@@ -8,12 +8,12 @@ const caps = {fontFamily: B, fontWeight: 600, letterSpacing: 5, textTransform: '
 const M = 80, TOTAL = 5;
 const Selo = ({children}) => <span style={{...caps, letterSpacing: 3, fontSize: 20, color: C.cinza, border: `2px solid ${C.borda}`, borderRadius: 100, padding: '8px 18px'}}>{children}</span>;
 
-const Moldura = ({n, children}) => (
+const Moldura = ({n, rotulo, children}) => (
   <AbsoluteFill style={{background: C.bg, color: C.papel, fontFamily: B}}>
     <svg width="1080" height="1350" style={{position: 'absolute'}}><circle cx={n % 2 ? 140 : 940} cy={n % 2 ? 1200 : 160} r={480} fill="none" stroke={C.lar} strokeOpacity=".14" strokeWidth="2" /></svg>
     <div style={{position: 'absolute', left: M, right: M, top: 70, display: 'flex', justifyContent: 'space-between', alignItems: 'center'}}>
       <div style={{display: 'flex', alignItems: 'center', gap: 12}}><Logo size={58} /><div style={{fontFamily: T, fontWeight: 700, fontSize: 36, letterSpacing: -1}}>pagguro<span style={{fontWeight: 500}}>tech</span></div></div>
-      <div style={{...caps, fontSize: 22, color: C.claro}}>Conteúdo · {n + 1}/{TOTAL}</div>
+      <div style={{...caps, fontSize: 22, color: C.claro}}>{rotulo} · {n + 1}/{TOTAL}</div>
     </div>
     <div style={{position: 'absolute', left: M, right: M, top: 190, bottom: 150, display: 'flex', flexDirection: 'column', justifyContent: 'center'}}>{children}</div>
     <div style={{position: 'absolute', left: M, right: M, bottom: 66, display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: 26, color: C.suave}}>
@@ -34,7 +34,7 @@ const Passo = ({num, titulo, texto, children}) => (
 );
 
 const barras = [.42, .5, .38, .9, .46, .55, .4];
-const slides = [
+const repetir = [
   () => (
     <>
       <div style={{...caps, fontSize: 26, color: C.claro}}>Conteúdo orgânico</div>
@@ -81,4 +81,56 @@ const slides = [
   ),
 ];
 
-export const Carrossel = ({n}) => { const S = slides[Math.min(n, TOTAL - 1)]; return <Moldura n={Math.min(n, TOTAL - 1)}><S /></Moldura>; };
+const Cta = ({pergunta}) => (
+  <div style={{background: C.card, border: `2px solid ${C.lar}`, borderRadius: 30, padding: '34px 36px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 20}}>
+    <div><div style={{fontSize: 30, color: C.suave}}>{pergunta}</div><div style={{fontFamily: T, fontWeight: 700, fontSize: 50, letterSpacing: -1.5, marginTop: 8}}>Diagnóstico Parcial <span style={{color: C.lar}}>gratuito</span></div><div style={{fontSize: 28, color: C.suave, marginTop: 8}}>pelo WhatsApp · paggurotech.github.io</div></div>
+    <Logo size={130} />
+  </div>
+);
+
+// Série 'ia': teste e o básico que está no controle da empresa. Sem números; a pergunta do passo 1 é exemplo e leva selo.
+const ia = [
+  () => (
+    <>
+      <div style={{...caps, fontSize: 26, color: C.claro}}>Busca com IA</div>
+      <div style={{fontFamily: T, fontWeight: 700, fontSize: 108, lineHeight: 1.03, letterSpacing: -3.6, marginTop: 30}}>Seu cliente perguntou à IA. <span style={{color: C.lar, display: 'block'}}>A sua empresa apareceu?</span></div>
+      <div style={{fontSize: 40, lineHeight: 1.4, color: C.suave, marginTop: 40}}>Um teste rápido e três coisas que estão no seu controle.</div>
+    </>
+  ),
+  () => (
+    <Passo num="1" titulo="Faça o teste." texto="Abra um assistente de IA e pergunte do jeito que o seu cliente perguntaria. Veja quem ele cita e o que diz de você.">
+      <div style={{background: C.card, border: `2px solid ${C.borda}`, borderRadius: 28, padding: '30px 34px 26px'}}>
+        <div style={{background: C.lar, color: C.bg, borderRadius: '26px 26px 6px 26px', padding: '24px 30px', fontSize: 34, fontWeight: 600, lineHeight: 1.3, marginLeft: 90}}>Qual empresa de [seu ramo] você indica em [sua cidade]?</div>
+        <div style={{display: 'flex', gap: 10, marginTop: 22}}>{[0, 1, 2].map((i) => <i key={i} style={{width: 16, height: 16, borderRadius: 16, background: C.suave, opacity: .4 + i * .25}} />)}</div>
+        <div style={{display: 'flex', justifyContent: 'flex-end', marginTop: 6}}><Selo>Exemplo</Selo></div>
+      </div>
+    </Passo>
+  ),
+  () => (
+    <Passo num="2" titulo="Deixe os dados iguais em todo lugar." texto="Nome, endereço, telefone, horário e serviços: os mesmos no site, no perfil da empresa no buscador e nas redes.">
+      <div style={{display: 'flex', alignItems: 'center', gap: 14}}>
+        {['Site', 'Perfil no buscador', 'Redes'].map((x, i) => <React.Fragment key={x}>{i > 0 && <span style={{fontFamily: T, fontWeight: 700, fontSize: 44, color: C.lar}}>=</span>}<div style={{flex: i === 1 ? 1.5 : 1, textAlign: 'center', padding: '30px 10px', borderRadius: 24, fontSize: 30, fontWeight: 600, background: C.card, border: `2px solid ${C.borda}`}}>{x}</div></React.Fragment>)}
+      </div>
+    </Passo>
+  ),
+  () => (
+    <Passo num="3" titulo="Responda perguntas no seu site." texto="Liste as dúvidas que o cliente traz e responda logo na primeira linha, em texto, não só em imagem.">
+      <div style={{background: C.papel, color: '#16181D', borderRadius: 28, padding: '34px 38px'}}>
+        <div style={{...caps, fontSize: 21, letterSpacing: 3, color: C.escuro}}>Pergunta do cliente</div>
+        <div style={{height: 14, borderRadius: 7, background: '#16181D', opacity: .85, marginTop: 20, width: '70%'}} />
+        <div style={{...caps, fontSize: 21, letterSpacing: 3, color: C.escuro, marginTop: 30}}>Resposta direta</div>
+        <div style={{height: 14, borderRadius: 7, background: '#16181D', opacity: .35, marginTop: 20, width: '94%'}} />
+        <div style={{height: 14, borderRadius: 7, background: '#16181D', opacity: .35, marginTop: 16, width: '52%'}} />
+      </div>
+    </Passo>
+  ),
+  () => (
+    <>
+      <Passo num="4" titulo="Seja citado fora do seu site." texto="Peça avaliação a clientes reais e apareça onde o seu público pesquisa. Ninguém controla a resposta da IA; isso só facilita." />
+      <Cta pergunta="Quer organizar a presença digital da sua empresa?" />
+    </>
+  ),
+];
+
+const SERIES = {repetir: {rotulo: 'Conteúdo', slides: repetir}, ia: {rotulo: 'Presença digital', slides: ia}};
+export const Carrossel = ({n, serie = 'repetir'}) => { const {rotulo, slides} = SERIES[serie], i = Math.min(n, TOTAL - 1), S = slides[i]; return <Moldura n={i} rotulo={rotulo}><S /></Moldura>; };

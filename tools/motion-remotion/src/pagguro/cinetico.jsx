@@ -180,12 +180,27 @@ const repetir = [
   cta,
 ];
 
+/* 5. A IA indicou a sua empresa? Dica de presença digital (teste e o básico que está no controle da empresa) */
+const ia = [
+  {d: 4 * P, obj: 'cartoes', linhas: [['Seu cliente', 'p'], ['perguntou', 'p'], ['à IA.', 'g']]},
+  {d: 3 * P, tema: 'frio', linhas: [['Ela indicou', 'p'], ['algumas empresas.', 'm', 92]]},
+  {d: 4 * P, tema: 'frio', vidro: true, linhas: [['A sua', 'p'], ['estava lá?', 'g', 150]]},
+  {d: 3 * P, tema: 'claro', linhas: [['Faça', 'p'], ['o teste.', 'g']]},
+  {d: 5 * P, linhas: [['Pergunte por', 'p'], ['empresas do seu ramo', 'm', 84], ['na sua cidade.', 'm', 84]], passo: 8},
+  {d: 4 * P, tema: 'claro', linhas: [['Não apareceu?', 'm', 110], ['Comece pelo básico.', 'p']]},
+  {d: 11 * P, lista: ['Dados iguais em todo lugar.', 'Site que responde perguntas.', 'Avaliações de clientes reais.', 'Citações fora do seu site.'], check: true, passo: 2 * P, size: 58},
+  {d: 4 * P, tema: 'frio', obj: 'anel', linhas: [['Ninguém controla', 'p'], ['a resposta', 'm'], ['da IA.', 'm']]},
+  {d: 4 * P, vidro: true, linhas: [['Mas dá para', 'p'], ['facilitar.', 'g', 150]]},
+  cta,
+];
+
 const total = (bs) => bs.reduce((s, b) => s + b.d, 0);
 export const cineticos = [
   {id: 'Pagguro-cinetico-rotina', arquivo: '08-cinetico-rotina', batidas: rotina},
   {id: 'Pagguro-cinetico-crescer', arquivo: '09-cinetico-crescer-sem-inchar', batidas: crescer},
   {id: 'Pagguro-cinetico-prova', arquivo: '10-cinetico-prova', batidas: prova},
   {id: 'Pagguro-cinetico-repetir', arquivo: '15-cinetico-repita-o-que-funcionou', batidas: repetir},
+  {id: 'Pagguro-cinetico-ia', arquivo: '17-cinetico-a-ia-indicou-a-sua-empresa', batidas: ia},
 ].map((p) => ({...p, frames: total(p.batidas)}));
 
 export const Cinetico = ({f, batidas}) => {

@@ -2,7 +2,7 @@
 tipo: indice
 area: referencias
 tags: [indice, area/referencias]
-atualizado: 2026-12-08
+atualizado: 2026-12-09
 ---
 # Referências
 
@@ -15,6 +15,7 @@ Voltar para [[Home]]. Posts de terceiros analisados para tirar a **estrutura**, 
 | [[Referência Syntixx]] | Imagem 4:5 | Anúncio de oferta: marca, promessa, botão, rodapé | L4-07 |
 | [[Referência Squad (Waz)]] | Vídeo, 37 s | Uma ideia por batida, no pulso da trilha | L4-08 a L4-10 |
 | [[Referência Félix Machado (toca do coelho)]] | Reel falado, 51 s | Insistir na mensagem que foi acima da média, em versões novas | L4-15 e L4-16 |
+| [[Referência Hello Search Marketing (SEO maior que o Google)]] | Reel falado, 107 s | Um teste e o básico para ser citado por assistentes de IA | L4-17 e L4-18 |
 
 ## Como registrar uma referência nova
 

@@ -23,3 +23,6 @@ npx remotion still src/index.jsx Pagguro-agenda-feed output/pagguro/14-agenda-fe
 # Dica de conteúdo "Repita o que funcionou" (15 e 16): Reel cinético e carrossel de feed com 5 imagens.
 npx remotion render src/index.jsx Pagguro-cinetico-repetir output/pagguro/15-cinetico-repita-o-que-funcionou.mp4 --codec=h264 --pixel-format=yuv420p "$@"
 for i in 0 1 2 3 4; do npx remotion still src/index.jsx Pagguro-carrossel-repetir "output/pagguro/16-carrossel-repita-o-que-funcionou-$((i + 1)).png" --frame=$i --height=1350 "$@"; done
+# Presença digital "A IA indicou a sua empresa?" (17 e 18): Reel cinético no preset do Instagram e carrossel de feed.
+./render-instagram.sh Pagguro-cinetico-ia output/pagguro/17-cinetico-a-ia-indicou-a-sua-empresa.mp4 "$@"
+for i in 0 1 2 3 4; do npx remotion still src/index.jsx Pagguro-carrossel-ia "output/pagguro/18-carrossel-a-ia-indicou-a-sua-empresa-$((i + 1)).png" --frame=$i --height=1350 "$@"; done
