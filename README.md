@@ -2,7 +2,7 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
-Atualização **v0.41.0 · 08/12/2026**: [UI Polish Lab](tools/ui-polish-lab/README.md), laboratório local com dez ajustes de CSS e exportação de snippets. [Histórico](CHANGELOG.md).
+Atualização **v0.42.0 · 09/12/2026**: [Toca do coelho editorial](docs/guias/53-toca-coelho-editorial/README.md), plano de aprofundamento de mensagens com dez variações próprias. [Histórico](CHANGELOG.md).
 
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
@@ -18,7 +18,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Editor de capas](tools/editor-de-capas/README.md) | Foto, textos, cores, profundidade e PNG |
 | [Vídeos com Remotion](tools/motion-remotion/README.md) | Prévia, configuração e renderização MP4 |
 | [NPC Memory Lab](tools/npc-memory-lab/README.md) | Memória, relações e encontros persistentes |
-| [Catálogo de guias](docs/guias/README.md) | 52 grupos de estudos com PDF, TXT e prompts |
+| [Catálogo de guias](docs/guias/README.md) | 53 grupos de estudos com PDF, TXT e prompts |
 | [Biblioteca de prompts](docs/prompts/README.md) | Pedidos por assunto e ferramenta |
 | [Arquitetura e integração](docs/wiki/Arquitetura.md) | O que se conecta hoje e o que ainda é proposta |
 | [Estado e limitações](docs/wiki/Estado.md) | Entregue, testado e pendente |
@@ -62,6 +62,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Dashboard por conversa](docs/wiki/Dashboard-Conversa.md) | Estudo parcial, briefing e dados fictícios |
 | [Roteiros e aberturas](docs/wiki/Story-Loop-Roteiros.md) | Skill original, revisão e comparação exploratória |
 | [Dez ajustes CSS](docs/wiki/UI-Polish-Lab.md) | Demonstrações, snippets e limites de aplicação |
+| [Toca do coelho editorial](docs/wiki/Toca-Coelho-Editorial.md) | Núcleo, variações e avaliação de resultados |
 | [Atualizações](docs/wiki/Atualizacoes.md) | Novidades por versão |
 | [Perguntas frequentes](docs/wiki/FAQ.md) | Conta, internet, chaves, custos e privacidade |
 | [Downloads](downloads/README.md) | Pacotes locais e geração de ZIPs |

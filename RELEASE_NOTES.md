@@ -1,9 +1,9 @@
-# v0.41.0 — UI Polish Lab e dez ajustes CSS
+# v0.42.0 — Toca do coelho editorial
 
-- Novo UI Polish Lab com dez exemplos próprios, temas, raio ajustável e exportação CSS.
-- Estudo do Reel, PDF, checklist e prompt; três referências MDN consultadas.
-- Teste Chromium real para controles, snippets, movimento reduzido e mobile; Safari/iOS não testados.
-- Catálogo passa a 52 grupos; novo ZIP da ferramenta e demais pacotes atualizados.
+- Estudo de aprofundamento editorial com vídeo acessado, frames e transcrição automática.
+- Mapa próprio com dez variações de um núcleo e CSV de planejamento sem resultados inventados.
+- Critérios de comparação, continuidade e pausa, sem promessa de crescimento ou automação executada.
+- Catálogo e pacotes passam a 53 grupos; ferramentas anteriores preservadas.
 
 
-Implementação original independente, sem mídia ou código privado do autor. Não corrige outros sites automaticamente nem certifica compatibilidade universal.
+Plano documental original, sem mídia do Instagram, transcrição integral ou métricas de conta. Não inclui novos conectores ou publicações automáticas.

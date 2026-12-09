@@ -11,6 +11,7 @@
 | Estruturar briefing para dashboard | [Dashboard por conversa — estudo parcial](Dashboard-Conversa.md) |
 | Revisar roteiro e comparar três aberturas | [Story Loop original](Story-Loop-Roteiros.md) |
 | Explorar e copiar ajustes de CSS | [UI Polish Lab](UI-Polish-Lab.md) |
+| Aprofundar um tema com variações úteis | [Toca do coelho editorial](Toca-Coelho-Editorial.md) |
 | Analisar um link ou vídeo e gerar um pacote | [URL Research Lab](URL-Research-Lab.md) |
 | Montar uma capa com foto | [Editor de capas](../../tools/editor-de-capas/README.md) |
 | Aprender a pedir movimentos precisos | [Vocabulário de motion](Vocabulario-Motion.md) |

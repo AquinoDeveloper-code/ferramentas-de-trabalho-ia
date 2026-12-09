@@ -1,5 +1,12 @@
 # Changelog
 
+## 09/12/2026 — v0.42.0
+
+- Estudo de aprofundamento editorial com vídeo acessado, frames e transcrição automática.
+- Mapa próprio com dez variações de um núcleo e CSV de planejamento sem resultados inventados.
+- Critérios de comparação, continuidade e pausa, sem promessa de crescimento ou automação executada.
+- Catálogo e pacotes passam a 53 grupos; ferramentas anteriores preservadas.
+
 ## 08/12/2026 — v0.41.0
 
 - Novo UI Polish Lab com dez exemplos próprios, temas, raio ajustável e exportação CSS.

@@ -1,0 +1,77 @@
+{
+  "type": "original_editorial_specification_not_executable",
+  "state": "hypothesis_no_metrics",
+  "core_message": "Teste um caso representativo antes de automatizar uma tarefa em lote.",
+  "branches": [
+    {
+      "id": "01",
+      "angle": "checklist",
+      "question": "O que conferir antes de ampliar?",
+      "intended_delivery": "Lista de verificações da amostra.",
+      "state": "draft_not_published"
+    },
+    {
+      "id": "02",
+      "angle": "contraste",
+      "question": "Abrir no player basta?",
+      "intended_delivery": "Distinguir reprodução e operação de destino.",
+      "state": "draft_not_published"
+    },
+    {
+      "id": "03",
+      "angle": "metafora",
+      "question": "Por que testar uma pequena receita?",
+      "intended_delivery": "Analogia com limite explicitado.",
+      "state": "draft_not_published"
+    },
+    {
+      "id": "04",
+      "angle": "exemplo",
+      "question": "Como testar uma importação e exportação?",
+      "intended_delivery": "Demonstração com arquivo autorizado, a realizar.",
+      "state": "draft_not_published"
+    },
+    {
+      "id": "05",
+      "angle": "erro_comum",
+      "question": "Só conferir o começo resolve?",
+      "intended_delivery": "Incluir saída e efeitos colaterais.",
+      "state": "draft_not_published"
+    },
+    {
+      "id": "06",
+      "angle": "limite",
+      "question": "Uma amostra representa todo o lote?",
+      "intended_delivery": "Separar classes de casos e formatos.",
+      "state": "draft_not_published"
+    },
+    {
+      "id": "07",
+      "angle": "pergunta",
+      "question": "O que permite ampliar com confiança?",
+      "intended_delivery": "Critérios explícitos de validação.",
+      "state": "draft_not_published"
+    },
+    {
+      "id": "08",
+      "angle": "demonstracao",
+      "question": "O resultado corresponde ao esperado?",
+      "intended_delivery": "Comparação gravada, após executar teste real.",
+      "state": "draft_not_published"
+    },
+    {
+      "id": "09",
+      "angle": "decisoes",
+      "question": "Qual é o próximo passo após o teste?",
+      "intended_delivery": "Ampliar, corrigir, separar ou pausar.",
+      "state": "draft_not_published"
+    },
+    {
+      "id": "10",
+      "angle": "retrospectiva",
+      "question": "O que um teste real revelou?",
+      "intended_delivery": "Relato condicionado à realização do teste.",
+      "state": "draft_not_published"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+﻿idea_id,angle,question,intended_delivery,state,real_publication_id,published_at_utc,observed_at_utc,window_hours,reach,views,shares,saves,primary_metric,baseline_description,decision,notes
+01,checklist,O que conferir antes de ampliar?,Lista de verificações da amostra.,draft_not_published,,,,,,,,,,,pendente_sem_dados,
+02,contraste,Abrir no player basta?,Distinguir reprodução e operação de destino.,draft_not_published,,,,,,,,,,,pendente_sem_dados,
+03,metafora,Por que testar uma pequena receita?,Analogia com limite explicitado.,draft_not_published,,,,,,,,,,,pendente_sem_dados,
+04,exemplo,Como testar uma importação e exportação?,"Demonstração com arquivo autorizado, a realizar.",draft_not_published,,,,,,,,,,,pendente_sem_dados,
+05,erro_comum,Só conferir o começo resolve?,Incluir saída e efeitos colaterais.,draft_not_published,,,,,,,,,,,pendente_sem_dados,
+06,limite,Uma amostra representa todo o lote?,Separar classes de casos e formatos.,draft_not_published,,,,,,,,,,,pendente_sem_dados,
+07,pergunta,O que permite ampliar com confiança?,Critérios explícitos de validação.,draft_not_published,,,,,,,,,,,pendente_sem_dados,
+08,demonstracao,O resultado corresponde ao esperado?,"Comparação gravada, após executar teste real.",draft_not_published,,,,,,,,,,,pendente_sem_dados,
+09,decisoes,Qual é o próximo passo após o teste?,"Ampliar, corrigir, separar ou pausar.",draft_not_published,,,,,,,,,,,pendente_sem_dados,
+10,retrospectiva,O que um teste real revelou?,Relato condicionado à realização do teste.,draft_not_published,,,,,,,,,,,pendente_sem_dados,

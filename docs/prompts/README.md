@@ -54,3 +54,4 @@ Pedidos próprios para adaptar ao projeto escolhido.
 - [50-dashboard-por-conversa](./50-dashboard-por-conversa/)
 - [51-story-loop-roteiros](./51-story-loop-roteiros/)
 - [52-dez-ajustes-css](./52-dez-ajustes-css/)
+- [53-toca-coelho-editorial](./53-toca-coelho-editorial/)
