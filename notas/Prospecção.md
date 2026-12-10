@@ -14,6 +14,7 @@ Voltar para [[Home]]. Empresas que podem virar cliente da Pagguro Tech, cada uma
 | [[Lead De Faria Collection]] | @defariacollection | Compra, venda e consultoria de carros premium | Brasília | 14,6 mil | [[Hub Veículos premium (vendas pelo WhatsApp)]] | Novo | Decidir o canal do primeiro contato e enviar a abordagem |
 | [[Lead Triunfo Multimarcas]] | @triunfomotors | Loja multimarcas de carros premium e superesportivos | Não informada (DDD 31) | 75,1 mil | [[Hub Veículos premium (vendas pelo WhatsApp)]] | Novo | Abrir o site e o canal de vendas para ver o que já existe antes do primeiro contato |
 | [[Lead Don Joalheria]] | @donjoalheria | Alta joalheria em ouro 18k | Balneário Camboriú, SC | 200 mil | [[Hub Joalherias e varejo de luxo (venda consultiva)]] | Novo | Abrir o site para ver se já existe loja online e atendimento automático antes do primeiro contato |
+| [[Lead Clínica Henrique Chaves]] | @clinicahenriquechaves | Clínica de quiropraxia | Brasília, DF | 783 | [[Hub Clínicas (atendimento fora do horário)]] | Novo | Decidir o canal do primeiro contato e enviar a abordagem |
 
 ## Como adicionar um lead
 

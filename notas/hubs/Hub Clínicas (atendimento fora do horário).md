@@ -13,7 +13,7 @@ tags: [hub]
 - **De onde veio:** [[Referência Ventture Health (pacientes depois das 18h)]], a capa de um carrossel para clínicas sobre pacientes perdidos à noite. O tamanho desse mercado e o tamanho da perda não foram medidos.
 - **Primeiro kit:** [[L4-23 A clínica fechou, as mensagens não (Reel)]] · [[L4-24 A clínica fechou, as mensagens não (carrossel)]]
 - **Segundo kit (conteúdo com IA):** [[L4-25 Clínica sem pauta (Reel)]] · [[L4-26 Clínica sem pauta (carrossel)]], a partir de [[Referência Tiago Cardoso (prompts para clínica de estética)]]
-- **Leads:** [[Lead Repro Premium Barra]], em [[Prospecção]]
+- **Leads:** [[Lead Repro Premium Barra]] e [[Lead Clínica Henrique Chaves]], em [[Prospecção]]
 - **Hub vizinho:** [[Hub Agentes de IA com segurança]] (os mesmos cuidados de função, limite e conferência valem aqui)
 - **Regras:** [[Regras de marca da Pagguro Tech]] · [[Sem números inventados]] · [[Não copiar a referência]]
 
@@ -33,6 +33,16 @@ Isso é hipótese de trabalho, tirada da referência e do que a Pagguro vende. F
 - **As mesmas dúvidas o dia todo:** horário, endereço, convênio, forma de pagamento.
 - **Falta de pauta:** não saber o que postar e não ter tempo para pensar nisso.
 - **Agenda espalhada:** horários em mais de um lugar, o que atrasa a confirmação.
+
+## O que os perfis de prospecção mostraram
+
+Dois perfis vistos em 09/12/2026: um espaço de recuperação física no Rio e uma clínica de quiropraxia em Brasília.
+
+- **Confirma:** nos dois, marcar horário é uma conversa no WhatsApp. Na clínica de Brasília o botão se chama "Marcar consulta", mas abre o WhatsApp de cada profissional; "agende no link" não quer dizer agenda online.
+- **Acrescenta:** mais de um profissional com agenda própria, conciliada à mão. É um argumento direto para a Agenda Pagguro.
+- **Muda:** a "falta de pauta" não vale para todos. A clínica de Brasília publica todo dia, em padrão visual único; o gargalo dela está depois do post, no caminho até a consulta. O segundo kit (conteúdo com IA) serve mais a quem ainda não posta.
+- **Formato:** um perfil é quase todo Reels, o outro só carrosséis educativos. Os dois formatos do kit têm uso.
+- **Continua sem verificar:** quantas mensagens chegam fora do horário e se existe algum sistema de agenda por trás do WhatsApp. Só a conversa responde.
 
 ## Como a Pagguro resolve
 
