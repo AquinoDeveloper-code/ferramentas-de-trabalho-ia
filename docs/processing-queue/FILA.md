@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 09/12/2026 18:56 (Brasília)
+Atualização: 09/12/2026 23:23 (Brasília)
 
-Bloqueado: 1 · Concluído: 9
+Bloqueado: 2 · Concluído: 9
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -16,5 +16,6 @@ Bloqueado: 1 · Concluído: 9
 | 8 | [Abrir fonte](https://www.instagram.com/reel/DfcxXSKFHfz/) | — | Concluído | [Relatório](resultados/008-cinco-skills-claude-code.md) |
 | 9 | [Abrir fonte](https://www.instagram.com/reel/Df-4HVxgegw/) | — | Bloqueado | [Relatório](resultados/009-animacoes-texto-parcial.md) |
 | 10 | [Abrir fonte](https://www.instagram.com/reel/DgvPpEdSJSY/) | — | Concluído | [Relatório](resultados/010-temas-canais-sem-apresentador.md) |
+| 11 | [Abrir fonte](https://www.instagram.com/reel/DgrMqlmB3QG/) | — | Bloqueado | [Relatório](resultados/011-motion-graphics-25d-claude-parcial.md) |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.
