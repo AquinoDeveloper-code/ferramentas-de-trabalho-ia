@@ -1,5 +1,7 @@
 # Agente gestor da fila
 
+**Estado atual — 10/12/2026:** a automação “Processar fila de análises” foi pausada a pedido do usuário. Não reativar polling, encaminhar pendentes ou retomar análises sem novo pedido explícito. Preservar registros e relatórios. A coleta Radar open source às 06h é uma rotina separada; não foi desativada por esse pedido.
+
 Responsabilidade exclusiva: receber, registrar, deduplicar, priorizar e encaminhar pedidos. Não analisar mídia, escrever conclusões sobre conteúdo, instalar ferramentas ou publicar no GitHub. Um agente de análise separado produz os resultados; o coordenador publica após validar.
 
 ## Estado durável

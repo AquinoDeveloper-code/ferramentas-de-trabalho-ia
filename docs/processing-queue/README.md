@@ -1,5 +1,7 @@
 # Lista de processamento
 
+**Estado atual — 10/12/2026:** a automação “Processar fila de análises” foi pausada a pedido do usuário. Não reativar polling, encaminhar pendentes ou retomar análises sem novo pedido explícito. Preservar registros e relatórios. A coleta Radar open source às 06h é uma rotina separada; não foi desativada por esse pedido.
+
 [Catálogo](../../README.md) · [Gestor](AGENTE_GESTOR.md) · [Como executar](../../tools/processing-queue/README.md) · [Estado registrado](estado.json)
 
 Pedidos recuperados das capturas e URLs recebidas em 09/12/2026. Um Reel repetido foi deduplicado; o post foi confirmado com zero em `DgY0sVDkbhc`.
@@ -10,7 +12,7 @@ A lista registra os pedidos recuperados; o JSON tem o estado na hora de sua expo
 
 ## Rotinas confirmadas
 
-**Processamento:** verificação da fila a cada **10 minutos**; cada rodada drena os elegíveis em sequência, sem parar depois de um item. Um único analista ativo por banco. [Protocolo contínuo](EXECUCAO_CONTINUA.md).
+**Processamento:** automático pausado; o fluxo abaixo é referência para uma execução solicitada explicitamente. Um único analista ativo por banco. [Protocolo contínuo](EXECUCAO_CONTINUA.md).
 
 **Coleta:** @radaropensource às **06h, America/Sao_Paulo**, na automação Radar open source do ChatGPT. Primeira execução prevista após esta configuração: 10/12/2026 às 06h de Brasília. A análise inicial do perfil é um pedido; a checagem recorrente é outra função, com deduplicação de novas URLs.
 

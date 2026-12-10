@@ -1,6 +1,8 @@
 # Execução contínua da fila
 
-O processador não depende de nova mensagem do usuário. A automação **Processar fila de análises** verifica a fila a cada **10 minutos**, em America/Sao_Paulo. A rotina **Radar open source** permanece às **06h** e somente coleta URLs novas; não disputa a reserva de análise.
+**Estado atual — 10/12/2026:** a automação “Processar fila de análises” foi pausada a pedido do usuário. Não reativar polling, encaminhar pendentes ou retomar análises sem novo pedido explícito. Preservar registros e relatórios. A coleta Radar open source às 06h é uma rotina separada; não foi desativada por esse pedido.
+
+O protocolo abaixo documenta o fluxo anterior. A automação **Processar fila de análises**, antes configurada a cada dez minutos, está pausada. A rotina **Radar open source** permanece às **06h** e somente coleta URLs novas; não disputa a reserva de análise.
 
 ## Uma rodada real
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 10/12/2026 — atualização documental
+
+- Registra pausa do processador periódico por pedido do usuário.
+- Revisa relatório existente do item 12 e preserva quatro novos links sem análise.
+- Documenta pedido de serviço e menção claude rc como escopos ainda não confirmados.
+- Atualiza snapshot sanitizado; mantém mídias, banco e credenciais fora do Git.
+
 ## 09/12/2026 — v0.46.0
 
 - Corrige a parada por rodada: advance conclui ou bloqueia e reserva o próximo elegível imediatamente.

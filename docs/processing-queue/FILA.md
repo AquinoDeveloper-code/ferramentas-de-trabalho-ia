@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 09/12/2026 23:23 (Brasília)
+Atualização: 10/12/2026 08:39 (Brasília)
 
-Bloqueado: 2 · Concluído: 9
+Bloqueado: 2 · Concluído: 10 · Pendente: 4
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -17,5 +17,10 @@ Bloqueado: 2 · Concluído: 9
 | 9 | [Abrir fonte](https://www.instagram.com/reel/Df-4HVxgegw/) | — | Bloqueado | [Relatório](resultados/009-animacoes-texto-parcial.md) |
 | 10 | [Abrir fonte](https://www.instagram.com/reel/DgvPpEdSJSY/) | — | Concluído | [Relatório](resultados/010-temas-canais-sem-apresentador.md) |
 | 11 | [Abrir fonte](https://www.instagram.com/reel/DgrMqlmB3QG/) | — | Bloqueado | [Relatório](resultados/011-motion-graphics-25d-claude-parcial.md) |
+| 12 | [Abrir fonte](https://www.instagram.com/reel/DfS2A9UzdZ5/) | — | Concluído | [Relatório](resultados/012-estrutura-131-criativos.md) |
+| 13 | [Abrir fonte](https://www.instagram.com/reel/DfGi8Y4Bh76/) | — | Pendente | — |
+| 14 | [Abrir fonte](https://www.instagram.com/reel/Dgcs-2zhXZX/) | — | Pendente | — |
+| 15 | [Abrir fonte](https://www.instagram.com/reel/DgiajBBu9f6/) | — | Pendente | — |
+| 16 | [Abrir fonte](https://www.instagram.com/reel/DfR0ihzC87I/) | — | Pendente | — |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.

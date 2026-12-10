@@ -2,7 +2,7 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
-Atualização **v0.46.0 · 09/12/2026**: [Processamento contínuo](docs/processing-queue/EXECUCAO_CONTINUA.md), drenagem serial e acionamento automático a cada 10 minutos. [Histórico](CHANGELOG.md).
+Histórico **v0.46.0 · 09/12/2026**: [Processamento contínuo](docs/processing-queue/EXECUCAO_CONTINUA.md), drenagem serial e antigo acionamento automático a cada 10 minutos (pausado em 10/12/2026). [Histórico](CHANGELOG.md).
 
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
@@ -163,3 +163,7 @@ Veja [publicação e conteúdo excluído](docs/wiki/Publicacao.md), [segurança]
 ## Próximas etapas
 
 Consulte o [roadmap](ROADMAP.md). As prioridades são validar as interfaces no navegador, integrar o núcleo NPC na engine escolhida e testar edição de uma gravação real. Geração de imagens por IA e recorte automático do editor de capas continuam pendentes.
+
+## Atualização de pedidos — 10/12/2026
+
+A consulta automática da fila está **pausada**. [Estado e últimos pedidos](docs/processing-queue/ATUALIZACAO_2026-12-10.md): relatório 12 revisado; quatro links preservados como pendentes; proposta de serviço ainda sem escopo confirmado.

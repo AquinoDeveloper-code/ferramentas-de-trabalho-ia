@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:23:55.586100+00:00",
+  "generated_at": "2026-12-10T11:39:20.004104+00:00",
   "single_active_limit": 1,
   "jobs": [
     {
@@ -181,6 +181,86 @@
       "last_error": "source_unavailable",
       "result_available": true,
       "result_ref": "docs/processing-queue/resultados/011-motion-graphics-25d-claude-parcial.md"
+    },
+    {
+      "id": 12,
+      "url": "https://www.instagram.com/reel/DfS2A9UzdZ5/",
+      "kind": "reel",
+      "requested_images": [],
+      "status": "done",
+      "attempts": 1,
+      "occurrences": 1,
+      "created_at": "2026-12-10T03:56:40.193639+00:00",
+      "updated_at": "2026-12-10T11:38:49.933766+00:00",
+      "available_at": "2026-12-10T11:38:49.933766+00:00",
+      "lease_until": null,
+      "last_error": null,
+      "result_available": true,
+      "result_ref": "docs/processing-queue/resultados/012-estrutura-131-criativos.md"
+    },
+    {
+      "id": 13,
+      "url": "https://www.instagram.com/reel/DfGi8Y4Bh76/",
+      "kind": "reel",
+      "requested_images": [],
+      "status": "pending",
+      "attempts": 0,
+      "occurrences": 1,
+      "created_at": "2026-12-10T11:38:36.015750+00:00",
+      "updated_at": "2026-12-10T11:38:36.015750+00:00",
+      "available_at": "2026-12-10T11:38:36.015750+00:00",
+      "lease_until": null,
+      "last_error": null,
+      "result_available": false,
+      "result_ref": null
+    },
+    {
+      "id": 14,
+      "url": "https://www.instagram.com/reel/Dgcs-2zhXZX/",
+      "kind": "reel",
+      "requested_images": [],
+      "status": "pending",
+      "attempts": 0,
+      "occurrences": 1,
+      "created_at": "2026-12-10T11:38:36.017707+00:00",
+      "updated_at": "2026-12-10T11:38:36.017707+00:00",
+      "available_at": "2026-12-10T11:38:36.017707+00:00",
+      "lease_until": null,
+      "last_error": null,
+      "result_available": false,
+      "result_ref": null
+    },
+    {
+      "id": 15,
+      "url": "https://www.instagram.com/reel/DgiajBBu9f6/",
+      "kind": "reel",
+      "requested_images": [],
+      "status": "pending",
+      "attempts": 0,
+      "occurrences": 1,
+      "created_at": "2026-12-10T11:38:36.018128+00:00",
+      "updated_at": "2026-12-10T11:38:36.018128+00:00",
+      "available_at": "2026-12-10T11:38:36.018128+00:00",
+      "lease_until": null,
+      "last_error": null,
+      "result_available": false,
+      "result_ref": null
+    },
+    {
+      "id": 16,
+      "url": "https://www.instagram.com/reel/DfR0ihzC87I/",
+      "kind": "reel",
+      "requested_images": [],
+      "status": "pending",
+      "attempts": 0,
+      "occurrences": 1,
+      "created_at": "2026-12-10T11:38:36.018510+00:00",
+      "updated_at": "2026-12-10T11:38:36.018510+00:00",
+      "available_at": "2026-12-10T11:38:36.018510+00:00",
+      "lease_until": null,
+      "last_error": null,
+      "result_available": false,
+      "result_ref": null
     }
   ],
   "monitors": [
