@@ -12,13 +12,8 @@ if "${FB[@]}" login:list 2>&1 | grep -q "No authorized accounts"; then
   echo "Firebase sem login neste Mac. Rode: npx -y firebase-tools@latest login"
   exit 1
 fi
-if ! "${FB[@]}" projects:list 2>/dev/null | grep -qw "$PROJETO"; then
-  echo "A conta logada não tem o projeto '$PROJETO'."
-  echo "Crie com: npx -y firebase-tools@latest projects:create $PROJETO"
-  echo "Se o nome já estiver em uso, crie com outro e grave o ID em tools/vault-site/.projeto"
-  exit 1
-fi
-
+# Se o projeto não existir na conta, o deploy falha e diz o motivo.
+# Criar: npx -y firebase-tools@latest projects:create <id>, e gravar o ID em tools/vault-site/.projeto
 "${FB[@]}" deploy --only hosting --project "$PROJETO"
 
 URL="https://$PROJETO.web.app"
