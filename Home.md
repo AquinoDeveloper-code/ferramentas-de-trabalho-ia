@@ -17,6 +17,7 @@ atualizado: 2026-12-08
 | Vídeos produzidos | 5 levas (28 peças com nota) e 1 corte de gravação, com player | [[Vídeos produzidos]] |
 | Referências | 7 posts analisados e o que se aprendeu de cada um | [[Referências]] |
 | Hubs | Nichos que a Pagguro pode atacar, com público, dores, ângulos e kit de peças | [[Hubs]] |
+| Prospecção | Leads com dados públicos do perfil, hub, dor provável e ângulo de abordagem; planilha em CSV | [[Prospecção]] |
 | Decisões e arquitetura | Por que as coisas estão como estão, e o mapa de branches | [[Decisões e arquitetura]] |
 | Roadmap e backlog | O que falta, em checklists | [[Roadmap e backlog]] |
 

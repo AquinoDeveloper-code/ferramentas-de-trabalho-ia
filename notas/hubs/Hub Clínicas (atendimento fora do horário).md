@@ -13,6 +13,7 @@ tags: [hub]
 - **De onde veio:** [[Referência Ventture Health (pacientes depois das 18h)]], a capa de um carrossel para clínicas sobre pacientes perdidos à noite. O tamanho desse mercado e o tamanho da perda não foram medidos.
 - **Primeiro kit:** [[L4-23 A clínica fechou, as mensagens não (Reel)]] · [[L4-24 A clínica fechou, as mensagens não (carrossel)]]
 - **Segundo kit (conteúdo com IA):** [[L4-25 Clínica sem pauta (Reel)]] · [[L4-26 Clínica sem pauta (carrossel)]], a partir de [[Referência Tiago Cardoso (prompts para clínica de estética)]]
+- **Leads:** [[Lead Repro Premium Barra]], em [[Prospecção]]
 - **Hub vizinho:** [[Hub Agentes de IA com segurança]] (os mesmos cuidados de função, limite e conferência valem aqui)
 - **Regras:** [[Regras de marca da Pagguro Tech]] · [[Sem números inventados]] · [[Não copiar a referência]]
 

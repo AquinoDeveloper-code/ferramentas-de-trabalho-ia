@@ -142,6 +142,11 @@ http.createServer(async (req, res) => {
       if (baixar !== null) res.setHeader('content-disposition', `attachment; filename="${/^[\w.-]+\.(mp4|png)$/.test(baixar) ? baixar : path.basename(arq)}"`);
       return servirArquivo(req, res, arq, arq.endsWith('.png') ? 'image/png' : 'video/mp4');
     }
+    // Planilha de prospecção do vault (só dados públicos dos perfis); sempre como download.
+    if ((req.method === 'GET' || req.method === 'HEAD') && rota === '/prospeccao.csv') {
+      res.setHeader('content-disposition', 'attachment; filename="prospeccao-pagguro.csv"');
+      return servirArquivo(req, res, path.join(REPO, 'notas/prospeccao/prospeccao.csv'), 'text/csv; charset=utf-8');
+    }
     if ((req.method === 'GET' || req.method === 'HEAD') && rota.startsWith('/pacotes/')) {
       const nome = path.basename(rota);
       if (!/^[\w.-]+\.zip$/.test(nome)) return json(res, 404, { erro: 'Não encontrado' });

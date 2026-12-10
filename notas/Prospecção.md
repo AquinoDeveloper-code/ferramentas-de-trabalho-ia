@@ -1,0 +1,21 @@
+---
+tipo: indice
+area: prospeccao
+tags: [indice, area/prospeccao]
+atualizado: 2026-12-09
+---
+# Prospecção
+
+Voltar para [[Home]]. Empresas que podem virar cliente da Pagguro Tech, cada uma ligada a um dos [[Hubs]]. A planilha completa, com todas as colunas, é `notas/prospeccao/prospeccao.csv` (UTF-8, separada por vírgula; abre no Excel e no Google Planilhas). Esta tabela é o resumo.
+
+| Lead | @ | Segmento | Cidade | Seguidores | Hub | Status | Próximo passo |
+|---|---|---|---|---|---|---|---|
+| [[Lead Repro Premium Barra]] | @repropremiumbarra | Espaço de recuperação física e bem-estar | Rio de Janeiro / Barra da Tijuca | 1.391 | [[Hub Clínicas (atendimento fora do horário)]] | Novo | Decidir o canal do primeiro contato e enviar a abordagem |
+| [[Lead De Faria Collection]] | @defariacollection | Compra, venda e consultoria de carros premium | Brasília | 14,6 mil | [[Hub Veículos premium (vendas pelo WhatsApp)]] | Novo | Decidir o canal do primeiro contato e enviar a abordagem |
+
+## Como adicionar um lead
+
+1. Abrir o perfil e anotar só o que é público: bio, link, contato, seguidores, frequência e formatos. Nada inventado ([[Sem números inventados]]).
+2. Acrescentar a linha em `notas/prospeccao/prospeccao.csv` e nesta tabela.
+3. Criar a nota em `notas/prospeccao/leads/` com o nome "Lead Nome" e ligar ao hub.
+4. Marcar a dor como hipótese até a primeira conversa. Status: Novo → Contatado → Em conversa → Diagnóstico → Cliente ou Descartado.
