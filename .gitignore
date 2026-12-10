@@ -40,3 +40,6 @@ apps/central/dados/
 
 # Pacotes ZIP de postagem (gerados por montar_pacote_dicas.py)
 examples/pacotes/
+
+# Skill instagram-pagguro: estado de publicação e log são de cada máquina
+tools/instagram-pagguro/estado.json

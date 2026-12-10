@@ -1,0 +1,228 @@
+{
+ "fuso": "America/Sao_Paulo",
+ "origem": "Painel de conteúdos Pagguro Tech (dicas de marketing, dez/2026)",
+ "itens": [
+  {
+   "id": "d01",
+   "tipo": "story",
+   "quando": "2026-12-08T09:00",
+   "titulo": "Teste a abertura antes de postar",
+   "arquivos": [
+    "examples/dicas-2026-12/stories/2026-12-08_01-abertura/tela-1.mp4",
+    "examples/dicas-2026-12/stories/2026-12-08_01-abertura/tela-2.mp4"
+   ],
+   "legenda": "",
+   "figurinha": "Tela 1: enquete “Você testa mais de uma abertura antes de postar?” com as opções “Sempre testo” e “Nunca testei”. Tela 2: caixinha de perguntas “Me conta o tema do seu próximo vídeo” (ou figurinha de link para o Reel do dia)."
+  },
+  {
+   "id": "d02",
+   "tipo": "reel",
+   "quando": "2026-12-08T12:00",
+   "titulo": "Teste a abertura antes de postar",
+   "arquivos": [
+    "examples/dicas-2026-12/reels/2026-12-08_01-abertura/abertura.mp4"
+   ],
+   "legenda": "Teste a abertura antes de postar.\n\n1. Grave duas aberturas: Mesmo vídeo, começos diferentes: uma pergunta e uma afirmação, por exemplo.\n2. Compare do mesmo jeito: Mesmo trecho, mesma duração, mesmo áudio. Anote o que mudou entre as versões.\n3. Nota não é promessa: Pontuação de ferramenta é hipótese de revisão. Quem decide é o seu público real.\n\nA abertura decide se o resto é visto.\n\nSalve para o próximo roteiro.\n\n#gancho #reels #roteiro #marketingdigital #criacaodeconteudo"
+  },
+  {
+   "id": "d03",
+   "tipo": "carrossel",
+   "quando": "2026-12-09T18:30",
+   "titulo": "Teste a abertura antes de postar",
+   "arquivos": [
+    "examples/dicas-2026-12/feed/2026-12-09_01-abertura/01.png",
+    "examples/dicas-2026-12/feed/2026-12-09_01-abertura/02.png",
+    "examples/dicas-2026-12/feed/2026-12-09_01-abertura/03.png",
+    "examples/dicas-2026-12/feed/2026-12-09_01-abertura/04.png",
+    "examples/dicas-2026-12/feed/2026-12-09_01-abertura/05.png"
+   ],
+   "legenda": "Teste a abertura antes de postar. Arraste para ver os três passos.\n\n1. Grave duas aberturas: Mesmo vídeo, começos diferentes: uma pergunta e uma afirmação, por exemplo.\n2. Compare do mesmo jeito: Mesmo trecho, mesma duração, mesmo áudio. Anote o que mudou entre as versões.\n3. Nota não é promessa: Pontuação de ferramenta é hipótese de revisão. Quem decide é o seu público real.\n\nA abertura decide se o resto é visto.\n\nSalve para o próximo roteiro.\n\n#gancho #reels #roteiro #marketingdigital #criacaodeconteudo",
+   "alt": "Carrossel de cinco imagens com texto. Capa: “Teste a abertura antes de postar”. As três imagens seguintes trazem os passos: grave duas aberturas; compare do mesmo jeito; nota não é promessa. A última diz “A abertura decide se o resto é visto”."
+  },
+  {
+   "id": "d04",
+   "tipo": "story",
+   "quando": "2026-12-10T09:00",
+   "titulo": "Stories em três telas, uma ideia só",
+   "arquivos": [
+    "examples/dicas-2026-12/stories/2026-12-10_02-sequencia/tela-1.mp4",
+    "examples/dicas-2026-12/stories/2026-12-10_02-sequencia/tela-2.mp4"
+   ],
+   "legenda": "",
+   "figurinha": "Tela 1: enquete “Seus Stories de hoje contam uma ideia só?” com as opções “Uma ideia” e “Vários assuntos”. Tela 2: caixinha de perguntas “Qual tema você quer ver em três telas?” (ou figurinha de link para o Reel do dia)."
+  },
+  {
+   "id": "d05",
+   "tipo": "reel",
+   "quando": "2026-12-10T12:00",
+   "titulo": "Stories em três telas, uma ideia só",
+   "arquivos": [
+    "examples/dicas-2026-12/reels/2026-12-10_02-sequencia/sequencia.mp4"
+   ],
+   "legenda": "Stories em três telas, uma ideia só.\n\n1. Tela 1: abertura: Uma pergunta ou um problema. Só um por sequência.\n2. Tela 2: desenvolvimento: Mostre o processo ou explique o porquê. As telas constroem a mesma ideia.\n3. Tela 3: convite: Peça uma resposta que você consegue atender: enquete, caixinha ou mensagem.\n\nPublicar só para completar quantidade não ajuda.\n\nSalve e monte a sua sequência.\n\n#stories #instagram #planejamentodeconteudo #marketingdigital #socialmedia"
+  },
+  {
+   "id": "d06",
+   "tipo": "carrossel",
+   "quando": "2026-12-11T18:30",
+   "titulo": "Stories em três telas, uma ideia só",
+   "arquivos": [
+    "examples/dicas-2026-12/feed/2026-12-11_02-sequencia/01.png",
+    "examples/dicas-2026-12/feed/2026-12-11_02-sequencia/02.png",
+    "examples/dicas-2026-12/feed/2026-12-11_02-sequencia/03.png",
+    "examples/dicas-2026-12/feed/2026-12-11_02-sequencia/04.png",
+    "examples/dicas-2026-12/feed/2026-12-11_02-sequencia/05.png"
+   ],
+   "legenda": "Stories em três telas, uma ideia só. Arraste para ver os três passos.\n\n1. Tela 1: abertura: Uma pergunta ou um problema. Só um por sequência.\n2. Tela 2: desenvolvimento: Mostre o processo ou explique o porquê. As telas constroem a mesma ideia.\n3. Tela 3: convite: Peça uma resposta que você consegue atender: enquete, caixinha ou mensagem.\n\nPublicar só para completar quantidade não ajuda.\n\nSalve e monte a sua sequência.\n\n#stories #instagram #planejamentodeconteudo #marketingdigital #socialmedia",
+   "alt": "Carrossel de cinco imagens com texto. Capa: “Stories em três telas, uma ideia só”. As três imagens seguintes trazem os passos: tela 1: abertura; tela 2: desenvolvimento; tela 3: convite. A última diz “Publicar só para completar quantidade não ajuda”."
+  },
+  {
+   "id": "d07",
+   "tipo": "story",
+   "quando": "2026-12-12T09:00",
+   "titulo": "Corte o vídeo sem mudar o que foi dito",
+   "arquivos": [
+    "examples/dicas-2026-12/stories/2026-12-12_03-corte/tela-1.mp4",
+    "examples/dicas-2026-12/stories/2026-12-12_03-corte/tela-2.mp4"
+   ],
+   "legenda": "",
+   "figurinha": "Tela 1: enquete “Você assiste às junções depois de cortar?” com as opções “Sempre” e “Só exporto”. Tela 2: caixinha de perguntas “Qual é a sua dúvida de edição?” (ou figurinha de link para o Reel do dia)."
+  },
+  {
+   "id": "d08",
+   "tipo": "reel",
+   "quando": "2026-12-12T12:00",
+   "titulo": "Corte o vídeo sem mudar o que foi dito",
+   "arquivos": [
+    "examples/dicas-2026-12/reels/2026-12-12_03-corte/corte.mp4"
+   ],
+   "legenda": "Corte o vídeo sem mudar o que foi dito.\n\n1. Transcreva e revise: Confira nomes, números e os “nãos”. Erro de transcrição vira erro de corte.\n2. Liste os cortes com motivo: Repetição, erro ou pausa sobrando. Silêncio nem sempre é erro: pode fazer parte da história.\n3. Assista às junções: Corte entre frases, nunca no meio da palavra, e confira se som e imagem seguem juntos.\n\nGuarde o original. Exporte uma cópia.\n\nSalve antes de editar o próximo.\n\n#edicaodevideo #cortes #reels #videomarketing #criacaodeconteudo"
+  },
+  {
+   "id": "d09",
+   "tipo": "carrossel",
+   "quando": "2026-12-14T18:30",
+   "titulo": "Corte o vídeo sem mudar o que foi dito",
+   "arquivos": [
+    "examples/dicas-2026-12/feed/2026-12-14_03-corte/01.png",
+    "examples/dicas-2026-12/feed/2026-12-14_03-corte/02.png",
+    "examples/dicas-2026-12/feed/2026-12-14_03-corte/03.png",
+    "examples/dicas-2026-12/feed/2026-12-14_03-corte/04.png",
+    "examples/dicas-2026-12/feed/2026-12-14_03-corte/05.png"
+   ],
+   "legenda": "Corte o vídeo sem mudar o que foi dito. Arraste para ver os três passos.\n\n1. Transcreva e revise: Confira nomes, números e os “nãos”. Erro de transcrição vira erro de corte.\n2. Liste os cortes com motivo: Repetição, erro ou pausa sobrando. Silêncio nem sempre é erro: pode fazer parte da história.\n3. Assista às junções: Corte entre frases, nunca no meio da palavra, e confira se som e imagem seguem juntos.\n\nGuarde o original. Exporte uma cópia.\n\nSalve antes de editar o próximo.\n\n#edicaodevideo #cortes #reels #videomarketing #criacaodeconteudo",
+   "alt": "Carrossel de cinco imagens com texto. Capa: “Corte o vídeo sem mudar o que foi dito”. As três imagens seguintes trazem os passos: transcreva e revise; liste os cortes com motivo; assista às junções. A última diz “Guarde o original. Exporte uma cópia”."
+  },
+  {
+   "id": "d10",
+   "tipo": "story",
+   "quando": "2026-12-15T09:00",
+   "titulo": "Sua próxima pauta já foi perguntada por alguém",
+   "arquivos": [
+    "examples/dicas-2026-12/stories/2026-12-15_04-pauta/tela-1.mp4",
+    "examples/dicas-2026-12/stories/2026-12-15_04-pauta/tela-2.mp4"
+   ],
+   "legenda": "",
+   "figurinha": "Tela 1: enquete “De onde saem as suas pautas?” com as opções “Das perguntas do público” e “Da minha cabeça”. Tela 2: caixinha de perguntas “Qual pergunta você mais recebe dos clientes?” (ou figurinha de link para o Reel do dia)."
+  },
+  {
+   "id": "d11",
+   "tipo": "reel",
+   "quando": "2026-12-15T12:00",
+   "titulo": "Sua próxima pauta já foi perguntada por alguém",
+   "arquivos": [
+    "examples/dicas-2026-12/reels/2026-12-15_04-pauta/pauta.mp4"
+   ],
+   "legenda": "Sua próxima pauta já foi perguntada por alguém.\n\n1. Procure conversas recentes: Comentários, fóruns e dúvidas do atendimento mostram o que as pessoas querem entender.\n2. Anote a fonte: Link, data e a frase que sustenta a pauta. Sem fonte, é só palpite.\n3. Popular não é demanda: Assunto em alta mostra interesse, não garante cliente. Escolha o que tem a ver com o seu público.\n\nTendência é ponto de partida, não previsão.\n\nSalve para a reunião de pauta.\n\n#pauta #ideiasdeconteudo #tendencias #marketingdeconteudo #marketingdigital"
+  },
+  {
+   "id": "d12",
+   "tipo": "carrossel",
+   "quando": "2026-12-16T18:30",
+   "titulo": "Sua próxima pauta já foi perguntada por alguém",
+   "arquivos": [
+    "examples/dicas-2026-12/feed/2026-12-16_04-pauta/01.png",
+    "examples/dicas-2026-12/feed/2026-12-16_04-pauta/02.png",
+    "examples/dicas-2026-12/feed/2026-12-16_04-pauta/03.png",
+    "examples/dicas-2026-12/feed/2026-12-16_04-pauta/04.png",
+    "examples/dicas-2026-12/feed/2026-12-16_04-pauta/05.png"
+   ],
+   "legenda": "Sua próxima pauta já foi perguntada por alguém. Arraste para ver os três passos.\n\n1. Procure conversas recentes: Comentários, fóruns e dúvidas do atendimento mostram o que as pessoas querem entender.\n2. Anote a fonte: Link, data e a frase que sustenta a pauta. Sem fonte, é só palpite.\n3. Popular não é demanda: Assunto em alta mostra interesse, não garante cliente. Escolha o que tem a ver com o seu público.\n\nTendência é ponto de partida, não previsão.\n\nSalve para a reunião de pauta.\n\n#pauta #ideiasdeconteudo #tendencias #marketingdeconteudo #marketingdigital",
+   "alt": "Carrossel de cinco imagens com texto. Capa: “Sua próxima pauta já foi perguntada por alguém”. As três imagens seguintes trazem os passos: procure conversas recentes; anote a fonte; popular não é demanda. A última diz “Tendência é ponto de partida, não previsão”."
+  },
+  {
+   "id": "d13",
+   "tipo": "story",
+   "quando": "2026-12-17T09:00",
+   "titulo": "Vídeo toda semana pede rotina, não inspiração",
+   "arquivos": [
+    "examples/dicas-2026-12/stories/2026-12-17_05-rotina/tela-1.mp4",
+    "examples/dicas-2026-12/stories/2026-12-17_05-rotina/tela-2.mp4"
+   ],
+   "legenda": "",
+   "figurinha": "Tela 1: enquete “Você tem uma etapa de revisão antes de postar?” com as opções “Tenho” e “Posto direto”. Tela 2: caixinha de perguntas “Em qual etapa da produção você trava?” (ou figurinha de link para o Reel do dia)."
+  },
+  {
+   "id": "d14",
+   "tipo": "reel",
+   "quando": "2026-12-17T12:00",
+   "titulo": "Vídeo toda semana pede rotina, não inspiração",
+   "arquivos": [
+    "examples/dicas-2026-12/reels/2026-12-17_05-rotina/rotina.mp4"
+   ],
+   "legenda": "Vídeo toda semana pede rotina, não inspiração.\n\n1. Um caminho fixo: Briefing, pauta, roteiro, montagem, revisão, aprovação e agendamento. Sempre na mesma ordem.\n2. Revise antes de aprovar: Confira fatos, direitos das imagens, cortes, legibilidade e áudio.\n3. Só sai o que foi aprovado: “Um por dia” é meta de calendário, não obrigação de postar qualquer coisa.\n\nConstância vem do processo.\n\nSalve e monte o seu fluxo.\n\n#producaodeconteudo #rotina #calendarioeditorial #marketingdigital #videomarketing"
+  },
+  {
+   "id": "d15",
+   "tipo": "carrossel",
+   "quando": "2026-12-18T18:30",
+   "titulo": "Vídeo toda semana pede rotina, não inspiração",
+   "arquivos": [
+    "examples/dicas-2026-12/feed/2026-12-18_05-rotina/01.png",
+    "examples/dicas-2026-12/feed/2026-12-18_05-rotina/02.png",
+    "examples/dicas-2026-12/feed/2026-12-18_05-rotina/03.png",
+    "examples/dicas-2026-12/feed/2026-12-18_05-rotina/04.png",
+    "examples/dicas-2026-12/feed/2026-12-18_05-rotina/05.png"
+   ],
+   "legenda": "Vídeo toda semana pede rotina, não inspiração. Arraste para ver os três passos.\n\n1. Um caminho fixo: Briefing, pauta, roteiro, montagem, revisão, aprovação e agendamento. Sempre na mesma ordem.\n2. Revise antes de aprovar: Confira fatos, direitos das imagens, cortes, legibilidade e áudio.\n3. Só sai o que foi aprovado: “Um por dia” é meta de calendário, não obrigação de postar qualquer coisa.\n\nConstância vem do processo.\n\nSalve e monte o seu fluxo.\n\n#producaodeconteudo #rotina #calendarioeditorial #marketingdigital #videomarketing",
+   "alt": "Carrossel de cinco imagens com texto. Capa: “Vídeo toda semana pede rotina, não inspiração”. As três imagens seguintes trazem os passos: um caminho fixo; revise antes de aprovar; só sai o que foi aprovado. A última diz “Constância vem do processo”."
+  },
+  {
+   "id": "d16",
+   "tipo": "story",
+   "quando": "2026-12-19T09:00",
+   "titulo": "Inspire-se na estrutura, não nas frases",
+   "arquivos": [
+    "examples/dicas-2026-12/stories/2026-12-19_06-referencia/tela-1.mp4",
+    "examples/dicas-2026-12/stories/2026-12-19_06-referencia/tela-2.mp4"
+   ],
+   "legenda": "",
+   "figurinha": "Tela 1: enquete “Quando um vídeo te inspira, o que você anota?” com as opções “A estrutura” e “As frases”. Tela 2: caixinha de perguntas “Qual formato você quer adaptar para o seu tema?” (ou figurinha de link para o Reel do dia)."
+  },
+  {
+   "id": "d17",
+   "tipo": "reel",
+   "quando": "2026-12-19T12:00",
+   "titulo": "Inspire-se na estrutura, não nas frases",
+   "arquivos": [
+    "examples/dicas-2026-12/reels/2026-12-19_06-referencia/referencia.mp4"
+   ],
+   "legenda": "Inspire-se na estrutura, não nas frases.\n\n1. Anote como o vídeo funciona: Onde está o gancho, quantas cenas tem, o que aparece na tela e como termina.\n2. Troque o conteúdo: Seu tema, suas palavras, seus exemplos e o seu visual.\n3. Não leve o que não é seu: Frases, música e imagens da referência ficam com quem criou.\n\nA estrutura ensina. A cópia expõe.\n\nSalve para a próxima referência.\n\n#referencia #criatividade #criacaodeconteudo #reels #marketingdigital"
+  },
+  {
+   "id": "d18",
+   "tipo": "carrossel",
+   "quando": "2026-12-21T18:30",
+   "titulo": "Inspire-se na estrutura, não nas frases",
+   "arquivos": [
+    "examples/dicas-2026-12/feed/2026-12-21_06-referencia/01.png",
+    "examples/dicas-2026-12/feed/2026-12-21_06-referencia/02.png",
+    "examples/dicas-2026-12/feed/2026-12-21_06-referencia/03.png",
+    "examples/dicas-2026-12/feed/2026-12-21_06-referencia/04.png",
+    "examples/dicas-2026-12/feed/2026-12-21_06-referencia/05.png"
+   ],
+   "legenda": "Inspire-se na estrutura, não nas frases. Arraste para ver os três passos.\n\n1. Anote como o vídeo funciona: Onde está o gancho, quantas cenas tem, o que aparece na tela e como termina.\n2. Troque o conteúdo: Seu tema, suas palavras, seus exemplos e o seu visual.\n3. Não leve o que não é seu: Frases, música e imagens da referência ficam com quem criou.\n\nA estrutura ensina. A cópia expõe.\n\nSalve para a próxima referência.\n\n#referencia #criatividade #criacaodeconteudo #reels #marketingdigital",
+   "alt": "Carrossel de cinco imagens com texto. Capa: “Inspire-se na estrutura, não nas frases”. As três imagens seguintes trazem os passos: anote como o vídeo funciona; troque o conteúdo; não leve o que não é seu. A última diz “A estrutura ensina. A cópia expõe”."
+  }
+ ]
+}

@@ -15,6 +15,7 @@ Voltar para [[Home]]. Guias relacionados em [[Guias]].
 | [[Motion Remotion]] | `tools/motion-remotion` | Vídeo vertical por código, renderizado em MP4 |
 | [[Editor de capas]] | `tools/editor-de-capas` | Capa com foto, texto e profundidade, exporta PNG |
 | [[NPC Memory Lab]] | `tools/npc-memory-lab` | Simular memória e relações de NPCs |
+| [[Instagram Pagguro]] | `tools/instagram-pagguro` | Skill do Claude: agenda, publicação e Insights do @paggurotech |
 
 ## Técnicas reutilizáveis
 
