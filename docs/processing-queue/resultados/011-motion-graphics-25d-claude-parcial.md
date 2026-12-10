@@ -1,37 +1,51 @@
-# Item 11 — Motion graphics 2,5D com Claude: estudo parcial
+# Item 11 — Motion graphics 2,5D: mídia recuperada na retomada manual
 
 **Fonte:** https://www.instagram.com/reel/DgrMqlmB3QG/
-**Perfil público:** @raycfu. Data indicada: 07/12/2026. Consulta: 10/12/2026.
-**Estado:** Relatório parcial revisado; pedido não concluído por impedimento de acesso.
+**Perfil público:** @raycfu. Data indicada: 07/12/2026. Retomada: 10/12/2026.
+**Estado:** Análise documental revisada pelo coordenador; limitações de acesso e execução preservadas.
 
-## Evidências e impedimento
+## Recuperação e evidências
 
-A legenda pública e a prévia estática foram acessadas e inspecionadas. Ambas apresentam o tema “How to make 2.5D motion graphics with Claude”. A prévia mostra uma pessoa falando e o título sobreposto, não uma especificação completa de animação.
+A primeira rodada alcançou somente legenda e prévia; seu relatório parcial foi preservado pelo coordenador. Nesta tentativa, o Chromium acessou a página pública sem login e expôs recursos CDN de vídeo e áudio. Os streams foram obtidos e reunidos sem recodificação.
 
-A página e duas incorporações públicas, normal e com legenda, foram consultadas. A incorporação identifica `GraphVideo`, mas não expõe URL de vídeo, elemento `video/source` reproduzível ou arquivo de mídia neste acesso. Assim, **não houve visualização do Reel completo, amostragem temporal, duração confirmada ou transcrição de áudio**. Um fragmento de legenda na prévia não foi tratado como fala integral.
+O vídeo tem aproximadamente **67,03 segundos**, em720×1280. Frames a cada cinco segundos foram inspecionados e a fala inglesa foi transcrita automaticamente com Faster Whisper small. Não houve revisão auditiva integral; erros de reconhecimento foram tratados com cautela, sem transformar termos ambíguos em produtos confirmados.
 
-Evidências privadas: `page.html`, `embed.html`, `captioned.html`, `caption.txt` e `preview.jpg`. Não devem ser redistribuídas como assets no pacote público. Nenhum login, comentário ou DM foi executado.
+Páginas, URLsCDN, gravação, capturas e transcrição integral ficam privadas. O script de recuperação é `retry-browser.cjs`. Não houve login, comentário, DM ou instalação.
 
-## O que é possível concluir
+## O método apresentado
 
-A referência anuncia um tutorial de motion graphics 2,5D com apoio de Claude. O conteúdo acessível não identifica bibliotecas, código-fonte, repositório, parâmetros, sequência de execução, duração do projeto ou mecanismo de exportação. Portanto, não é possível atribuir à referência técnicas específicas nem fornecer uma reprodução verificada do tutorial.
+O autor propõe três etapas e mostra telas de análise, viewport, personagem e linha do tempo. O exemplo combina **personagens planos com cenários em Blender**, coerente com o título2,5D. Não é apenas aplicar perspectiva a um cartão HTML.
 
-## Aplicação independente proposta
+### 1. Analisar ritmo da referência
 
-“2,5D” pode descrever uma composição de elementos planos com impressão de profundidade. O procedimento abaixo é uma **proposta própria**, não transcrição ou reconstrução do método do autor:
+A fala recomenda extrair um quadro a cada meio segundo com FFmpeg e pedir ao Claude uma decomposição do formato: mudanças de plano, legendas curtas e câmera sem movimentos aleatórios. O planejamento é expresso por números de frames, não só por segundos.
 
-1. **Definir a mensagem e o quadro:** escolher um objetivo visual simples, proporção e duração-alvo. Começar com um único plano piloto.
-2. **Preparar camadas autorizadas:** separar fundo, objetos, texto e primeiro plano. Definir o que fica à frente e quais elementos podem ser parcialmente ocultos.
-3. **Planejar profundidade aparente:** usar escala, sobreposição, perspectiva ou parallax de forma coerente. Não chamar isso de simulação física ou geometria 3D completa sem implementação correspondente.
-4. **Especificar movimento por tempo:** descrever entrada, pausa de leitura, deslocamento e saída. Se houver código, preferir uma função temporal previsível e declarar as hipóteses.
-5. **Escolher um motor compatível:** composição 2D/CSS ou um renderizador 3D podem atender a objetivos diferentes. Nenhum deles foi identificado como ferramenta do Reel apenas pela capa.
-6. **Revisar o piloto:** conferir legibilidade, profundidade, oclusão, bordas das camadas e movimento. A duração só deve ser confirmada após produzir ou cronometrar a peça.
-7. **Exportar e validar:** captura e codificação do vídeo são etapas próprias. Conferir resolução, fps, duração e reprodução; não presumir que gerar código no Claude entregue automaticamente um MP4.
+São parâmetros do exemplo, não regras universais. O número de frames só define duração se o FPS estiver explícito: quatro frames representam tempos diferentes a24ou30fps. A comparação sobre queda de um objeto e o resultado de milhões de views citados no início não foram validados como experimento físico ou métrica auditada.
 
-Nenhum código, camada, arte, vídeo ou teste de exportação foi criado nesta análise. O projeto dependeria de ferramentas e assets escolhidos posteriormente.
+### 2. Construir cenário e atuação
 
-## Resultado e pendências
+O tutorial cita conectar Claude ao Blender por **Blender MCP**, com uma ferramenta de observação do viewport. Descreve três passes de construção, personagens como recortes2D com material pouco dependente da iluminação do cenário e sombras suaves nos pés.
 
-Entregues: identificação do tema, inspeção da prévia, registro do impedimento e plano independente delimitado. **Pendente:** obter mídia dinâmica ou evidência temporal suficiente para analisar o tutorial real.
+Recomenda uma nota de atuação por plano, antecipação do olhar e pausa de expressão; cita quatro frames de antecedência e dez de sustentação. Esses valores são escolhas de direção do exemplo, não garantia de naturalidade.
 
-O coordenador deve preservar o caráter parcial ao atualizar a fila. Não houve instalação, uso de conta Claude, acesso a projeto privado ou comprovação de técnica, qualidade ou resultado do autor. O analista não executou `complete` ou `fail`.
+A variante/repositório do conector MCP não foi identificado por URL confirmada. Nenhum Blender, conector ou código foi executado nesta análise.
+
+### 3. Revisar imagem e áudio
+
+A proposta inclui gravar voz, alinhar legendas às palavras e usar uma ferramenta citada como **Earshot** para avaliar a mistura. A origem e a instalação dessa ferramenta não foram confirmadas; outro nome relacionado ao alinhamento ficou ambíguo na transcrição e não foi tratado como identificação segura.
+
+O autor prioriza voz, efeitos associados a eventos físicos e encerramento musical sincronizado. Sugere uma folha com um quadro por segundo, corrigir os três maiores problemas e renderizar apenas o trecho afetado. É uma estratégia de revisão, não prova de que uma avaliação automática substitua inspeção humana.
+
+## Aplicação própria fundamentada
+
+1. Definir uma cena original curta, FPS, proporção e função narrativa; usar referências para estudar ritmo, sem copiar personagens ou assets.
+2. Criar storyboard e tabela de planos com intervalos em frames, ações, olhar e texto.
+3. Preparar recortes autorizados, cenário, materiais e sombras; validar primeiro um plano no viewport.
+4. Confirmar a implementação MCP e suas permissões na origem antes de conectar. Um nome genérico não configura automaticamente acesso ao Blender.
+5. Gravar voz autorizada e conferir o alinhamento palavra a palavra; revisar pronúncia e leitura.
+6. Exportar um piloto, inspecionar quadros e áudio e listar problemas concretos. Reprocessar só o trecho afetado quando o pipeline permitir.
+7. Conferir arquivo final, duração, FPS e continuidade antes de ampliar o projeto.
+
+## Resultado e limites
+
+O impedimento anterior de mídia foi resolvido. Agora há vídeo, amostragem temporal e transcrição inglesa. Não foram obtidos projeto do autor, guia privado, repositórios dos conectores ou valores exatos de materiais/câmera. Não houve construção em Blender, geração de voz, renderização nova, comparação de qualidade ou validação de audiência. Documento revisado pelo coordenador; escopo e limitações mantidos.
