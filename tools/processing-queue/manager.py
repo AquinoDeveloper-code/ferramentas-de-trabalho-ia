@@ -160,7 +160,7 @@ CREATE TABLE IF NOT EXISTS monitors(url TEXT PRIMARY KEY, timezone TEXT NOT NULL
         return {'id':job_id,'renewed':True}
 
     def fail(self, job_id, token, reason, transient=True, result=None):
-        if reason not in ('turn_already_active','network_unavailable','lease_expired','analysis_failed','needs_user_input','source_unavailable'):
+        if reason not in ('turn_already_active','network_unavailable','lease_expired','analysis_failed','needs_user_input','source_unavailable','awaiting_human_review'):
             raise ValueError('Use um código de erro reconhecido, sem credenciais ou conteúdo privado')
         artifact = None
         if result:

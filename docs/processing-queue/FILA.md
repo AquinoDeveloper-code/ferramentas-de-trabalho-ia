@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 10/12/2026 08:39 (Brasília)
+Atualização: 10/12/2026 11:03 (Brasília)
 
-Bloqueado: 2 · Concluído: 10 · Pendente: 4
+Bloqueado: 2 · Concluído: 10 · Pendente: 6
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -22,5 +22,7 @@ Bloqueado: 2 · Concluído: 10 · Pendente: 4
 | 14 | [Abrir fonte](https://www.instagram.com/reel/Dgcs-2zhXZX/) | — | Pendente | — |
 | 15 | [Abrir fonte](https://www.instagram.com/reel/DgiajBBu9f6/) | — | Pendente | — |
 | 16 | [Abrir fonte](https://www.instagram.com/reel/DfR0ihzC87I/) | — | Pendente | — |
+| 17 | [Abrir fonte](https://www.instagram.com/reel/DgxKLaohx0g/) | — | Pendente | — |
+| 18 | [Abrir fonte](https://www.instagram.com/reel/DgxCk7SurVB/) | — | Pendente | — |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.

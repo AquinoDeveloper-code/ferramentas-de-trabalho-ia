@@ -19,3 +19,7 @@ A lista registra os pedidos recuperados; o JSON tem o estado na hora de sua expo
 Gestor → reserva de um item → agente de análise → revisão → conclusão/bloqueio → próximo elegível na mesma rodada. Não depende de nova mensagem do usuário. Em erro de turno, conservar o pedido em retry_wait. Em acesso bloqueado ou falta de informação, registrar o impedimento. Nenhuma análise deve ser marcada concluída apenas por ter sido encaminhada.
 
 A fila ajuda a organizar as execuções; não corrige o serviço do Codex e não recebe mensagens que falharam antes de serem entregues ao agente. O agente colaborativo não permanece rodando após a sessão; a automação agenda novas rodadas.
+
+## Job no Mac
+
+Em 10/12/2026 foi solicitado agendamento local com Codex CLI. [Instalação e limites](../../tools/processing-queue/macos/README.md). Não foi instalado remotamente; a automação do ChatGPT permanece pausada.
