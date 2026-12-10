@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 10/12/2026 19:12 (Brasília)
+Atualização: 10/12/2026 19:32 (Brasília)
 
-Encaminhado: 1 · Concluído: 12 · Pendente: 12
+Encaminhado: 1 · Concluído: 20 · Pendente: 4
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -18,15 +18,15 @@ Encaminhado: 1 · Concluído: 12 · Pendente: 12
 | 10 | [Abrir fonte](https://www.instagram.com/reel/DgvPpEdSJSY/) | — | Concluído | [Relatório](resultados/010-temas-canais-sem-apresentador.md) |
 | 11 | [Abrir fonte](https://www.instagram.com/reel/DgrMqlmB3QG/) | — | Concluído | [Relatório](resultados/011-motion-graphics-25d-claude-parcial.md) |
 | 12 | [Abrir fonte](https://www.instagram.com/reel/DfS2A9UzdZ5/) | — | Concluído | [Relatório](resultados/012-estrutura-131-criativos.md) |
-| 13 | [Abrir fonte](https://www.instagram.com/reel/DfGi8Y4Bh76/) | — | Encaminhado | — |
-| 14 | [Abrir fonte](https://www.instagram.com/reel/Dgcs-2zhXZX/) | — | Pendente | — |
-| 15 | [Abrir fonte](https://www.instagram.com/reel/DgiajBBu9f6/) | — | Pendente | — |
-| 16 | [Abrir fonte](https://www.instagram.com/reel/DfR0ihzC87I/) | — | Pendente | — |
-| 17 | [Abrir fonte](https://www.instagram.com/reel/DgxKLaohx0g/) | — | Pendente | — |
-| 18 | [Abrir fonte](https://www.instagram.com/reel/DgxCk7SurVB/) | — | Pendente | — |
-| 19 | [Abrir fonte](https://www.instagram.com/reel/DgvjQ99h6gC/) | — | Pendente | — |
-| 20 | [Abrir fonte](https://www.instagram.com/reel/Dgw8wI-KR6w/) | — | Pendente | — |
-| 21 | [Abrir fonte](https://www.instagram.com/reel/Df5p7LcPsCa/) | — | Pendente | — |
+| 13 | [Abrir fonte](https://www.instagram.com/reel/DfGi8Y4Bh76/) | — | Concluído | [Relatório](resultados/013-funil-quiz.md) |
+| 14 | [Abrir fonte](https://www.instagram.com/reel/Dgcs-2zhXZX/) | — | Concluído | [Relatório](resultados/014-lumreels-texto-video.md) |
+| 15 | [Abrir fonte](https://www.instagram.com/reel/DgiajBBu9f6/) | — | Concluído | [Relatório](resultados/015-claude-stories.md) |
+| 16 | [Abrir fonte](https://www.instagram.com/reel/DfR0ihzC87I/) | — | Concluído | [Relatório](resultados/016-foto-real-stories-anuncios.md) |
+| 17 | [Abrir fonte](https://www.instagram.com/reel/DgxKLaohx0g/) | — | Concluído | [Relatório](resultados/017-cinco-formatos-criativos.md) |
+| 18 | [Abrir fonte](https://www.instagram.com/reel/DgxCk7SurVB/) | — | Concluído | [Relatório](resultados/018-tres-projetos-video-ilustracao.md) |
+| 19 | [Abrir fonte](https://www.instagram.com/reel/DgvjQ99h6gC/) | — | Concluído | [Relatório](resultados/019-catalogo-formatos-visuais.md) |
+| 20 | [Abrir fonte](https://www.instagram.com/reel/Dgw8wI-KR6w/) | — | Concluído | [Relatório](resultados/020-dezoito-rotinas-claude.md) |
+| 21 | [Abrir fonte](https://www.instagram.com/reel/Df5p7LcPsCa/) | — | Encaminhado | — |
 | 22 | [Abrir fonte](https://www.instagram.com/p/DgTK2hyIxHP/?img_index=4) | 4 | Pendente | — |
 | 23 | [Abrir fonte](https://www.instagram.com/reel/DfUdiFuDwX0/) | — | Pendente | — |
 | 24 | [Abrir fonte](https://www.instagram.com/reel/DbmOl1zhBx4/) | — | Pendente | — |
