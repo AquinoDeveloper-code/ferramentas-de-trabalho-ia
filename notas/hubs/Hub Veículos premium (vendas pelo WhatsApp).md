@@ -10,19 +10,26 @@ tags: [hub]
 > Lojas e consultorias de carros premium que usam o Instagram como vitrine do estoque e fecham tudo em conversa no WhatsApp.
 
 - **Índice:** [[Hubs]]
-- **De onde veio:** um perfil enviado para prospecção, [[Lead De Faria Collection]]. Não há referência de conteúdo analisada nem mercado medido.
+- **De onde veio:** dois perfis enviados para prospecção, [[Lead De Faria Collection]] e [[Lead Triunfo Multimarcas]]. Não há referência de conteúdo analisada nem mercado medido.
 - **Regras:** [[Regras de marca da Pagguro Tech]] · [[Sem números inventados]]
 
 ## Público
 
-Dono ou gestor de loja, consultoria ou intermediação de veículos premium que vende para outros estados. Hipótese de trabalho, tirada de um único perfil.
+Dono ou gestor de loja, consultoria ou intermediação de veículos premium que vende para outros estados. Hipótese de trabalho, tirada de dois perfis de portes bem diferentes (14,6 mil e 75,1 mil seguidores).
 
 ## Dores (hipóteses)
 
-- **Estoque só no feed:** o carro disponível se perde entre os vendidos; não há catálogo com filtro.
+- **Estoque só no feed** (só nos perfis menores, sem site): o carro disponível se perde entre os vendidos; não há catálogo com filtro.
 - **Toda conversa é manual:** ficha, ano, quilometragem e disponibilidade respondidos um a um.
 - **Curioso × comprador:** sem triagem, o tempo do vendedor vai para quem não vai comprar.
 - **Contato de outro estado fora do horário** fica sem resposta até o dia seguinte.
+
+## O que o segundo perfil mostrou
+
+- **Confirma:** o WhatsApp é o canal de venda nos dois; nenhum tem link de agenda; os dois publicam ficha de carro várias vezes por semana e separam o estoque em destaques.
+- **Muda:** "estoque só no feed" não vale para todos. A Triunfo já tem site próprio, um "canal de vendas" e ficha padronizada, então para loja maior a oferta de site e de padrão visual perde força.
+- **Dois perfis de cliente:** a consultoria menor, sem site (catálogo + atendimento), e a loja estruturada, com muito alcance (triagem de interessados e atendimento fora do horário).
+- **Continua sem verificar:** o que os sites e os canais de venda já fazem, e se existe algum atendimento automático hoje.
 
 ## Como a Pagguro resolve
 
