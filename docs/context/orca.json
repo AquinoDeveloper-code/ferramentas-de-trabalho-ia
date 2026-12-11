@@ -15,14 +15,15 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-11T17:14:00.618702+00:00",
+    "snapshot_generated_at": "2026-12-11T19:26:47.816314+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 41,
+    "total": 42,
     "counts": {
-      "done": 41
+      "done": 41,
+      "pending": 1
     },
     "single_active_limit": 1,
     "jobs": [
@@ -402,6 +403,15 @@
         "status": "done",
         "last_error": null,
         "result_ref": "docs/processing-queue/resultados/041-dez-ganchos-abertura.md"
+      },
+      {
+        "id": 42,
+        "url": "https://www.instagram.com/reel/DgxnS6CtoTX/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
       }
     ]
   },

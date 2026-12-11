@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 11/12/2026 14:14 (Brasília)
+Atualização: 11/12/2026 16:26 (Brasília)
 
-Concluído: 41
+Concluído: 41 · Pendente: 1
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -47,5 +47,6 @@ Concluído: 41
 | 39 | [Abrir fonte](https://www.instagram.com/reel/DgyOVl9RqRC/) | — | Concluído | [Relatório](resultados/039-biblioteca-componentes-prompts.md) |
 | 40 | [Abrir fonte](https://www.instagram.com/reel/DduaSWyBNiY/) | — | Concluído | [Relatório](resultados/040-funil-fitness-quiz-tsl.md) |
 | 41 | [Abrir fonte](https://www.instagram.com/reel/De-ZE7gCc4_/) | — | Concluído | [Relatório](resultados/041-dez-ganchos-abertura.md) |
+| 42 | [Abrir fonte](https://www.instagram.com/reel/DgxnS6CtoTX/) | — | Pendente | — |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.

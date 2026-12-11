@@ -4,7 +4,7 @@
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **41 itens: 41 concluídos, zero pendentes, bloqueados ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **42 itens: 41 concluídos, 1 pendente (42), zero bloqueados ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 
@@ -43,3 +43,5 @@ Os itens 30–41 foram analisados e revisados nesta continuação. O item 35 tem
 [Verification Store](../../tools/verification-store/README.md) está utilizável neste Cloud. O banco privado contém 41 análises indexadas e uma coleta de teste independente, que não equivale a análise revisada. [Resumo sanitizado](verificacoes-resumo.json). O registro é separado da fila operacional.
 
 [Esteira de seis papéis](../agents/README.md): contratos definidos, núcleo de registro/revisão/exportação implementado. Publicador Git e sincronização Obsidian não são autônomos na ferramenta; nesta colaboração o coordenador publica após validar. Instalação no Mac e leitura do Orca não foram confirmadas.
+
+Após a rodada encerrada, novo link humano registrado como42: https://www.instagram.com/reel/DgxnS6CtoTX/ . Não analisado; agenda continua pausada.
