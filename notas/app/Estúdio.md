@@ -2,11 +2,11 @@
 tipo: app
 area: estudio
 tags: [app, area/app]
-atualizado: 2026-12-07
+atualizado: 2026-12-11
 ---
 # Estúdio
 
-Voltar para [[Home]]. Resumo tirado do README da branch `feat/app-plug-and-play`; o código do app **não está nesta branch** (ver o mapa em [[Decisões e arquitetura]]).
+Voltar para [[Home]]. Resumo tirado do README da branch `feat/app-plug-and-play`; o código do app **não está nesta branch** (ver o mapa em [[Decisões e arquitetura]]). Desde 11/12/2026 o ramo também está no GitHub de ferramentas (`origin/feat/app-plug-and-play`, commit `bc54563`), fora da `main` e sem PR. Foi sucedido pela [[Central]]. Registro de auditoria da conversa que o criou: `Consultoria/auditoria/registros/2026-12-11 Plataforma de ferramentas, Estúdio e portal (Claude 09e45015).md`.
 
 ## O que é
 
