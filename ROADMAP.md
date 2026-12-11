@@ -37,3 +37,11 @@
 - [ ] Implementar aprovação posterior de relatórios do worker Mac; hoje aguardam revisão, sem publicação automática.
 
 Veja [estado atual](docs/context/ESTADO_ATUAL.md); marcar documentação entregue não comprova instalação de serviços.
+
+## Esteira auditável
+
+- [x] Registro privado, hashes, afirmações, revisão e exportação condicionada.
+- [x] Contratos dos seis papéis e política JSON.
+- [ ] Publicador Git idempotente integrado ao registro.
+- [ ] Sincronizador Obsidian com recibo do SHA local e conflitos preservados.
+- [ ] Orquestrador dos seis papéis e revisão semântica independente.

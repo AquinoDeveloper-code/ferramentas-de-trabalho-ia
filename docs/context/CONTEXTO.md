@@ -12,10 +12,10 @@ As primeiras solicitações de imagem usaram referências pessoais e depois pedi
 
 ## Mapa das entregas
 
-- [README e ferramentas](../../README.md): oito projetos independentes, requisitos e estado de cada um.
+- [README e ferramentas](../../README.md): nove projetos independentes, requisitos e estado de cada um.
 - [Catálogo histórico](../guias/README.md) e [catálogo JSON](../catalogo.json): 55 grupos de estudos, guias, prompts e referências.
 - [Wiki](../wiki/Inicio.md): navegação por finalidade, arquitetura, estado e limites.
-- [Fila e resultados](../processing-queue/FILA.md): 40 registros operacionais, 29 relatórios revisados e onze pendentes.
+- [Fila e resultados](../processing-queue/FILA.md): 41 registros operacionais, todos com análise revisada.
 - [Downloads](../../downloads/README.md): gerador de ZIPs e forma de baixar pelo GitHub. Links antigos de anexos com falha de servidor não demonstram arquivo disponível no Mac.
 - [Obsidian](../wiki/Obsidian.md): leitura de Markdown no clone/cofre informado pelo usuário; conexão e sincronização local não observadas.
 
@@ -44,3 +44,11 @@ Continuam válidos os limites específicos em [Estado](../wiki/Estado.md) e [Roa
 ## Mensagens recuperadas de capturas
 
 Os links 39 e 40 e o pedido de pasta única foram recuperados após falha de turno. [Centralização no Mac](CENTRALIZACAO_MAC.md) documenta o destino sugerido e os limites do preparo, sem afirmar movimentação de arquivos.
+
+## Ferramenta de verificação e esteira
+
+O usuário pediu registro neste computador e agentes para melhorar criação, contexto e publicação auditada. [Verification Store](../../tools/verification-store/README.md) foi implementada e testada no Cloud: coleta via URL Research Lab, índice privado, hashes, eventos, afirmações, revisão e exportação condicionada. [Seis papéis](../agents/README.md) foram especificados; orquestração completa, publicador integrado e sincronização Obsidian não foram implantados.
+
+## Nova rodada manual concluída
+
+O pedido “Rode os vídeos pendentes”, seguido de “Continue” e de um novo link, levou à conclusão dos itens30–41. O registro privado indexou as41análises; uma coleta HTTP de teste ficou separada e sem revisão. Limites técnicos de fontes não localizadas continuam nos relatórios35/39. A agenda não foi reativada.

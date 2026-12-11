@@ -10,3 +10,5 @@ Registros retrospectivos da colaboração; datas indicam a consolidação, não 
 - [ADR-0006 — Contexto versionado para continuidade do Orca](0006-contexto-orca.md)
 
 - [ADR-0007 — Centralização proposta no Mac](0007-centralizacao-consultoria.md)
+
+- [ADR-0008 — Verificação e esteira auditável](0008-verificacao-e-esteira.md)

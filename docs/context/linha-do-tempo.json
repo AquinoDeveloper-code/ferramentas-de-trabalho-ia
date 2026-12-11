@@ -73,6 +73,18 @@
       "event": "Recuperação de capturas",
       "description": "Dois links confirmados e registrados39/40; pedido de pasta única documentado sem migração remota.",
       "source": "docs/context/CENTRALIZACAO_MAC.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Ferramenta de verificação e esteira",
+      "description": "Usuário solicitou registro auditável e agentes; Verification Store implementada, contratos documentados; publicação automática completa e sincronização Mac não implantadas.",
+      "source": "docs/adr/0008-verificacao-e-esteira.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Conclusão manual até41",
+      "description": "Nova rodada concluiu30–41, sem reativar agenda.41análises indexadas na Verification Store; coleta de teste permanece separada.",
+      "source": "docs/processing-queue/CONCLUSAO_ATE_41.md"
     }
   ]
 }

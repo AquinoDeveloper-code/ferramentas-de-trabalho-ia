@@ -1,5 +1,12 @@
 # Changelog
 
+## 11/12/2026 — Verification Store e rodada até41
+
+- Conclui análises30–41 e atualiza contexto; agenda permanece pausada.
+- Implementa registro privado, hashes, cadeia de eventos, afirmações, revisão e exportação condicionada; cinco testes.
+- Indexa41análises existentes e testa coleta/exportação reais sem publicação de mídia.
+- Documenta seis papéis da esteira e ADR-0008; publicador e sync Obsidian autônomos ainda não implementados.
+
 ## 11/12/2026 — contexto Orca e decisões
 
 - Consolida Markdown, JSON, inventário de ferramentas/estudos/fila e linha do tempo com fontes.

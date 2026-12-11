@@ -59,3 +59,7 @@ flowchart LR
 ```
 
 As setas para Obsidian/Orca indicam forma de consumo, não sincronização ou ingestão comprovadas. Não há conexão implementada entre os dois bancos. O worker Mac não faz push, não lê esta conversa e não conclui relatórios sem revisão humana. O serviço genérico e sincronização bidirecional continuam propostas sem escopo fechado.
+
+## Proveniência e revisão
+
+[Verification Store](../../tools/verification-store/README.md) registra execuções e evidências num SQLite privado separado da fila, com manifesto, cadeia de eventos, afirmações tipadas e revisão explícita. Reutiliza coleta do URL Research Lab; não executa a análise semântica automaticamente. [Esteira](../agents/README.md) define contratos de seis papéis. Exportação pública aprovada não equivale a push ou sincronização do Obsidian; essas etapas ainda precisam de executor e confirmação próprios.

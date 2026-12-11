@@ -1,4 +1,5 @@
 const fs=require('node:fs');const path=require('node:path');const {execFileSync}=require('node:child_process');const root=path.resolve(__dirname,'..');let failures=[];
+execFileSync('python3',['-m','unittest','discover','-s','tools/verification-store','-p','test_*.py'],{cwd:root,stdio:'inherit'});
 execFileSync('python3',['-m','unittest','discover','-s','tools/processing-queue','-p','test_*.py'],{cwd:root,stdio:'inherit'});
 execFileSync('python3',['-m','unittest','discover','-s','tools/url-research-lab','-p','test_*.py'],{cwd:root,stdio:'inherit'});
 execFileSync(process.execPath,['tools/npc-memory-lab/test-engine.cjs'],{cwd:root,stdio:'inherit'});

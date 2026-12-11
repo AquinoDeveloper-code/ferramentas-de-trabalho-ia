@@ -82,3 +82,5 @@ Não publique resultados sintéticos como validação de clientes reais, nem tra
 ## Continuidade para agentes
 
 [Entrada Orca](../../ORCA.md) · [Contexto atual](../context/ESTADO_ATUAL.md) · [ADRs](../adr/README.md) · [Dados estruturados](../context/orca.json)
+
+[Esteira auditável de agentes](../agents/README.md) · [Verification Store](../../tools/verification-store/README.md)

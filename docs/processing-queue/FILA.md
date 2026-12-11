@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 11/12/2026 08:51 (Brasília)
+Atualização: 11/12/2026 14:14 (Brasília)
 
-Concluído: 29 · Pendente: 11
+Concluído: 41
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -35,16 +35,17 @@ Concluído: 29 · Pendente: 11
 | 27 | [Abrir fonte](https://www.instagram.com/reel/DgyKZAbI-nT/) | — | Concluído | [Relatório](resultados/027-monid-tiktok-api.md) |
 | 28 | [Abrir fonte](https://www.instagram.com/reel/DgxbHgKxHOe/) | — | Concluído | [Relatório](resultados/028-minivlog-edicao-claude.md) |
 | 29 | [Abrir fonte](https://www.instagram.com/reel/DgyYHuGhUDc/) | — | Concluído | [Relatório](resultados/029-funil-ofertas-recompra.md) |
-| 30 | [Abrir fonte](https://www.instagram.com/reel/Dgsw23lOlG4/) | — | Pendente | — |
-| 31 | [Abrir fonte](https://www.instagram.com/reel/DgxbZKtBPNX/) | — | Pendente | — |
-| 32 | [Abrir fonte](https://www.instagram.com/reel/Dgxv8SdIOPT/) | — | Pendente | — |
-| 33 | [Abrir fonte](https://www.instagram.com/reel/DgyEisVoadg/) | — | Pendente | — |
-| 34 | [Abrir fonte](https://www.instagram.com/reel/DgyZJsDNjHS/) | — | Pendente | — |
-| 35 | [Abrir fonte](https://www.instagram.com/reel/DgzW8ivPNsR/) | — | Pendente | — |
-| 36 | [Abrir fonte](https://www.instagram.com/reel/Dgyqud1MRo_/) | — | Pendente | — |
-| 37 | [Abrir fonte](https://www.instagram.com/reel/DgzkkvcpUbS/) | — | Pendente | — |
-| 38 | [Abrir fonte](https://www.instagram.com/reel/DgEK3zuiaOj/) | — | Pendente | — |
-| 39 | [Abrir fonte](https://www.instagram.com/reel/DgyOVl9RqRC/) | — | Pendente | — |
-| 40 | [Abrir fonte](https://www.instagram.com/reel/DduaSWyBNiY/) | — | Pendente | — |
+| 30 | [Abrir fonte](https://www.instagram.com/reel/Dgsw23lOlG4/) | — | Concluído | [Relatório](resultados/030-nectarlink-android-computador.md) |
+| 31 | [Abrir fonte](https://www.instagram.com/reel/DgxbZKtBPNX/) | — | Concluído | [Relatório](resultados/031-scarlet-edicao-assistida.md) |
+| 32 | [Abrir fonte](https://www.instagram.com/reel/Dgxv8SdIOPT/) | — | Concluído | [Relatório](resultados/032-idroid-alegacoes-compatibilidade.md) |
+| 33 | [Abrir fonte](https://www.instagram.com/reel/DgyEisVoadg/) | — | Concluído | [Relatório](resultados/033-libredesk-atendimento-ia.md) |
+| 34 | [Abrir fonte](https://www.instagram.com/reel/DgyZJsDNjHS/) | — | Concluído | [Relatório](resultados/034-qwen-svg-multimodal.md) |
+| 35 | [Abrir fonte](https://www.instagram.com/reel/DgzW8ivPNsR/) | — | Concluído | [Relatório](resultados/035-dollyard-camera-blender.md) |
+| 36 | [Abrir fonte](https://www.instagram.com/reel/Dgyqud1MRo_/) | — | Concluído | [Relatório](resultados/036-regra-cem-reels-probabilidade.md) |
+| 37 | [Abrir fonte](https://www.instagram.com/reel/DgzkkvcpUbS/) | — | Concluído | [Relatório](resultados/037-central-marketing-agentes.md) |
+| 38 | [Abrir fonte](https://www.instagram.com/reel/DgEK3zuiaOj/) | — | Concluído | [Relatório](resultados/038-dez-estilos-cena-chuva.md) |
+| 39 | [Abrir fonte](https://www.instagram.com/reel/DgyOVl9RqRC/) | — | Concluído | [Relatório](resultados/039-biblioteca-componentes-prompts.md) |
+| 40 | [Abrir fonte](https://www.instagram.com/reel/DduaSWyBNiY/) | — | Concluído | [Relatório](resultados/040-funil-fitness-quiz-tsl.md) |
+| 41 | [Abrir fonte](https://www.instagram.com/reel/De-ZE7gCc4_/) | — | Concluído | [Relatório](resultados/041-dez-ganchos-abertura.md) |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.

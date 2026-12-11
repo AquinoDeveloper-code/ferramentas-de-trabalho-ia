@@ -4,6 +4,7 @@
 
 | Entrega | Disponível | Validação | Pendente |
 |---|---|---|---|
+| Verification Store | SQLite privado, hashes, eventos, afirmações, revisão e exportação | Cinco testes e coleta/exportação reais no Cloud | Análise semântica autônoma, publicador Git e sincronização Obsidian |
 | Story Loop original | Skill textual, exemplo e plano de comparação | Documentos conferidos; sem resultados inventados | Instalação em cliente e teste de eficácia com público |
 | UI Polish Lab | Dez exemplos, temas, ajuste de raio e exportação CSS | Chromium real, controles, download e viewport de 390 px | Safari/iOS, auditoria completa de acessibilidade e aplicação no projeto de destino |
 | Three Tornado Lab | Cena 3D, controles, PNG e captura MP4 | Chromium/WebGL e exportação de seis segundos reais | Safari/iOS, GPUs diferentes e narrativa/áudio |
@@ -26,4 +27,4 @@ Os textos originais preservam contexto de uma conversa de desenvolvimento. Frase
 
 [Estado para Orca](../context/ESTADO_ATUAL.md) · [ADRs](../adr/README.md) · [JSON](../context/orca.json)
 
-Em 11/12/2026, a fila Cloud tem 40 itens: 29 análises concluídas e onze pendentes (seis candidatos do Radar e cinco links humanos). A conclusão histórica de 29 itens antecede essa coleta. A agenda periódica do processador permanece pausada; Radar é coleta separada. O job macOS/Codex CLI foi entregue e testado com agente simulado, sem validação de instalação ou execução no Mac. O Obsidian conectado ao repo foi informado pelo usuário, sem sincronização observada. Orca recebe arquivos de contexto, não uma integração executável.
+Em 11/12/2026, após nova rodada manual, a fila Cloud tem 41 itens concluídos e nenhum pendente, bloqueado ou ativo. A conclusão histórica de 29 itens e a coleta posterior antecedem esta rodada. A agenda periódica do processador permanece pausada; Radar é coleta separada. O job macOS/Codex CLI foi entregue e testado com agente simulado, sem validação de instalação ou execução no Mac. O Obsidian conectado ao repo foi informado pelo usuário, sem sincronização observada. Orca recebe arquivos de contexto, não uma integração executável.

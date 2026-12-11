@@ -101,6 +101,21 @@
         "scripts/preparar-consultoria-mac.command",
         "docs/adr/0004-cloud-mac-obsidian.md"
       ]
+    },
+    {
+      "id": "ADR-0008",
+      "title": "Registro de verificações e contratos da esteira",
+      "status": "accepted_partial_tooling",
+      "record_type": "implementation_decision",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0008-verificacao-e-esteira.md",
+      "decision": "Reutilizar coleta existente, registrar evidências/afirmações/revisão em armazenamento privado e liberar somente exportação pública aprovada. Seis papéis documentados, sem alegar seis serviços implantados.",
+      "consequences": "Publicador Git e sincronizador Obsidian ainda não são automáticos na ferramenta. Cadeia local não é auditoria externa.",
+      "sources": [
+        "tools/verification-store/README.md",
+        "docs/agents/README.md",
+        "docs/agents/pipeline.json"
+      ]
     }
   ]
 }

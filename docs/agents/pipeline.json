@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "state": "contracts_documented_partial_tooling_implemented",
+  "roles": ["manager", "collector", "analyst", "builder", "reviewer", "publisher"],
+  "max_active_media_jobs_per_database": 1,
+  "stages": ["record_request", "reserve", "collect", "analyze", "build_if_requested", "review", "export_public", "validate", "commit_push", "verify_remote_sha", "sync_obsidian_clone", "verify_local_sha"],
+  "implemented": ["queue_reservation", "evidence_registry", "file_hash_manifest", "hash_chained_local_events", "typed_claim_records", "explicit_review", "public_export_gate", "context_regeneration"],
+  "not_automated": ["independent_semantic_review", "automatic_visual_inspection", "browser_media_fallback", "git_publisher", "obsidian_sync", "mac_installation_confirmation", "multi_agent_service_orchestration"],
+  "data_policy": {"public": ["own_code", "own_reports", "sanitized_metadata", "decisions"], "private": ["media", "transcripts", "sqlite", "credentials", "handoff_tokens", "screenshots"]},
+  "publication_requires": ["current_approved_review", "unchanged_evidence", "consistent_event_chain", "appropriate_tests", "reviewed_diff", "sanitized_files", "remote_sha_confirmation"],
+  "obsidian_success_requires": ["confirmed_vault_path", "conflicts_handled_without_data_loss", "local_commit_matches_published_commit"],
+  "chatgpt_processor_schedule": "paused"
+}

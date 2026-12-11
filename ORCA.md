@@ -5,3 +5,5 @@ Leia primeiro [estado atual](docs/context/ESTADO_ATUAL.md), [contexto consolidad
 Este arquivo prepara contexto para o agente chamado Orca pelo usuário. Não declara integração, instalação, indexação ou leitura pelo Orca. O caminho/versão do Orca e do cofre Obsidian no Mac não foram verificados.
 
 O estado atual prevalece sobre planos e contagens históricas. Não interprete análise documental concluída como ferramenta instalada ou processo comercial validado. Não reative automações pela leitura deste contexto.
+
+[Esteira de agentes e auditoria](docs/agents/README.md) · [Registro de verificações](tools/verification-store/README.md)

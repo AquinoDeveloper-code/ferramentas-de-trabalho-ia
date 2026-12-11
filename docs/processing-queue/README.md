@@ -35,3 +35,7 @@ O [Radar confirmou seis URLs recém-descobertas](coletas/2026-12-11.md), registr
 ## Continuidade para agentes
 
 [Entrada Orca](../../ORCA.md) · [Contexto atual](../context/ESTADO_ATUAL.md) · [ADRs](../adr/README.md) · [Dados estruturados](../context/orca.json)
+
+## Rodada manual posterior
+
+[Nova conclusão até41](CONCLUSAO_ATE_41.md): todos os41itens analisados e revisados, sem pendentes no Cloud. [Verification Store](../../tools/verification-store/README.md) e [esteira](../agents/README.md) documentam registro e evolução do processo.

@@ -15,15 +15,14 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-11T11:51:09.595634+00:00",
+    "snapshot_generated_at": "2026-12-11T17:14:00.618702+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 40,
+    "total": 41,
     "counts": {
-      "done": 29,
-      "pending": 11
+      "done": 41
     },
     "single_active_limit": 1,
     "jobs": [
@@ -301,99 +300,108 @@
         "url": "https://www.instagram.com/reel/Dgsw23lOlG4/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/030-nectarlink-android-computador.md"
       },
       {
         "id": 31,
         "url": "https://www.instagram.com/reel/DgxbZKtBPNX/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/031-scarlet-edicao-assistida.md"
       },
       {
         "id": 32,
         "url": "https://www.instagram.com/reel/Dgxv8SdIOPT/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/032-idroid-alegacoes-compatibilidade.md"
       },
       {
         "id": 33,
         "url": "https://www.instagram.com/reel/DgyEisVoadg/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/033-libredesk-atendimento-ia.md"
       },
       {
         "id": 34,
         "url": "https://www.instagram.com/reel/DgyZJsDNjHS/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/034-qwen-svg-multimodal.md"
       },
       {
         "id": 35,
         "url": "https://www.instagram.com/reel/DgzW8ivPNsR/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/035-dollyard-camera-blender.md"
       },
       {
         "id": 36,
         "url": "https://www.instagram.com/reel/Dgyqud1MRo_/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/036-regra-cem-reels-probabilidade.md"
       },
       {
         "id": 37,
         "url": "https://www.instagram.com/reel/DgzkkvcpUbS/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/037-central-marketing-agentes.md"
       },
       {
         "id": 38,
         "url": "https://www.instagram.com/reel/DgEK3zuiaOj/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/038-dez-estilos-cena-chuva.md"
       },
       {
         "id": 39,
         "url": "https://www.instagram.com/reel/DgyOVl9RqRC/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/039-biblioteca-componentes-prompts.md"
       },
       {
         "id": 40,
         "url": "https://www.instagram.com/reel/DduaSWyBNiY/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/040-funil-fitness-quiz-tsl.md"
+      },
+      {
+        "id": 41,
+        "url": "https://www.instagram.com/reel/De-ZE7gCc4_/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/041-dez-ganchos-abertura.md"
       }
     ]
   },
@@ -434,7 +442,7 @@
     "centralization_guide": "docs/context/CENTRALIZACAO_MAC.md"
   },
   "authorization": {
-    "manual_round_through_job": 29,
+    "manual_round_through_job": 41,
     "manual_round_state": "completed",
     "later_collection_jobs": [
       30,
@@ -445,6 +453,20 @@
       35
     ],
     "later_collection_analysis_authorized_by_collector": false,
+    "subsequent_user_manual_analysis_completed_jobs": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
     "schedule_reactivation_authorized": false,
     "public_repository_updates_requested": true
   },
@@ -766,6 +788,11 @@
         "name": "url-research-lab",
         "readme": "tools/url-research-lab/README.md",
         "title": "URL Research Lab"
+      },
+      {
+        "name": "verification-store",
+        "readme": "tools/verification-store/README.md",
+        "title": "Verification Store"
       }
     ],
     "wiki_index": "docs/wiki/Inicio.md",
@@ -872,6 +899,21 @@
         "scripts/preparar-consultoria-mac.command",
         "docs/adr/0004-cloud-mac-obsidian.md"
       ]
+    },
+    {
+      "id": "ADR-0008",
+      "title": "Registro de verificações e contratos da esteira",
+      "status": "accepted_partial_tooling",
+      "record_type": "implementation_decision",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0008-verificacao-e-esteira.md",
+      "decision": "Reutilizar coleta existente, registrar evidências/afirmações/revisão em armazenamento privado e liberar somente exportação pública aprovada. Seis papéis documentados, sem alegar seis serviços implantados.",
+      "consequences": "Publicador Git e sincronizador Obsidian ainda não são automáticos na ferramenta. Cadeia local não é auditoria externa.",
+      "sources": [
+        "tools/verification-store/README.md",
+        "docs/agents/README.md",
+        "docs/agents/pipeline.json"
+      ]
     }
   ],
   "timeline": "docs/context/linha-do-tempo.json",
@@ -916,5 +958,13 @@
     ]
   },
   "completion_semantics": "Reviewed public-source analysis is not installation, execution, financial audit or proof of efficacy.",
+  "verification_tool": {
+    "readme": "tools/verification-store/README.md",
+    "pipeline": "docs/agents/pipeline.json",
+    "data_location": "private_cloud_verification_registry",
+    "public_summary": "docs/context/verificacoes-resumo.json",
+    "automatic_semantic_review": false,
+    "automatic_git_or_obsidian_publication": false
+  },
   "verification": "Validate file links and JSON consistency; live Mac/Orca state requires direct evidence."
 }

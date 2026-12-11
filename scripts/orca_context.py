@@ -27,7 +27,7 @@ def build():
    {'name':'Radar open source','state':'configured_daily_collection','local_time':'06:00','timezone':'America/Sao_Paulo','last_documented_collection':'docs/processing-queue/coletas/2026-12-11.md','may_analyze_or_reserve':False},
    {'name':'macOS LaunchAgent Codex CLI','state':'code_delivered_installation_unverified','interval_seconds':600,'readme':'tools/processing-queue/macos/README.md','database_independent_from_cloud':True,'imports_snapshot_once':True,'automatic_publication':False,'reports_require_human_review':True}],
   'environments':{'cloud':'Execution and private evidence available in this collaboration','github':'Versioned public code and own documentation','mac':'User reported running Mac and Obsidian connected to repo; no remote installation/sync verified','orca':'Consumer named by user; version, location, runtime and ingestion unverified','obsidian_guide':'docs/wiki/Obsidian.md','preferred_mac_clone':'~/Documents/Luca/Consultoria','centralization_state':'proposed_clone_preparation_delivered_not_executed','centralization_guide':'docs/context/CENTRALIZACAO_MAC.md'},
-  'authorization':{'manual_round_through_job':29,'manual_round_state':'completed','later_collection_jobs':list(range(30,36)),'later_collection_analysis_authorized_by_collector':False,'schedule_reactivation_authorized':False,'public_repository_updates_requested':True},
+  'authorization':{'manual_round_through_job':41,'manual_round_state':'completed','later_collection_jobs':list(range(30,36)),'later_collection_analysis_authorized_by_collector':False,'subsequent_user_manual_analysis_completed_jobs':list(range(30,42)),'schedule_reactivation_authorized':False,'public_repository_updates_requested':True},
   'catalog':{'historical_groups':read('docs/catalogo.json'),'tools':tools,'wiki_index':'docs/wiki/Inicio.md','reports_index':'docs/processing-queue/FILA.md','downloads':'downloads/README.md'},
   'decisions':decisions['decisions'],'timeline':'docs/context/linha-do-tempo.json',
   'unresolved':[
@@ -37,6 +37,7 @@ def build():
    {'topic':'Product validation and integrations','state':'see_specific_roadmap','source':'ROADMAP.md'}],
   'data_policy':{'include':['own_reports','code','public_sources','sanitized_queue_snapshot','decisions'],'exclude':['credentials','sqlite','handoff_tokens','personal_photos','third_party_media','full_private_transcripts','raw_conversation']},
   'completion_semantics':'Reviewed public-source analysis is not installation, execution, financial audit or proof of efficacy.',
+  'verification_tool':{'readme':'tools/verification-store/README.md','pipeline':'docs/agents/pipeline.json','data_location':'private_cloud_verification_registry','public_summary':'docs/context/verificacoes-resumo.json','automatic_semantic_review':False,'automatic_git_or_obsidian_publication':False},
   'verification':'Validate file links and JSON consistency; live Mac/Orca state requires direct evidence.'}
  for j in jobs:
   if j['status']=='done' and not j['result_ref']:raise ValueError(f"Missing public report {j['id']}")

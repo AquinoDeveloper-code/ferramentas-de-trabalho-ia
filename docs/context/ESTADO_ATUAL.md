@@ -4,9 +4,9 @@
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **40 itens: 29 concluídos, 11 pendentes (30–40), zero bloqueados ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **41 itens: 41 concluídos, zero pendentes, bloqueados ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
-A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. A autorização da rodada encerrada não foi tratada como um daemon para processar esses novos itens.
+A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 
 ## Execução e agendamentos
 
@@ -23,7 +23,7 @@ O pedido de serviço para receber/analisar links foi registrado, mas escopo e im
 
 ## Próximos passos possíveis
 
-1. Se houver pedido de análise, processar 30–35 em sequência com gestor e analista separados; conferir evidências antes de concluir.
+1. Registrar futuros links e seguir sua autorização de análise; a rodada atual terminou até41.
 2. Confirmar no Mac o caminho do clone/cofre, instalação do job e estado do SQLite local, sem presumir que sejam iguais ao Cloud.
 3. Definir serviço/integração Orca e sincronização entre filas antes de implementar ou publicar um backend.
 4. Atualizar este estado e o JSON quando os fatos mudarem; preservar a história dos ADRs.
@@ -34,4 +34,12 @@ Novo pedido humano de 11/12/2026: item 37, https://www.instagram.com/reel/Dgzkkv
 
 Novo pedido humano de 11/12/2026: item 38, https://www.instagram.com/reel/DgEK3zuiaOj/ , registrado sem análise.
 
-Pedidos recuperados das capturas: itens 39 e 40, sem análise. [Pasta única proposta para o Mac](CENTRALIZACAO_MAC.md); preparo do clone entregue, migração não executada.
+Pedidos recuperados das capturas: itens 39 e 40, inicialmente sem análise e agora concluídos nesta rodada. [Pasta única proposta para o Mac](CENTRALIZACAO_MAC.md); preparo do clone entregue, migração não executada.
+
+## Rodada e ferramenta de verificação
+
+Os itens 30–41 foram analisados e revisados nesta continuação. O item 35 tem escopo audiovisual concluído e verificação da origem técnica ainda parcial; o item 39 também não teve domínio/licença da biblioteca confirmados. Esses limites constam dos relatórios, sem inventar instalador ou URL.
+
+[Verification Store](../../tools/verification-store/README.md) está utilizável neste Cloud. O banco privado contém 41 análises indexadas e uma coleta de teste independente, que não equivale a análise revisada. [Resumo sanitizado](verificacoes-resumo.json). O registro é separado da fila operacional.
+
+[Esteira de seis papéis](../agents/README.md): contratos definidos, núcleo de registro/revisão/exportação implementado. Publicador Git e sincronização Obsidian não são autônomos na ferramenta; nesta colaboração o coordenador publica após validar. Instalação no Mac e leitura do Orca não foram confirmadas.
