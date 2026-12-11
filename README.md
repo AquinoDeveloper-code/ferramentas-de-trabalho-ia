@@ -4,6 +4,8 @@
 
 Histórico **v0.46.0 · 09/12/2026**: [Processamento contínuo](docs/processing-queue/EXECUCAO_CONTINUA.md), drenagem serial e antigo acionamento automático a cada 10 minutos (pausado em 10/12/2026). [Histórico](CHANGELOG.md).
 
+**11/12/2026:** [retomada manual concluída](docs/processing-queue/CONCLUSAO_2026-12-11.md): 29 itens analisados, sem pendências no Cloud. [Notas no Obsidian](docs/wiki/Obsidian.md).
+
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
 > Comece por uma ferramenta. Os programas de terceiros citados nos guias precisam de instalação própria; não formam uma suíte integrada. Não há geração por IA habilitada apenas por baixar esta pasta.

@@ -1,5 +1,12 @@
 # Changelog
 
+## 11/12/2026 — conclusão documental da fila
+
+- Todos os 29 itens operacionais analisados e revisados; zero pendentes, bloqueados ou ativos no Cloud.
+- Recuperadas as mídias dos antigos bloqueios 9 e 11, com foco de carrossel conferido nos itens 22 e 26.
+- Novos relatórios próprios e índice do Obsidian; sem mídias externas ou credenciais no Git.
+- Agenda do ChatGPT mantida pausada; execução manual e fila do Mac independentes.
+
 ## 10/12/2026 — atualização documental
 
 - Registra pausa do processador periódico por pedido do usuário.

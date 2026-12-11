@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 10/12/2026 19:32 (Brasília)
+Atualização: 11/12/2026 00:23 (Brasília)
 
-Encaminhado: 1 · Concluído: 20 · Pendente: 4
+Concluído: 29
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -26,10 +26,14 @@ Encaminhado: 1 · Concluído: 20 · Pendente: 4
 | 18 | [Abrir fonte](https://www.instagram.com/reel/DgxCk7SurVB/) | — | Concluído | [Relatório](resultados/018-tres-projetos-video-ilustracao.md) |
 | 19 | [Abrir fonte](https://www.instagram.com/reel/DgvjQ99h6gC/) | — | Concluído | [Relatório](resultados/019-catalogo-formatos-visuais.md) |
 | 20 | [Abrir fonte](https://www.instagram.com/reel/Dgw8wI-KR6w/) | — | Concluído | [Relatório](resultados/020-dezoito-rotinas-claude.md) |
-| 21 | [Abrir fonte](https://www.instagram.com/reel/Df5p7LcPsCa/) | — | Encaminhado | — |
-| 22 | [Abrir fonte](https://www.instagram.com/p/DgTK2hyIxHP/?img_index=4) | 4 | Pendente | — |
-| 23 | [Abrir fonte](https://www.instagram.com/reel/DfUdiFuDwX0/) | — | Pendente | — |
-| 24 | [Abrir fonte](https://www.instagram.com/reel/DbmOl1zhBx4/) | — | Pendente | — |
-| 25 | [Abrir fonte](https://www.instagram.com/reel/DgqPUYGit8P/) | — | Pendente | — |
+| 21 | [Abrir fonte](https://www.instagram.com/reel/Df5p7LcPsCa/) | — | Concluído | [Relatório](resultados/021-criativo-funil-posvenda.md) |
+| 22 | [Abrir fonte](https://www.instagram.com/p/DgTK2hyIxHP/?img_index=4) | 4 | Concluído | [Relatório](resultados/022-carrossel-limite-verba-imagem4.md) |
+| 23 | [Abrir fonte](https://www.instagram.com/reel/DfUdiFuDwX0/) | — | Concluído | [Relatório](resultados/023-primeiros-usuarios-reclamacoes.md) |
+| 24 | [Abrir fonte](https://www.instagram.com/reel/DbmOl1zhBx4/) | — | Concluído | [Relatório](resultados/024-sete-prompts-claude-instagram.md) |
+| 25 | [Abrir fonte](https://www.instagram.com/reel/DgqPUYGit8P/) | — | Concluído | [Relatório](resultados/025-cinco-ganchos-reels.md) |
+| 26 | [Abrir fonte](https://www.instagram.com/p/DgtaUBBJdSL/?img_index=6) | 6 | Concluído | [Relatório](resultados/026-copywriting-carrossel-imagem6.md) |
+| 27 | [Abrir fonte](https://www.instagram.com/reel/DgyKZAbI-nT/) | — | Concluído | [Relatório](resultados/027-monid-tiktok-api.md) |
+| 28 | [Abrir fonte](https://www.instagram.com/reel/DgxbHgKxHOe/) | — | Concluído | [Relatório](resultados/028-minivlog-edicao-claude.md) |
+| 29 | [Abrir fonte](https://www.instagram.com/reel/DgyYHuGhUDc/) | — | Concluído | [Relatório](resultados/029-funil-ofertas-recompra.md) |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.

@@ -23,3 +23,7 @@ A fila ajuda a organizar as execuções; não corrige o serviço do Codex e não
 ## Job no Mac
 
 Em 10/12/2026 foi solicitado agendamento local com Codex CLI. [Instalação e limites](../../tools/processing-queue/macos/README.md). Não foi instalado remotamente; a automação do ChatGPT permanece pausada.
+
+## Conclusão atual
+
+[Retomada manual concluída em 11/12/2026](CONCLUSAO_2026-12-11.md): 29 itens analisados, sem pendentes ou bloqueados no Cloud. [Notas no Obsidian](../wiki/Obsidian.md).

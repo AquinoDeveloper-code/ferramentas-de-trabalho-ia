@@ -76,3 +76,5 @@ Defina mensagem, formato e estilo antes de solicitar a exportação. Teste um tr
 5. Revise o resultado e registre as limitações.
 
 Não publique resultados sintéticos como validação de clientes reais, nem trate métricas de outro computador como benchmark local.
+
+[Uso no Obsidian do Mac](Obsidian.md) · [Fila e relatórios atualizados](../processing-queue/FILA.md)

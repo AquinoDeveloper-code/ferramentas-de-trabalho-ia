@@ -1,0 +1,19 @@
+# Consultar este repositório no Obsidian
+
+[Início](Inicio.md) · [Fila e relatórios](../processing-queue/FILA.md)
+
+O usuário informou que o Obsidian no Mac está conectado a este repositório. Este registro não confirma acesso remoto ao Mac, caminho local do cofre ou funcionamento do sincronizador. Os documentos publicados são arquivos Markdown comuns e podem ser lidos nesse cofre após sua sincronização habitual.
+
+## Onde encontrar os conteúdos
+
+- [Fila operacional](../processing-queue/FILA.md): fontes, estado e links dos resultados.
+- [Relatórios de análise](../processing-queue/resultados/): sínteses e passos próprios; mídia e transcrições integrais ficam fora do Git.
+- [Wiki](Inicio.md): catálogo dos estudos históricos.
+- [Equipe de agentes para empresa](Equipe-Agentes-Empresa.md): análise já existente do Reel DgNtDFCC0ki, reenviado em11/12/2026; não reaberto como pedido novo.
+- [Job local do Mac](../../tools/processing-queue/macos/README.md): instalação e limites do processador Codex CLI.
+
+## Atualização no Mac
+
+Use o sincronizador Git já configurado no seu cofre. Se fizer manualmente, abra o Terminal dentro do clone correto e confira `git status` antes de `git pull --ff-only`. Alterações locais precisam ser preservadas e integradas; não use reset ou sobrescreva notas para resolver divergências. Não execute dois sincronizadores simultâneos no mesmo clone.
+
+A sincronização de Markdown não sincroniza o banco privado da fila local, não instala o LaunchAgent e não transfere automaticamente novos links para o worker. O job local importa o snapshot apenas na primeira instalação; nas seguintes, novos pedidos devem ser adicionados explicitamente à sua fila local. A agenda do ChatGPT continua pausada.
