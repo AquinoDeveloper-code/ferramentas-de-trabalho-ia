@@ -24,3 +24,28 @@ handoffs/
 *.sqlite3
 *.sqlite3-wal
 *.sqlite3-shm
+
+# Runtime e segredos dos apps locais
+.senha
+*.pid
+apps/estudio/.senha
+apps/estudio/dados/
+apps/portal/dist/
+apps/portal/.astro/
+apps/portal/public/arquivos/
+apps/portal/public/tools/
+apps/portal/public/exemplos/
+
+# Obsidian: layout e cache são de cada máquina; app.json, plugins nativos, modelos e favoritos são versionados
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+
+# Central: fila de pedidos e avaliações (runtime)
+apps/central/dados/
+
+# Pacotes ZIP de postagem (gerados por montar_pacote_dicas.py)
+examples/pacotes/

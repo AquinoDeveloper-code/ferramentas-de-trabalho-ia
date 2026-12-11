@@ -1,0 +1,10 @@
+.cache/
+dist/
+.senha
+.sal
+.tunnel
+.projeto
+.firebase/
+.firebaserc
+*.log
+.privado.json
