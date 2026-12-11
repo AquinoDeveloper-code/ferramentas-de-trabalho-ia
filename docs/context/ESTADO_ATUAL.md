@@ -4,7 +4,7 @@
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **37 itens: 29 concluídos, 8 pendentes (30–37), zero bloqueados ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **38 itens: 29 concluídos, 9 pendentes (30–38), zero bloqueados ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. A autorização da rodada encerrada não foi tratada como um daemon para processar esses novos itens.
 
@@ -31,3 +31,5 @@ O pedido de serviço para receber/analisar links foi registrado, mas escopo e im
 Novo pedido humano de 11/12/2026: item 36, https://www.instagram.com/reel/Dgyqud1MRo_/ , registrado sem análise.
 
 Novo pedido humano de 11/12/2026: item 37, https://www.instagram.com/reel/DgzkkvcpUbS/ , registrado sem análise.
+
+Novo pedido humano de 11/12/2026: item 38, https://www.instagram.com/reel/DgEK3zuiaOj/ , registrado sem análise.
