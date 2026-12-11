@@ -15,7 +15,7 @@ As primeiras solicitações de imagem usaram referências pessoais e depois pedi
 - [README e ferramentas](../../README.md): oito projetos independentes, requisitos e estado de cada um.
 - [Catálogo histórico](../guias/README.md) e [catálogo JSON](../catalogo.json): 55 grupos de estudos, guias, prompts e referências.
 - [Wiki](../wiki/Inicio.md): navegação por finalidade, arquitetura, estado e limites.
-- [Fila e resultados](../processing-queue/FILA.md): 35 registros operacionais, 29 relatórios revisados e seis candidatos recentes.
+- [Fila e resultados](../processing-queue/FILA.md): 40 registros operacionais, 29 relatórios revisados e onze pendentes.
 - [Downloads](../../downloads/README.md): gerador de ZIPs e forma de baixar pelo GitHub. Links antigos de anexos com falha de servidor não demonstram arquivo disponível no Mac.
 - [Obsidian](../wiki/Obsidian.md): leitura de Markdown no clone/cofre informado pelo usuário; conexão e sincronização local não observadas.
 
@@ -40,3 +40,7 @@ O job Mac foi solicitado com Codex CLI. A implementação usa LaunchAgent, banco
 ## Pendências de produto e validação
 
 Continuam válidos os limites específicos em [Estado](../wiki/Estado.md) e [Roadmap](../../ROADMAP.md): QA no Mac/Safari, integração de NPC à engine, geração e recorte IA no editor, novos estilos e conectores. O serviço genérico, sincronização bidirecional, aprovação/publicação automática do worker Mac e integração executável com Orca ainda não foram implementados.
+
+## Mensagens recuperadas de capturas
+
+Os links 39 e 40 e o pedido de pasta única foram recuperados após falha de turno. [Centralização no Mac](CENTRALIZACAO_MAC.md) documenta o destino sugerido e os limites do preparo, sem afirmar movimentação de arquivos.

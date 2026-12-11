@@ -67,6 +67,12 @@
       "event": "Consolidação Orca",
       "description": "Pedido de atualizar ADRs, decisões, Markdown e JSON para continuidade.",
       "source": "ORCA.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Recuperação de capturas",
+      "description": "Dois links confirmados e registrados39/40; pedido de pasta única documentado sem migração remota.",
+      "source": "docs/context/CENTRALIZACAO_MAC.md"
     }
   ]
 }

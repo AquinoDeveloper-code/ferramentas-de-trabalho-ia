@@ -15,15 +15,15 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-11T11:49:45.489994+00:00",
+    "snapshot_generated_at": "2026-12-11T11:51:09.595634+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 38,
+    "total": 40,
     "counts": {
       "done": 29,
-      "pending": 9
+      "pending": 11
     },
     "single_active_limit": 1,
     "jobs": [
@@ -376,6 +376,24 @@
         "status": "pending",
         "last_error": null,
         "result_ref": null
+      },
+      {
+        "id": 39,
+        "url": "https://www.instagram.com/reel/DgyOVl9RqRC/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 40,
+        "url": "https://www.instagram.com/reel/DduaSWyBNiY/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
       }
     ]
   },
@@ -410,7 +428,10 @@
     "github": "Versioned public code and own documentation",
     "mac": "User reported running Mac and Obsidian connected to repo; no remote installation/sync verified",
     "orca": "Consumer named by user; version, location, runtime and ingestion unverified",
-    "obsidian_guide": "docs/wiki/Obsidian.md"
+    "obsidian_guide": "docs/wiki/Obsidian.md",
+    "preferred_mac_clone": "~/Documents/Luca/Consultoria",
+    "centralization_state": "proposed_clone_preparation_delivered_not_executed",
+    "centralization_guide": "docs/context/CENTRALIZACAO_MAC.md"
   },
   "authorization": {
     "manual_round_through_job": 29,
@@ -835,6 +856,21 @@
       "sources": [
         "ORCA.md",
         "docs/context/CONTEXTO.md"
+      ]
+    },
+    {
+      "id": "ADR-0007",
+      "title": "Centralização proposta no Mac sem migração presumida",
+      "status": "accepted_for_clone_preparation_not_installed",
+      "record_type": "retrospective",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0007-centralizacao-consultoria.md",
+      "decision": "Propor ~/Documents/Luca/Consultoria como clone central sem sobrescrever pasta existente; não presumir migração do cofre ou notas.",
+      "consequences": "Caminho é proposta derivada da captura; instalação, sincronização e migração precisam de evidência no Mac.",
+      "sources": [
+        "docs/context/CENTRALIZACAO_MAC.md",
+        "scripts/preparar-consultoria-mac.command",
+        "docs/adr/0004-cloud-mac-obsidian.md"
       ]
     }
   ],

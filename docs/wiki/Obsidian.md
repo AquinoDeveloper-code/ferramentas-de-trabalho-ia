@@ -21,3 +21,5 @@ A sincronização de Markdown não sincroniza o banco privado da fila local, nã
 ## Continuidade para agentes
 
 [Entrada Orca](../../ORCA.md) · [Contexto atual](../context/ESTADO_ATUAL.md) · [ADRs](../adr/README.md) · [Dados estruturados](../context/orca.json)
+
+[Pasta única proposta para Consultoria](../context/CENTRALIZACAO_MAC.md): preparo de clone sem sobrescrever dados; migração não confirmada.

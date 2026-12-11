@@ -8,3 +8,5 @@ Registros retrospectivos da colaboração; datas indicam a consolidação, não 
 - [ADR-0004 — Separar Cloud, GitHub, Obsidian e worker Mac](0004-cloud-mac-obsidian.md)
 - [ADR-0005 — Publicação sanitizada e credenciais fora do repositório](0005-publicacao-e-dados.md)
 - [ADR-0006 — Contexto versionado para continuidade do Orca](0006-contexto-orca.md)
+
+- [ADR-0007 — Centralização proposta no Mac](0007-centralizacao-consultoria.md)

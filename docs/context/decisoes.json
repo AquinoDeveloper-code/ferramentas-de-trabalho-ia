@@ -86,6 +86,21 @@
         "ORCA.md",
         "docs/context/CONTEXTO.md"
       ]
+    },
+    {
+      "id": "ADR-0007",
+      "title": "Centralização proposta no Mac sem migração presumida",
+      "status": "accepted_for_clone_preparation_not_installed",
+      "record_type": "retrospective",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0007-centralizacao-consultoria.md",
+      "decision": "Propor ~/Documents/Luca/Consultoria como clone central sem sobrescrever pasta existente; não presumir migração do cofre ou notas.",
+      "consequences": "Caminho é proposta derivada da captura; instalação, sincronização e migração precisam de evidência no Mac.",
+      "sources": [
+        "docs/context/CENTRALIZACAO_MAC.md",
+        "scripts/preparar-consultoria-mac.command",
+        "docs/adr/0004-cloud-mac-obsidian.md"
+      ]
     }
   ]
 }
