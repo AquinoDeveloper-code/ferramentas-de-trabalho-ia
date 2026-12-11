@@ -1,0 +1,34 @@
+# Canal @radaropensource — mapa de vídeos e estudos
+
+[Perfil público](https://www.instagram.com/radaropensource/) · [Fila](../processing-queue/FILA.md) · [Orca](../../ORCA.md) · [JSON](radaropensource.json)
+
+Catálogo construído a partir de incorporações públicas e estudos desta colaboração. A amostra mais recente expôs seis vídeos; duas referências já tinham análise, quatro foram registradas para a rodada solicitada. O histórico completo do canal não foi acessado: fixados, seleção e limitações do Instagram podem alterar a amostra.
+
+**16 URLs conhecidas; 10 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
+
+| Referência | Tema | Data indicada | Estado e estudo |
+|---|---|---|---|
+| [Dg0U1hrhDBl](https://www.instagram.com/reel/Dg0U1hrhDBl/) | OpenInbox: e-mail com Cloudflare | 2026-12-11T18:06:20+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/047-openinbox-email-cloudflare.md) |
+| [Dg0AI-uK3Fm](https://www.instagram.com/reel/Dg0AI-uK3Fm/) | Assinatura eletrônica com hospedagem própria | 2026-12-11T15:01:34+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/046-signudoc-assinatura-eletronica.md) |
+| [DgzywjcwYLl](https://www.instagram.com/reel/DgzywjcwYLl/) | Sistema para escritórios de advocacia | 2026-12-11T13:04:45+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/044-rito-gestao-advocacia.md) |
+| [DgzriySifNM](https://www.instagram.com/reel/DgzriySifNM/) | uai: seleção e execução local de modelos | 2026-12-11T12:01:49+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/045-uai-modelos-locais.md) |
+| [DgzW8ivPNsR](https://www.instagram.com/reel/DgzW8ivPNsR/) | Dollyard: câmera no Blender | 2026-12-11T09:01:30+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/035-dollyard-camera-blender.md) |
+| [DgyZJsDNjHS](https://www.instagram.com/reel/DgyZJsDNjHS/) | Qwen-SVG: representação multimodal | 2026-12-11T00:01:28+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/034-qwen-svg-multimodal.md) |
+| [DgyEisVoadg](https://www.instagram.com/reel/DgyEisVoadg/) | LibreDesk: atendimento unificado | 2026-12-10T21:01:31+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/033-libredesk-atendimento-ia.md) |
+| [Dgxv8SdIOPT](https://www.instagram.com/reel/Dgxv8SdIOPT/) | iDroid: alegação de iOS no Android | 2026-12-10T18:01:28+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/032-idroid-alegacoes-compatibilidade.md) |
+| [DgxbZKtBPNX](https://www.instagram.com/reel/DgxbZKtBPNX/) | Scarlet: edição assistida de vídeo | 2026-12-10T15:02:00+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/031-scarlet-edicao-assistida.md) |
+| [Dgu2sK3B8JO](https://www.instagram.com/reel/Dgu2sK3B8JO/) | Acesso remoto de janela, apresentado como OpenUU | 2026-12-09 | Somente catálogo/metadados · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dguh912xS1s](https://www.instagram.com/reel/Dguh912xS1s/) | Estudo de trading quantitativo com Claude/Python | 2026-12-09 | Somente catálogo/metadados · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DguNXcWhN9z](https://www.instagram.com/reel/DguNXcWhN9z/) | Configurações de driver NVIDIA no Windows | 2026-12-09 | Somente catálogo/metadados · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dgsw23lOlG4](https://www.instagram.com/reel/Dgsw23lOlG4/) | NectarLink: Android e computador | 2026-12-08T19:33:12+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/030-nectarlink-android-computador.md) |
+| [DgtPiFvh6XX](https://www.instagram.com/reel/DgtPiFvh6XX/) | Explorador de arquivos Windows em Rust | 2026-12-08 | Somente catálogo/metadados · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dgs7FdZBheK](https://www.instagram.com/reel/Dgs7FdZBheK/) | Habilidades visuais para agentes de código | 2026-12-08 | Somente catálogo/metadados · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DgsmYbyNLkz](https://www.instagram.com/reel/DgsmYbyNLkz/) | Aceleração de agentes no Windows | 2026-12-08 | Somente catálogo/metadados · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+
+## Cobertura e limites
+
+Os relatórios distinguem demonstração, alegação, documentação e execução. Vídeo analisado não significa software instalado, licença/privacidade auditada ou resultado comercial validado. A origem técnica do Dollyard não foi localizada na consulta anterior e esse limite continua no relatório.
+
+As seis referências históricas de09/12 foram identificadas por legenda, sem análise de seus vídeos; não foram promovidas automaticamente a concluídas. Não foram enviados comentários/DMs ou obtidos pacotes privados.
+
+Este mapa e os relatórios são Markdown versionado: ficam disponíveis ao Obsidian quando seu clone sincronizar. Não foi confirmada sincronização no Mac nem ingestão pelo Orca. Não foi criado novo agendamento ou alterada a pausa do processador.

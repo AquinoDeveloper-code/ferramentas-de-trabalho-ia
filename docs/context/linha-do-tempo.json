@@ -91,6 +91,18 @@
       "event": "Integração remota preservada",
       "description": "Commit remoto4e93722 mesclado após recusa fast-forward. Vídeos/composições e vault-site preservados; sem deploy ou renderização executados nesta sessão.",
       "source": "tools/vault-site/README.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Diretiva de auditoria e Hub",
+      "description": "Usuário confirmou Pagguro Hub e destino Lucas/Consultoria/auditoria. Diário Markdown e preparo de cópia com recibo implementados; auditor separado realizou inspeção. Hub não autenticado, Mac não acessado.",
+      "source": "docs/adr/0009-auditoria-e-destinos.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Índice de canal e lote44–47",
+      "description": "Quatro novos vídeos do Radar analisados; mapa de16URLs com10vídeos estudados e6metadados históricos. Novos48/49pendentes, sem retomar42/43.",
+      "source": "docs/channels/radaropensource.md"
     }
   ]
 }

@@ -12,3 +12,5 @@ Registros retrospectivos da colaboração; datas indicam a consolidação, não 
 - [ADR-0007 — Centralização proposta no Mac](0007-centralizacao-consultoria.md)
 
 - [ADR-0008 — Verificação e esteira auditável](0008-verificacao-e-esteira.md)
+
+- [ADR-0009 — Auditoria contínua e destinos](0009-auditoria-e-destinos.md)

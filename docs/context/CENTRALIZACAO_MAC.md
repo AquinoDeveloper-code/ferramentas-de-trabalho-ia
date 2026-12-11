@@ -1,5 +1,7 @@
 # Pasta única de consultoria no Mac
 
+**Atualização posterior:** a diretiva confirmada agora é `~/Documents/Lucas/Consultoria/auditoria`, que substitui o exemplo antigo com Luca. Consulte a [política e sincronizador de auditoria](../../auditoria/README.md). O histórico abaixo preserva a origem da proposta anterior.
+
 [Orca](../../ORCA.md) · [Obsidian](../wiki/Obsidian.md) · [ADR-0007](../adr/0007-centralizacao-consultoria.md)
 
 Pedido recuperado da captura: centralizar informações em uma pasta como `Dir/Documents/Luca/Consultoria`. O prefixo `Dir` não identifica um caminho absoluto verificado. A proposta operacional é **`~/Documents/Luca/Consultoria`**, relativa ao usuário do Mac; ajuste se a pasta desejada for outra. A localização real e a existência dessa pasta não foram observadas.

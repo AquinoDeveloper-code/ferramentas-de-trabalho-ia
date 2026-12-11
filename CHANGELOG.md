@@ -1,5 +1,13 @@
 # Changelog
 
+## 11/12/2026 — canal Radar e diário obrigatório
+
+- Conclui44–47 e vincula amostra do Radar ao índice Markdown/JSON para Obsidian; cobertura integral do perfil não presumida.
+- Registra48/49pendentes e mantém42/43 fora do lote.
+- Adota ADR-0009, diário sanitizado por interação, manifesto, auditor separado e recibos por destino.
+- Implementa preparo de cópia Mac com preservação, guardas de symlink/recursão e recibo atômico; seis testes.
+- Identifica Hub Pagguro por frontend público; sem autenticação ou escrita confirmadas.
+
 ## 11/12/2026 — Verification Store e rodada até41
 
 - Conclui análises30–41 e atualiza contexto; agenda permanece pausada.

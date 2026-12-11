@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "channel": "radaropensource",
+  "profile_url": "https://www.instagram.com/radaropensource/",
+  "observed_on": "2026-12-11",
+  "complete_history": false,
+  "latest_public_sample": [
+    "Dg0U1hrhDBl",
+    "Dg0AI-uK3Fm",
+    "DgzywjcwYLl",
+    "DgzriySifNM",
+    "DgzW8ivPNsR",
+    "DgyZJsDNjHS"
+  ],
+  "entries": [
+    {
+      "shortcode": "Dgu2sK3B8JO",
+      "topic": "Acesso remoto de janela, apresentado como OpenUU",
+      "published_at": "2026-12-09",
+      "first_seen_on": "2026-12-09",
+      "metadata_source": "docs/processing-queue/resultados/004-contexto-radaropensource.md"
+    },
+    {
+      "shortcode": "Dguh912xS1s",
+      "topic": "Estudo de trading quantitativo com Claude/Python",
+      "published_at": "2026-12-09",
+      "first_seen_on": "2026-12-09",
+      "metadata_source": "docs/processing-queue/resultados/004-contexto-radaropensource.md"
+    },
+    {
+      "shortcode": "DguNXcWhN9z",
+      "topic": "Configurações de driver NVIDIA no Windows",
+      "published_at": "2026-12-09",
+      "first_seen_on": "2026-12-09",
+      "metadata_source": "docs/processing-queue/resultados/004-contexto-radaropensource.md"
+    },
+    {
+      "shortcode": "DgtPiFvh6XX",
+      "topic": "Explorador de arquivos Windows em Rust",
+      "published_at": "2026-12-08",
+      "first_seen_on": "2026-12-09",
+      "metadata_source": "docs/processing-queue/resultados/004-contexto-radaropensource.md"
+    },
+    {
+      "shortcode": "Dgs7FdZBheK",
+      "topic": "Habilidades visuais para agentes de código",
+      "published_at": "2026-12-08",
+      "first_seen_on": "2026-12-09",
+      "metadata_source": "docs/processing-queue/resultados/004-contexto-radaropensource.md"
+    },
+    {
+      "shortcode": "DgsmYbyNLkz",
+      "topic": "Aceleração de agentes no Windows",
+      "published_at": "2026-12-08",
+      "first_seen_on": "2026-12-09",
+      "metadata_source": "docs/processing-queue/resultados/004-contexto-radaropensource.md"
+    },
+    {
+      "shortcode": "DgzW8ivPNsR",
+      "topic": "Dollyard: câmera no Blender",
+      "published_at": "2026-12-11T09:01:30+00:00",
+      "first_seen_on": "2026-12-11",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-11.md"
+    },
+    {
+      "shortcode": "DgyZJsDNjHS",
+      "topic": "Qwen-SVG: representação multimodal",
+      "published_at": "2026-12-11T00:01:28+00:00",
+      "first_seen_on": "2026-12-11",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-11.md"
+    },
+    {
+      "shortcode": "DgyEisVoadg",
+      "topic": "LibreDesk: atendimento unificado",
+      "published_at": "2026-12-10T21:01:31+00:00",
+      "first_seen_on": "2026-12-11",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-11.md"
+    },
+    {
+      "shortcode": "Dgxv8SdIOPT",
+      "topic": "iDroid: alegação de iOS no Android",
+      "published_at": "2026-12-10T18:01:28+00:00",
+      "first_seen_on": "2026-12-11",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-11.md"
+    },
+    {
+      "shortcode": "Dgsw23lOlG4",
+      "topic": "NectarLink: Android e computador",
+      "published_at": "2026-12-08T19:33:12+00:00",
+      "first_seen_on": "2026-12-11",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-11.md"
+    },
+    {
+      "shortcode": "DgxbZKtBPNX",
+      "topic": "Scarlet: edição assistida de vídeo",
+      "published_at": "2026-12-10T15:02:00+00:00",
+      "first_seen_on": "2026-12-11",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-11.md"
+    },
+    {
+      "shortcode": "Dg0U1hrhDBl",
+      "topic": "OpenInbox: e-mail com Cloudflare",
+      "published_at": "2026-12-11T18:06:20+00:00",
+      "first_seen_on": "2026-12-11",
+      "metadata_source": "https://www.instagram.com/radaropensource/embed/"
+    },
+    {
+      "shortcode": "Dg0AI-uK3Fm",
+      "topic": "Assinatura eletrônica com hospedagem própria",
+      "published_at": "2026-12-11T15:01:34+00:00",
+      "first_seen_on": "2026-12-11",
+      "metadata_source": "https://www.instagram.com/radaropensource/embed/"
+    },
+    {
+      "shortcode": "DgzywjcwYLl",
+      "topic": "Sistema para escritórios de advocacia",
+      "published_at": "2026-12-11T13:04:45+00:00",
+      "first_seen_on": "2026-12-11",
+      "metadata_source": "https://www.instagram.com/radaropensource/embed/"
+    },
+    {
+      "shortcode": "DgzriySifNM",
+      "topic": "uai: seleção e execução local de modelos",
+      "published_at": "2026-12-11T12:01:49+00:00",
+      "first_seen_on": "2026-12-11",
+      "metadata_source": "https://www.instagram.com/radaropensource/embed/"
+    }
+  ],
+  "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica."
+}

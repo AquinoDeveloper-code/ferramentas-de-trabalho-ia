@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "purpose": "Plano de entrega e referências; não é payload de API confirmado",
+  "hub_url": "https://pagguro-hub.firebaseapp.com/#/leads",
+  "delivery_state": "not_sent_by_this_execution",
+  "requires": ["authenticated_connection", "write_contract_confirmed", "appropriate_record_type", "delivery_receipt"],
+  "public_frontend_observed_areas": ["acervo", "decisoes", "conteudo", "ideias", "leads"],
+  "intents": [
+    {"kind": "audit_context", "source": "auditoria/README.md", "suggested_area": "acervo"},
+    {"kind": "architectural_decision", "source": "docs/adr/0009-auditoria-e-destinos.md", "suggested_area": "decisoes"},
+    {"kind": "verification_tool", "source": "tools/verification-store/README.md", "suggested_area": "acervo"},
+    {"kind": "channel_catalogue", "source": "docs/channels/radaropensource.md", "suggested_area": "acervo"}
+  ],
+  "lead_records_created": false,
+  "private_data_or_credentials_included": false
+}

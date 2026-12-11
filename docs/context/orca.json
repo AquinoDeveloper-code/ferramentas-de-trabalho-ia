@@ -15,18 +15,54 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-11T19:28:49.085711+00:00",
+    "snapshot_generated_at": "2026-12-11T22:57:43.753510+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 43,
+    "total": 49,
     "counts": {
-      "done": 41,
-      "pending": 2
+      "done": 45,
+      "pending": 4
     },
     "single_active_limit": 1,
     "jobs": [
+      {
+        "id": 44,
+        "url": "https://www.instagram.com/reel/DgzywjcwYLl/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/044-rito-gestao-advocacia.md"
+      },
+      {
+        "id": 45,
+        "url": "https://www.instagram.com/reel/DgzriySifNM/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/045-uai-modelos-locais.md"
+      },
+      {
+        "id": 46,
+        "url": "https://www.instagram.com/reel/Dg0AI-uK3Fm/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/046-signudoc-assinatura-eletronica.md"
+      },
+      {
+        "id": 47,
+        "url": "https://www.instagram.com/reel/Dg0U1hrhDBl/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/047-openinbox-email-cloudflare.md"
+      },
       {
         "id": 1,
         "url": "https://www.instagram.com/reel/DgubCiEBJUt/",
@@ -421,6 +457,24 @@
         "status": "pending",
         "last_error": null,
         "result_ref": null
+      },
+      {
+        "id": 48,
+        "url": "https://www.instagram.com/reel/DggKHY4geKK/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 49,
+        "url": "https://www.instagram.com/dracintialettieri/",
+        "kind": "profile",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
       }
     ]
   },
@@ -456,8 +510,14 @@
     "mac": "User reported running Mac and Obsidian connected to repo; no remote installation/sync verified",
     "orca": "Consumer named by user; version, location, runtime and ingestion unverified",
     "obsidian_guide": "docs/wiki/Obsidian.md",
-    "preferred_mac_clone": "~/Documents/Luca/Consultoria",
-    "centralization_state": "proposed_clone_preparation_delivered_not_executed",
+    "preferred_mac_clone": "~/Documents/Lucas/Consultoria",
+    "centralization_state": "audit_destination_confirmed_by_user_sync_not_executed",
+    "audit_destination": "~/Documents/Lucas/Consultoria/auditoria",
+    "audit_policy": "auditoria/POLITICA.md",
+    "audit_manifest": "auditoria/manifest.json",
+    "mac_sync_script": "scripts/sync_auditoria_mac.py",
+    "hub_url": "https://pagguro-hub.firebaseapp.com/",
+    "hub_delivery": "not_authenticated_not_sent",
     "centralization_guide": "docs/context/CENTRALIZACAO_MAC.md"
   },
   "authorization": {
@@ -486,8 +546,30 @@
       40,
       41
     ],
+    "channel_manual_round_completed_jobs": [
+      44,
+      45,
+      46,
+      47
+    ],
+    "pending_after_channel_round": [
+      42,
+      43,
+      48,
+      49
+    ],
     "schedule_reactivation_authorized": false,
     "public_repository_updates_requested": true
+  },
+  "channels": {
+    "radaropensource": "docs/channels/radaropensource.json",
+    "coverage": "public_samples_not_entire_profile"
+  },
+  "audit": {
+    "policy": "auditoria/POLITICA.md",
+    "journal": "auditoria/manifest.json",
+    "destinations": "auditoria/DESTINOS.md",
+    "future_received_interactions_require_markdown": true
   },
   "catalog": {
     "historical_groups": [
@@ -937,6 +1019,21 @@
         "tools/verification-store/README.md",
         "docs/agents/README.md",
         "docs/agents/pipeline.json"
+      ]
+    },
+    {
+      "id": "ADR-0009",
+      "title": "Diário contínuo e recibos independentes de entrega",
+      "status": "accepted_local_sync_and_hub_not_confirmed",
+      "record_type": "user_directive_and_implementation",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0009-auditoria-e-destinos.md",
+      "decision": "Registrar interações e decisões em Markdown sanitizado, auditar com agentes e usar recibos próprios de GitHub, Mac/Obsidian e Pagguro Hub. Destino atual Lucas/Consultoria/auditoria substitui o exemplo Luca.",
+      "consequences": "Sem acesso autenticado ou recibo, registrar pendência. Diário não intercepta plataforma nem publica segredos.",
+      "sources": [
+        "auditoria/POLITICA.md",
+        "auditoria/DESTINOS.md",
+        "scripts/sync_auditoria_mac.py"
       ]
     }
   ],

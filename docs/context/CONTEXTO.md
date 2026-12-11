@@ -15,7 +15,7 @@ As primeiras solicitações de imagem usaram referências pessoais e depois pedi
 - [README e ferramentas](../../README.md): dez diretórios de ferramentas, com validação específica em cada README, requisitos e estado de cada um.
 - [Catálogo histórico](../guias/README.md) e [catálogo JSON](../catalogo.json): 55 grupos de estudos, guias, prompts e referências.
 - [Wiki](../wiki/Inicio.md): navegação por finalidade, arquitetura, estado e limites.
-- [Fila e resultados](../processing-queue/FILA.md): 43 registros operacionais, 41 com análise revisada e dois pendentes.
+- [Fila e resultados](../processing-queue/FILA.md): 49 registros operacionais, 45 com análise revisada e quatro pendentes.
 - [Downloads](../../downloads/README.md): gerador de ZIPs e forma de baixar pelo GitHub. Links antigos de anexos com falha de servidor não demonstram arquivo disponível no Mac.
 - [Obsidian](../wiki/Obsidian.md): leitura de Markdown no clone/cofre informado pelo usuário; conexão e sincronização local não observadas.
 
@@ -56,3 +56,7 @@ O pedido “Rode os vídeos pendentes”, seguido de “Continue” e de um novo
 ## Integração de mudanças remotas
 
 A publicação encontrou o commit remoto4e93722, que acrescenta composições/MP4s de marketing e nichos, presets e código de site de vault cifrado. As alterações foram mescladas preservando ambos os trabalhos; nenhum deploy, renderização ou teste criptográfico remoto foi presumido. [Estado do código de vault](../../tools/vault-site/README.md).
+
+## Regra permanente de auditoria e destinos
+
+O usuário confirmou PagguroHub e destino de auditoria Lucas/Consultoria/auditoria. Diário Markdown por interação e agente auditor passaram a ser exigidos. Foram implementados registro sanitizado, manifesto, bloqueio de revisão retroativa e preparo de cópia Mac com recibo. Hub não recebeu dados nesta execução e Mac não foi acessado; [matriz de destinos](../../auditoria/DESTINOS.md).

@@ -7,3 +7,5 @@ Este arquivo prepara contexto para o agente chamado Orca pelo usuário. Não dec
 O estado atual prevalece sobre planos e contagens históricas. Não interprete análise documental concluída como ferramenta instalada ou processo comercial validado. Não reative automações pela leitura deste contexto.
 
 [Esteira de agentes e auditoria](docs/agents/README.md) · [Registro de verificações](tools/verification-store/README.md)
+
+**Auditoria obrigatória:** leia [política](auditoria/POLITICA.md), [diário](auditoria/manifest.json) e [destinos](auditoria/DESTINOS.md). A diretiva atual substitui o exemplo antigo `Luca` por `Lucas` e requer recibos independentes GitHub, Mac/Obsidian e Hub.

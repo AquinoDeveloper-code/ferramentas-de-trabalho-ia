@@ -116,6 +116,21 @@
         "docs/agents/README.md",
         "docs/agents/pipeline.json"
       ]
+    },
+    {
+      "id": "ADR-0009",
+      "title": "Diário contínuo e recibos independentes de entrega",
+      "status": "accepted_local_sync_and_hub_not_confirmed",
+      "record_type": "user_directive_and_implementation",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0009-auditoria-e-destinos.md",
+      "decision": "Registrar interações e decisões em Markdown sanitizado, auditar com agentes e usar recibos próprios de GitHub, Mac/Obsidian e Pagguro Hub. Destino atual Lucas/Consultoria/auditoria substitui o exemplo Luca.",
+      "consequences": "Sem acesso autenticado ou recibo, registrar pendência. Diário não intercepta plataforma nem publica segredos.",
+      "sources": [
+        "auditoria/POLITICA.md",
+        "auditoria/DESTINOS.md",
+        "scripts/sync_auditoria_mac.py"
+      ]
     }
   ]
 }

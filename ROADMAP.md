@@ -45,3 +45,11 @@ Veja [estado atual](docs/context/ESTADO_ATUAL.md); marcar documentação entregu
 - [ ] Publicador Git idempotente integrado ao registro.
 - [ ] Sincronizador Obsidian com recibo do SHA local e conflitos preservados.
 - [ ] Orquestrador dos seis papéis e revisão semântica independente.
+
+## Auditoria e entrega
+
+- [x] Diário Markdown sanitizado e manifesto com guarda de histórico.
+- [x] Preparar sincronizador Mac com preservação, hashes e recibo; não instalado remotamente.
+- [x] Identificar PagguroHub e preparar referências de entrega.
+- [ ] Conexão autenticada e contrato de importação do Hub confirmados.
+- [ ] Execução e recibo local no destino de auditoria do Mac.

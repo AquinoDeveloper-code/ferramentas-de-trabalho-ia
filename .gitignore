@@ -49,3 +49,6 @@ apps/central/dados/
 
 # Pacotes ZIP de postagem (gerados por montar_pacote_dicas.py)
 examples/pacotes/
+
+/auditoria/.journal.lock
+/auditoria/manifest.json.tmp

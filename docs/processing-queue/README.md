@@ -39,3 +39,7 @@ O [Radar confirmou seis URLs recém-descobertas](coletas/2026-12-11.md), registr
 ## Rodada manual posterior
 
 [Nova conclusão até41](CONCLUSAO_ATE_41.md): todos os41itens analisados e revisados, sem pendentes no Cloud. [Verification Store](../../tools/verification-store/README.md) e [esteira](../agents/README.md) documentam registro e evolução do processo.
+
+## Canal e regra de auditoria
+
+Lote44–47 do Radar concluído;49registros totais,45concluídos e42/43/48/49pendentes. [Índice do canal](../channels/radaropensource.md). [Diário e recibos por destino](../../auditoria/README.md). Nenhum job pausado foi reativado.

@@ -1,11 +1,15 @@
 # Estado da fila
 
-Atualização: 11/12/2026 16:28 (Brasília)
+Atualização: 11/12/2026 19:57 (Brasília)
 
-Concluído: 41 · Pendente: 2
+Concluído: 45 · Pendente: 4
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
+| 44 | [Abrir fonte](https://www.instagram.com/reel/DgzywjcwYLl/) | — | Concluído | [Relatório](resultados/044-rito-gestao-advocacia.md) |
+| 45 | [Abrir fonte](https://www.instagram.com/reel/DgzriySifNM/) | — | Concluído | [Relatório](resultados/045-uai-modelos-locais.md) |
+| 46 | [Abrir fonte](https://www.instagram.com/reel/Dg0AI-uK3Fm/) | — | Concluído | [Relatório](resultados/046-signudoc-assinatura-eletronica.md) |
+| 47 | [Abrir fonte](https://www.instagram.com/reel/Dg0U1hrhDBl/) | — | Concluído | [Relatório](resultados/047-openinbox-email-cloudflare.md) |
 | 1 | [Abrir fonte](https://www.instagram.com/reel/DgubCiEBJUt/) | — | Concluído | [Relatório](resultados/001-alto-esforco.md) |
 | 2 | [Abrir fonte](https://www.instagram.com/reel/DgscXLIAUWS/) | — | Concluído | [Relatório](resultados/002-davinci-grade.md) |
 | 3 | [Abrir fonte](https://www.instagram.com/p/DgY0sVDkbhc/?img_index=6) | 6 | Concluído | [Relatório](resultados/003-manychat-imagem6.md) |
@@ -49,5 +53,7 @@ Concluído: 41 · Pendente: 2
 | 41 | [Abrir fonte](https://www.instagram.com/reel/De-ZE7gCc4_/) | — | Concluído | [Relatório](resultados/041-dez-ganchos-abertura.md) |
 | 42 | [Abrir fonte](https://www.instagram.com/reel/DgxnS6CtoTX/) | — | Pendente | — |
 | 43 | [Abrir fonte](https://www.instagram.com/reel/Dg0Z1rVhDCC/) | — | Pendente | — |
+| 48 | [Abrir fonte](https://www.instagram.com/reel/DggKHY4geKK/) | — | Pendente | — |
+| 49 | [Abrir fonte](https://www.instagram.com/dracintialettieri/) | — | Pendente | — |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.

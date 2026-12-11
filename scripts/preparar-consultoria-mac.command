@@ -4,7 +4,7 @@ if [ "$(uname -s)" != "Darwin" ]; then
   echo 'Execute este arquivo no Terminal do Mac.' >&2
   exit 1
 fi
-CONSULTORIA_TARGET="${1:-$HOME/Documents/Luca/Consultoria}"
+CONSULTORIA_TARGET="${1:-$HOME/Documents/Lucas/Consultoria}"
 CONSULTORIA_ORIGIN='https://github.com/AquinoDeveloper-code/ferramentas-de-trabalho-ia.git'
 if [ -e "$CONSULTORIA_TARGET" ]; then
   if [ -d "$CONSULTORIA_TARGET/.git" ]; then

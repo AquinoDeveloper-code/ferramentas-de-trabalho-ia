@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "scope": "public_sanitized_summaries_not_raw_conversation",
+  "records": [
+    {
+      "file": "registros/20261211T225248Z-1499ffe4.md",
+      "sha256": "6c487194e8c1c01c993d813e87d70b2a85d245fa64689b44e7f32aec5a91dfa9"
+    },
+    {
+      "file": "registros/20261211T225248Z-1cf801f2.md",
+      "sha256": "2c5e961b4929d187974b5216912a73aa224caa6f26e4884f950d617f0b1a31ad"
+    },
+    {
+      "file": "registros/20261211T225743Z-80a9289d.md",
+      "sha256": "68b8271b6734ff417035dd87cc50f7b6aedade354087b3a9d74f3d49a4364218"
+    },
+    {
+      "file": "registros/20261211T225743Z-8c3247cb.md",
+      "sha256": "e06d56eb24f543a3e8ef9c2e436142e6fe1cee2d68663ab35197c105c2254428"
+    },
+    {
+      "file": "registros/20261211T225827Z-ee6f9ab7.md",
+      "sha256": "e770b6ca3a90e9a3e1fa13d4c5af32bd2ae0b08686bc124aea9c9ceccc1cecab"
+    },
+    {
+      "file": "registros/20261211T230054Z-7528b5f2.md",
+      "sha256": "4737dd5df30bf85293651f1158a9dd40a06d68796bae61ba0136cc6c629e4e2f"
+    }
+  ]
+}

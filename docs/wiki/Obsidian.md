@@ -23,3 +23,7 @@ A sincronização de Markdown não sincroniza o banco privado da fila local, nã
 [Entrada Orca](../../ORCA.md) · [Contexto atual](../context/ESTADO_ATUAL.md) · [ADRs](../adr/README.md) · [Dados estruturados](../context/orca.json)
 
 [Pasta única proposta para Consultoria](../context/CENTRALIZACAO_MAC.md): preparo de clone sem sobrescrever dados; migração não confirmada.
+
+## Destino confirmado de auditoria
+
+A diretiva atual usa `~/Documents/Lucas/Consultoria/auditoria`, substituindo o exemplo antigo Luca. [Política, diário e cópia com recibo](../../auditoria/README.md). A ferramenta local ainda precisa ser executada no Mac; ter commit remoto não comprova recepção pelo cofre.

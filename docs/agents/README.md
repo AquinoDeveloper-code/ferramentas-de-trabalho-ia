@@ -44,3 +44,7 @@ A preferência do usuário é publicar as entregas autorizadas no repo e disponi
 3. Criar publicador idempotente com confirmação remota e persistência do SHA no registro.
 4. No Mac, confirmar caminho do cofre e adicionar sincronizador com detecção de conflitos e recibo do commit local.
 5. Só depois avaliar execução sem supervisão para classes de tarefa já validadas; manter revisão para conteúdo ou ações que precisem dela.
+
+## Diretiva permanente de auditoria
+
+Cada interação entregue e decisão relevante deve ser registrada em [auditoria](../../auditoria/README.md), com sanitização, hashes e recibos por destino. O caminho atual é `~/Documents/Lucas/Consultoria/auditoria`; o [Hub Pagguro](../../auditoria/DESTINOS.md) foi identificado, sem autenticação/envio confirmados. O sincronizador local foi entregue; não é um serviço automático já instalado.
