@@ -1,0 +1,8 @@
+{
+  "name": "ferramentas-de-trabalho-ia",
+  "private": true,
+  "scripts": {
+    "montar-vault": "node tools/vault-site/montar.mjs",
+    "publicar-vault": "bash tools/vault-site/publicar.sh"
+  }
+}

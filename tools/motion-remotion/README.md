@@ -21,6 +21,35 @@ npm run render
 
 A exportação vai para `output/mvp.mp4`; uma exportação seguinte pode substituí-la.
 
+## Shorts dos nichos (guia 38)
+
+Cinco composições de 20 segundos, uma por direção do [guia de nichos](../../docs/guias/38-nichos-canal-sem-rosto/README.md): gancho, quatro explicações com legenda e fecho com CTA. Os exemplos são fictícios. Vídeos prontos em [`examples/motion-remotion/nichos`](../../examples/motion-remotion/nichos/01-engenharia-fila.mp4). Textos em `src/nichos.data.js`, visuais em `src/nichos.jsx`, trilha em `criar_audio_nichos.py`.
+
+```bash
+npm run render:nichos
+```
+
+Se o render fechar com `Target closed`, use o Chrome instalado: `npm run render:nichos -- --chrome-mode=chrome-for-testing --browser-executable="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"`.
+
+## Shorts de marketing, orgânico e comunidade
+
+Seis composições de 18 segundos em `src/marketing/`, cada uma no estilo de um guia diferente. Vídeos prontos em [`examples/motion-remotion/marketing`](../../examples/motion-remotion/marketing/01-organico-nao-e-de-graca.mp4). Os exemplos são fictícios e não há números de resultado.
+
+| Vídeo | Arquivo | Estilo aplicado |
+|---|---|---|
+| Tráfego orgânico não é de graça | `azul.jsx` | [09 · motion azul e branco](../../docs/guias/09-motion-azul-e-branco/README.md) |
+| Seu perfil é uma vitrine | `promo.jsx` | [10 · motion promocional](../../docs/guias/10-motion-promocional/README.md) |
+| Gancho, valor, convite | `tipo.jsx` | [36 · tipográfico e geométrico](../../docs/guias/36-motion-tipografico-geometrico/README.md) |
+| Comunidade em 4 gestos | `interface.jsx` | [27 · storyboard e motion de interface](../../docs/guias/27-storyboard-motion-interface/README.md) |
+| Mesmo post, outra conversa | `antesdepois.jsx` | [12 · antes e depois](../../docs/guias/12-antes-e-depois/README.md) |
+| De desconhecido a membro | `linhas.jsx` | [11 · um tema, quatro estilos](../../docs/guias/11-um-tema-quatro-estilos/README.md) (linhas e pontos) |
+
+As técnicas do [guia 16](../../docs/guias/16-vocabulario-motion/README.md) usadas (easing, mask reveal, split text, wipe, match cut, pullback, parallax e grain) ficam em `src/marketing/comum.jsx`. O vídeo de antes e depois usa a serifa Georgia do sistema.
+
+```bash
+npm run render:marketing
+```
+
 ## Personalizar
 
 | Arquivo | Responsabilidade |
@@ -39,3 +68,12 @@ Frases maiores podem exigir ajuste de fonte e enquadramento. Mudar 15 para 20 se
 Não é um formulário de geração de vídeos nem editor automático de gravações. O trabalho é feito em código ou com um agente. Os guias de novos estilos são propostas; não estão todos implementados neste projeto.
 
 Remotion, React e demais dependências mantêm suas próprias licenças. Consulte os termos do [Remotion](https://www.remotion.dev/license) antes de uso comercial.
+
+## Dicas de marketing em três formatos (pacote de postagem)
+
+Seis dicas (`src/dicas/dados.json`), cada uma em Reels (18 s), Stories (2 telas de 8 s, com espaço para sticker) e carrossel de feed (5 imagens 1080×1350). O conteúdo vem dos guias 02, 17, 19, 29, 31 e 33; cada dica usa a paleta de um guia de estilo (09, 10, 11, 12, 27 e 36).
+
+- Renderizar e empacotar: `npm run render:dicas` (render em `output/dicas/`, pacote em `examples/dicas-2026-12/`).
+- `montar_pacote_dicas.py` gera as legendas, o texto alternativo, as sugestões de sticker, o `calendario.csv` e o ZIP em `examples/pacotes/` (fora do Git).
+- Para outra quinzena, troque as datas no início de `montar_pacote_dicas.py`.
+

@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Acesso restrito</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; min-height: 100dvh; display: grid; place-items: center; font: 16px/1.5 system-ui, sans-serif; background: #161618; color: #ebebec; }
+  form { width: min(22rem, 88vw); display: grid; gap: .9rem; }
+  h1 { font-size: 1.3rem; margin: 0; }
+  p { margin: 0; color: #b8b8b8; font-size: .95rem; }
+  input, button { font: inherit; padding: .8rem .9rem; border-radius: .6rem; border: 1px solid #393639; }
+  input { background: #1f1f22; color: inherit; }
+  button { background: #7b97aa; color: #10141a; border: 0; font-weight: 600; cursor: pointer; }
+  button:disabled { opacity: .6; cursor: default; }
+  #msg { min-height: 1.5em; color: #f0a8a0; }
+</style>
+</head>
+<body>
+<form id="f" autocomplete="off">
+  <h1>Acesso restrito</h1>
+  <p>Digite a senha para abrir.</p>
+  <input id="s" type="password" aria-label="Senha" autocomplete="current-password" autofocus required>
+  <button id="b">Entrar</button>
+  <p id="msg" role="alert"></p>
+</form>
+<script>
+const SAL = "__SAL__", ITER = __ITER__
+const msg = document.getElementById("msg"), botao = document.getElementById("b")
+const hex = (h) => new Uint8Array(h.match(/../g).map((x) => parseInt(x, 16)))
+function banco() {
+  return new Promise((ok, erro) => {
+    const r = indexedDB.open("vault", 1)
+    r.onupgradeneeded = () => r.result.createObjectStore("k")
+    r.onsuccess = () => ok(r.result)
+    r.onerror = () => erro(r.error)
+  })
+}
+async function guardado(modo, fn) {
+  const db = await banco()
+  return new Promise((ok, erro) => {
+    const t = db.transaction("k", modo)
+    const r = fn(t.objectStore("k"))
+    t.oncomplete = () => ok(r.result)
+    t.onerror = () => erro(t.error)
+  })
+}
+async function abre(chave) {
+  const r = await fetch("/d/m.bin", { cache: "no-cache" })
+  if (!r.ok) throw new Error("rede")
+  const buf = await r.arrayBuffer()
+  try {
+    await crypto.subtle.decrypt({ name: "AES-GCM", iv: buf.slice(0, 12) }, chave, buf.slice(12))
+    return true
+  } catch { return false }
+}
+async function entrar() {
+  await navigator.serviceWorker.ready
+  if (!navigator.serviceWorker.controller) {
+    await new Promise((ok) => {
+      navigator.serviceWorker.addEventListener("controllerchange", ok, { once: true })
+      setTimeout(ok, 3000)
+    })
+  }
+  location.reload()
+}
+const suporte = "serviceWorker" in navigator && window.crypto && crypto.subtle && window.indexedDB
+if (!suporte) {
+  msg.textContent = "Este navegador não abre o site neste modo. Tente fora da janela anônima ou em um navegador atualizado."
+  botao.disabled = true
+} else {
+  navigator.serviceWorker.register("/sw.js").catch(() => { msg.textContent = "Não foi possível preparar o navegador." })
+  // Já tem a chave guardada (primeira carga depois do login): confere e recarrega uma vez.
+  guardado("readonly", (s) => s.get("chave")).then(async (chave) => {
+    if (!chave || sessionStorage.getItem("vault-tentou")) return
+    sessionStorage.setItem("vault-tentou", "1")
+    if (await abre(chave)) entrar()
+  }).catch(() => {})
+}
+document.getElementById("f").addEventListener("submit", async (e) => {
+  e.preventDefault()
+  if (!suporte) return
+  botao.disabled = true
+  msg.textContent = ""
+  try {
+    const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(document.getElementById("s").value.trim()), "PBKDF2", false, ["deriveBits"])
+    const bits = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: hex(SAL), iterations: ITER }, base, 512)
+    const chave = await crypto.subtle.importKey("raw", bits.slice(0, 32), "AES-GCM", false, ["decrypt"])
+    if (!(await abre(chave))) {
+      msg.textContent = "Senha incorreta."
+      botao.disabled = false
+      return
+    }
+    await guardado("readwrite", (s) => s.put(chave, "chave"))
+    sessionStorage.removeItem("vault-tentou")
+    await entrar()
+  } catch (erro) {
+    msg.textContent = "Não foi possível abrir agora. Confira a conexão e tente de novo."
+    botao.disabled = false
+  }
+})
+</script>
+</body>
+</html>

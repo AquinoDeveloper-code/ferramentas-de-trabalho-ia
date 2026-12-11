@@ -1,0 +1,66 @@
+{
+  "estilos": {
+    "promo": {"guia": "10 Promocional vermelho e preto", "bg": "#0B0B0C", "fg": "#FFFFFF", "acento": "#E5202B", "sobre": "#FFFFFF", "cartao": "#18181A", "borda": "#2C2C30", "suave": "#B9B9BD", "fonte": "sans", "caixa": true, "deco": "faixa"},
+    "interface": {"guia": "27 Do storyboard ao motion de interface", "bg": "#F3F4F8", "fg": "#14161C", "acento": "#5B5BF0", "sobre": "#FFFFFF", "cartao": "#FFFFFF", "borda": "#DCDFEA", "suave": "#5A6072", "fonte": "grotesk", "caixa": false, "deco": "pontos"},
+    "antesdepois": {"guia": "12 Antes e depois", "bg": "#10231C", "fg": "#F3F0E6", "acento": "#F2C14E", "sobre": "#10231C", "cartao": "#173327", "borda": "#27503D", "suave": "#B9C7BD", "fonte": "grotesk", "caixa": false, "deco": "linhas"},
+    "azul": {"guia": "09 Azul e branco", "bg": "#FFFFFF", "fg": "#0B2A6F", "acento": "#1F5BFF", "sobre": "#FFFFFF", "cartao": "#EEF3FF", "borda": "#CFDCFF", "suave": "#4A5F96", "fonte": "grotesk", "caixa": false, "deco": "circulos"},
+    "tipo": {"guia": "36 Tipográfico e geométrico", "bg": "#F2EEE3", "fg": "#111111", "acento": "#FF4B1F", "sobre": "#111111", "cartao": "#E6E0D0", "borda": "#CFC7B2", "suave": "#55514A", "fonte": "sans", "caixa": true, "deco": "blocos"},
+    "linhas": {"guia": "11 Um tema, quatro estilos", "bg": "#1B1436", "fg": "#F4F1FF", "acento": "#9EF0C0", "sobre": "#1B1436", "cartao": "#261D4A", "borda": "#3B2F6B", "suave": "#BDB4E0", "fonte": "grotesk", "caixa": false, "deco": "grade"}
+  },
+  "dicas": [
+    {"id": "abertura", "n": 1, "estilo": "promo", "trilha": "a", "base": "29 Avaliar ganchos (Virality Predictor)", "rotulo": "Gancho",
+     "titulo": "Teste a abertura antes de postar", "gancho": "Teste a *abertura* antes de postar",
+     "pontos": [
+       {"t": "Grave duas aberturas", "d": "Mesmo vídeo, começos diferentes: uma pergunta e uma afirmação, por exemplo."},
+       {"t": "Compare do mesmo jeito", "d": "Mesmo trecho, mesma duração, mesmo áudio. Anote o que mudou entre as versões."},
+       {"t": "Nota não é promessa", "d": "Pontuação de ferramenta é hipótese de revisão. Quem decide é o seu público real."}],
+     "fecho": "A abertura decide se o resto *é visto*", "cta": "Salve para o próximo roteiro",
+     "story": {"pergunta": "Você testa mais de uma abertura antes de postar?", "enquete": ["Sempre testo", "Nunca testei"], "resumo": "Antes de postar", "itens": ["Grave duas aberturas", "Compare do mesmo jeito", "Trate a nota como hipótese"], "chamada": "Qual abertura você usaria?", "sticker2": "Caixinha de perguntas: “Me conta o tema do seu próximo vídeo”"},
+     "hashtags": "#gancho #reels #roteiro #marketingdigital #criacaodeconteudo"},
+    {"id": "sequencia", "n": 2, "estilo": "interface", "trilha": "b", "base": "33 Sessenta Stories planejados", "rotulo": "Stories",
+     "titulo": "Stories em três telas, uma ideia só", "gancho": "Stories em *três telas,* uma ideia só",
+     "pontos": [
+       {"t": "Tela 1: abertura", "d": "Uma pergunta ou um problema. Só um por sequência."},
+       {"t": "Tela 2: desenvolvimento", "d": "Mostre o processo ou explique o porquê. As telas constroem a mesma ideia."},
+       {"t": "Tela 3: convite", "d": "Peça uma resposta que você consegue atender: enquete, caixinha ou mensagem."}],
+     "fecho": "Publicar só para completar quantidade *não ajuda*", "cta": "Salve e monte a sua sequência",
+     "story": {"pergunta": "Seus Stories de hoje contam uma ideia só?", "enquete": ["Uma ideia", "Vários assuntos"], "resumo": "Sequência de três telas", "itens": ["Abertura: uma pergunta", "Desenvolvimento: o porquê", "Convite: peça uma resposta"], "chamada": "Sobre o que seria a sua?", "sticker2": "Caixinha de perguntas: “Qual tema você quer ver em três telas?”"},
+     "hashtags": "#stories #instagram #planejamentodeconteudo #marketingdigital #socialmedia"},
+    {"id": "corte", "n": 3, "estilo": "antesdepois", "trilha": "b", "base": "31 Modo Editor IA", "rotulo": "Edição",
+     "titulo": "Corte o vídeo sem mudar o que foi dito", "gancho": "Corte o vídeo *sem mudar* o que foi dito",
+     "pontos": [
+       {"t": "Transcreva e revise", "d": "Confira nomes, números e os “nãos”. Erro de transcrição vira erro de corte."},
+       {"t": "Liste os cortes com motivo", "d": "Repetição, erro ou pausa sobrando. Silêncio nem sempre é erro: pode fazer parte da história."},
+       {"t": "Assista às junções", "d": "Corte entre frases, nunca no meio da palavra, e confira se som e imagem seguem juntos."}],
+     "fecho": "Guarde o original. *Exporte uma cópia*", "cta": "Salve antes de editar o próximo",
+     "story": {"pergunta": "Você assiste às junções depois de cortar?", "enquete": ["Sempre", "Só exporto"], "resumo": "Antes de exportar", "itens": ["Transcrição revisada", "Cortes com motivo", "Junções assistidas"], "chamada": "Qual é a sua maior dúvida de edição?", "sticker2": "Caixinha de perguntas: “Qual é a sua dúvida de edição?”"},
+     "hashtags": "#edicaodevideo #cortes #reels #videomarketing #criacaodeconteudo"},
+    {"id": "pauta", "n": 4, "estilo": "azul", "trilha": "a", "base": "02 Tendências dos últimos 30 dias", "rotulo": "Pauta",
+     "titulo": "Sua próxima pauta já foi perguntada por alguém", "gancho": "Sua próxima pauta já foi *perguntada* por alguém",
+     "pontos": [
+       {"t": "Procure conversas recentes", "d": "Comentários, fóruns e dúvidas do atendimento mostram o que as pessoas querem entender."},
+       {"t": "Anote a fonte", "d": "Link, data e a frase que sustenta a pauta. Sem fonte, é só palpite."},
+       {"t": "Popular não é demanda", "d": "Assunto em alta mostra interesse, não garante cliente. Escolha o que tem a ver com o seu público."}],
+     "fecho": "Tendência é ponto de partida, *não previsão*", "cta": "Salve para a reunião de pauta",
+     "story": {"pergunta": "De onde saem as suas pautas?", "enquete": ["Das perguntas do público", "Da minha cabeça"], "resumo": "Pauta com base", "itens": ["Conversas recentes", "Fonte anotada", "Tem a ver com o público"], "chamada": "Qual pergunta você mais recebe?", "sticker2": "Caixinha de perguntas: “Qual pergunta você mais recebe dos clientes?”"},
+     "hashtags": "#pauta #ideiasdeconteudo #tendencias #marketingdeconteudo #marketingdigital"},
+    {"id": "rotina", "n": 5, "estilo": "tipo", "trilha": "a", "base": "17 Produção semanal com aprovação", "rotulo": "Produção",
+     "titulo": "Vídeo toda semana pede rotina, não inspiração", "gancho": "Vídeo toda semana pede *rotina,* não inspiração",
+     "pontos": [
+       {"t": "Um caminho fixo", "d": "Briefing, pauta, roteiro, montagem, revisão, aprovação e agendamento. Sempre na mesma ordem."},
+       {"t": "Revise antes de aprovar", "d": "Confira fatos, direitos das imagens, cortes, legibilidade e áudio."},
+       {"t": "Só sai o que foi aprovado", "d": "“Um por dia” é meta de calendário, não obrigação de postar qualquer coisa."}],
+     "fecho": "Constância vem do *processo*", "cta": "Salve e monte o seu fluxo",
+     "story": {"pergunta": "Você tem uma etapa de revisão antes de postar?", "enquete": ["Tenho", "Posto direto"], "resumo": "Fluxo da semana", "itens": ["Roteiro pronto", "Revisão feita", "Versão aprovada"], "chamada": "Em qual etapa você trava?", "sticker2": "Caixinha de perguntas: “Em qual etapa da produção você trava?”"},
+     "hashtags": "#producaodeconteudo #rotina #calendarioeditorial #marketingdigital #videomarketing"},
+    {"id": "referencia", "n": 6, "estilo": "linhas", "trilha": "b", "base": "19 Da referência ao original", "rotulo": "Referência",
+     "titulo": "Inspire-se na estrutura, não nas frases", "gancho": "Inspire-se na *estrutura,* não nas frases",
+     "pontos": [
+       {"t": "Anote como o vídeo funciona", "d": "Onde está o gancho, quantas cenas tem, o que aparece na tela e como termina."},
+       {"t": "Troque o conteúdo", "d": "Seu tema, suas palavras, seus exemplos e o seu visual."},
+       {"t": "Não leve o que não é seu", "d": "Frases, música e imagens da referência ficam com quem criou."}],
+     "fecho": "A estrutura ensina. *A cópia expõe*", "cta": "Salve para a próxima referência",
+     "story": {"pergunta": "Quando um vídeo te inspira, o que você anota?", "enquete": ["A estrutura", "As frases"], "resumo": "Da referência ao original", "itens": ["Anote a estrutura", "Troque o conteúdo", "Deixe o que não é seu"], "chamada": "Qual formato você quer adaptar?", "sticker2": "Caixinha de perguntas: “Qual formato você quer adaptar para o seu tema?”"},
+     "hashtags": "#referencia #criatividade #criacaodeconteudo #reels #marketingdigital"}
+  ]
+}
