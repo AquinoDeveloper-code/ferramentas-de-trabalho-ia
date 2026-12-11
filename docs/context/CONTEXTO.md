@@ -15,7 +15,7 @@ As primeiras solicitações de imagem usaram referências pessoais e depois pedi
 - [README e ferramentas](../../README.md): dez diretórios de ferramentas, com validação específica em cada README, requisitos e estado de cada um.
 - [Catálogo histórico](../guias/README.md) e [catálogo JSON](../catalogo.json): 55 grupos de estudos, guias, prompts e referências.
 - [Wiki](../wiki/Inicio.md): navegação por finalidade, arquitetura, estado e limites.
-- [Fila e resultados](../processing-queue/FILA.md): 42 registros operacionais, 41 com análise revisada e um novo pendente.
+- [Fila e resultados](../processing-queue/FILA.md): 43 registros operacionais, 41 com análise revisada e dois pendentes.
 - [Downloads](../../downloads/README.md): gerador de ZIPs e forma de baixar pelo GitHub. Links antigos de anexos com falha de servidor não demonstram arquivo disponível no Mac.
 - [Obsidian](../wiki/Obsidian.md): leitura de Markdown no clone/cofre informado pelo usuário; conexão e sincronização local não observadas.
 
