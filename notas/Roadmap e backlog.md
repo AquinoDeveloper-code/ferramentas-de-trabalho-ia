@@ -2,7 +2,7 @@
 tipo: indice
 area: roadmap
 tags: [indice, area/roadmap]
-atualizado: 2026-12-08
+atualizado: 2026-12-11
 ---
 # Roadmap e backlog
 
@@ -24,6 +24,9 @@ Voltar para [[Home]]. O roadmap oficial do repositório continua em `ROADMAP.md`
 
 ## Vídeos
 
+- [ ] Ouvir o [[L4-02 Crescer sem inchar o time]] com a trilha aumentada e decidir se o mesmo ajuste vale para os comerciais 01, 03 e 04. Se valer, subir o volume na composição (hoje `.55` em `src/pagguro/index.jsx`) em vez de corrigir cada MP4.
+- [ ] Decidir se a versão em 4K do [[L4-01 A conta das horas]] substitui a de 1080×1920 e se as outras peças ganham 4K.
+
 - [ ] Assistir às levas 2 a 5 com som e ajustar as trilhas. Nenhum vídeo das levas 4 e 5 foi ouvido.
 - [ ] **Série de projetos da Pagguro Tech ([[Referência Prometheus]]):** levantar mais projetos reais, com número e, se houver, telas de verdade. Hoje só existem dois ([[L4-05 Anúncio do projeto 01 (grupo de mídia)]] e [[L4-06 Anúncio do projeto 02 (plataforma do agro)]]).
 - [ ] **Agenda Pagguro:** confirmar o nome do produto e a lista real de integrações antes de anunciar ([[L4-12 Agenda Pagguro (Story)]], [[L4-13 Agenda Pagguro (vídeo)]], [[L4-14 Agenda Pagguro (feed)]]).
@@ -37,6 +40,11 @@ Voltar para [[Home]]. O roadmap oficial do repositório continua em `ROADMAP.md`
 - [ ] Próxima leva: definir temas.
 
 ## Repositório
+
+- [ ] **[[Site do vault]]:** testar o login na URL publicada e o layout no celular.
+- [ ] **[[Site do vault]]:** decidir o que fazer com o projeto `pagguro-cofre` do Firebase, que ficou sobrando com uma cópia do site cifrado (desativar o hosting ou apagar o projeto pelo console).
+- [ ] **[[Site do vault]]:** republicar depois de cada leva de notas e atualizar `tools/vault-site/.tunnel` quando o tunnel da Central mudar.
+- [ ] **Leads:** Lucas confirmar se o material anterior à regra sai do repositório (CSV, cinco notas de lead, hubs Veículos premium e Joalherias, rota `/prospeccao.csv` da Central). Ver [[Leads só na planilha do usuário]].
 
 - [ ] **Unificar as branches:** trazer [[Estúdio]], [[Portal]] e a leva 1 (`feat/app-plug-and-play`) para a branch em uso, que já tem as levas 2 a 5, a [[Central]] e este vault. Há conflito previsto em `tools/motion-remotion` (README, `package.json`, `src/index.jsx`).
 - [ ] Enviar ao GitHub o que for aprovado (nada foi enviado até 08/12/2026).

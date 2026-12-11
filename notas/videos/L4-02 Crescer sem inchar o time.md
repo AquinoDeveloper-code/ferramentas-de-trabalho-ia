@@ -17,6 +17,7 @@ tags: [video, video/leva-4]
 - **Ferramenta:** [[Motion Remotion]] (composição `Pagguro-beneficio`, código em `tools/motion-remotion/src/pagguro/pecas.jsx`)
 - **Regras seguidas:** [[Regras de marca da Pagguro Tech]]
 - **Vídeo:** `examples/motion-remotion/pagguro/02-beneficio-crescer-sem-inchar.mp4` (1080×1920, 24 s)
+- **Trilha:** aumentada em 10/12/2026 direto no MP4, com FFmpeg (média de -31 dB para -22 dB, entrada suave e fade no fim), porque o vídeo parecia sem áudio. A composição continua com o volume antigo (`.55`): um novo render volta ao volume baixo. Ajuste medido, não ouvido.
 - **Atenção:** As rotinas mostradas são exemplos e aparecem como "Exemplos de rotina".
 
 ![[examples/motion-remotion/pagguro/02-beneficio-crescer-sem-inchar.mp4]]

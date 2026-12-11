@@ -1,7 +1,7 @@
 ---
 tipo: moc
 tags: [moc]
-atualizado: 2026-12-08
+atualizado: 2026-12-11
 ---
 # Ferramentas de trabalho IA — Home
 
@@ -12,12 +12,12 @@ atualizado: 2026-12-08
 | Área | O que tem | Nota |
 |---|---|---|
 | Guias | 43 estudos, uma nota legível por guia | [[Guias]] |
-| Ferramentas e engines | Remotion, editor de capas, NPC Memory Lab, a técnica de [[Tipografia cinética]] e engines citadas nos guias | [[Ferramentas]] |
+| Ferramentas e engines | Remotion, editor de capas, NPC Memory Lab, a skill do Instagram, o [[Site do vault]] (este vault na web, com senha), a técnica de [[Tipografia cinética]] e engines citadas nos guias | [[Ferramentas]] |
 | App | Central (em uso), Estúdio de pedidos e portal | [[Central]] · [[Estúdio]] · [[Portal]] |
 | Vídeos produzidos | 5 levas (28 peças com nota) e 1 corte de gravação, com player | [[Vídeos produzidos]] |
 | Referências | 7 posts analisados e o que se aprendeu de cada um | [[Referências]] |
 | Hubs | Nichos que a Pagguro pode atacar, com público, dores, ângulos e kit de peças | [[Hubs]] |
-| Prospecção | Leads com dados públicos do perfil, hub, dor provável e ângulo de abordagem; planilha em CSV | [[Prospecção]] |
+| Prospecção | Arquivo dos cinco leads anteriores a 09/12/2026. Lead novo vai só para a planilha do Lucas e não entra no vault | [[Prospecção]] · [[Leads só na planilha do usuário]] |
 | Decisões e arquitetura | Por que as coisas estão como estão, e o mapa de branches | [[Decisões e arquitetura]] |
 | Roadmap e backlog | O que falta, em checklists | [[Roadmap e backlog]] |
 

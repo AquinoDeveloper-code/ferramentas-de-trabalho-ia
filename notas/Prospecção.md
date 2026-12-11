@@ -2,9 +2,11 @@
 tipo: indice
 area: prospeccao
 tags: [indice, area/prospeccao]
-atualizado: 2026-12-09
+atualizado: 2026-12-11
 ---
 # Prospecção
+
+> **Arquivo, não usar para lead novo.** Desde 09/12/2026 os leads vão só para a planilha do Lucas e não são gravados aqui nem no CSV ([[Leads só na planilha do usuário]]). O que está abaixo é anterior à regra e aguarda a confirmação dele para ser removido.
 
 Voltar para [[Home]]. Empresas que podem virar cliente da Pagguro Tech, cada uma ligada a um dos [[Hubs]]. A planilha completa, com todas as colunas, é `notas/prospeccao/prospeccao.csv` (UTF-8, separada por vírgula; abre no Excel e no Google Planilhas). Esta tabela é o resumo.
 

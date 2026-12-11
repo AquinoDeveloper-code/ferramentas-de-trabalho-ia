@@ -2,7 +2,7 @@
 tipo: app
 area: central
 tags: [app, area/app]
-atualizado: 2026-12-08
+atualizado: 2026-12-11
 ---
 # Central
 
@@ -26,6 +26,9 @@ Voltar para [[Home]]. Interface única para pedir, assistir e consultar, feita p
 - `apps/central/render.mjs` é o único comando de render liberado ao agente; o arquivo sai em `examples/pedidos/` com o código do pedido.
 
 ## Limites
+
+- A rota `/prospeccao.csv` (download do CSV de leads, sem senha) é anterior à regra [[Leads só na planilha do usuário]] e aguarda a confirmação do Lucas para ser removida.
+- O link de download direto de uma peça é o endereço do arquivo com `?baixar=nome-do-arquivo`.
 
 - A senha é pedida a cada execução e para parar; não fica guardada no navegador. Ver [[Senha a cada execução na Central]].
 - Um pedido por vez, limite de 30 minutos, sem push e sem acesso à web.
