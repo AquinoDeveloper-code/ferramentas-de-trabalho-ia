@@ -43,3 +43,7 @@ examples/pacotes/
 
 # Skill instagram-pagguro: estado de publicação e log são de cada máquina
 tools/instagram-pagguro/estado.json
+
+# Central: link da planilha de prospecção (fora do Git)
+apps/central/.planilha
+apps/central/.navegador
