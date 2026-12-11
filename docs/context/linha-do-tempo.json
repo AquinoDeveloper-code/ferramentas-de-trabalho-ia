@@ -85,6 +85,12 @@
       "event": "Conclusão manual até41",
       "description": "Nova rodada concluiu30–41, sem reativar agenda.41análises indexadas na Verification Store; coleta de teste permanece separada.",
       "source": "docs/processing-queue/CONCLUSAO_ATE_41.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Integração remota preservada",
+      "description": "Commit remoto4e93722 mesclado após recusa fast-forward. Vídeos/composições e vault-site preservados; sem deploy ou renderização executados nesta sessão.",
+      "source": "tools/vault-site/README.md"
     }
   ]
 }

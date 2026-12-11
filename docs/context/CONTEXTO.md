@@ -12,7 +12,7 @@ As primeiras solicitações de imagem usaram referências pessoais e depois pedi
 
 ## Mapa das entregas
 
-- [README e ferramentas](../../README.md): nove projetos independentes, requisitos e estado de cada um.
+- [README e ferramentas](../../README.md): dez diretórios de ferramentas, com validação específica em cada README, requisitos e estado de cada um.
 - [Catálogo histórico](../guias/README.md) e [catálogo JSON](../catalogo.json): 55 grupos de estudos, guias, prompts e referências.
 - [Wiki](../wiki/Inicio.md): navegação por finalidade, arquitetura, estado e limites.
 - [Fila e resultados](../processing-queue/FILA.md): 41 registros operacionais, todos com análise revisada.
@@ -52,3 +52,7 @@ O usuário pediu registro neste computador e agentes para melhorar criação, co
 ## Nova rodada manual concluída
 
 O pedido “Rode os vídeos pendentes”, seguido de “Continue” e de um novo link, levou à conclusão dos itens30–41. O registro privado indexou as41análises; uma coleta HTTP de teste ficou separada e sem revisão. Limites técnicos de fontes não localizadas continuam nos relatórios35/39. A agenda não foi reativada.
+
+## Integração de mudanças remotas
+
+A publicação encontrou o commit remoto4e93722, que acrescenta composições/MP4s de marketing e nichos, presets e código de site de vault cifrado. As alterações foram mescladas preservando ambos os trabalhos; nenhum deploy, renderização ou teste criptográfico remoto foi presumido. [Estado do código de vault](../../tools/vault-site/README.md).

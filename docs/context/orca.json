@@ -790,6 +790,11 @@
         "title": "URL Research Lab"
       },
       {
+        "name": "vault-site",
+        "readme": "tools/vault-site/README.md",
+        "title": "Site de vault cifrado"
+      },
+      {
         "name": "verification-store",
         "readme": "tools/verification-store/README.md",
         "title": "Verification Store"
