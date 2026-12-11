@@ -1,5 +1,12 @@
 # Changelog
 
+## 11/12/2026 — contexto Orca e decisões
+
+- Consolida Markdown, JSON, inventário de ferramentas/estudos/fila e linha do tempo com fontes.
+- Registra seis ADRs retrospectivos e distingue Cloud, GitHub, Obsidian, worker Mac e Orca.
+- Corrige estado corrente para 29 concluídos e seis pendentes após Radar; mantém processador pausado.
+- Adiciona regeneração e validação de contexto sem acesso ao banco privado.
+
 ## 11/12/2026 — conclusão documental da fila
 
 - Todos os 29 itens operacionais analisados e revisados; zero pendentes, bloqueados ou ativos no Cloud.

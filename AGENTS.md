@@ -2,7 +2,7 @@
 
 **Estado atual — 10/12/2026:** a automação “Processar fila de análises” foi pausada a pedido do usuário. Não reativar polling, encaminhar pendentes ou retomar análises sem novo pedido explícito. Preservar registros e relatórios. A coleta Radar open source às 06h é uma rotina separada; não foi desativada por esse pedido.
 
-**Rodada manual autorizada:** o pedido “Conclua tudo que está pendente ou bloqueado” autoriza retomar os itens existentes em sequência, revisar relatórios e publicar resultados. Isso não reativa o agendamento do ChatGPT. O limite de quinze minutos descrito para acionamentos automáticos não limita esta execução manual solicitada até esgotar os itens.
+**Continuidade atual — 11/12/2026:** a rodada manual até o item 29 foi concluída. Depois, o Radar coletou 30–35 como pendentes sem autorização de análise nesse acionamento. Consulte [ORCA.md](ORCA.md) e [estado atual](docs/context/ESTADO_ATUAL.md) antes de agir. Não perpetue a autorização da rodada encerrada como polling ou autorização automática de novos candidatos. Ao mudar snapshot/catálogo/decisões, regenere `python3 scripts/orca_context.py` e confira `--check`.
 
 Para novos links enviados pelo usuário: registre primeiro na fila persistente com tools/processing-queue/manager.py. Consulte docs/processing-queue/AGENTE_GESTOR.md. O usuário pediu um gestor exclusivo de fila, separado dos agentes de análise.
 

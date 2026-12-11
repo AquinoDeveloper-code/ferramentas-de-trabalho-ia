@@ -17,3 +17,7 @@ O usuário informou que o Obsidian no Mac está conectado a este repositório. E
 Use o sincronizador Git já configurado no seu cofre. Se fizer manualmente, abra o Terminal dentro do clone correto e confira `git status` antes de `git pull --ff-only`. Alterações locais precisam ser preservadas e integradas; não use reset ou sobrescreva notas para resolver divergências. Não execute dois sincronizadores simultâneos no mesmo clone.
 
 A sincronização de Markdown não sincroniza o banco privado da fila local, não instala o LaunchAgent e não transfere automaticamente novos links para o worker. O job local importa o snapshot apenas na primeira instalação; nas seguintes, novos pedidos devem ser adicionados explicitamente à sua fila local. A agenda do ChatGPT continua pausada.
+
+## Continuidade para agentes
+
+[Entrada Orca](../../ORCA.md) · [Contexto atual](../context/ESTADO_ATUAL.md) · [ADRs](../adr/README.md) · [Dados estruturados](../context/orca.json)

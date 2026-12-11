@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "recorded_on": "2026-12-11",
+  "decisions": [
+    {
+      "id": "ADR-0001",
+      "title": "Conclusão baseada em evidência e escopo",
+      "status": "accepted",
+      "record_type": "retrospective",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0001-evidencia-e-estados.md",
+      "decision": "Não confundir alegações, mídia observada, documentação consultada, proposta e execução. Concluir somente após revisão do escopo; ausência do método privado permanece explícita.",
+      "consequences": "Permite concluir análise pública sem alegar instalação ou eficácia; mídia solicitada ausente requer parcial e impedimento.",
+      "sources": [
+        "docs/wiki/Analise-de-Video.md",
+        "docs/processing-queue/AGENTE_GESTOR.md"
+      ]
+    },
+    {
+      "id": "ADR-0002",
+      "title": "Fila durável com um único analista ativo",
+      "status": "accepted",
+      "record_type": "retrospective",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0002-fila-serial.md",
+      "decision": "Persistir e deduplicar URLs, preservar índices de carrossel e usar reserva/lease SQLite. Gestor organiza, analista separado investiga e coordenador revisa/publica.",
+      "consequences": "Evita concorrência e perda de pedidos; exige recuperação de leases e revisão real, sem corrigir o servidor Codex.",
+      "sources": [
+        "tools/processing-queue/manager.py",
+        "docs/processing-queue/EXECUCAO_CONTINUA.md"
+      ]
+    },
+    {
+      "id": "ADR-0003",
+      "title": "Pausa da agenda e autorização manual delimitada",
+      "status": "accepted",
+      "record_type": "retrospective",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0003-agenda-e-execucao-manual.md",
+      "decision": "Manter processador ChatGPT pausado após pedido de desligamento. Rodada manual concluída até29; Radar separado só coleta, criando30–35 pendentes.",
+      "consequences": "Não reativar polling nem perpetuar autorização antiga sobre itens futuros. Estado atual prevalece sobre protocolo histórico.",
+      "sources": [
+        "docs/context/ESTADO_ATUAL.md",
+        "docs/processing-queue/coletas/2026-12-11.md"
+      ]
+    },
+    {
+      "id": "ADR-0004",
+      "title": "Separar Cloud, GitHub, Obsidian e worker Mac",
+      "status": "accepted",
+      "record_type": "retrospective",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0004-cloud-mac-obsidian.md",
+      "decision": "Publicar notas Markdown; tratar clone/cofre e SQLite Mac como independentes do Cloud. LaunchAgent entregue não implica instalação. Orca recebe pacote de contexto, não integração presumida.",
+      "consequences": "Exige confirmar caminhos e sincronização no Mac; notas sincronizadas não transferem banco ou executam jobs.",
+      "sources": [
+        "docs/wiki/Obsidian.md",
+        "tools/processing-queue/macos/README.md"
+      ]
+    },
+    {
+      "id": "ADR-0005",
+      "title": "Publicação sanitizada e credenciais fora do repositório",
+      "status": "accepted",
+      "record_type": "retrospective",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0005-publicacao-e-dados.md",
+      "decision": "Publicar código e textos próprios, snapshots sanitizados e fontes. Excluir SQLite, handoffs, tokens, mídias externas, capturas pessoais e transcrições integrais.",
+      "consequences": "Evidências ficam privadas; ZIPs e links públicos não devem expor dados locais ou segredos.",
+      "sources": [
+        "SECURITY.md",
+        "NOTICE.md",
+        "scripts/package.py"
+      ]
+    },
+    {
+      "id": "ADR-0006",
+      "title": "Contexto versionado para continuidade do Orca",
+      "status": "accepted",
+      "record_type": "retrospective",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0006-contexto-orca.md",
+      "decision": "Adicionar ORCA.md, estado Markdown, JSON derivado do snapshot, inventário, linha do tempo e ADRs retrospectivos. Preservar documentos históricos e indicar qual estado prevalece.",
+      "consequences": "Facilita leitura pelo agente e Obsidian sem afirmar ingestão. Novas alterações exigem regeneração e validação do contexto.",
+      "sources": [
+        "ORCA.md",
+        "docs/context/CONTEXTO.md"
+      ]
+    }
+  ]
+}

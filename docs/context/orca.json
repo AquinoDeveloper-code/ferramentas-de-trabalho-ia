@@ -1,0 +1,857 @@
+{
+  "$schema": "./orca.schema.json",
+  "schema_version": 1,
+  "consolidated_on": "2026-12-11",
+  "purpose": "Contexto público de continuidade para Orca; não comprova ingestão ou integração.",
+  "language": "pt-BR",
+  "repository": "https://github.com/AquinoDeveloper-code/ferramentas-de-trabalho-ia",
+  "reading_order": [
+    "ORCA.md",
+    "docs/context/ESTADO_ATUAL.md",
+    "docs/context/CONTEXTO.md",
+    "docs/adr/README.md",
+    "AGENTS.md"
+  ],
+  "authority": {
+    "current_state": "docs/context/ESTADO_ATUAL.md",
+    "queue_snapshot": "docs/processing-queue/estado.json",
+    "snapshot_generated_at": "2026-12-11T09:05:51.974993+00:00",
+    "operational_database": "private_cloud_sqlite_not_versioned",
+    "historical_docs_are_not_current_status": true
+  },
+  "queue": {
+    "total": 35,
+    "counts": {
+      "done": 29,
+      "pending": 6
+    },
+    "single_active_limit": 1,
+    "jobs": [
+      {
+        "id": 1,
+        "url": "https://www.instagram.com/reel/DgubCiEBJUt/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/001-alto-esforco.md"
+      },
+      {
+        "id": 2,
+        "url": "https://www.instagram.com/reel/DgscXLIAUWS/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/002-davinci-grade.md"
+      },
+      {
+        "id": 3,
+        "url": "https://www.instagram.com/p/DgY0sVDkbhc/",
+        "kind": "post",
+        "requested_images": [
+          6
+        ],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/003-manychat-imagem6.md"
+      },
+      {
+        "id": 4,
+        "url": "https://www.instagram.com/radaropensource/",
+        "kind": "profile",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/004-contexto-radaropensource.md"
+      },
+      {
+        "id": 5,
+        "url": "https://www.instagram.com/reel/DgsST1TOBcO/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/005-roteiro-em-niveis.md"
+      },
+      {
+        "id": 6,
+        "url": "https://www.instagram.com/p/DgdqDpZEUZY/",
+        "kind": "post",
+        "requested_images": [
+          4
+        ],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/006-claude-octopus-imagem4.md"
+      },
+      {
+        "id": 7,
+        "url": "https://www.instagram.com/p/Dgig5N6sqvu/",
+        "kind": "post",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/007-diagnostico-presenca-marca.md"
+      },
+      {
+        "id": 8,
+        "url": "https://www.instagram.com/reel/DfcxXSKFHfz/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/008-cinco-skills-claude-code.md"
+      },
+      {
+        "id": 9,
+        "url": "https://www.instagram.com/reel/Df-4HVxgegw/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/009-animacoes-texto-parcial.md"
+      },
+      {
+        "id": 10,
+        "url": "https://www.instagram.com/reel/DgvPpEdSJSY/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/010-temas-canais-sem-apresentador.md"
+      },
+      {
+        "id": 11,
+        "url": "https://www.instagram.com/reel/DgrMqlmB3QG/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/011-motion-graphics-25d-claude-parcial.md"
+      },
+      {
+        "id": 12,
+        "url": "https://www.instagram.com/reel/DfS2A9UzdZ5/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/012-estrutura-131-criativos.md"
+      },
+      {
+        "id": 13,
+        "url": "https://www.instagram.com/reel/DfGi8Y4Bh76/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/013-funil-quiz.md"
+      },
+      {
+        "id": 14,
+        "url": "https://www.instagram.com/reel/Dgcs-2zhXZX/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/014-lumreels-texto-video.md"
+      },
+      {
+        "id": 15,
+        "url": "https://www.instagram.com/reel/DgiajBBu9f6/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/015-claude-stories.md"
+      },
+      {
+        "id": 16,
+        "url": "https://www.instagram.com/reel/DfR0ihzC87I/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/016-foto-real-stories-anuncios.md"
+      },
+      {
+        "id": 17,
+        "url": "https://www.instagram.com/reel/DgxKLaohx0g/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/017-cinco-formatos-criativos.md"
+      },
+      {
+        "id": 18,
+        "url": "https://www.instagram.com/reel/DgxCk7SurVB/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/018-tres-projetos-video-ilustracao.md"
+      },
+      {
+        "id": 19,
+        "url": "https://www.instagram.com/reel/DgvjQ99h6gC/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/019-catalogo-formatos-visuais.md"
+      },
+      {
+        "id": 20,
+        "url": "https://www.instagram.com/reel/Dgw8wI-KR6w/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/020-dezoito-rotinas-claude.md"
+      },
+      {
+        "id": 21,
+        "url": "https://www.instagram.com/reel/Df5p7LcPsCa/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/021-criativo-funil-posvenda.md"
+      },
+      {
+        "id": 22,
+        "url": "https://www.instagram.com/p/DgTK2hyIxHP/",
+        "kind": "post",
+        "requested_images": [
+          4
+        ],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/022-carrossel-limite-verba-imagem4.md"
+      },
+      {
+        "id": 23,
+        "url": "https://www.instagram.com/reel/DfUdiFuDwX0/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/023-primeiros-usuarios-reclamacoes.md"
+      },
+      {
+        "id": 24,
+        "url": "https://www.instagram.com/reel/DbmOl1zhBx4/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/024-sete-prompts-claude-instagram.md"
+      },
+      {
+        "id": 25,
+        "url": "https://www.instagram.com/reel/DgqPUYGit8P/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/025-cinco-ganchos-reels.md"
+      },
+      {
+        "id": 26,
+        "url": "https://www.instagram.com/p/DgtaUBBJdSL/",
+        "kind": "post",
+        "requested_images": [
+          6
+        ],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/026-copywriting-carrossel-imagem6.md"
+      },
+      {
+        "id": 27,
+        "url": "https://www.instagram.com/reel/DgyKZAbI-nT/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/027-monid-tiktok-api.md"
+      },
+      {
+        "id": 28,
+        "url": "https://www.instagram.com/reel/DgxbHgKxHOe/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/028-minivlog-edicao-claude.md"
+      },
+      {
+        "id": 29,
+        "url": "https://www.instagram.com/reel/DgyYHuGhUDc/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/029-funil-ofertas-recompra.md"
+      },
+      {
+        "id": 30,
+        "url": "https://www.instagram.com/reel/Dgsw23lOlG4/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 31,
+        "url": "https://www.instagram.com/reel/DgxbZKtBPNX/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 32,
+        "url": "https://www.instagram.com/reel/Dgxv8SdIOPT/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 33,
+        "url": "https://www.instagram.com/reel/DgyEisVoadg/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 34,
+        "url": "https://www.instagram.com/reel/DgyZJsDNjHS/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 35,
+        "url": "https://www.instagram.com/reel/DgzW8ivPNsR/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      }
+    ]
+  },
+  "schedules": [
+    {
+      "name": "Processar fila de análises",
+      "state": "paused",
+      "evidence_date": "2026-12-10",
+      "reactivate_only_on_explicit_request": true
+    },
+    {
+      "name": "Radar open source",
+      "state": "configured_daily_collection",
+      "local_time": "06:00",
+      "timezone": "America/Sao_Paulo",
+      "last_documented_collection": "docs/processing-queue/coletas/2026-12-11.md",
+      "may_analyze_or_reserve": false
+    },
+    {
+      "name": "macOS LaunchAgent Codex CLI",
+      "state": "code_delivered_installation_unverified",
+      "interval_seconds": 600,
+      "readme": "tools/processing-queue/macos/README.md",
+      "database_independent_from_cloud": true,
+      "imports_snapshot_once": true,
+      "automatic_publication": false,
+      "reports_require_human_review": true
+    }
+  ],
+  "environments": {
+    "cloud": "Execution and private evidence available in this collaboration",
+    "github": "Versioned public code and own documentation",
+    "mac": "User reported running Mac and Obsidian connected to repo; no remote installation/sync verified",
+    "orca": "Consumer named by user; version, location, runtime and ingestion unverified",
+    "obsidian_guide": "docs/wiki/Obsidian.md"
+  },
+  "authorization": {
+    "manual_round_through_job": 29,
+    "manual_round_state": "completed",
+    "later_collection_jobs": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "later_collection_analysis_authorized_by_collector": false,
+    "schedule_reactivation_authorized": false,
+    "public_repository_updates_requested": true
+  },
+  "catalog": {
+    "historical_groups": [
+      {
+        "title": "01 - Animacao e Lemo-Opuscar",
+        "path": "docs/guias/01-animacao-e-lemo-opuscar",
+        "files": 4
+      },
+      {
+        "title": "02 - Last30Days",
+        "path": "docs/guias/02-last30days",
+        "files": 6
+      },
+      {
+        "title": "03 - MiroFish",
+        "path": "docs/guias/03-mirofish",
+        "files": 4
+      },
+      {
+        "title": "04 - Text-to-CAD",
+        "path": "docs/guias/04-text-to-cad",
+        "files": 4
+      },
+      {
+        "title": "05 - FFmpeg",
+        "path": "docs/guias/05-ffmpeg",
+        "files": 4
+      },
+      {
+        "title": "06 - Open Higgsfield",
+        "path": "docs/guias/06-open-higgsfield",
+        "files": 5
+      },
+      {
+        "title": "07 - Quatro editores",
+        "path": "docs/guias/07-quatro-editores",
+        "files": 4
+      },
+      {
+        "title": "08 - Edit IA Pro",
+        "path": "docs/guias/08-edit-ia-pro",
+        "files": 4
+      },
+      {
+        "title": "09 - Motion azul e branco",
+        "path": "docs/guias/09-motion-azul-e-branco",
+        "files": 5
+      },
+      {
+        "title": "10 - Motion promocional",
+        "path": "docs/guias/10-motion-promocional",
+        "files": 5
+      },
+      {
+        "title": "11 - Um tema quatro estilos",
+        "path": "docs/guias/11-um-tema-quatro-estilos",
+        "files": 5
+      },
+      {
+        "title": "12 - Antes e depois",
+        "path": "docs/guias/12-antes-e-depois",
+        "files": 5
+      },
+      {
+        "title": "13 - Watch analise de video",
+        "path": "docs/guias/13-watch-analise-de-video",
+        "files": 4
+      },
+      {
+        "title": "14 - Seis ferramentas de edicao",
+        "path": "docs/guias/14-seis-ferramentas-edicao",
+        "files": 4
+      },
+      {
+        "title": "15 - Comercial de notebook",
+        "path": "docs/guias/15-comercial-notebook",
+        "files": 4
+      },
+      {
+        "title": "16 - Vocabulario de motion",
+        "path": "docs/guias/16-vocabulario-motion",
+        "files": 4
+      },
+      {
+        "title": "17 - Producao semanal com agentes",
+        "path": "docs/guias/17-producao-semanal-agentes",
+        "files": 4
+      },
+      {
+        "title": "18 - FFmpeg compatibilidade",
+        "path": "docs/guias/18-ffmpeg-compatibilidade",
+        "files": 4
+      },
+      {
+        "title": "19 - Referencia para video original",
+        "path": "docs/guias/19-referencia-video-original",
+        "files": 4
+      },
+      {
+        "title": "20 - Utilitarios para Mac",
+        "path": "docs/guias/20-utilitarios-mac",
+        "files": 4
+      },
+      {
+        "title": "21 - Skills oficiais Anthropic",
+        "path": "docs/guias/21-skills-anthropic",
+        "files": 4
+      },
+      {
+        "title": "22 - Corvo API fiscal",
+        "path": "docs/guias/22-corvo-api-fiscal",
+        "files": 4
+      },
+      {
+        "title": "23 - WhatsApp Muse Claude",
+        "path": "docs/guias/23-whatsapp-muse-claude",
+        "files": 4
+      },
+      {
+        "title": "24 - Curtas threejs Remotion",
+        "path": "docs/guias/24-curtas-three-remotion",
+        "files": 4
+      },
+      {
+        "title": "25 - ZapFlow CRM WhatsApp",
+        "path": "docs/guias/25-zapflow-crm",
+        "files": 4
+      },
+      {
+        "title": "26 - Premiere giro e motion blur",
+        "path": "docs/guias/26-premiere-giro-motion-blur",
+        "files": 4
+      },
+      {
+        "title": "27 - Storyboard motion interface",
+        "path": "docs/guias/27-storyboard-motion-interface",
+        "files": 4
+      },
+      {
+        "title": "28 - OpenCut editor",
+        "path": "docs/guias/28-opencut-editor",
+        "files": 4
+      },
+      {
+        "title": "29 - Virality Predictor",
+        "path": "docs/guias/29-virality-predictor",
+        "files": 4
+      },
+      {
+        "title": "30 - OpenMotion",
+        "path": "docs/guias/30-openmotion",
+        "files": 4
+      },
+      {
+        "title": "31 - Modo Editor IA",
+        "path": "docs/guias/31-modo-editor-ia",
+        "files": 4
+      },
+      {
+        "title": "32 - Comercial conceitual acai",
+        "path": "docs/guias/32-comercial-acai",
+        "files": 4
+      },
+      {
+        "title": "33 - Planejamento sessenta Stories",
+        "path": "docs/guias/33-planejamento-stories",
+        "files": 5
+      },
+      {
+        "title": "34 - Pulso clinicas",
+        "path": "docs/guias/34-pulso-clinicas",
+        "files": 4
+      },
+      {
+        "title": "35 - Apresentadora virtual veiculos",
+        "path": "docs/guias/35-apresentadora-virtual-veiculos",
+        "files": 4
+      },
+      {
+        "title": "36 - Motion tipografico geometrico",
+        "path": "docs/guias/36-motion-tipografico-geometrico",
+        "files": 4
+      },
+      {
+        "title": "37 - Documentario animado",
+        "path": "docs/guias/37-documentario-animado",
+        "files": 4
+      },
+      {
+        "title": "38 - Nichos canal sem rosto",
+        "path": "docs/guias/38-nichos-canal-sem-rosto",
+        "files": 5
+      },
+      {
+        "title": "39 - Prompts para comercial",
+        "path": "docs/guias/39-prompts-comercial",
+        "files": 4
+      },
+      {
+        "title": "40 - MoneyPrinterTurbo",
+        "path": "docs/guias/40-moneyprinterturbo",
+        "files": 4
+      },
+      {
+        "title": "41 - Buzzy animacao original",
+        "path": "docs/guias/41-buzzy-animacao",
+        "files": 5
+      },
+      {
+        "title": "42 - Cinco repositorios agentes",
+        "path": "docs/guias/42-cinco-repos-agentes",
+        "files": 5
+      },
+      {
+        "title": "43 - Find Skills",
+        "path": "docs/guias/43-find-skills",
+        "files": 4
+      },
+      {
+        "title": "44 - Resumo e perguntas sobre video",
+        "path": "docs/guias/44-resumo-chat-video",
+        "files": 5
+      },
+      {
+        "title": "45 - Tres formatos narrativos",
+        "path": "docs/guias/45-tres-formatos-narrativos",
+        "files": 4
+      },
+      {
+        "title": "46 - Ferramentas video por etapa",
+        "path": "docs/guias/46-ferramentas-video-por-etapa",
+        "files": 5
+      },
+      {
+        "title": "47 - Outliers YouTube",
+        "path": "docs/guias/47-outliers-youtube",
+        "files": 4
+      },
+      {
+        "title": "48 - Equipe de agentes para empresa",
+        "path": "docs/guias/48-equipe-agentes-empresa",
+        "files": 5
+      },
+      {
+        "title": "49 - Influenciadora virtual Buzzy MCP",
+        "path": "docs/guias/49-influenciadora-buzzy-mcp",
+        "files": 6
+      },
+      {
+        "title": "50 - Dashboard por conversa (estudo parcial)",
+        "path": "docs/guias/50-dashboard-por-conversa",
+        "files": 6
+      },
+      {
+        "title": "51 - Story Loop original e aberturas",
+        "path": "docs/guias/51-story-loop-roteiros",
+        "files": 7
+      },
+      {
+        "title": "52 - Dez ajustes CSS e UI Polish Lab",
+        "path": "docs/guias/52-dez-ajustes-css",
+        "files": 5
+      },
+      {
+        "title": "53 - Toca do coelho editorial",
+        "path": "docs/guias/53-toca-coelho-editorial",
+        "files": 6
+      },
+      {
+        "title": "54 - Animacao Three.js e Claude",
+        "path": "docs/guias/54-threejs-animacao-claude",
+        "files": 4
+      },
+      {
+        "title": "55 - Auditoria de 42 recursos Claude",
+        "path": "docs/guias/55-auditoria-42-recursos-claude",
+        "files": 7
+      }
+    ],
+    "tools": [
+      {
+        "name": "editor-de-capas",
+        "readme": "tools/editor-de-capas/README.md",
+        "title": "Editor de capas"
+      },
+      {
+        "name": "motion-remotion",
+        "readme": "tools/motion-remotion/README.md",
+        "title": "Motion Remotion"
+      },
+      {
+        "name": "npc-memory-lab",
+        "readme": "tools/npc-memory-lab/README.md",
+        "title": "NPC Memory Lab"
+      },
+      {
+        "name": "processing-queue",
+        "readme": "tools/processing-queue/README.md",
+        "title": "Processing Queue — gestor de pedidos"
+      },
+      {
+        "name": "story-loop-original",
+        "readme": "tools/story-loop-original/README.md",
+        "title": "Story Loop — skill textual original"
+      },
+      {
+        "name": "three-tornado-lab",
+        "readme": "tools/three-tornado-lab/README.md",
+        "title": "Three Tornado Lab"
+      },
+      {
+        "name": "ui-polish-lab",
+        "readme": "tools/ui-polish-lab/README.md",
+        "title": "UI Polish Lab"
+      },
+      {
+        "name": "url-research-lab",
+        "readme": "tools/url-research-lab/README.md",
+        "title": "URL Research Lab"
+      }
+    ],
+    "wiki_index": "docs/wiki/Inicio.md",
+    "reports_index": "docs/processing-queue/FILA.md",
+    "downloads": "downloads/README.md"
+  },
+  "decisions": [
+    {
+      "id": "ADR-0001",
+      "title": "Conclusão baseada em evidência e escopo",
+      "status": "accepted",
+      "record_type": "retrospective",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0001-evidencia-e-estados.md",
+      "decision": "Não confundir alegações, mídia observada, documentação consultada, proposta e execução. Concluir somente após revisão do escopo; ausência do método privado permanece explícita.",
+      "consequences": "Permite concluir análise pública sem alegar instalação ou eficácia; mídia solicitada ausente requer parcial e impedimento.",
+      "sources": [
+        "docs/wiki/Analise-de-Video.md",
+        "docs/processing-queue/AGENTE_GESTOR.md"
+      ]
+    },
+    {
+      "id": "ADR-0002",
+      "title": "Fila durável com um único analista ativo",
+      "status": "accepted",
+      "record_type": "retrospective",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0002-fila-serial.md",
+      "decision": "Persistir e deduplicar URLs, preservar índices de carrossel e usar reserva/lease SQLite. Gestor organiza, analista separado investiga e coordenador revisa/publica.",
+      "consequences": "Evita concorrência e perda de pedidos; exige recuperação de leases e revisão real, sem corrigir o servidor Codex.",
+      "sources": [
+        "tools/processing-queue/manager.py",
+        "docs/processing-queue/EXECUCAO_CONTINUA.md"
+      ]
+    },
+    {
+      "id": "ADR-0003",
+      "title": "Pausa da agenda e autorização manual delimitada",
+      "status": "accepted",
+      "record_type": "retrospective",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0003-agenda-e-execucao-manual.md",
+      "decision": "Manter processador ChatGPT pausado após pedido de desligamento. Rodada manual concluída até29; Radar separado só coleta, criando30–35 pendentes.",
+      "consequences": "Não reativar polling nem perpetuar autorização antiga sobre itens futuros. Estado atual prevalece sobre protocolo histórico.",
+      "sources": [
+        "docs/context/ESTADO_ATUAL.md",
+        "docs/processing-queue/coletas/2026-12-11.md"
+      ]
+    },
+    {
+      "id": "ADR-0004",
+      "title": "Separar Cloud, GitHub, Obsidian e worker Mac",
+      "status": "accepted",
+      "record_type": "retrospective",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0004-cloud-mac-obsidian.md",
+      "decision": "Publicar notas Markdown; tratar clone/cofre e SQLite Mac como independentes do Cloud. LaunchAgent entregue não implica instalação. Orca recebe pacote de contexto, não integração presumida.",
+      "consequences": "Exige confirmar caminhos e sincronização no Mac; notas sincronizadas não transferem banco ou executam jobs.",
+      "sources": [
+        "docs/wiki/Obsidian.md",
+        "tools/processing-queue/macos/README.md"
+      ]
+    },
+    {
+      "id": "ADR-0005",
+      "title": "Publicação sanitizada e credenciais fora do repositório",
+      "status": "accepted",
+      "record_type": "retrospective",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0005-publicacao-e-dados.md",
+      "decision": "Publicar código e textos próprios, snapshots sanitizados e fontes. Excluir SQLite, handoffs, tokens, mídias externas, capturas pessoais e transcrições integrais.",
+      "consequences": "Evidências ficam privadas; ZIPs e links públicos não devem expor dados locais ou segredos.",
+      "sources": [
+        "SECURITY.md",
+        "NOTICE.md",
+        "scripts/package.py"
+      ]
+    },
+    {
+      "id": "ADR-0006",
+      "title": "Contexto versionado para continuidade do Orca",
+      "status": "accepted",
+      "record_type": "retrospective",
+      "recorded_on": "2026-12-11",
+      "path": "docs/adr/0006-contexto-orca.md",
+      "decision": "Adicionar ORCA.md, estado Markdown, JSON derivado do snapshot, inventário, linha do tempo e ADRs retrospectivos. Preservar documentos históricos e indicar qual estado prevalece.",
+      "consequences": "Facilita leitura pelo agente e Obsidian sem afirmar ingestão. Novas alterações exigem regeneração e validação do contexto.",
+      "sources": [
+        "ORCA.md",
+        "docs/context/CONTEXTO.md"
+      ]
+    }
+  ],
+  "timeline": "docs/context/linha-do-tempo.json",
+  "unresolved": [
+    {
+      "topic": "Serviço genérico de análise",
+      "state": "scope_unconfirmed_not_implemented",
+      "source": "docs/processing-queue/ATUALIZACAO_2026-12-10.md"
+    },
+    {
+      "topic": "claude rc",
+      "state": "meaning_unconfirmed_no_setup",
+      "source": "docs/processing-queue/ATUALIZACAO_2026-12-10.md"
+    },
+    {
+      "topic": "Mac/Cloud queue synchronization",
+      "state": "not_implemented",
+      "source": "tools/processing-queue/macos/README.md"
+    },
+    {
+      "topic": "Product validation and integrations",
+      "state": "see_specific_roadmap",
+      "source": "ROADMAP.md"
+    }
+  ],
+  "data_policy": {
+    "include": [
+      "own_reports",
+      "code",
+      "public_sources",
+      "sanitized_queue_snapshot",
+      "decisions"
+    ],
+    "exclude": [
+      "credentials",
+      "sqlite",
+      "handoff_tokens",
+      "personal_photos",
+      "third_party_media",
+      "full_private_transcripts",
+      "raw_conversation"
+    ]
+  },
+  "completion_semantics": "Reviewed public-source analysis is not installation, execution, financial audit or proof of efficacy.",
+  "verification": "Validate file links and JSON consistency; live Mac/Orca state requires direct evidence."
+}

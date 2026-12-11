@@ -1,0 +1,10 @@
+# Registro de decisões arquiteturais
+
+Registros retrospectivos da colaboração; datas indicam a consolidação, não uma aprovação contemporânea inventada. Mudanças futuras devem referenciar/superar a decisão anterior, preservando a história.
+
+- [ADR-0001 — Conclusão baseada em evidência e escopo](0001-evidencia-e-estados.md)
+- [ADR-0002 — Fila durável com um único analista ativo](0002-fila-serial.md)
+- [ADR-0003 — Pausa da agenda e autorização manual delimitada](0003-agenda-e-execucao-manual.md)
+- [ADR-0004 — Separar Cloud, GitHub, Obsidian e worker Mac](0004-cloud-mac-obsidian.md)
+- [ADR-0005 — Publicação sanitizada e credenciais fora do repositório](0005-publicacao-e-dados.md)
+- [ADR-0006 — Contexto versionado para continuidade do Orca](0006-contexto-orca.md)

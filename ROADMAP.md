@@ -26,3 +26,14 @@
 - [ ] Resolver encontros em vez de apenas registrá-los.
 - [ ] Grafo social e famílias.
 - [ ] Regras externas, migração de save e adaptadores de engine.
+
+## Continuidade e serviço
+
+- [x] Contexto público Orca em Markdown/JSON, inventário e ADRs retrospectivos.
+- [ ] Confirmar caminho e leitura pelo Orca/Obsidian no Mac.
+- [ ] Verificar instalação real do LaunchAgent e estado da fila local.
+- [ ] Definir e implementar sincronização entre fila Cloud e Mac, se solicitada.
+- [ ] Definir escopo do serviço genérico e critérios de implantação.
+- [ ] Implementar aprovação posterior de relatórios do worker Mac; hoje aguardam revisão, sem publicação automática.
+
+Veja [estado atual](docs/context/ESTADO_ATUAL.md); marcar documentação entregue não comprova instalação de serviços.

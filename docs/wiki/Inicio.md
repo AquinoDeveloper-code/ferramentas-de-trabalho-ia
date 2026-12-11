@@ -78,3 +78,7 @@ Defina mensagem, formato e estilo antes de solicitar a exportação. Teste um tr
 Não publique resultados sintéticos como validação de clientes reais, nem trate métricas de outro computador como benchmark local.
 
 [Uso no Obsidian do Mac](Obsidian.md) · [Fila e relatórios atualizados](../processing-queue/FILA.md)
+
+## Continuidade para agentes
+
+[Entrada Orca](../../ORCA.md) · [Contexto atual](../context/ESTADO_ATUAL.md) · [ADRs](../adr/README.md) · [Dados estruturados](../context/orca.json)

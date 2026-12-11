@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "date_precision": "Datas históricas não verificadas permanecem historico; datas UTC/Brasília seguem cada fonte.",
+  "events": [
+    {
+      "date": "historico",
+      "event": "Referências e MVPs",
+      "description": "Solicitações de imagens, vídeos, game, ferramentas locais e ZIPs evoluíram para catálogo público de55 grupos.",
+      "source": "README.md"
+    },
+    {
+      "date": "historico",
+      "event": "Publicação GitHub",
+      "description": "Autorização para repositório público e Markdown como wiki; credenciais fora do Git.",
+      "source": "CONTRIBUTING.md"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Fila persistente",
+      "description": "Gestor e analista separados; serialização, leases e snapshot sanitizado.",
+      "source": "docs/processing-queue/AGENTE_GESTOR.md"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Agenda periódica",
+      "description": "Processador a cada dez minutos e Radar diário separado foram configurados.",
+      "source": "CHANGELOG.md"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Pausa solicitada",
+      "description": "Usuário pediu parar consultas recorrentes; processador confirmado pausado.",
+      "source": "docs/processing-queue/ATUALIZACAO_2026-12-10.md"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Job Mac",
+      "description": "Instalador LaunchAgent e worker Codex CLI entregues; instalação Mac não confirmada.",
+      "source": "tools/processing-queue/macos/README.md"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Rodada manual autorizada",
+      "description": "Pedido para concluir todos os pendentes/bloqueados sem reativar agenda.",
+      "source": "AGENTS.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Conclusão manual",
+      "description": "29 itens analisados; antigos bloqueios9/11 resolvidos; focos22/26 conferidos.",
+      "source": "docs/processing-queue/CONCLUSAO_2026-12-11.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Obsidian informado",
+      "description": "Usuário informou cofre conectado ao repo; acesso/sync não verificados.",
+      "source": "docs/wiki/Obsidian.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Radar coleta",
+      "description": "Seis recém-descobertos30–35 adicionados sem análise; cobertura parcial do feed.",
+      "source": "docs/processing-queue/coletas/2026-12-11.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Consolidação Orca",
+      "description": "Pedido de atualizar ADRs, decisões, Markdown e JSON para continuidade.",
+      "source": "ORCA.md"
+    }
+  ]
+}
