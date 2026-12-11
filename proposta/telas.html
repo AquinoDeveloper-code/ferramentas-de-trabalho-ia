@@ -330,7 +330,8 @@
 </section>
 </main>
 <script>
-const REPO='/Users/lucasaquino/Documents/Lucas/ferramentas-de-trabalho-ia';
+// Pasta do repositório: deduzida quando a página é aberta como arquivo; pelo servidor, ajuste à sua máquina.
+const REPO=location.protocol==='file:'?decodeURIComponent(location.pathname.replace(/\/proposta\/[^/]*$/,'')):'caminho/para/ferramentas-de-trabalho-ia';
 const $=(id)=>document.getElementById(id);
 const secs=[...document.querySelectorAll('section[data-d]')];
 const idx=$('idx');
