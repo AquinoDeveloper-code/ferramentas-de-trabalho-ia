@@ -24,3 +24,6 @@ handoffs/
 *.sqlite3
 *.sqlite3-wal
 *.sqlite3-shm
+
+# Skill instagram-pagguro: estado de publicação é de cada máquina
+tools/instagram-pagguro/estado.json
