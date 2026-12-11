@@ -12,7 +12,7 @@ tags: [guia, guia/motion]
 
 - **Área:** Motion, em [[Guias]]
 - **Ferramenta:** [[Motion Remotion]]
-- **Usado em:** [[L3-01 Orgânico não é de graça]]
+- **Usado em:** [[L3-01 Orgânico não é de graça]] · [[L5-04 Sua próxima pauta já foi perguntada por alguém]]
 - **Arquivos:** [[docs/guias/09-motion-azul-e-branco/GUIA.txt|GUIA.txt]] · [[docs/guias/09-motion-azul-e-branco/Guia_Motion_Azul_Branco.pdf|Guia_Motion_Azul_Branco.pdf]] · [[docs/guias/09-motion-azul-e-branco/PROMPT.txt|PROMPT.txt]] · [[docs/guias/09-motion-azul-e-branco/estilo_sugerido.json|estilo_sugerido.json]]
 
 ## Conteúdo

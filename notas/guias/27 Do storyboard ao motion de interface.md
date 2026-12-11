@@ -12,7 +12,7 @@ tags: [guia, guia/motion]
 
 - **Área:** Motion, em [[Guias]]
 - **Ferramenta:** [[Motion Remotion]]
-- **Usado em:** [[L3-04 Comunidade em 4 gestos]]
+- **Usado em:** [[L3-04 Comunidade em 4 gestos]] · [[L5-02 Stories em três telas, uma ideia só]]
 - **Arquivos:** [[docs/guias/27-storyboard-motion-interface/GUIA.txt|GUIA.txt]] · [[docs/guias/27-storyboard-motion-interface/Guia_Storyboard_Motion_Interface.pdf|Guia_Storyboard_Motion_Interface.pdf]] · [[docs/guias/27-storyboard-motion-interface/PROMPT.txt|PROMPT.txt]]
 
 ## Conteúdo

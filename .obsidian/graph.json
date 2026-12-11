@@ -48,6 +48,13 @@
         "a": 1,
         "rgb": 16735354
       }
+    },
+    {
+      "query": "path:notas/referencias",
+      "color": {
+        "a": 1,
+        "rgb": 2282478
+      }
     }
   ],
   "collapse-display": true,

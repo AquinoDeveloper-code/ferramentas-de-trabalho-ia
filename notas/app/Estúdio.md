@@ -39,3 +39,4 @@ App único de pedidos: você envia um vídeo de referência ou um link, escreve 
 - Pendências do app: [[Roadmap e backlog]].
 - Render: [[Render com o Chrome instalado]]. Senha e dados fora do Git: [[Segredos e runtime fora do Git]].
 - O [[Portal]] sobe junto.
+- A [[Central]] é a interface em uso hoje e tem executor próprio.

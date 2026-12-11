@@ -7,6 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { executar, parar, execucao, conferirSenha, SAIDAS } from './executor.mjs';
+import { prospectar, pararProspeccao, prospeccao } from './prospector.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(AQUI, '..', '..');
@@ -137,8 +138,12 @@ http.createServer(async (req, res) => {
       if (!raiz) return json(res, 404, { erro: 'Não encontrado' });
       const arq = path.resolve(raiz, resto.map(decodeURIComponent).join('/'));
       if (!arq.startsWith(raiz + path.sep) || !/\.(mp4|png)$/.test(arq)) return json(res, 404, { erro: 'Não encontrado' });
+      // ?baixar=nome.mp4 faz o navegador salvar o arquivo em vez de abrir.
+      const baixar = url.searchParams.get('baixar');
+      if (baixar !== null) res.setHeader('content-disposition', `attachment; filename="${/^[\w.-]+\.(mp4|png)$/.test(baixar) ? baixar : path.basename(arq)}"`);
       return servirArquivo(req, res, arq, arq.endsWith('.png') ? 'image/png' : 'video/mp4');
     }
+    // A rota /prospeccao.csv foi removida em 11/12/2026 a pedido do Lucas: entregava os leads sem senha.
     if ((req.method === 'GET' || req.method === 'HEAD') && rota.startsWith('/pacotes/')) {
       const nome = path.basename(rota);
       if (!/^[\w.-]+\.zip$/.test(nome)) return json(res, 404, { erro: 'Não encontrado' });
@@ -146,7 +151,7 @@ http.createServer(async (req, res) => {
       return servirArquivo(req, res, path.join(PACOTES, nome), 'application/zip');
     }
     if (req.method === 'GET' && rota === '/api/estado')
-      return json(res, 200, { videos: videos(), pacotes: pacotes(), guias: guias(), pedidos: ler('pedidos.json', []), feedback: ler('feedback.json', {}), execucao: execucao() });
+      return json(res, 200, { videos: videos(), pacotes: pacotes(), guias: guias(), pedidos: ler('pedidos.json', []), feedback: ler('feedback.json', {}), execucao: execucao(), prospeccao: { configurada: prospeccao().configurada } });
     // Executar e parar pedem a senha em toda chamada: não há sessão nem cookie.
     if (req.method === 'POST' && (rota === '/api/executar' || rota === '/api/parar')) {
       const b = await corpo(req);
@@ -157,6 +162,17 @@ http.createServer(async (req, res) => {
       if (!p) return json(res, 404, { erro: 'Pedido não encontrado.' });
       const erro = executar(p, (campos) => mudarPedido(p.id, campos));
       return erro ? json(res, 409, { erro }) : json(res, 200, { ok: true });
+    }
+    // Prospecção: o link dispara um agente que usa o Chrome deste Mac e escreve na planilha; por isso pede a senha.
+    // A fila tem nome e resumo de leads, então até para ver é preciso a senha (a Central pode estar atrás de um tunnel).
+    if (req.method === 'POST' && ['/api/prospectar', '/api/prospectar/parar', '/api/prospectar/estado'].includes(rota)) {
+      const b = await corpo(req);
+      const negado = conferirSenha(ipDe(req), b.senha);
+      if (negado) return json(res, 401, { erro: negado });
+      if (rota === '/api/prospectar/estado') return json(res, 200, { prospeccao: prospeccao() });
+      if (rota === '/api/prospectar/parar') { const erro = pararProspeccao(txt(b.id, 40)); return erro ? json(res, 409, { erro }) : json(res, 200, { prospeccao: prospeccao() }); }
+      const r = prospectar(txt(b.link, 400));
+      return r.erro ? json(res, 400, { erro: r.erro }) : json(res, 200, { prospeccao: prospeccao() });
     }
     if (req.method === 'POST' && (rota === '/api/pedidos' || rota === '/api/feedback')) {
       if (!podeEscrever()) return json(res, 429, { erro: 'Muitos envios. Espere um minuto.' });

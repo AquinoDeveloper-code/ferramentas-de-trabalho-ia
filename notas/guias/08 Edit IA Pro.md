@@ -11,6 +11,7 @@ tags: [guia, guia/edicao]
 > Pacote comercial de edição para usar com IA. Exige: Compra; sem repositório público verificável.
 
 - **Área:** Edição de gravações, em [[Guias]]
+- **Usado em:** [[C-01 Corte de 30 s da nutricionista]]
 - **Arquivos:** [[docs/guias/08-edit-ia-pro/GUIA.txt|GUIA.txt]] · [[docs/guias/08-edit-ia-pro/Guia_Edit_IA_Pro.pdf|Guia_Edit_IA_Pro.pdf]] · [[docs/guias/08-edit-ia-pro/PROMPTS.txt|PROMPTS.txt]]
 
 ## Conteúdo

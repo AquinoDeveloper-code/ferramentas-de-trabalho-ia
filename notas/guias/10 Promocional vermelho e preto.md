@@ -12,7 +12,7 @@ tags: [guia, guia/motion]
 
 - **Área:** Motion, em [[Guias]]
 - **Ferramenta:** [[Motion Remotion]]
-- **Usado em:** [[L3-02 Seu perfil é uma vitrine]]
+- **Usado em:** [[L3-02 Seu perfil é uma vitrine]] · [[L4-01 A conta das horas]] · [[L4-02 Crescer sem inchar o time]] · [[L4-03 O agente na rotina]] · [[L4-04 Prova e como contratar]] · [[L5-01 Teste a abertura antes de postar]]
 - **Arquivos:** [[docs/guias/10-motion-promocional/GUIA.txt|GUIA.txt]] · [[docs/guias/10-motion-promocional/Guia_Motion_Promocional.pdf|Guia_Motion_Promocional.pdf]] · [[docs/guias/10-motion-promocional/PROMPT.txt|PROMPT.txt]] · [[docs/guias/10-motion-promocional/estilo_sugerido.json|estilo_sugerido.json]]
 
 ## Conteúdo

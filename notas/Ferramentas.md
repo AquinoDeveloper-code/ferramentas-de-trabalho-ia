@@ -2,7 +2,7 @@
 tipo: indice
 area: ferramentas
 tags: [indice, area/ferramentas]
-atualizado: 2026-12-07
+atualizado: 2026-12-11
 ---
 # Ferramentas e engines
 
@@ -15,10 +15,22 @@ Voltar para [[Home]]. Guias relacionados em [[Guias]].
 | [[Motion Remotion]] | `tools/motion-remotion` | Vídeo vertical por código, renderizado em MP4 |
 | [[Editor de capas]] | `tools/editor-de-capas` | Capa com foto, texto e profundidade, exporta PNG |
 | [[NPC Memory Lab]] | `tools/npc-memory-lab` | Simular memória e relações de NPCs |
+| [[Instagram Pagguro]] | `tools/instagram-pagguro` | Skill do Claude: agenda, publicação e Insights do @paggurotech |
+| [[Site do vault]] | `tools/vault-site` | Publica este vault na web, só leitura e com senha, pelo Firebase Hosting |
+
+## Técnicas reutilizáveis
+
+| Técnica | Onde está | Para quê |
+|---|---|---|
+| [[Tipografia cinética]] | `tools/motion-remotion/src/pagguro/cinetico.jsx` | Vídeo só de texto, uma ideia por batida, no pulso da trilha |
+
+## Edição de gravação
+
+Corte de vídeo gravado é feito com FFmpeg e faster-whisper, sem ferramenta própria no repositório. O passo a passo usado está em [[C-01 Corte de 30 s da nutricionista]].
 
 ## Engines do Estúdio
 
-O [[Estúdio]] deixa escolher a engine do pedido: Motion com Remotion, capa ou imagem, edição com FFmpeg, roteiro pelos guias, código do repo, ou Automático.
+O [[Estúdio]] deixa escolher a engine do pedido: Motion com Remotion, capa ou imagem, edição com FFmpeg, roteiro pelos guias, código do repo, ou Automático. A [[Central]] executa só vídeo animado e capa, pelo [[Motion Remotion]].
 
 ## Engines e projetos externos citados nos guias
 

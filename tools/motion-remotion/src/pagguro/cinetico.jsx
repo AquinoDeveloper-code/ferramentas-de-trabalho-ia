@@ -4,6 +4,7 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {ci, ease, pop, Grao} from '../marketing/comum';
 import {C, T, B, Logo, milhar} from './comum';
+import {cenaNoite, cenaChat} from './clinica';
 
 const P = 12; // um pulso da trilha (0,4 s)
 const TEMAS = {
@@ -96,7 +97,7 @@ const Batida = ({b, f, i}) => {
       <Fundo f={f} tema={b.tema ?? 'escuro'} i={i} />
       {b.obj === 'cartoes' && <AbsoluteFill style={{opacity: .9 - sai}}><Cartoes f={f} t={t} /></AbsoluteFill>}
       {b.obj === 'anel' && <Anel f={f} t={t} />}
-      {b.cta ? <Chamada f={f} /> : (
+      {b.cena ? <AbsoluteFill style={{opacity: 1 - sai}}>{b.cena(f)}</AbsoluteFill> : b.cta ? <Chamada f={f} /> : (
         <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', paddingBottom: 200, textAlign: 'center', opacity: 1 - sai, filter: sai > 0 ? `blur(${sai * 14}px)` : 'none',
           transform: `perspective(1400px) rotateY(${dir * (1 - e) * 22}deg) rotateZ(${dir * (b.giro ?? 1.5)}deg) scale(${1 + f / b.d * .05 + sai * .35})`}}>
           {b.obj === 'marca' && <Marca f={f} />}
@@ -164,11 +165,92 @@ const prova = [
   cta,
 ];
 
+/* 4. Repita o que funcionou: dica de conteúdo (mesma mensagem, outra versão) */
+const repetir = [
+  {d: 4 * P, obj: 'cartoes', linhas: [['Um post', 'p'], ['foi bem?', 'g']]},
+  {d: 3 * P, tema: 'frio', linhas: [['E você já foi', 'p'], ['atrás de', 'm']]},
+  {d: 3 * P, tema: 'frio', vidro: true, linhas: [['outro', 'p'], ['assunto.', 'g']]},
+  {d: 3 * P, tema: 'claro', linhas: [['Volta lá.', 'g']]},
+  {d: 4 * P, linhas: [['Ele mostrou', 'p'], ['o que o seu público', 'p'], ['quer ouvir.', 'g', 150]], passo: 7},
+  {d: 4 * P, tema: 'claro', linhas: [['Mesma mensagem,', 'm', 96], ['outra versão.', 'g', 124]]},
+  {d: 9 * P, lista: ['Outra abertura.', 'Outro exemplo.', 'Outro formato.'], check: true, passo: 2 * P, size: 80},
+  {d: 4 * P, obj: 'anel', linhas: [['Mude', 'p'], ['uma coisa', 'm'], ['por vez.', 'g']]},
+  {d: 4 * P, tema: 'claro', linhas: [['Compare com', 'p'], ['a sua média.', 'g', 130]]},
+  {d: 4 * P, tema: 'frio', linhas: [['Não garante', 'p'], ['resultado.', 'm']]},
+  {d: 4 * P, vidro: true, linhas: [['Mostra', 'p'], ['o caminho.', 'g', 150]]},
+  cta,
+];
+
+/* 5. A IA indicou a sua empresa? Dica de presença digital (teste e o básico que está no controle da empresa) */
+const ia = [
+  {d: 4 * P, obj: 'cartoes', linhas: [['Seu cliente', 'p'], ['perguntou', 'p'], ['à IA.', 'g']]},
+  {d: 3 * P, tema: 'frio', linhas: [['Ela indicou', 'p'], ['algumas empresas.', 'm', 92]]},
+  {d: 4 * P, tema: 'frio', vidro: true, linhas: [['A sua', 'p'], ['estava lá?', 'g', 150]]},
+  {d: 3 * P, tema: 'claro', linhas: [['Faça', 'p'], ['o teste.', 'g']]},
+  {d: 5 * P, linhas: [['Pergunte por', 'p'], ['empresas do seu ramo', 'm', 84], ['na sua cidade.', 'm', 84]], passo: 8},
+  {d: 4 * P, tema: 'claro', linhas: [['Não apareceu?', 'm', 110], ['Comece pelo básico.', 'p']]},
+  {d: 11 * P, lista: ['Dados iguais em todo lugar.', 'Site que responde perguntas.', 'Avaliações de clientes reais.', 'Citações fora do seu site.'], check: true, passo: 2 * P, size: 58},
+  {d: 4 * P, tema: 'frio', obj: 'anel', linhas: [['Ninguém controla', 'p'], ['a resposta', 'm'], ['da IA.', 'm']]},
+  {d: 4 * P, vidro: true, linhas: [['Mas dá para', 'p'], ['facilitar.', 'g', 150]]},
+  cta,
+];
+
+/* 6. Hub agentes de IA: o agente como funcionário novo (função, chaves, experiência, conferência) */
+const agenteNovo = [
+  {d: 4 * P, obj: 'cartoes', linhas: [['Um agente de IA', 'p'], ['vai entrar', 'm'], ['na sua empresa.', 'm', 92]]},
+  {d: 3 * P, tema: 'frio', linhas: [['Você daria', 'p'], ['todas as chaves', 'm', 96]]},
+  {d: 4 * P, tema: 'frio', vidro: true, linhas: [['no primeiro', 'p'], ['dia?', 'g']]},
+  {d: 4 * P, tema: 'claro', linhas: [['Trate como', 'p'], ['funcionário', 'g', 132], ['novo.', 'g', 132]]},
+  {d: 11 * P, lista: ['Uma função clara.', 'Só as chaves necessárias.', 'Período de experiência.', 'Alguém que confere.'], check: true, passo: 2 * P, size: 62},
+  {d: 4 * P, obj: 'anel', linhas: [['Quem executa', 'p'], ['precisa de', 'm'], ['limite.', 'g']]},
+  {d: 4 * P, tema: 'claro', linhas: [['E quem delega', 'p'], ['continua', 'm'], ['responsável.', 'g', 124]]},
+  cta,
+];
+
+/* 7. Hub agentes de IA: o que delegar primeiro (o repetitivo), com a decisão na mão do dono */
+const delegar = [
+  {d: 4 * P, obj: 'cartoes', linhas: [['Agente de IA', 'p'], ['não é para', 'm'], ['tudo.', 'g']]},
+  {d: 3 * P, tema: 'claro', linhas: [['Comece pelo', 'p'], ['repetitivo.', 'g', 140]]},
+  {d: 11 * P, lista: ['Responder a mesma dúvida.', 'Marcar e remarcar horário.', 'Lembrar o cliente.', 'Passar dados entre sistemas.'], check: true, passo: 2 * P, size: 54},
+  {d: 4 * P, tema: 'frio', linhas: [['O que pede', 'p'], ['julgamento', 'g', 140]]},
+  {d: 4 * P, tema: 'frio', vidro: true, linhas: [['fica com', 'p'], ['gente.', 'g']]},
+  {d: 4 * P, tema: 'claro', linhas: [['A rotina', 'p'], ['vai para o agente.', 'm', 92]]},
+  {d: 4 * P, obj: 'anel', linhas: [['A decisão', 'p'], ['continua', 'm'], ['com você.', 'g', 150]]},
+  cta,
+];
+
+/* 8. Hub clínicas: mensagens sem resposta depois do expediente → agente de atendimento que responde e marca (cenas em clinica.jsx) */
+const clinica = [
+  {d: 18 * P, tema: 'frio', cena: cenaNoite},
+  {d: 4 * P, tema: 'frio', linhas: [['Sem resposta,', 'p'], ['a paciente', 'm'], ['foi embora.', 'g', 140]]},
+  {d: 3 * P, tema: 'claro', linhas: [['E se alguém', 'p'], ['respondesse', 'm'], ['na hora?', 'g']]},
+  {d: 18 * P, cena: cenaChat},
+  {d: 4 * P, tema: 'claro', linhas: [['A avaliação', 'p'], ['continua com', 'm'], ['a sua equipe.', 'g', 118]]},
+  cta,
+];
+
+/* 9. Hub clínicas: cinco pedidos para um assistente de IA ajudar no conteúdo da clínica (os textos completos estão no carrossel 26) */
+const pauta = [
+  {d: 4 * P, obj: 'cartoes', linhas: [['Sua clínica', 'p'], ['sem pauta', 'm'], ['de novo?', 'g']]},
+  {d: 3 * P, tema: 'frio', linhas: [['A IA ajuda', 'p'], ['a começar.', 'm']]},
+  {d: 3 * P, tema: 'claro', linhas: [['Cinco pedidos', 'p'], ['para copiar.', 'g', 130]]},
+  {d: 13 * P, lista: ['Ideias da semana.', 'Dúvida vira roteiro.', 'Legenda sem exagero.', 'Procedimento explicado.', 'Revisão final.'], check: true, passo: 2 * P, size: 58},
+  {d: 4 * P, obj: 'anel', linhas: [['A IA', 'p'], ['rascunha.', 'g']]},
+  {d: 4 * P, tema: 'claro', linhas: [['Quem assina', 'p'], ['é você.', 'g']]},
+  cta,
+];
+
 const total = (bs) => bs.reduce((s, b) => s + b.d, 0);
 export const cineticos = [
   {id: 'Pagguro-cinetico-rotina', arquivo: '08-cinetico-rotina', batidas: rotina},
   {id: 'Pagguro-cinetico-crescer', arquivo: '09-cinetico-crescer-sem-inchar', batidas: crescer},
   {id: 'Pagguro-cinetico-prova', arquivo: '10-cinetico-prova', batidas: prova},
+  {id: 'Pagguro-cinetico-repetir', arquivo: '15-cinetico-repita-o-que-funcionou', batidas: repetir},
+  {id: 'Pagguro-cinetico-ia', arquivo: '17-cinetico-a-ia-indicou-a-sua-empresa', batidas: ia},
+  {id: 'Pagguro-cinetico-agente-novo', arquivo: '19-cinetico-agente-de-ia-funcionario-novo', batidas: agenteNovo},
+  {id: 'Pagguro-cinetico-delegar', arquivo: '20-cinetico-o-que-delegar-ao-agente', batidas: delegar},
+  {id: 'Pagguro-cinetico-clinica', arquivo: '23-cinetico-a-clinica-fechou-as-mensagens-nao', batidas: clinica},
+  {id: 'Pagguro-cinetico-pauta', arquivo: '25-cinetico-clinica-sem-pauta', batidas: pauta},
 ].map((p) => ({...p, frames: total(p.batidas)}));
 
 export const Cinetico = ({f, batidas}) => {

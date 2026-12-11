@@ -11,6 +11,7 @@ tags: [guia, guia/producao]
 > Calendário de Stories com rascunhos originais em CSV. Exige: Revisão humana antes de publicar.
 
 - **Área:** Produção com aprovação, em [[Guias]]
+- **Usado em:** [[L5-02 Stories em três telas, uma ideia só]]
 - **Arquivos:** [[docs/guias/33-planejamento-stories/CALENDARIO_60_STORIES.csv|CALENDARIO_60_STORIES.csv]] · [[docs/guias/33-planejamento-stories/GUIA.txt|GUIA.txt]] · [[docs/guias/33-planejamento-stories/Guia_Planejamento_Stories.pdf|Guia_Planejamento_Stories.pdf]] · [[docs/guias/33-planejamento-stories/PROMPT.txt|PROMPT.txt]]
 
 ## Conteúdo
