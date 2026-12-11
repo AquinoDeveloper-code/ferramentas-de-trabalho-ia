@@ -24,6 +24,7 @@ Voltar para [[Home]]. A arquitetura descrita pelo próprio repositório está em
 | 2026-12-08 | [[Senha a cada execução na Central]] |
 | 2026-12-08 | [[Vault completo na branch em uso]] |
 | 2026-12-09 | [[Leads só na planilha do usuário]] |
+| 2026-12-11 | [[Auditoria de ponta a ponta]] |
 | 2026-12-10 | [[Site do vault cifrado no navegador]] |
 
 ## Mapa de branches (08/12/2026, nada enviado ao GitHub)
