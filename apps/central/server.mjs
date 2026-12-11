@@ -7,7 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import { executar, parar, execucao, conferirSenha, SAIDAS } from './executor.mjs';
-import { prospectar, pararProspeccao, prospeccao } from './prospector.mjs';
+import { prospectar, pararProspeccao, prospeccao, limparHistorico } from './prospector.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(AQUI, '..', '..');
@@ -165,11 +165,12 @@ http.createServer(async (req, res) => {
     }
     // Prospecção: o link dispara um agente que usa o Chrome deste Mac e escreve na planilha; por isso pede a senha.
     // A fila tem nome e resumo de leads, então até para ver é preciso a senha (a Central pode estar atrás de um tunnel).
-    if (req.method === 'POST' && ['/api/prospectar', '/api/prospectar/parar', '/api/prospectar/estado'].includes(rota)) {
+    if (req.method === 'POST' && ['/api/prospectar', '/api/prospectar/parar', '/api/prospectar/estado', '/api/prospectar/limpar'].includes(rota)) {
       const b = await corpo(req);
       const negado = conferirSenha(ipDe(req), b.senha);
       if (negado) return json(res, 401, { erro: negado });
-      if (rota === '/api/prospectar/estado') return json(res, 200, { prospeccao: prospeccao() });
+      if (rota === '/api/prospectar/limpar') limparHistorico();
+      if (rota === '/api/prospectar/estado' || rota === '/api/prospectar/limpar') return json(res, 200, { prospeccao: prospeccao() });
       if (rota === '/api/prospectar/parar') { const erro = pararProspeccao(txt(b.id, 40)); return erro ? json(res, 409, { erro }) : json(res, 200, { prospeccao: prospeccao() }); }
       const r = prospectar(txt(b.link, 400));
       return r.erro ? json(res, 400, { erro: r.erro }) : json(res, 200, { prospeccao: prospeccao() });

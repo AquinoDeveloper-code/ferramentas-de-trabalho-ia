@@ -1,7 +1,8 @@
 // Prospector da Central: recebe o link de um perfil ou site e dispara um agente (Claude Code deste Mac, com o Chrome)
 // que lê os dados públicos do lead e cadastra a linha na planilha de prospecção.
-// Regra do usuário: lead só vai para a planilha. Por isso nada daqui é gravado em disco: a fila, o andamento e o
-// resultado ficam só na memória e somem quando o servidor reinicia.
+// Regra do usuário: lead só vai para a planilha. O histórico em dados/prospeccao.json (fora do Git) guarda apenas o
+// necessário para saber o que aconteceu com cada disparo: link, horários, situação, linha da planilha, nome, prioridade
+// e o aviso ou erro. Dor, mensagem, contatos e o andamento do agente ficam só na memória.
 // Planilha: variável PLANILHA_URL ou apps/central/.planilha (uma linha com o link, fora do Git).
 // Navegador: se houver mais de um Chrome ligado à conta, o agente usa o de PROSPEC_NAVEGADOR ou apps/central/.navegador
 // (o deviceId que a extensão Claude in Chrome mostra), e nunca um que não esteja neste computador.
@@ -77,9 +78,25 @@ Termine com um único bloco JSON, sem texto depois dele:
 Se o perfil não abrir, for privado, pedir login ou não for uma empresa, não escreva nada na planilha e responda com "ok": false e o motivo em "aviso".`;
 }
 
+const HIST = path.join(AQUI, 'dados', 'prospeccao.json');
+const MAX_HIST = 300;
 const fila = [];   // { id, link, quando, estado, etapa, linhas, inicio, fim, resultado, erro, proc, parada }
+function salvar() {
+  const itens = fila.map((i) => ({ id: i.id, link: i.link, quando: i.quando, estado: i.estado, inicio: i.inicio, fim: i.fim, erro: i.erro,
+    resultado: i.resultado && { ok: i.resultado.ok, empresa: i.resultado.empresa, linha: i.resultado.linha, prioridade: i.resultado.prioridade, nota: i.resultado.nota, aviso: i.resultado.aviso } }));
+  try { fs.mkdirSync(path.dirname(HIST), { recursive: true }); fs.writeFileSync(HIST + '.tmp', JSON.stringify(itens, null, 1), { mode: 0o600 }); fs.renameSync(HIST + '.tmp', HIST); } catch {}
+}
+// Ao iniciar: recarrega o histórico; o que estava na fila ou rodando quando o servidor caiu fica como interrompido.
+try {
+  for (const i of JSON.parse(fs.readFileSync(HIST, 'utf8'))) {
+    if (['na fila', 'rodando'].includes(i.estado)) { i.erro = i.estado === 'rodando' ? 'A Central reiniciou durante o trabalho. Confira na planilha se a linha ficou completa.' : 'A Central reiniciou antes de este link rodar.'; i.estado = 'interrompido'; i.fim = i.fim || new Date().toISOString(); }
+    fila.push({ ...i, etapa: null, linhas: [] });
+  }
+  salvar();
+} catch {}
 let rodando = null;
 const publico = (i) => ({ id: i.id, link: i.link, quando: i.quando, estado: i.estado, etapa: i.etapa, inicio: i.inicio, fim: i.fim, resultado: i.resultado, erro: i.erro, log: i.linhas.slice(-12) });
+export function limparHistorico() { for (let n = fila.length - 1; n >= 0; n--) if (!['na fila', 'rodando'].includes(fila[n].estado)) fila.splice(n, 1); salvar(); }
 export const prospeccao = () => ({ configurada: !!planilha(), itens: fila.map(publico) });
 
 function registrar(i, linha) { i.linhas.push(linha); if (i.linhas.length > 200) i.linhas.shift(); }
@@ -116,14 +133,14 @@ function proximo() {
   if (rodando) return;
   const i = fila.findLast((x) => x.estado === 'na fila'); // a fila mostra o mais novo em cima; roda do mais antigo para o mais novo
   if (!i) return;
-  rodando = i; i.estado = 'rodando'; i.etapa = 'Abrindo o Chrome'; i.inicio = new Date().toISOString();
+  rodando = i; i.estado = 'rodando'; i.etapa = 'Abrindo o Chrome'; i.inicio = new Date().toISOString(); salvar();
   const encerrar = (estado, erro) => {
     if (rodando !== i) return;
     i.resultado = resultadoDe(i.texto);
     if (estado === 'concluído' && !i.resultado) { estado = 'falhou'; erro = 'O agente terminou sem dizer o que fez. Confira a planilha antes de tentar de novo.'; }
     if (estado === 'concluído' && !i.resultado.ok) estado = 'não cadastrado';
     i.estado = estado; i.erro = i.erro || erro || null; i.fim = new Date().toISOString(); i.etapa = null; i.proc = null;
-    rodando = null; proximo();
+    rodando = null; salvar(); proximo();
   };
   const hoje = new Date().toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' });
   const args = ['-p', montarPrompt(i.link, hoje), '--chrome', '--output-format', 'stream-json', '--verbose', '--allowedTools', ...PERMITIDO, '--disallowedTools', ...NEGADO];
@@ -153,18 +170,18 @@ export function prospectar(linkBruto) {
   const link = normalizar(String(linkBruto || '').trim());
   if (!link) return { erro: 'Cole o link de um perfil do Instagram ou de um site.' };
   const igual = fila.find((x) => x.link === link && ['na fila', 'rodando', 'concluído'].includes(x.estado));
-  if (igual) return { erro: igual.estado === 'concluído' ? 'Esse link já foi cadastrado nesta sessão.' : 'Esse link já está na fila.' };
+  if (igual) return { erro: igual.estado === 'concluído' ? `Esse link já foi cadastrado${igual.resultado?.linha ? ' (linha ' + igual.resultado.linha + ')' : ''}.` : 'Esse link já está na fila.' };
   if (fila.filter((x) => x.estado === 'na fila').length >= MAX_FILA) return { erro: 'Fila cheia. Espere terminar alguns.' };
   const item = { id: Date.now().toString(36) + Math.random().toString(16).slice(2, 6), link, quando: new Date().toISOString(), estado: 'na fila', etapa: null, linhas: [], inicio: null, fim: null, resultado: null, erro: null };
-  fila.unshift(item); if (fila.length > 60) fila.pop();
-  proximo();
+  fila.unshift(item); if (fila.length > MAX_HIST) fila.pop();
+  salvar(); proximo();
   return { item: publico(item) };
 }
 
 export function pararProspeccao(id) {
   const i = fila.find((x) => x.id === id);
   if (!i) return 'Não encontrado.';
-  if (i.estado === 'na fila') { i.estado = 'interrompido'; i.erro = 'tirado da fila'; return null; }
+  if (i.estado === 'na fila') { i.estado = 'interrompido'; i.erro = 'tirado da fila'; i.fim = new Date().toISOString(); salvar(); return null; }
   if (i !== rodando) return 'Esse já terminou.';
   i.parada = 'interrompido pelo usuário'; i.proc?.kill('SIGTERM');
   return null;

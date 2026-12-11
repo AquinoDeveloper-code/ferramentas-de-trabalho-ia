@@ -73,7 +73,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--painel);border:1
 .cartao .linha>:disabled{opacity:.45}
 .cartao .linha>*{flex:1;text-align:center;border-radius:10px;padding:9px;font-size:14px;font-weight:600;background:var(--painel2);border:1px solid var(--linha);color:var(--texto);text-decoration:none}
 .selo{display:inline-block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;border-radius:6px;padding:2px 7px;background:var(--painel2);color:var(--fraco);margin-right:6px}
-.selo.fila{background:#3a2c12;color:var(--alerta)}.selo.ok{background:var(--acento-t);color:var(--acento)}
+.selo.erro{background:#3d1a1a;color:#ff9c9c}.selo.fila{background:#3a2c12;color:var(--alerta)}.selo.ok{background:var(--acento-t);color:var(--acento)}
 
 /* Folha de opções */
 #veu{position:fixed;inset:0;background:#000a;z-index:10;display:flex;align-items:flex-end;justify-content:center}
@@ -165,7 +165,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--painel);border:1
     <p class="sub">Cole o link de um perfil do Instagram ou de um site. Um agente lê os dados públicos, qualifica o lead e cadastra a linha na planilha da Pagguro.</p>
     <label class="rotulo" for="linkLead">Link do lead (um por linha, se forem vários)</label>
     <textarea class="campo" id="linkLead" inputmode="url" placeholder="https://www.instagram.com/perfil"></textarea>
-    <div class="dupla"><button class="btn forte" id="disparar">Disparar agente</button><button class="btn" id="verFila">Ver a fila</button></div>
+    <div class="dupla"><button class="btn forte" id="disparar">Disparar agente</button><button class="btn" id="verFila">Ver o histórico</button></div>
     <p class="sub" id="notaProspec" style="margin:14px 0"></p>
     <div id="listaProspec"></div>
   </section>
@@ -467,8 +467,9 @@ function pintaPedidos() {
 let senhaProspec = '';
 function comSenha(titulo, fazer) {
   const tenta = async (senha) => {
-    try { await fazer(senha); senhaProspec = senha; }
-    catch (e) { if (/senha/i.test(e.message)) senhaProspec = ''; aviso(e.message); }
+    const antes = senhaProspec; senhaProspec = senha; // já vale durante o `fazer`, que repinta a tela
+    try { await fazer(senha); }
+    catch (e) { senhaProspec = /senha/i.test(e.message) ? '' : antes; aviso(e.message); pintaProspec(); }
   };
   if (senhaProspec) return tenta(senhaProspec);
   folha(titulo, [], '', tenta, 'Senha da Central', true);
@@ -483,28 +484,51 @@ $('disparar').onclick = () => {
     pintaProspec(); aviso(erros.length ? erros[0].split(': ').slice(1).join(': ') : links.length > 1 ? `${links.length} agentes na fila` : 'Agente disparado');
   });
 };
-$('verFila').onclick = () => { senhaProspec = ''; comSenha('Senha para ver a fila', async (senha) => { E.prospeccao = (await api('/api/prospectar/estado', { senha })).prospeccao; pintaProspec(); }); };
+$('verFila').onclick = () => { senhaProspec = ''; comSenha('Senha para ver o histórico', async (senha) => { E.prospeccao = (await api('/api/prospectar/estado', { senha })).prospeccao; pintaProspec(); }); };
+let filtroProspec = 'todos';
+const SITUACAO = { 'na fila': ['Na fila', 'fila'], rodando: ['Rodando', 'fila'], 'concluído': ['Concluído', 'ok'], 'não cadastrado': ['Não cadastrado', 'erro'], falhou: ['Erro', 'erro'], interrompido: ['Interrompido', 'erro'] };
+const duracao = (i) => { if (!i.inicio) return ''; const s = Math.round((new Date(i.fim || Date.now()) - new Date(i.inicio)) / 1000); return s < 60 ? `${s} s` : `${Math.floor(s / 60)} min ${String(s % 60).padStart(2, '0')} s`; };
 function pintaProspec() {
   const P2 = { itens: [], ...E.prospeccao };
   $('disparar').disabled = !P2.configurada;
   $('notaProspec').textContent = P2.configurada
-    ? 'O agente usa o Chrome deste Mac (com o Instagram e o claude.ai já abertos na sua conta) e roda um link por vez. Ele só lê o perfil e escreve na planilha: não segue, não curte e não envia mensagem. A lista abaixo não é gravada: some quando a Central reinicia.'
+    ? 'O agente usa o Chrome deste Mac (com o Instagram e o claude.ai já abertos na sua conta) e roda um link por vez. Ele só lê o perfil e escreve na planilha: não segue, não curte e não envia mensagem.'
     : 'Falta dizer qual é a planilha: grave o link dela em apps/central/.planilha e reinicie a Central.';
-  $('listaProspec').replaceChildren(...(P2.itens.length ? P2.itens.map((i) => {
-    const r = i.resultado; const ativo = ['na fila', 'rodando'].includes(i.estado);
+  const grupo = (i) => (['na fila', 'rodando'].includes(i.estado) ? 'andamento' : i.estado === 'concluído' ? 'ok' : 'erro');
+  const n = (g) => P2.itens.filter((i) => grupo(i) === g).length;
+  const chips = [['todos', `Todos (${P2.itens.length})`], ['andamento', `Em andamento (${n('andamento')})`], ['ok', `Concluídos (${n('ok')})`], ['erro', `Com problema (${n('erro')})`]];
+  const lista = P2.itens.filter((i) => filtroProspec === 'todos' || grupo(i) === filtroProspec);
+  const limpar = el('button', { className: 'chip', textContent: 'Limpar histórico' });
+  limpar.onclick = () => { if (confirm('Apagar o histórico de disparos? As linhas da planilha não são alteradas.')) comSenha('Senha para limpar', async (senha) => { E.prospeccao = (await api('/api/prospectar/limpar', { senha })).prospeccao; pintaProspec(); }); };
+  const cabeca = [el('h2', { textContent: 'Histórico', style: 'font-size:18px;margin:22px 0 10px' }),
+    senhaProspec ? el('div', { className: 'chips' }, chips.map(([v, r]) => { const b = el('button', { className: 'chip', textContent: r }); b.setAttribute('aria-pressed', v === filtroProspec); b.onclick = () => { filtroProspec = v; pintaProspec(); }; return b; }), P2.itens.length ? limpar : null) : null].filter(Boolean);
+  if (!senhaProspec) {
+    const ver = el('button', { className: 'btn', textContent: 'Ver o histórico' }); ver.onclick = () => $('verFila').click();
+    return $('listaProspec').replaceChildren(...cabeca, el('p', { className: 'sub', textContent: 'O histórico mostra, para cada link enviado, se concluiu, em que linha da planilha ficou ou qual foi o erro. Ele tem nomes de leads, então pede a senha.' }), ver);
+  }
+  $('listaProspec').replaceChildren(...cabeca, ...(lista.length ? lista.map((i) => {
+    const r = i.resultado; const ativo = ['na fila', 'rodando'].includes(i.estado); const [rotulo, classe] = SITUACAO[i.estado] || [i.estado, ''];
     const linha = el('div', { className: 'linha' });
     if (ativo) { const b = el('button', { textContent: i.estado === 'rodando' ? 'Parar' : 'Tirar da fila' }); b.onclick = () => comSenha('Senha para parar', async (senha) => { E.prospeccao = (await api('/api/prospectar/parar', { id: i.id, senha })).prospeccao; pintaProspec(); }); linha.append(b); }
     else if (i.estado !== 'concluído') { const b = el('button', { textContent: 'Tentar de novo' }); b.onclick = () => { $('linkLead').value = i.link; $('disparar').click(); }; linha.append(b); }
     const caixa = i.estado === 'rodando' && i.log.length ? el('pre', { textContent: i.log.join('\n'), style: 'max-height:160px;overflow-y:auto' }) : null;
     if (caixa) setTimeout(() => (caixa.scrollTop = caixa.scrollHeight));
+    const oQue = i.estado === 'concluído' ? `Cadastrado na planilha${r?.linha ? ', linha ' + r.linha : ''}.`
+      : i.estado === 'rodando' ? (i.etapa || 'Rodando') + '…'
+      : i.estado === 'na fila' ? 'Esperando a vez.'
+      : i.estado === 'não cadastrado' ? `Nada foi escrito na planilha${r?.linha ? ' (o lead já está na linha ' + r.linha + ')' : ''}.` : null;
+    const quando = new Date(i.quando).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' });
     return el('div', { className: 'cartao' },
-      el('span', { className: 'selo ' + (i.estado === 'concluído' ? 'ok' : ativo ? 'fila' : ''), textContent: i.estado === 'rodando' ? i.etapa || 'rodando' : i.estado === 'concluído' ? `na planilha${r?.linha ? ', linha ' + r.linha : ''}` : i.estado }),
+      el('span', { className: 'selo ' + classe, textContent: rotulo }),
       r?.prioridade ? el('span', { className: 'selo', textContent: `prioridade ${r.prioridade}${r.nota ? ' · nota ' + r.nota : ''}` }) : null,
+      el('span', { className: 'selo', textContent: quando + (i.inicio ? ' · ' + duracao(i) : '') }),
       el('h3', { textContent: r?.empresa || i.link.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''), style: 'margin-top:8px' }),
-      el('p', { textContent: r?.resumo || i.link }),
+      el('p', {}, el('a', { href: i.link, target: '_blank', rel: 'noopener noreferrer', textContent: i.link, style: 'color:var(--fraco)' })),
+      oQue ? el('p', { textContent: oQue, style: 'margin-top:8px;color:var(--texto)' }) : null,
+      r?.resumo ? el('p', { textContent: r.resumo, style: 'margin-top:6px' }) : null,
       r?.aviso || i.erro ? el('p', { textContent: [r?.aviso, i.erro].filter(Boolean).join(' '), style: 'margin-top:8px;color:var(--alerta)' }) : null,
       caixa, linha);
-  }) : [el('p', { className: 'vazio', textContent: senhaProspec ? 'Nenhum link enviado ainda.' : 'Envie um link, ou toque em Ver a fila para acompanhar o que já está rodando.' })]));
+  }) : [el('p', { className: 'vazio', textContent: P2.itens.length ? 'Nada nesta situação.' : 'Nenhum link enviado ainda.' })]));
 }
 
 /* Navegação */
