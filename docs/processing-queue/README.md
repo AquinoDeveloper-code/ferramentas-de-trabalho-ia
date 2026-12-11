@@ -27,3 +27,7 @@ Em 10/12/2026 foi solicitado agendamento local com Codex CLI. [Instalação e li
 ## Conclusão atual
 
 [Retomada manual concluída em 11/12/2026](CONCLUSAO_2026-12-11.md): 29 itens analisados, sem pendentes ou bloqueados no Cloud. [Notas no Obsidian](../wiki/Obsidian.md).
+
+## Coleta de 11/12/2026
+
+O [Radar confirmou seis URLs recém-descobertas](coletas/2026-12-11.md), registradas como itens 30–35 pendentes, sem iniciar análises. Os 29 resultados anteriores foram preservados. Processador automático continua pausado.

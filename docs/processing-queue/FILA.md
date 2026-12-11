@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 11/12/2026 00:23 (Brasília)
+Atualização: 11/12/2026 06:05 (Brasília)
 
-Concluído: 29
+Concluído: 29 · Pendente: 6
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -35,5 +35,11 @@ Concluído: 29
 | 27 | [Abrir fonte](https://www.instagram.com/reel/DgyKZAbI-nT/) | — | Concluído | [Relatório](resultados/027-monid-tiktok-api.md) |
 | 28 | [Abrir fonte](https://www.instagram.com/reel/DgxbHgKxHOe/) | — | Concluído | [Relatório](resultados/028-minivlog-edicao-claude.md) |
 | 29 | [Abrir fonte](https://www.instagram.com/reel/DgyYHuGhUDc/) | — | Concluído | [Relatório](resultados/029-funil-ofertas-recompra.md) |
+| 30 | [Abrir fonte](https://www.instagram.com/reel/Dgsw23lOlG4/) | — | Pendente | — |
+| 31 | [Abrir fonte](https://www.instagram.com/reel/DgxbZKtBPNX/) | — | Pendente | — |
+| 32 | [Abrir fonte](https://www.instagram.com/reel/Dgxv8SdIOPT/) | — | Pendente | — |
+| 33 | [Abrir fonte](https://www.instagram.com/reel/DgyEisVoadg/) | — | Pendente | — |
+| 34 | [Abrir fonte](https://www.instagram.com/reel/DgyZJsDNjHS/) | — | Pendente | — |
+| 35 | [Abrir fonte](https://www.instagram.com/reel/DgzW8ivPNsR/) | — | Pendente | — |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.
