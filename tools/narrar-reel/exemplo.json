@@ -1,0 +1,14 @@
+{
+  "video": "exemplo-sem-audio.mp4",
+  "saida": "saida",
+  "prefixo": "exemplo",
+  "texto": "Toda semana a mesma tarefa? Abrir a planilha, copiar para o sistema. Conferir e avisar o time. Dá para automatizar esse tipo de rotina. Mande este vídeo para quem faz isso hoje.",
+  "cenas": [0, 4, 8, 12, 16],
+  "frase_que_abre_cada_cena": [2, 3, 4],
+  "atraso_inicial": 0.3,
+  "folga_final": 0.8,
+  "vozes": [
+    { "nome": "antonio", "voz": "pt-BR-AntonioNeural", "velocidade": "+22%", "tom": "-3Hz" },
+    { "nome": "giuseppe", "voz": "it-IT-GiuseppeMultilingualNeural", "velocidade": "+20%" }
+  ]
+}
