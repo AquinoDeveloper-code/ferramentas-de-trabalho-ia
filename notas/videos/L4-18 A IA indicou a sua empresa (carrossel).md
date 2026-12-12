@@ -4,7 +4,7 @@ leva: 4
 marca: Pagguro Tech
 formato: carrossel
 estado: renderizado
-publicado: false
+publicado: true
 tags: [video, video/leva-4]
 ---
 # L4-18 A IA indicou a sua empresa (carrossel)
@@ -35,4 +35,4 @@ tags: [video, video/leva-4]
 
 - [x] Frames conferidos
 - [ ] Visto no celular
-- [ ] Publicado (anotar data e link). Marcado para 29/12/2026 às 12h, com a imagem [[L4-30 Três lugares onde o cliente procura (imagem)]] no story do mesmo dia. Hashtags reduzidas para 5 em 12/12/2026.
+- [x] Publicado em 12/12/2026 (antecipado a pedido do Lucas): <https://www.instagram.com/p/Dg2lKzxEYHU/>. Antes estava marcado para 29/12/2026 às 12h, com a imagem [[L4-30 Três lugares onde o cliente procura (imagem)]] no story do mesmo dia. Hashtags reduzidas para 5 em 12/12/2026.
