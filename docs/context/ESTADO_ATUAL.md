@@ -4,7 +4,7 @@
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **56 itens concluídos; zero pendentes, bloqueados, retentativas ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **57 itens:56 concluídos e1pendente (57); zero bloqueados, retentativas ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 
@@ -61,3 +61,5 @@ O diário Markdown de auditoria está implementado, com guarda de histórico e r
 ## Consolidação de 12/12/2026
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-12.md) concluiu42,43 e48–56. Trechos acima sobre o recebimento desses links preservam a cronologia; seus estados atuais constam no snapshot. Foram nove Reels com mídia real e dois perfis com apresentação e amostra de três legendas, sem cobertura integral dos canais. Nenhum bloqueio permaneceu. O Radar agora cataloga18URLs, sendo12Reels analisados e6referências históricas com metadados apenas. O diário registra a revisão e os limites; Hub/Mac continuam sem recibo de entrega.
+
+Após encerrar a rodada manual, novo Reel recebido como57: https://www.instagram.com/reel/Dg029r5R0Ej/ . Registrado pendente, sem nova análise automática.
