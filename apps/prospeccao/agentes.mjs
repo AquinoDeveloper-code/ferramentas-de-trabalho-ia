@@ -4,6 +4,7 @@
 //   3. Redator     escreve dor provável, oferta, mensagens e prévia da solução, com o contexto da empresa
 //   4. Ensaio      um agente faz o papel de quem recebe a mensagem e reage; um conferente em código checa as regras
 //   5. Revisão     se a nota do ensaio for baixa ou houver regra quebrada, o Redator reescreve uma vez
+// reescrever() refaz só 3 a 5 num lead já guardado, partindo da versão escolhida e da reação dela.
 // Nada é enviado a ninguém: a saída é texto para uma pessoa revisar e enviar à mão.
 import { chat } from './ollama.mjs';
 
@@ -134,7 +135,6 @@ export function conferir(texto, canal, perfil, fonte = '') {
 export async function analisar({ entrada, perfil, contexto, sinal, etapa }) {
   const m = perfil.modelos;
   const canal = entrada.canal || canalDoLink(entrada.link) || 'instagram';
-  const regrasCanal = perfil.canais?.[canal] || {};
   const r = { canal, link: entrada.link || '' };
 
   // 0. Site (só quando o link ou o texto trazem um site que não é rede social)
@@ -169,6 +169,23 @@ export async function analisar({ entrada, perfil, contexto, sinal, etapa }) {
     return { resumo: `${r.lead.empresa || '(sem nome)'} · ${r.lead.segmento || 'segmento ?'} · ${r.lead.sinais.length} sinais`, modelo: res.modelo, ms: res.ms };
   });
   if (!leitor) return r;
+  const fonte = [entrada.texto, site?.titulo, site?.descricao, site?.texto].filter(Boolean).join('\n');
+  return redigir({ r, perfil, contexto, sinal, etapa, fonte });
+}
+
+// Reescrita de um lead já analisado: parte da versão escolhida e da reação dela no ensaio, faz novas rodadas
+// de Redator + Ensaio e fica com a melhor de todas as versões (inclusive a antiga, se as novas forem piores).
+// O material original (texto colado, prints) não fica guardado; a conferência de números usa a ficha do lead.
+export async function reescrever({ r, perfil, contexto, sinal, etapa }) {
+  if (!r?.lead || !r.texto) throw new Error('lead sem análise completa');
+  const fonte = [lead2txt(r.lead), r.texto.sinal_e_fonte].filter(Boolean).join('\n');
+  return redigir({ r, perfil, contexto, sinal, etapa, fonte, reescrita: true });
+}
+
+async function redigir({ r, perfil, contexto, sinal, etapa, fonte, reescrita = false }) {
+  const m = perfil.modelos;
+  const canal = r.canal;
+  const regrasCanal = perfil.canais?.[canal] || {};
 
   // Contexto da empresa: o fixo + os trechos do cofre mais próximos deste lead
   let trechos = [];
@@ -224,7 +241,7 @@ export async function analisar({ entrada, perfil, contexto, sinal, etapa }) {
     mensagens: [{ role: 'user', content: pedidoRedator + extra }],
   });
 
-  await etapa('redator', 'Escrevendo', async () => {
+  if (!reescrita) await etapa('redator', 'Escrevendo', async () => {
     const res = await escrever();
     r.texto = res.obj;
     if (comMensagem) r.texto.primeira_mensagem = montarMensagem(r.texto, r.lead, perfil);
@@ -242,7 +259,6 @@ export async function analisar({ entrada, perfil, contexto, sinal, etapa }) {
     return { ...res.obj, modelo: res.modelo, ms: res.ms };
   };
   const principal = () => (canal === 'linkedin' && r.texto.nota_conexao ? `[Convite de conexão]\n${r.texto.nota_conexao}\n\n[Mensagem depois do aceite]\n${r.texto.primeira_mensagem}` : r.texto.primeira_mensagem);
-  const fonte = [entrada.texto, site?.titulo, site?.descricao, site?.texto].filter(Boolean).join('\n');
   const problemasDe = () => [
     ...conferir(r.texto.primeira_mensagem, canal, perfil, fonte),
     ...(canal === 'linkedin' && regrasCanal.max_nota_conexao && (r.texto.nota_conexao || '').length > regrasCanal.max_nota_conexao ? [`convite com ${r.texto.nota_conexao.length} caracteres (máximo ${regrasCanal.max_nota_conexao})`] : []),
@@ -250,17 +266,34 @@ export async function analisar({ entrada, perfil, contexto, sinal, etapa }) {
     ...['followup_1', 'followup_2'].flatMap((k) => (r.texto[k] && !/\?\s*\S{0,3}\s*$/u.test(r.texto[k].trim()) ? [`${k} não termina com pergunta`] : [])),
   ];
 
-  r.ensaios = [];
-  await etapa('ensaio', 'Ensaio com o lead simulado', async () => {
-    const e = await ensaiar(principal());
-    r.ensaios.push({ versao: 1, ...e, problemas: problemasDe(), texto: { ...r.texto } });
-    return { resumo: `${e.responderia} · ${e.nota}/10${r.ensaios[0].problemas.length ? ' · ' + r.ensaios[0].problemas.length + ' regra(s) quebrada(s)' : ''}`, modelo: e.modelo, ms: e.ms };
-  });
+  let ult;
+  if (!reescrita) {
+    r.ensaios = [];
+    await etapa('ensaio', 'Ensaio com o lead simulado', async () => {
+      const e = await ensaiar(principal());
+      r.ensaios.push({ versao: 1, ...e, problemas: problemasDe(), texto: { ...r.texto } });
+      return { resumo: `${e.responderia} · ${e.nota}/10${r.ensaios[0].problemas.length ? ' · ' + r.ensaios[0].problemas.length + ' regra(s) quebrada(s)' : ''}`, modelo: e.modelo, ms: e.ms };
+    });
+    ult = r.ensaios.at(-1);
+  } else {
+    r.ensaios ||= [];
+    // parte da versão escolhida (ou da editada à mão, se o texto atual for diferente dela)
+    const esc = r.ensaios.find((e) => e.versao === r.versao_escolhida) || r.ensaios.at(-1);
+    if (!esc || esc.texto?.primeira_mensagem !== r.texto.primeira_mensagem) {
+      await etapa('ensaio', 'Ensaio da versão atual', async () => {
+        const e = await ensaiar(principal());
+        r.ensaios.push({ versao: Math.max(0, ...r.ensaios.map((x) => x.versao)) + 1, ...e, problemas: problemasDe(), texto: { ...r.texto } });
+        return { resumo: `${e.responderia} · ${e.nota}/10`, modelo: e.modelo, ms: e.ms };
+      });
+      ult = r.ensaios.at(-1);
+    } else ult = { ...esc, problemas: problemasDe() };
+  }
 
-  // 5. Revisão: uma rodada (ou quantas o perfil pedir) se a nota ficou baixa ou alguma regra foi quebrada
+  // 5. Revisão: se a nota ficou baixa ou alguma regra foi quebrada, o Redator reescreve (rodadas do perfil;
+  //    na reescrita pedida pela tela, perfil.ensaio.rodadas_reescrita, 2 se não houver)
   const alvo = perfil.ensaio?.nota_minima ?? 7;
-  for (let rodada = 1; rodada <= (perfil.ensaio?.rodadas ?? 1); rodada++) {
-    const ult = r.ensaios.at(-1);
+  const rodadas = reescrita ? (perfil.ensaio?.rodadas_reescrita ?? 2) : (perfil.ensaio?.rodadas ?? 1);
+  for (let rodada = 1; rodada <= rodadas; rodada++) {
     if (ult.nota >= alvo && !ult.problemas.filter((p) => !p.startsWith('⚠')).length) break;
     await etapa('revisao' + rodada, `Reescrevendo (rodada ${rodada})`, async () => {
       const extra = `\n\nVERSÃO ANTERIOR DA PRIMEIRA MENSAGEM:\n${principal()}\n\nREAÇÃO DE QUEM RECEBEU (simulada): respondeu "${ult.responderia}", nota ${ult.nota}/10. Incomodou: ${ult.o_que_incomodou.join('; ') || 'nada dito'}. Funcionou: ${ult.o_que_funcionou.join('; ') || 'nada dito'}. Sugestão: ${ult.sugestao}\n${ult.problemas.length ? 'REGRAS QUEBRADAS (corrija todas): ' + ult.problemas.join('; ') : ''}\n\nReescreva só as mensagens (${canal === 'linkedin' ? 'nota_conexao, ' : ''}observacao, hipotese, pergunta, followup_1, followup_2) levando isso em conta, sem perder a verdade do material. Mude de verdade: outra observação, mais específica.`;
@@ -268,16 +301,18 @@ export async function analisar({ entrada, perfil, contexto, sinal, etapa }) {
       r.texto = { ...r.texto, ...res.obj };
       r.texto.primeira_mensagem = montarMensagem(r.texto, r.lead, perfil);
       const e = await ensaiar(principal());
-      r.ensaios.push({ versao: rodada + 1, ...e, problemas: problemasDe(), texto: { ...r.texto } });
+      r.ensaios.push({ versao: Math.max(0, ...r.ensaios.map((x) => x.versao)) + 1, ...e, problemas: problemasDe(), texto: { ...r.texto } });
+      ult = r.ensaios.at(-1);
       return { resumo: `${e.responderia} · ${e.nota}/10${r.ensaios.at(-1).problemas.length ? ' · ' + r.ensaios.at(-1).problemas.length + ' regra(s)' : ''}`, modelo: `${res.modelo} + ${e.modelo}`, ms: res.ms + e.ms };
     });
   }
 
   // Fica a melhor versão: menos regras quebradas e, depois, maior nota no ensaio
   const graves = (e) => e.problemas.filter((p) => !p.startsWith('⚠')).length;
-  const melhor = [...r.ensaios].sort((a, b) => graves(a) - graves(b) || b.nota - a.nota)[0];
+  const melhor = [...r.ensaios].sort((a, b) => graves(a) - graves(b) || b.nota - a.nota || b.versao - a.versao)[0];
   r.texto = melhor.texto;
   r.versao_escolhida = melhor.versao;
+  if (reescrita) r.reescrito = Date.now();
   return r;
 }
 

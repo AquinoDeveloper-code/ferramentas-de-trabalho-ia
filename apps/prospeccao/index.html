@@ -64,6 +64,10 @@
   .nota small { font-size: 11px; font-weight: 600; opacity: .9; }
   .pA { background: var(--a); } .pB { background: var(--b); } .pC { background: var(--c); } .pX { background: var(--bd); color: var(--mut); }
   .vazio { padding: 28px 18px; text-align: center; color: var(--mut); }
+  .pag { padding: 10px 14px; border-top: 1px solid var(--bd); display:flex; align-items:center; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--mut); }
+  .pag button { padding: 5px 10px; font-size: 13px; }
+  .lote { padding: 10px 14px; border-bottom: 1px solid var(--bd); background: var(--warn-s); display:flex; align-items:center; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--warn); }
+  .lote button { padding: 5px 10px; font-size: 13px; flex: none; }
   .massa { padding: 12px 14px; border-top: 1px solid var(--bd); background: var(--ok-s); display:flex; flex-direction: column; gap: 8px; }
 
   /* detalhe */
@@ -199,7 +203,8 @@
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
-const st = { leads: [], trabalhos: [], guardados: false, aba: 'revisar', prio: '', soAjuste: false, sel: null, imagens: [], triagens: {} };
+const st = { leads: [], trabalhos: [], guardados: false, aba: 'revisar', prio: '', soAjuste: false, sel: null, imagens: [], triagens: {}, pag: 1 };
+const POR_PAGINA = 10;
 const ABAS = [
   ['revisar', 'Para revisar'], ['aprovado', 'Aprovados'], ['na_planilha', 'Na planilha'], ['descartado', 'Descartados'], ['todos', 'Todos'], ['encontrados', 'Encontrados'],
 ];
@@ -234,6 +239,15 @@ function conferir(reg) {
   return out;
 }
 const precisaAjuste = (reg) => conferir(reg).length > 0;
+// ensaio ruim: o lead simulado não diria "sim", ou diria com chance abaixo de 5 em 10
+const ensaioRuim = (reg) => { const e = escolhido(reg.resultado); return !!(e && reg.resultado.texto?.primeira_mensagem && (e.responderia !== 'sim' || e.nota < 5)); };
+const reescrevendo = (id) => st.trabalhos.find((t) => t.tipo === 'reescrita' && t.lead === id && ['na fila', 'rodando'].includes(t.estado));
+async function pedirReescrita(ids) {
+  let ok = 0, erro = '';
+  for (const id of ids) { try { await api(`/api/leads/${encodeURIComponent(id)}/reescrever`, { method: 'POST' }); ok++; } catch (e) { erro = e.message; break; } }
+  toast(erro ? `${ok} na fila · parou: ${erro}` : ok === 1 ? 'Reescrita na fila (uns 3 minutos)' : `${ok} reescritas na fila (uns 3 minutos cada)`);
+  await carregar(); if (st.sel && !st.sel.includes(':')) abrir(st.sel);
+}
 
 // ---------- topo ----------
 async function estado() {
@@ -263,9 +277,9 @@ function desenharFiltros() {
   const prios = st.aba === 'encontrados' ? '' : `<span class="sep"></span>` + ['', 'A', 'B', 'C'].map((p) => `<button class="pf ${st.prio === p ? 'on' : ''}" data-prio="${p}">${p ? 'Prioridade ' + p : 'Todas'}</button>`).join('') +
     `<button class="pf ${st.soAjuste ? 'on' : ''}" id="pfAjuste">Precisa de ajuste</button>`;
   $('#filtros').innerHTML = abas + prios;
-  $$('[data-aba]').forEach((b) => b.onclick = () => { st.aba = b.dataset.aba; st.sel = null; desenhar(); });
-  $$('[data-prio]').forEach((b) => b.onclick = () => { st.prio = b.dataset.prio; desenhar(); });
-  if ($('#pfAjuste')) $('#pfAjuste').onclick = () => { st.soAjuste = !st.soAjuste; desenhar(); };
+  $$('[data-aba]').forEach((b) => b.onclick = () => { st.aba = b.dataset.aba; st.sel = null; st.pag = 1; desenhar(); });
+  $$('[data-prio]').forEach((b) => b.onclick = () => { st.prio = b.dataset.prio; st.pag = 1; desenhar(); });
+  if ($('#pfAjuste')) $('#pfAjuste').onclick = () => { st.soAjuste = !st.soAjuste; st.pag = 1; desenhar(); };
 }
 
 // ---------- lista ----------
@@ -282,7 +296,8 @@ function itemLead(l) {
   const r = l.resultado, lead = r.lead || {}, e = escolhido(r), nAj = conferir(l).length;
   const tags = [];
   if (st.aba === 'todos') tags.push(`<span class="tag ${l.situacao === 'aprovado' ? 'ok' : l.situacao === 'descartado' ? '' : l.situacao === 'na_planilha' ? 'pri' : ''}">${SIT[l.situacao]}</span>`);
-  if (e) tags.push(`<span class="tag ${e.responderia === 'sim' ? 'ok' : e.responderia === 'não' ? 'err' : 'warn'}">Ensaio: ${esc(e.responderia)} ${e.nota}/10</span>`);
+  if (reescrevendo(l.id)) tags.push(`<span class="tag pri"><span class="spin" style="width:10px;height:10px"></span> Reescrevendo</span>`);
+  if (e) tags.push(`<span class="tag ${e.responderia === 'sim' && e.nota >= 5 ? 'ok' : e.responderia === 'não' ? 'err' : 'warn'}">Ensaio: ${esc(e.responderia)} ${e.nota}/10</span>`);
   tags.push(nAj ? `<span class="tag warn">${nAj} ${nAj === 1 ? 'ponto' : 'pontos'} a conferir</span>` : `<span class="tag ok">Pronto para enviar</span>`);
   return `<div class="item ${st.sel === l.id ? 'sel' : ''}" data-id="${esc(l.id)}">
     <div class="nota p${r.prioridade || 'X'}">${r.prioridade || '–'}<small>${r.nota ?? ''}/20</small></div>
@@ -302,14 +317,22 @@ function desenharLista() {
   const emCurso = st.aba === 'revisar' || st.aba === 'todos' ? st.trabalhos.filter((t) => t.tipo === 'analise' && ['na fila', 'rodando', 'erro'].includes(t.estado)) : [];
   const ls = filtrados();
   let h = `<div class="lista-topo"><span>${ls.length} ${ls.length === 1 ? 'lead' : 'leads'}${emCurso.length ? ` · ${emCurso.length} em análise` : ''}</span>${st.guardados ? '' : '<span title="Defina pasta_analises no perfil.json para guardar">Só nesta sessão</span>'}</div>`;
-  h += emCurso.map(itemTrabalho).join('');
-  h += ls.map(itemLead).join('');
+  const ruins = ls.filter((l) => ensaioRuim(l) && !reescrevendo(l.id));
+  if (ruins.length && st.aba !== 'descartado' && st.aba !== 'na_planilha') h += `<div class="lote"><span>${ruins.length} ${ruins.length === 1 ? 'lead com ensaio ruim' : 'leads com ensaio ruim'} nesta lista</span><button id="btReescreverRuins">Reescrever ${ruins.length === 1 ? 'com' : 'todos com'} Ollama</button></div>`;
+  const paginas = Math.max(1, Math.ceil(ls.length / POR_PAGINA));
+  st.pag = Math.min(Math.max(1, st.pag), paginas);
+  const pagina = ls.slice((st.pag - 1) * POR_PAGINA, st.pag * POR_PAGINA);
+  if (st.pag === 1) h += emCurso.map(itemTrabalho).join('');
+  h += pagina.map(itemLead).join('');
+  if (paginas > 1) h += `<div class="pag"><button id="pagAnt" ${st.pag === 1 ? 'disabled' : ''}>‹ Anterior</button><span>Página ${st.pag} de ${paginas} · ${(st.pag - 1) * POR_PAGINA + 1}–${(st.pag - 1) * POR_PAGINA + pagina.length} de ${ls.length}</span><button id="pagProx" ${st.pag === paginas ? 'disabled' : ''}>Próxima ›</button></div>`;
   if (!ls.length && !emCurso.length) h += `<div class="vazio">${st.aba === 'revisar' ? 'Nada para revisar. Use <b>+ Analisar lead</b> ou <b>Buscar clientes</b>.' : 'Nenhum lead aqui.'}</div>`;
   if (st.aba === 'aprovado' && ls.length) h += `<div class="massa"><b>${ls.length} ${ls.length === 1 ? "aprovado" : "aprovados"}</b><span class="dica">Copie as linhas, cole na planilha (na primeira linha vazia) e depois marque como colados.</span>
     <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="ok" id="btCopiarTodos">Copiar ${ls.length === 1 ? "a linha" : ls.length + " linhas"} para a planilha</button><button id="btMarcarTodos">Já colei na planilha</button></div></div>`;
   $('#lista').innerHTML = h;
   $$('[data-id]', $('#lista')).forEach((d) => d.onclick = () => abrir(d.dataset.id));
   $$('[data-trab]', $('#lista')).forEach((d) => d.onclick = () => abrirTrabalho(d.dataset.trab));
+  if ($('#pagAnt')) { $('#pagAnt').onclick = () => { st.pag--; desenharLista(); $('#lista').scrollIntoView({ block: 'start' }); }; $('#pagProx').onclick = () => { st.pag++; desenharLista(); $('#lista').scrollIntoView({ block: 'start' }); }; }
+  if ($('#btReescreverRuins')) $('#btReescreverRuins').onclick = (ev) => { ev.target.disabled = true; pedirReescrita(ruins.map((l) => l.id)); };
   if ($('#btCopiarTodos')) {
     $('#btCopiarTodos').onclick = () => copiar(ls.map((l) => l.resultado.linha).join('\n'), `${ls.length} linhas copiadas`);
     $('#btMarcarTodos').onclick = async () => { for (const l of ls) await mudar(l.id, { situacao: 'na_planilha' }, false); toast('Marcados como na planilha'); carregar(); };
@@ -346,13 +369,15 @@ function abrir(id) {
     na_planilha: `<button id="btLinha">Copiar linha de novo</button><button class="leve" data-sit="aprovado">Desfazer</button>`,
     descartado: `<button data-sit="novo">Voltar para revisão</button>`,
   }[l.situacao];
+  const rw = reescrevendo(l.id);
+  const btRw = t.primeira_mensagem ? (rw ? `<button disabled><span class="spin"></span> ${rw.estado === 'rodando' ? 'Reescrevendo…' : 'Na fila para reescrever'}</button>` : `<button id="btReescrever" title="O Redator escreve de novo a partir da reação do ensaio, e o lead simulado lê outra vez. Fica a melhor versão.">↻ Reescrever com Ollama</button>`) : '';
   $('#detalhe').innerHTML = `
     <button class="leve voltar" id="btVoltar">← Lista</button>
     <div class="det-cab"><div class="nota p${r.prioridade || 'X'}" style="flex:none">${r.prioridade || '–'}<small>${r.nota ?? ''}/20</small></div>
       <div style="min-width:0"><h2>${esc(lead.empresa || '(sem nome)')}</h2><div class="info">${info}</div></div></div>
     <div class="acoes"><span class="sit">${SIT[l.situacao]}</span>${sitBts}</div>
     ${conf.length ? `<div class="sec conferir"><h3>Conferir antes de enviar</h3><ul>${conf.map((c) => `<li>${esc(c)}</li>`).join('')}</ul></div>` : `<div class="sec tudo-ok">✓ Nada a conferir: a mensagem passou nas regras e no ensaio.</div>`}
-    <div class="sec"><h3>Mensagens</h3>${msgs || '<p class="dica">Prioridade C: sem mensagem, de propósito.</p>'}
+    <div class="sec"><h3 style="display:flex;justify-content:space-between;align-items:center;gap:8px">Mensagens ${btRw}</h3>${l.reescrito ? `<p class="dica" style="margin-top:0">Reescrito em ${new Date(l.reescrito).toLocaleString('pt-BR', { dateStyle: 'short', timeStyle: 'short' })}. A versão mostrada é a de melhor ensaio (veja todas em “Ensaio”).</p>` : ''}${msgs || '<p class="dica">Prioridade C: sem mensagem, de propósito.</p>'}
       <p class="dica" style="margin:0">Você pode editar o texto antes de copiar. “Salvar edição” atualiza também a linha da planilha.</p></div>
     <div class="sec"><details><summary>Por que essa nota e qual é a proposta</summary><div class="campos" style="margin-top:12px">
       ${t.dor_provavel ? `<b>Dor provável</b><span>${esc(t.dor_provavel)}</span>` : ''}
@@ -367,6 +392,7 @@ function abrir(id) {
     ${ens ? `<div class="sec"><details><summary>Ensaio com o lead simulado${e ? ` · responderia ${esc(e.responderia)} (${e.nota}/10)` : ''}</summary><p class="dica">Um agente fez o papel de quem recebe. É simulação: serve para pegar o que soa mal.</p>${ens}</details></div>` : ''}`;
   $('#btVoltar').onclick = () => { st.sel = null; $('#corpo').classList.remove('detalhe-aberto'); desenharLista(); };
   $$('[data-sit]', $('#detalhe')).forEach((b) => b.onclick = () => mudar(l.id, { situacao: b.dataset.sit }));
+  if ($('#btReescrever')) $('#btReescrever').onclick = (ev) => { ev.target.disabled = true; pedirReescrita([l.id]); };
   if ($('#btLinha')) $('#btLinha').onclick = () => copiar(r.linha, 'Linha copiada. Cole na planilha.');
   $$('textarea[data-k]', $('#detalhe')).forEach((ta) => {
     const k = ta.dataset.k, cont = $(`[data-cont="${k}"]`), salvar = $(`[data-salvar="${k}"]`);
@@ -438,8 +464,15 @@ async function carregar() {
   clearTimeout(timer);
   try {
     const [L, T] = await Promise.all([api('/api/leads'), api('/api/trabalhos')]);
+    const antes = new Set(st.trabalhos.filter((t) => t.tipo === 'reescrita' && ['na fila', 'rodando'].includes(t.estado)).map((t) => t.lead));
     st.leads = L.leads; st.guardados = L.guardados; st.trabalhos = T.trabalhos;
+    const acabaram = [...antes].filter((id) => !reescrevendo(id));
     desenharFiltros(); desenharLista();
+    if (acabaram.length) {
+      const nomes = acabaram.map((id) => st.leads.find((x) => x.id === id)?.resultado.lead?.empresa).filter(Boolean);
+      toast(`Reescrito: ${nomes.join(', ') || acabaram.length + ' lead(s)'}`);
+      if (acabaram.includes(st.sel) && !document.activeElement?.matches('textarea')) abrir(st.sel);
+    }
     if (st.sel && !st.sel.includes(':') && !document.activeElement?.matches('textarea')) {/* mantém o detalhe aberto como está */}
   } catch {}
   const emCurso = st.trabalhos.some((t) => ['na fila', 'rodando'].includes(t.estado));

@@ -68,6 +68,11 @@ O `perfil.json` e a pasta `dados/` ficam fora do Git. Outro caminho pode ser pas
 
 ## Changelog
 
+### 12/12/2026 · reescrever com Ollama e lista paginada
+- **Como funcionava?** Quando o ensaio de um lead saía ruim depois da única rodada de revisão, o jeito era editar a mensagem à mão ou analisar o perfil de novo do zero. A lista mostrava todos os leads de uma vez.
+- **Como está funcionando?** Cada lead tem o botão "Reescrever com Ollama", e a lista oferece reescrever de uma vez os leads com ensaio ruim (o lead simulado não diria "sim", ou daria nota abaixo de 5). A reescrita parte da versão escolhida e da reação a ela, faz até `ensaio.rodadas_reescrita` rodadas (2 se não houver) de Redator e Ensaio e fica com a melhor de todas as versões, inclusive a antiga. A situação do lead não muda. A lista mostra 10 leads por página.
+- **Por que está assim agora?** O ensaio só ajuda se der para agir em cima dele. Refazer a análise inteira gastava uns 4 minutos lendo de novo o que já estava guardado. Com muitos leads, a lista sem páginas ficou comprida demais para revisar.
+
 ### 12/12/2026 · tela nova: lista de leads, revisão e cópia em lote
 - **Como funcionava?** Uma página longa com formulário, andamento e histórico empilhados. Só dava para ver um lead por vez, o histórico ficava no fim da página e tudo sumia ao reiniciar o app.
 - **Como está funcionando?** A tela virou uma lista de leads com abas (para revisar, aprovados, na planilha, descartados, encontrados), filtros e o detalhe ao lado. Cada lead mostra o que conferir antes de enviar, as mensagens editáveis e os botões de aprovar, descartar e copiar. Os aprovados são copiados para a planilha de uma vez. Com `pasta_analises`, as análises ficam guardadas.

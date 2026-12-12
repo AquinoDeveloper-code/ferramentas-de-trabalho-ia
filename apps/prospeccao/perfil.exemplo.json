@@ -93,7 +93,8 @@
   },
   "ensaio": {
     "nota_minima": 7,
-    "rodadas": 1
+    "rodadas": 1,
+    "rodadas_reescrita": 2
   },
   "modelos": {
     "leitor": "qwen3:14b",

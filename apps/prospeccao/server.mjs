@@ -12,7 +12,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { modelos, disponivel } from './ollama.mjs';
 import { Contexto } from './contexto.mjs';
-import { analisar, linhaPlanilha, canalDoLink, triar } from './agentes.mjs';
+import { analisar, reescrever, linhaPlanilha, canalDoLink, triar } from './agentes.mjs';
 
 const AQUI = import.meta.dirname;
 const PORTA = Number(process.env.PROSPEC_PORTA || 4330);
@@ -91,7 +91,7 @@ const hoje = () => new Date().toLocaleDateString('pt-BR');
 
 function novoTrabalho(entrada, tipo = 'analise') {
   const id = new Date().toISOString().replace(/\D/g, '').slice(0, 14) + '-' + crypto.randomBytes(2).toString('hex');
-  const t = { id, tipo, criado: Date.now(), estado: 'na fila', entrada: tipo === 'triagem' ? { nicho: entrada.nicho, itens: entrada.itens.length } : { link: entrada.link, canal: entrada.canal, temTexto: !!entrada.texto, imagens: entrada.imagens?.length || 0 }, etapas: [], resultado: null, erro: null, ctl: new AbortController(), _entrada: entrada };
+  const t = { id, tipo, criado: Date.now(), estado: 'na fila', entrada: tipo === 'triagem' ? { nicho: entrada.nicho, itens: entrada.itens.length } : tipo === 'reescrita' ? { lead: entrada.lead, empresa: entrada.empresa } : { link: entrada.link, canal: entrada.canal, temTexto: !!entrada.texto, imagens: entrada.imagens?.length || 0 }, etapas: [], resultado: null, erro: null, ctl: new AbortController(), _entrada: entrada };
   trabalhos.set(id, t);
   fila.push(t);
   // guarda só os 30 mais recentes
@@ -125,7 +125,14 @@ async function rodar() {
   try {
     let r;
     if (t.tipo === 'triagem') r = await triar({ itens: t._entrada.itens, nicho: t._entrada.nicho, perfil, conhecidos: conhecidos(), sinal: t.ctl.signal, etapa });
-    else {
+    else if (t.tipo === 'reescrita') {
+      const reg = lerLead(t._entrada.lead);
+      if (!reg) throw new Error('lead não encontrado');
+      r = await reescrever({ r: reg.resultado, perfil, contexto, sinal: t.ctl.signal, etapa });
+      r.linha = linhaPlanilha(r, perfil, new Date(reg.analisado || Date.now()).toLocaleDateString('pt-BR'));
+      const atualizado = lerLead(t._entrada.lead) || reg; // a situação pode ter mudado na tela enquanto rodava
+      gravarLead({ ...atualizado, resultado: r, reescrito: Date.now() });
+    } else {
       r = await analisar({ entrada: t._entrada, perfil, contexto, sinal: t.ctl.signal, etapa });
       r.linha = r.lead ? linhaPlanilha(r, perfil, hoje()) : '';
     }
@@ -206,7 +213,7 @@ const srv = http.createServer(async (req, res) => {
         fila: fila.length, rodando: atual?.id || null,
       });
     }
-    if (rota === '/api/trabalhos' && req.method === 'GET') return json(res, 200, { trabalhos: [...trabalhos.values()].reverse().map((t) => ({ id: t.id, tipo: t.tipo, estado: t.estado, criado: t.criado, empresa: t.tipo === 'triagem' ? `Triagem: ${t.entrada.nicho || 'busca'} (${t.entrada.itens} resultados)` : t.resultado?.lead?.empresa || t.entrada.link || '(texto colado)', canal: t.resultado?.canal || t.entrada.canal, prioridade: t.resultado?.prioridade, nota: t.resultado?.nota })) });
+    if (rota === '/api/trabalhos' && req.method === 'GET') return json(res, 200, { trabalhos: [...trabalhos.values()].reverse().map((t) => ({ id: t.id, tipo: t.tipo, estado: t.estado, criado: t.criado, lead: t.entrada.lead, empresa: t.tipo === 'triagem' ? `Triagem: ${t.entrada.nicho || 'busca'} (${t.entrada.itens} resultados)` : t.tipo === 'reescrita' ? `Reescrevendo: ${t.entrada.empresa || 'lead'}` : t.resultado?.lead?.empresa || t.entrada.link || '(texto colado)', canal: t.resultado?.canal || t.entrada.canal, prioridade: t.resultado?.prioridade, nota: t.resultado?.nota })) });
     const m = rota.match(/^\/api\/trabalhos\/([\w-]+)$/);
     if (m && req.method === 'GET') { const t = trabalhos.get(m[1]); return t ? json(res, 200, publico(t)) : json(res, 404, { erro: 'não existe (o app foi reiniciado?)' }); }
     const p = rota.match(/^\/api\/trabalhos\/([\w-]+)\/parar$/);
@@ -244,6 +251,17 @@ const srv = http.createServer(async (req, res) => {
     if (rota === '/api/leads' && req.method === 'GET') {
       const leads = lerLeads().sort((a, b) => (b.analisado || 0) - (a.analisado || 0));
       return json(res, 200, { guardados: !!pastaAnalises(), colunas: perfil.colunas_planilha || [], leads });
+    }
+    const mr = rota.match(/^\/api\/leads\/([\w-]+)\/reescrever$/);
+    if (mr && req.method === 'POST') {
+      const reg = lerLead(mr[1]);
+      if (!reg) return json(res, 404, { erro: 'lead não encontrado' });
+      if (!reg.resultado?.texto?.primeira_mensagem) return json(res, 400, { erro: 'este lead não tem mensagem para reescrever' });
+      const ja = [...trabalhos.values()].find((t) => t.tipo === 'reescrita' && t.entrada.lead === reg.id && ['na fila', 'rodando'].includes(t.estado));
+      if (ja) return json(res, 200, { id: ja.id, ja: true });
+      if (fila.length >= 10) return json(res, 429, { erro: 'fila cheia (10)' });
+      const t = novoTrabalho({ lead: reg.id, empresa: reg.resultado.lead?.empresa || '' }, 'reescrita');
+      return json(res, 200, { id: t.id });
     }
     const ml = rota.match(/^\/api\/leads\/([\w-]+)$/);
     if (ml && req.method === 'POST') {
