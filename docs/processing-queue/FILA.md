@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 12/12/2026 17:08 (Brasília)
+Atualização: 12/12/2026 17:15 (Brasília)
 
-Em análise: 1 · Concluído: 47 · Pendente: 8
+Em análise: 1 · Concluído: 50 · Pendente: 5
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -53,10 +53,10 @@ Em análise: 1 · Concluído: 47 · Pendente: 8
 | 41 | [Abrir fonte](https://www.instagram.com/reel/De-ZE7gCc4_/) | — | Concluído | [Relatório](resultados/041-dez-ganchos-abertura.md) |
 | 42 | [Abrir fonte](https://www.instagram.com/reel/DgxnS6CtoTX/) | — | Concluído | [Relatório](resultados/042-story-loop-roteiro-narrativo.md) |
 | 43 | [Abrir fonte](https://www.instagram.com/reel/Dg0Z1rVhDCC/) | — | Concluído | [Relatório](resultados/043-mapa-agentes-areas-empresa.md) |
-| 48 | [Abrir fonte](https://www.instagram.com/reel/DggKHY4geKK/) | — | Em análise | — |
-| 49 | [Abrir fonte](https://www.instagram.com/dracintialettieri/) | — | Pendente | — |
-| 50 | [Abrir fonte](https://www.instagram.com/reel/Dg0pb-WBB4V/) | — | Pendente | — |
-| 51 | [Abrir fonte](https://www.instagram.com/reel/Dg0-57TPSuA/) | — | Pendente | — |
+| 48 | [Abrir fonte](https://www.instagram.com/reel/DggKHY4geKK/) | — | Concluído | [Relatório](resultados/048-obscura-navegador-agentes.md) |
+| 49 | [Abrir fonte](https://www.instagram.com/dracintialettieri/) | — | Concluído | [Relatório](resultados/049-perfil-dracintialettieri.md) |
+| 50 | [Abrir fonte](https://www.instagram.com/reel/Dg0pb-WBB4V/) | — | Concluído | [Relatório](resultados/050-plane-projetos-documentacao.md) |
+| 51 | [Abrir fonte](https://www.instagram.com/reel/Dg0-57TPSuA/) | — | Em análise | — |
 | 52 | [Abrir fonte](https://www.instagram.com/reel/DgxGrGzSxM7/) | — | Pendente | — |
 | 53 | [Abrir fonte](https://www.instagram.com/reel/DfbA0DYidJQ/) | — | Pendente | — |
 | 54 | [Abrir fonte](https://www.instagram.com/reel/Dg0pjw6xpZb/) | — | Pendente | — |
