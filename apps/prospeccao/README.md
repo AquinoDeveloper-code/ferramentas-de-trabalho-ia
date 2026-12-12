@@ -12,10 +12,13 @@ node apps/prospeccao/server.mjs                                      # abre em h
 
 Ou dê dois cliques em `apps/prospeccao/iniciar.command`.
 
-1. Abra o perfil do lead no seu navegador, selecione tudo e cole o texto no app. Se preferir, mande até 4 prints.
-2. Se o lead tiver site, cole o link: o app lê a página inicial.
-3. Toque em **Analisar lead** e acompanhe as etapas.
-4. Copie a mensagem e envie à mão. Depois toque em **Copiar linha da planilha** e cole a linha na sua planilha.
+A tela é uma lista de leads com o detalhe ao lado (no celular, uma coisa de cada vez):
+
+1. **+ Analisar lead:** cole o link e o texto do perfil (ou use o favorito, abaixo). O lead aparece na lista com "Analisando agora" e depois com a nota.
+2. **Para revisar:** cada lead mostra a nota, o resultado do ensaio e quantos pontos há a conferir. Ao abrir, vêm primeiro os pontos a conferir, depois as mensagens, que podem ser editadas e copiadas. **Salvar edição** atualiza também a linha da planilha.
+3. **✓ Aprovar** ou **Descartar**. Filtros por prioridade e "Precisa de ajuste" ajudam a escolher.
+4. **Aprovados:** **Copiar linhas para a planilha** copia todas de uma vez; cole na planilha e toque em **Já colei na planilha**.
+5. **Encontrados:** os resultados das buscas, com a nota de encaixe de cada perfil.
 
 ## Descobrir clientes e mandar perfis com um clique
 
@@ -50,19 +53,25 @@ O Ensaio usa um modelo diferente do Redator de propósito: assim um não só con
 - **`contexto.sempre`:** notas lidas inteiras em toda análise.
 - **`contexto.busca`:** notas ou pastas indexadas para busca. Caminho relativo conta a partir da pasta do `perfil.json`, e `~` funciona.
 - **`colunas_planilha`:** a ordem das colunas na linha copiada.
+- **`pasta_analises`:** pasta privada onde cada análise vira um arquivo JSON, com a situação (para revisar, aprovado, descartado, na planilha). Vazio: os leads ficam só na memória e somem ao fechar o app. Escolha uma pasta fora do Git.
 
 O `perfil.json` e a pasta `dados/` ficam fora do Git. Outro caminho pode ser passado em `PROSPEC_PERFIL`.
 
 ## Segurança e privacidade
 
 - O app escuta só em `127.0.0.1`. Para abrir na rede, é preciso definir `PROSPEC_HOST` e `PROSPEC_SENHA`, esta com 16 caracteres ou mais.
-- **Os leads não são gravados em disco.** Ficam só na memória enquanto o app está aberto, e só os 30 últimos. O texto colado e os prints saem da memória assim que a análise termina.
+- **Sem `pasta_analises`, os leads não são gravados em disco.** Ficam só na memória enquanto o app está aberto. Com ela, só o resultado da análise é gravado (arquivos com permissão 600 numa pasta 700); o texto colado e os prints nunca são gravados e saem da memória assim que a análise termina.
 - Instagram, LinkedIn e outras redes não são abertos pelo app: eles pedem login e os termos proíbem coleta automática. O app usa só o que você colar.
 - Os sites são lidos com tempo limite de 15 s e até 600 KB, só a página inicial.
 - Texto do perfil que pareça instrução é tratado como dado.
 - Uma análise roda por vez, com fila de até 10.
 
 ## Changelog
+
+### 12/12/2026 · tela nova: lista de leads, revisão e cópia em lote
+- **Como funcionava?** Uma página longa com formulário, andamento e histórico empilhados. Só dava para ver um lead por vez, o histórico ficava no fim da página e tudo sumia ao reiniciar o app.
+- **Como está funcionando?** A tela virou uma lista de leads com abas (para revisar, aprovados, na planilha, descartados, encontrados), filtros e o detalhe ao lado. Cada lead mostra o que conferir antes de enviar, as mensagens editáveis e os botões de aprovar, descartar e copiar. Os aprovados são copiados para a planilha de uma vez. Com `pasta_analises`, as análises ficam guardadas.
+- **Por que está assim agora?** A tela anterior foi considerada difícil de usar: o trabalho real é revisar vários leads, comparar e passar os bons para a planilha, e isso pedia uma lista, não um formulário.
 
 ### 12/12/2026 · descoberta, captura com um clique, mensagens montadas e painel do Orca
 - **Como funcionava?** Era preciso copiar e colar o texto de cada perfil. O redator escrevia a mensagem inteira e às vezes esquecia a apresentação ou a pergunta no fim.

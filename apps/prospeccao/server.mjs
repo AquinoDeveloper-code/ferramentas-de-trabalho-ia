@@ -1,7 +1,9 @@
 // Prospecção com agentes locais (Ollama). Servidor HTTP só com a biblioteca padrão do Node.
 // - Escuta em 127.0.0.1 (este computador). Para abrir na rede, defina PROSPEC_HOST e PROSPEC_SENHA juntos.
 // - Uma análise por vez (o Ollama usa a mesma GPU); as outras esperam numa fila de até 10.
-// - Os leads ficam só na memória do processo: nada de lead é gravado em disco. Ao fechar o app, some.
+// - Sem "pasta_analises" no perfil, os leads ficam só na memória do processo e somem ao fechar o app.
+//   Com ela, cada análise vira um arquivo JSON nessa pasta (escolha uma pasta privada, fora do Git),
+//   e o painel guarda a situação de cada lead (novo, aprovado, descartado, na planilha).
 //   O resultado sai como texto para copiar e como linha para colar na planilha de quem usa.
 // Configuração: perfil.json (fora do Git; modelo em perfil.exemplo.json) ou o caminho em PROSPEC_PERFIL.
 import http from 'node:http';
@@ -34,6 +36,34 @@ function carregarPerfil() {
     cache: path.join(DADOS, 'indice-contexto.json'),
   });
   return contexto.indexar();
+}
+
+// ---------- análises guardadas (opcional: perfil.pasta_analises) ----------
+const SITUACOES = ['novo', 'aprovado', 'descartado', 'na_planilha'];
+const pastaAnalises = () => {
+  const p = perfil?.pasta_analises?.replace(/^~(?=\/)/, process.env.HOME || '');
+  if (!p) return null;
+  fs.mkdirSync(p, { recursive: true, mode: 0o700 });
+  return p;
+};
+const memoria = new Map(); // usado quando não há pasta
+const idValido = (id) => /^[\w-]{6,60}$/.test(id);
+function gravarLead(reg) {
+  const p = pastaAnalises();
+  if (!p) return memoria.set(reg.id, reg);
+  fs.writeFileSync(path.join(p, reg.id + '.json'), JSON.stringify(reg, null, 2), { mode: 0o600 });
+}
+function lerLeads() {
+  const p = pastaAnalises();
+  if (!p) return [...memoria.values()];
+  return fs.readdirSync(p).filter((f) => f.endsWith('.json')).map((f) => { try { return JSON.parse(fs.readFileSync(path.join(p, f), 'utf8')); } catch { return null; } }).filter(Boolean);
+}
+function lerLead(id) {
+  if (!idValido(id)) return null;
+  const p = pastaAnalises();
+  if (!p) return memoria.get(id) || null;
+  const f = path.join(p, id + '.json');
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : null;
 }
 
 // ---------- fila de trabalhos (só em memória) ----------
@@ -101,6 +131,7 @@ async function rodar() {
     }
     t.resultado = r;
     t.estado = 'pronto';
+    if (t.tipo === 'analise' && r.lead) gravarLead({ id: t.id, criado: t.criado, analisado: Date.now(), situacao: 'novo', conferir: t._entrada.conferir || [], resultado: r });
   } catch (err) {
     t.estado = t.ctl.signal.aborted ? 'parado' : 'erro';
     t.erro = err.message;
@@ -156,7 +187,7 @@ const srv = http.createServer(async (req, res) => {
     return json(res, 401, { erro: 'senha errada' });
   }
 
-  if (rota === '/' || rota === '/index.html') {
+  if (rota === '/' || rota === '/index.html' || rota === '/painel') {
     res.writeHead(200, { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'content-security-policy': "default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'" });
     return res.end(fs.readFileSync(path.join(AQUI, 'index.html')));
   }
@@ -198,7 +229,8 @@ const srv = http.createServer(async (req, res) => {
       if (fila.length >= 10) return json(res, 429, { erro: 'fila cheia (10)' });
       const canal = ['instagram', 'linkedin'].includes(b.canal) ? b.canal : canalDoLink(link) || 'instagram';
       const site = /^https?:\/\//i.test(String(b.site || '')) ? String(b.site).slice(0, 500) : '';
-      const t = novoTrabalho({ link, texto, imagens, canal, site });
+      const conferir = (Array.isArray(b.conferir) ? b.conferir : []).slice(0, 10).map((x) => String(x).slice(0, 300));
+      const t = novoTrabalho({ link, texto, imagens, canal, site, conferir });
       return json(res, 200, { id: t.id });
     }
     if (rota === '/api/candidatos' && req.method === 'POST') {
@@ -208,6 +240,28 @@ const srv = http.createServer(async (req, res) => {
       if (fila.length >= 10) return json(res, 429, { erro: 'fila cheia (10)' });
       const t = novoTrabalho({ itens, nicho: String(b.nicho || '').slice(0, 200) }, 'triagem');
       return json(res, 200, { id: t.id });
+    }
+    if (rota === '/api/leads' && req.method === 'GET') {
+      const leads = lerLeads().sort((a, b) => (b.analisado || 0) - (a.analisado || 0));
+      return json(res, 200, { guardados: !!pastaAnalises(), colunas: perfil.colunas_planilha || [], leads });
+    }
+    const ml = rota.match(/^\/api\/leads\/([\w-]+)$/);
+    if (ml && req.method === 'POST') {
+      const reg = lerLead(ml[1]);
+      if (!reg) return json(res, 404, { erro: 'lead não encontrado' });
+      const b = await corpo(req, 200 * 1024);
+      if (b.situacao !== undefined) {
+        if (!SITUACOES.includes(b.situacao)) return json(res, 400, { erro: 'situação inválida' });
+        reg.situacao = b.situacao;
+      }
+      if (b.texto && typeof b.texto === 'object') {
+        reg.resultado.texto ||= {};
+        for (const k of ['primeira_mensagem', 'followup_1', 'followup_2', 'nota_conexao']) if (typeof b.texto[k] === 'string') reg.resultado.texto[k] = b.texto[k].slice(0, 4000);
+        reg.editado = Date.now();
+      }
+      reg.resultado.linha = linhaPlanilha(reg.resultado, perfil, new Date(reg.analisado || Date.now()).toLocaleDateString('pt-BR'));
+      gravarLead(reg);
+      return json(res, 200, reg);
     }
     if (rota === '/api/reindexar' && req.method === 'POST') { await carregarPerfil(); return json(res, 200, { contexto: contexto.resumo() }); }
     return json(res, 404, { erro: 'rota não encontrada' });
