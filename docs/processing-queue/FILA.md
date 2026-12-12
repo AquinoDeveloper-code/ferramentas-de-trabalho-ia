@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 12/12/2026 16:59 (Brasília)
+Atualização: 12/12/2026 17:08 (Brasília)
 
-Concluído: 45 · Pendente: 11
+Em análise: 1 · Concluído: 47 · Pendente: 8
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -51,9 +51,9 @@ Concluído: 45 · Pendente: 11
 | 39 | [Abrir fonte](https://www.instagram.com/reel/DgyOVl9RqRC/) | — | Concluído | [Relatório](resultados/039-biblioteca-componentes-prompts.md) |
 | 40 | [Abrir fonte](https://www.instagram.com/reel/DduaSWyBNiY/) | — | Concluído | [Relatório](resultados/040-funil-fitness-quiz-tsl.md) |
 | 41 | [Abrir fonte](https://www.instagram.com/reel/De-ZE7gCc4_/) | — | Concluído | [Relatório](resultados/041-dez-ganchos-abertura.md) |
-| 42 | [Abrir fonte](https://www.instagram.com/reel/DgxnS6CtoTX/) | — | Pendente | — |
-| 43 | [Abrir fonte](https://www.instagram.com/reel/Dg0Z1rVhDCC/) | — | Pendente | — |
-| 48 | [Abrir fonte](https://www.instagram.com/reel/DggKHY4geKK/) | — | Pendente | — |
+| 42 | [Abrir fonte](https://www.instagram.com/reel/DgxnS6CtoTX/) | — | Concluído | [Relatório](resultados/042-story-loop-roteiro-narrativo.md) |
+| 43 | [Abrir fonte](https://www.instagram.com/reel/Dg0Z1rVhDCC/) | — | Concluído | [Relatório](resultados/043-mapa-agentes-areas-empresa.md) |
+| 48 | [Abrir fonte](https://www.instagram.com/reel/DggKHY4geKK/) | — | Em análise | — |
 | 49 | [Abrir fonte](https://www.instagram.com/dracintialettieri/) | — | Pendente | — |
 | 50 | [Abrir fonte](https://www.instagram.com/reel/Dg0pb-WBB4V/) | — | Pendente | — |
 | 51 | [Abrir fonte](https://www.instagram.com/reel/Dg0-57TPSuA/) | — | Pendente | — |

@@ -53,6 +53,18 @@
     {
       "file": "registros/20261212T195922Z-87be9f5a.md",
       "sha256": "cf36e9f72b2709b3736b7877344501be4bc895ed4f94ac9b7ca785d5249008bd"
+    },
+    {
+      "file": "registros/20261212T200245Z-7ba8e49e.md",
+      "sha256": "f457b45a44ea53c9565249381d247ba9cb4b339d01eab841cbdd285545844b5a"
+    },
+    {
+      "file": "registros/20261212T200627Z-ed4354cb.md",
+      "sha256": "c32b655ee4484c3f0e858236beb96dd6e7bb4976e38be10d20a07cc3732a56f3"
+    },
+    {
+      "file": "registros/20261212T200832Z-f56d4dd1.md",
+      "sha256": "341a2239159eb1a302640fb8153163e26c0832198b806bc06c575216212d25f0"
     }
   ]
 }

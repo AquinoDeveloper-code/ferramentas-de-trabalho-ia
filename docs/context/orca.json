@@ -1,7 +1,7 @@
 {
   "$schema": "./orca.schema.json",
   "schema_version": 1,
-  "consolidated_on": "2026-12-11",
+  "consolidated_on": "2026-12-12",
   "purpose": "Contexto público de continuidade para Orca; não comprova ingestão ou integração.",
   "language": "pt-BR",
   "repository": "https://github.com/AquinoDeveloper-code/ferramentas-de-trabalho-ia",
@@ -15,15 +15,16 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-12T19:59:13.152867+00:00",
+    "snapshot_generated_at": "2026-12-12T20:08:31.922589+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
     "total": 56,
     "counts": {
-      "done": 45,
-      "pending": 11
+      "analyzing": 1,
+      "done": 47,
+      "pending": 8
     },
     "single_active_limit": 1,
     "jobs": [
@@ -445,25 +446,25 @@
         "url": "https://www.instagram.com/reel/DgxnS6CtoTX/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/042-story-loop-roteiro-narrativo.md"
       },
       {
         "id": 43,
         "url": "https://www.instagram.com/reel/Dg0Z1rVhDCC/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/043-mapa-agentes-areas-empresa.md"
       },
       {
         "id": 48,
         "url": "https://www.instagram.com/reel/DggKHY4geKK/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },
@@ -553,7 +554,7 @@
       "state": "configured_daily_collection",
       "local_time": "06:00",
       "timezone": "America/Sao_Paulo",
-      "last_documented_collection": "docs/processing-queue/coletas/2026-12-11.md",
+      "last_documented_collection": "docs/processing-queue/coletas/2026-12-12.md",
       "may_analyze_or_reserve": false
     },
     {
@@ -621,6 +622,23 @@
       48,
       49
     ],
+    "current_manual_round": {
+      "requested_on": "2026-12-12",
+      "requested_jobs": [
+        42,
+        43,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "scope": "execute_pending_fifo_without_reactivating_schedule"
+    },
     "schedule_reactivation_authorized": false,
     "public_repository_updates_requested": true
   },
