@@ -27,6 +27,13 @@ Voltar para [[Home]]. App separado para preparar a abordagem de leads do Instagr
 - A configuração da empresa fica fora do Git, em `Consultoria/prospeccao/agentes/perfil.json`. O repositório leva só o exemplo genérico.
 - Cada lead leva de 4 a 5 minutos neste Mac.
 
+## Descobrir e mandar com um clique (12/12)
+
+- **Descobrir:** o app abre a busca do Google no navegador. Na página de resultados, o favorito **Mandar para a Prospecção** manda a lista para a triagem dos agentes, com nota de encaixe de 0 a 10.
+- **Mandar um perfil:** o mesmo favorito, clicado num perfil do Instagram ou do LinkedIn, manda o texto da tela para o app e a análise começa sozinha.
+- **Primeira mensagem:** é montada em código, com apresentação, observação, hipótese e pergunta no fim.
+- **Orca:** o painel "Prospecção" está em `apps/prospeccao/orca-plugin`, aguardando a aprovação da instalação. A automação "Prospecção: follow-ups do dia" roda de segunda a sexta às 9h e só lê a planilha.
+
 ## Ligações
 
 - Decisão: ADR-0022 (LinkedIn como canal e agentes locais), em `Consultoria/decisoes`.
