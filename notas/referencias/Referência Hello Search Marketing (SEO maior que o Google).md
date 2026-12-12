@@ -12,7 +12,7 @@ tags: [referencia]
 - **Post:** <https://www.instagram.com/reel/DgLgsc_S5ZP/> (@hellosearchmarketing, 25/11/2026)
 - **Formato:** Reel vertical, 106,9 s, em inglês.
 - **Como foi vista:** No Chrome. Quadros amostrados a cada 5 s e o diagrama lido em recortes ampliados. A fala não foi obtida (ver Limites).
-- **Peças feitas a partir dela:** [[L4-17 A IA indicou a sua empresa (Reel)]] · [[L4-18 A IA indicou a sua empresa (carrossel)]]
+- **Peças feitas a partir dela:** [[L4-17 A IA indicou a sua empresa (Reel)]] · [[L4-18 A IA indicou a sua empresa (carrossel)]] · [[L4-31 Perto de mim, SEO local (Reel narrado)]]
 - **Método:** [[13 Analisar vídeo (Watch)]] para a leitura e [[19 Da referência ao original]] para a adaptação, com a regra de [[Não copiar a referência]]
 
 ## O que foi visto

@@ -240,6 +240,22 @@ const pauta = [
   cta,
 ];
 
+/* 10. SEO local: o que o Google diz que olha (relevância, distância, destaque) e o que está no controle da empresa.
+   Fonte: ajuda oficial do Perfil da Empresa no Google, "Dicas para melhorar a classificação local no Google". */
+const seoLocal = [
+  {d: 4 * P, obj: 'cartoes', linhas: [['Seu cliente', 'p'], ['buscou', 'm'], ['perto de mim.', 'g', 124]]},
+  {d: 3 * P, tema: 'frio', linhas: [['O mapa mostrou', 'p'], ['algumas empresas.', 'm', 92]]},
+  {d: 4 * P, tema: 'frio', vidro: true, linhas: [['Você', 'p'], ['apareceu?', 'g', 150]]},
+  {d: 4 * P, tema: 'claro', linhas: [['O próprio Google', 'p'], ['diz o que olha.', 'm', 96]]},
+  {d: 9 * P, lista: ['Relevância.', 'Distância.', 'Destaque.'], check: true, passo: 2 * P, size: 84},
+  {d: 4 * P, tema: 'frio', linhas: [['Distância', 'p'], ['você não muda.', 'm', 96]]},
+  {d: 3 * P, tema: 'claro', linhas: [['O resto,', 'p'], ['dá para cuidar.', 'g', 120]]},
+  {d: 11 * P, lista: ['Perfil verificado e completo.', 'Horário sempre certo.', 'Fotos reais do lugar.', 'Avaliação respondida.'], check: true, passo: 2 * P, size: 56},
+  {d: 4 * P, obj: 'anel', linhas: [['Não dá para', 'p'], ['pagar por', 'm'], ['posição no mapa.', 'm', 80]]},
+  {d: 4 * P, tema: 'claro', vidro: true, linhas: [['Dá para', 'p'], ['merecer.', 'g']]},
+  cta,
+];
+
 const total = (bs) => bs.reduce((s, b) => s + b.d, 0);
 export const cineticos = [
   {id: 'Pagguro-cinetico-rotina', arquivo: '08-cinetico-rotina', batidas: rotina},
@@ -251,6 +267,7 @@ export const cineticos = [
   {id: 'Pagguro-cinetico-delegar', arquivo: '20-cinetico-o-que-delegar-ao-agente', batidas: delegar},
   {id: 'Pagguro-cinetico-clinica', arquivo: '23-cinetico-a-clinica-fechou-as-mensagens-nao', batidas: clinica},
   {id: 'Pagguro-cinetico-pauta', arquivo: '25-cinetico-clinica-sem-pauta', batidas: pauta},
+  {id: 'Pagguro-cinetico-seo-local', arquivo: '27-cinetico-seo-local-perto-de-mim', batidas: seoLocal},
 ].map((p) => ({...p, frames: total(p.batidas)}));
 
 export const Cinetico = ({f, batidas}) => {

@@ -39,6 +39,7 @@ Dez peças em `examples/motion-remotion/pagguro/`, em três modelos: comercial e
 | [[L4-08 Cinético da rotina]] | Cinético, 24 s | Tipografia cinética sobre rotina repetida que trava a entrega. | [[Referência Squad (Waz)]] |
 | [[L4-09 Cinético de crescer sem inchar]] | Cinético, 26 s | Tipografia cinética sobre crescer sem aumentar o time na mesma proporção. | [[Referência Squad (Waz)]] |
 | [[L4-10 Cinético da prova]] | Cinético, 23 s | Tipografia cinética com 9+ anos, 19.751 matérias, 1.519 fazendas e os logos das empresas atendidas. | [[Referência Squad (Waz)]] |
+| [[L4-11 O que eu posto hoje]] | Comercial, 33 s, com narração; versão acelerada de 29 s | Dor e solução: a dona de um negócio sem saber que criativo fazer; a consultoria entrega ideias, Stories em três telas e cronograma. | Estrutura dos guias [[15 Comercial de produto]] e [[39 Prompts para comercial]] |
 | [[L4-12 Agenda Pagguro (Story)]] | Story estático 1080×1920 | Agenda Pagguro: Imagem para Story patrocinado, com o rodapé livre (360 px) para o sticker de link. | Story de produto descrito no pedido |
 | [[L4-13 Agenda Pagguro (vídeo)]] | Vídeo 1080×1920, 18 s | Agenda Pagguro: A agenda se preenche, os eventos sincronizam com os três calendários e o link do Meet aparece; termina na chamada. | Story de produto descrito no pedido |
 | [[L4-14 Agenda Pagguro (feed)]] | Imagem de feed 1080×1350 (4:5) | Agenda Pagguro: A mesma arte em 4:5, sem a reserva do sticker. | Story de produto descrito no pedido |
@@ -46,6 +47,7 @@ Dez peças em `examples/motion-remotion/pagguro/`, em três modelos: comercial e
 | [[L4-16 Repita o que funcionou (carrossel)]] | Carrossel de feed, 5 imagens | A mesma dica em quatro passos, com legenda pronta. | [[Referência Félix Machado (toca do coelho)]] |
 | [[L4-17 A IA indicou a sua empresa (Reel)]] | Cinético, 22 s | Presença digital: o cliente perguntou à IA; a sua empresa apareceu? | [[Referência Hello Search Marketing (SEO maior que o Google)]] |
 | [[L4-18 A IA indicou a sua empresa (carrossel)]] | Carrossel de feed, 5 imagens | Um teste e três cuidados, com legenda pronta. | [[Referência Hello Search Marketing (SEO maior que o Google)]] |
+| [[L4-31 Perto de mim, SEO local (Reel narrado)]] | Reel narrado, 34 s | SEO local: o que o Google olha no resultado do mapa e quatro cuidados. Publicado em 12/12/2026. | [[Referência Hello Search Marketing (SEO maior que o Google)]] |
 | [[L4-19 Agente de IA é funcionário novo (Reel)]] | Cinético, 19 s | Hub agentes de IA: você daria todas as chaves no primeiro dia? | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
 | [[L4-20 O que delegar ao agente (Reel)]] | Cinético, 19 s | Hub agentes de IA: comece pelo repetitivo; a decisão continua com você. | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
 | [[L4-21 Enquete do agente de IA (Story)]] | Story estático | Pergunta para a figurinha de enquete. | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
