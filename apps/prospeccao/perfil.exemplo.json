@@ -1,6 +1,37 @@
 {
   "empresa": "Exemplo Consultoria",
   "remetente": "Ana, da Exemplo Consultoria",
+  "apresentacao": "aqui é a Ana, da Exemplo Consultoria",
+  "assinatura": [
+    "Ana",
+    "Exemplo Consultoria"
+  ],
+  "exemplos": {
+    "instagram": [
+      {
+        "observacao": "Vi o destaque de perguntas frequentes de vocês, com horário, convênios e como chegar.",
+        "hipotese": "Imagino que essas mesmas dúvidas cheguem no direct à noite, quando a recepção já foi embora.",
+        "pergunta": "Hoje alguém responde depois que a clínica fecha?"
+      },
+      {
+        "observacao": "Vi no post do Golf 2019 que tinha gente perguntando valor nos comentários.",
+        "hipotese": "Parece que boa parte do contato começa por aí, e nem sempre dá para responder na hora.",
+        "pergunta": "Quem cuida do direct e dos comentários aí na loja?"
+      }
+    ],
+    "linkedin": [
+      {
+        "nota_conexao": "Oi, Paula. Acompanho conteúdo sobre gestão de clínicas e gostei do seu post sobre a recepção. Vamos nos conectar?",
+        "observacao": "Li seu post sobre o volume de mensagens no WhatsApp da recepção.",
+        "hipotese": "Imagino que uma parte seja sempre a mesma dúvida, de horário e convênio, tomando tempo da equipe.",
+        "pergunta": "Vocês já separam essas perguntas repetidas das que precisam de alguém?"
+      }
+    ]
+  },
+  "exemplos_ruins": [
+    "Vi que vocês atuam em 12 estados e têm mais de 30 anos no mercado. Parece que há espaço para otimizar rotinas.",
+    "Podemos conversar sobre formas de automatizar parte do atendimento?"
+  ],
   "site": "https://exemplo.com.br",
   "o_que_vende": [
     "Atendimento automatizado por WhatsApp e Instagram (assistente virtual que responde dúvidas frequentes e agenda)",
@@ -15,7 +46,13 @@
     "Em saúde, advocacia e finanças o assistente virtual só trata de horário, endereço, documentos e agenda.",
     "A oferta de entrada só aparece depois que o lead responde, nunca na primeira mensagem."
   ],
-  "proibidas": ["super rápido", "garantido", "espero que esteja bem", "revolucionar", "alavancar"],
+  "proibidas": [
+    "super rápido",
+    "garantido",
+    "espero que esteja bem",
+    "revolucionar",
+    "alavancar"
+  ],
   "canais": {
     "instagram": {
       "instrucoes": "DM enviada à mão. Três ou quatro linhas: quem é e uma observação verdadeira sobre o perfil; a hipótese de dor com 'parece' ou 'imagino'; uma pergunta fácil de responder. Sem link, sem áudio, sem lista de serviços, sem pedir reunião.",
@@ -31,15 +68,33 @@
   },
   "pontuacao": {
     "criterios": [
-      { "id": "dor", "descricao": "Sinais públicos de atendimento manual ou de trabalho repetido (agende pelo direct, perguntas sem resposta, sem agendamento online, postagem irregular)." },
-      { "id": "acesso", "descricao": "Chance de a mensagem ser lida por quem decide (perfil pequeno, dono que responde, decisor identificado)." },
-      { "id": "capacidade", "descricao": "Capacidade de pagar: porte, unidades, tempo de mercado, ticket do serviço." },
-      { "id": "encaixe", "descricao": "O problema provável é algo que a empresa declara fazer." }
+      {
+        "id": "dor",
+        "descricao": "Sinais públicos de atendimento manual ou de trabalho repetido (agende pelo direct, perguntas sem resposta, sem agendamento online, postagem irregular)."
+      },
+      {
+        "id": "acesso",
+        "descricao": "Chance de a mensagem ser lida por quem decide (perfil pequeno, dono que responde, decisor identificado)."
+      },
+      {
+        "id": "capacidade",
+        "descricao": "Capacidade de pagar: porte, unidades, tempo de mercado, ticket do serviço."
+      },
+      {
+        "id": "encaixe",
+        "descricao": "O problema provável é algo que a empresa declara fazer."
+      }
     ],
-    "faixas": { "A": 16, "B": 12 },
+    "faixas": {
+      "A": 16,
+      "B": 12
+    },
     "mensagem_para_c": false
   },
-  "ensaio": { "nota_minima": 7, "rodadas": 1 },
+  "ensaio": {
+    "nota_minima": 7,
+    "rodadas": 1
+  },
   "modelos": {
     "leitor": "qwen3:14b",
     "visao": "gemma3:12b",
@@ -50,9 +105,31 @@
   },
   "contexto": {
     "sempre": [],
-    "busca": ["exemplo-cofre"],
+    "busca": [
+      "exemplo-cofre"
+    ],
     "trechos": 6
   },
   "status_inicial": "A abordar",
-  "colunas_planilha": ["empresa", "instagram", "segmento", "cidade_uf", "seguidores", "prioridade", "status", "dor_provavel", "oferta_de_entrada", "primeira_mensagem", "proximo_passo", "proximo_contato", "site_ou_link", "contato_comercial", "observacoes", "nota_de_20", "previa_da_solucao"]
+  "colunas_planilha": [
+    "empresa",
+    "instagram",
+    "segmento",
+    "cidade_uf",
+    "seguidores",
+    "prioridade",
+    "status",
+    "dor_provavel",
+    "oferta_de_entrada",
+    "primeira_mensagem",
+    "proximo_passo",
+    "proximo_contato",
+    "site_ou_link",
+    "contato_comercial",
+    "observacoes",
+    "nota_de_20",
+    "previa_da_solucao"
+  ],
+  "planilha_copia": "",
+  "nao_contatar": []
 }

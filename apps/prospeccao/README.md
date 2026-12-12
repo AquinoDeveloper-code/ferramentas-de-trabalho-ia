@@ -17,6 +17,16 @@ Ou dê dois cliques em `apps/prospeccao/iniciar.command`.
 3. Toque em **Analisar lead** e acompanhe as etapas.
 4. Copie a mensagem e envie à mão. Depois toque em **Copiar linha da planilha** e cole a linha na sua planilha.
 
+## Descobrir clientes e mandar perfis com um clique
+
+- **Descobrir:** informe o nicho e a cidade. O app abre no seu navegador uma busca do Google por perfis do Instagram, por empresas no LinkedIn ou por decisores no LinkedIn. Na página de resultados, clique no favorito **Mandar para a Prospecção**: os agentes fazem a triagem dos perfis, com nota de encaixe de 0 a 10 e motivo. Também marcam quem já está na sua planilha (`planilha_copia`) e quem está em `nao_contatar`.
+- **Mandar para a Prospecção:** é um favorito (bookmarklet) que você arrasta para a barra de favoritos a partir do app. Num perfil do Instagram ou do LinkedIn, ele envia ao app o texto que está na tela e a análise começa sozinha. Ele não clica, não segue e não manda mensagem.
+- **Por que não é automático:** buscadores bloqueiam robôs com desafios, e não se contorna desafio. Instagram e LinkedIn proíbem coleta automática e punem a conta. Por isso a busca e a abertura dos perfis ficam com você, no seu navegador; a leitura, a nota e a redação ficam com os agentes.
+
+## Painel no Orca
+
+`orca-plugin/` é um plugin do [Orca](https://github.com/stablyai/orca) com o painel "Prospecção": mostra o estado do app, analisa um lead, acompanha as etapas e mostra as mensagens para copiar. Para instalar, rode `orca plugin install apps/prospeccao/orca-plugin`. O Orca pede aprovação, porque o worker roda código Node para falar com o app em `127.0.0.1`.
+
 ## Os agentes
 
 | Etapa | Modelo padrão | O que faz |
@@ -24,9 +34,9 @@ Ou dê dois cliques em `apps/prospeccao/iniciar.command`.
 | Leitor | `qwen3:14b` (com prints: `gemma3:12b`) | Extrai nome, segmento, cidade, decisor, contato comercial e os sinais de dor do material |
 | Cofre | `bge-m3` | Busca nas suas notas em Markdown (por exemplo, um cofre do Obsidian) os trechos que combinam com o lead |
 | Pontuador | `qwen3:14b` | Dá de 1 a 5 em cada critério do `perfil.json`; a soma e a prioridade A, B ou C são calculadas em código |
-| Redator | `qwen3:14b` | Escreve a dor provável, a oferta de entrada, a primeira mensagem, dois follow-ups, a prévia da solução e o próximo passo. No LinkedIn, também o convite de conexão |
+| Redator | `qwen3:14b` | Escreve a dor provável, a oferta de entrada, dois follow-ups, a prévia da solução e o próximo passo, e as três partes da primeira mensagem: observação, hipótese e pergunta. O código monta a mensagem com a saudação e a apresentação (`apresentacao`) e garante a pergunta no fim. Os `exemplos` e `exemplos_ruins` do perfil guiam o tom. No LinkedIn, também o convite de conexão |
 | Ensaio | `gemma3:12b` | Faz o papel do dono do negócio, que recebe muita mensagem de vendedor, e diz se responderia, com nota de 0 a 10 |
-| Conferente | código | Confere linhas, caracteres, link, travessão, números, palavras proibidas e se termina com pergunta |
+| Conferente | código | Confere linhas, caracteres, link, travessão, número que não está no material, palavras proibidas, apresentação, convite que repete a mensagem e follow-up sem pergunta |
 | Revisão | os mesmos | Se a nota fica abaixo de `ensaio.nota_minima` ou alguma regra é quebrada, reescreve uma vez e ensaia de novo. Fica a melhor versão |
 
 O Ensaio usa um modelo diferente do Redator de propósito: assim um não só concorda com o outro. O Ensaio é uma simulação que serve para pegar o que soa mal; ele não prevê a resposta real do lead.
@@ -53,6 +63,11 @@ O `perfil.json` e a pasta `dados/` ficam fora do Git. Outro caminho pode ser pas
 - Uma análise roda por vez, com fila de até 10.
 
 ## Changelog
+
+### 12/12/2026 · descoberta, captura com um clique, mensagens montadas e painel do Orca
+- **Como funcionava?** Era preciso copiar e colar o texto de cada perfil. O redator escrevia a mensagem inteira e às vezes esquecia a apresentação ou a pergunta no fim.
+- **Como está funcionando?** O app ganhou a descoberta por busca no navegador com triagem pelos agentes, o favorito "Mandar para a Prospecção" e a mensagem montada em código a partir de observação, hipótese e pergunta, guiada por exemplos. Também ganhou o painel no Orca.
+- **Por que está assim agora?** Nos testes, o lead simulado achava as mensagens genéricas, e as regras simples falhavam mesmo depois da reescrita. Buscadores e redes bloqueiam robôs, então a parte do navegador fica com a pessoa.
 
 ### 12/12/2026 · primeira versão
 - **Como funcionava?** A prospecção era feita à mão ou com um agente pago na nuvem. Não havia como rodar a leitura, a nota e a redação localmente.

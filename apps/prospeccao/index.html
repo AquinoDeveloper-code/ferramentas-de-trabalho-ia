@@ -16,7 +16,7 @@
   .card { background: var(--card); border: 1px solid var(--bd); border-radius: 12px; padding: 14px; margin: 12px 0; }
   label { display:block; font-weight:600; font-size:14px; margin: 12px 0 4px; }
   .dica { font-weight: 400; color: var(--mut); font-size: 13px; }
-  input[type=url], textarea { width:100%; font: inherit; padding: 10px 12px; border:1px solid var(--bd); border-radius: 10px; background: var(--bg); color: var(--tx); }
+  input[type=url], input[type=text], input[type=password], textarea { width:100%; font: inherit; padding: 10px 12px; border:1px solid var(--bd); border-radius: 10px; background: var(--bg); color: var(--tx); }
   textarea { min-height: 130px; resize: vertical; }
   .seg { display:flex; gap:8px; }
   .seg label { flex:1; margin:0; text-align:center; padding:10px; border:1px solid var(--bd); border-radius:10px; cursor:pointer; font-weight:600; }
@@ -70,6 +70,27 @@
 
   <div id="app" class="oculto">
     <div class="status" id="status">Conectando ao Ollama…</div>
+
+    <div class="card">
+      <h2>Descobrir clientes</h2>
+      <p class="dica" style="margin-top:0">A busca é aberta no seu navegador. Na página de resultados, clique no favorito <b>Mandar para a Prospecção</b>: os agentes fazem a triagem dos perfis encontrados.</p>
+      <label for="nicho">Nicho</label>
+      <input id="nicho" type="text" placeholder="clínica odontológica, loja de carros, transportadora…" autocomplete="off">
+      <label for="cidade">Cidade ou região <span class="dica">(opcional)</span></label>
+      <input id="cidade" type="text" placeholder="Goiânia" autocomplete="off">
+      <div class="linha" style="margin-top:12px">
+        <button class="sec" data-busca="ig">Buscar no Instagram</button>
+        <button class="sec" data-busca="lic">Empresas no LinkedIn</button>
+        <button class="sec" data-busca="lin">Decisores no LinkedIn</button>
+      </div>
+      <details style="margin-top:14px"><summary>Instalar o botão “Mandar para a Prospecção”</summary>
+        <p class="dica">Arraste este link para a barra de favoritos do navegador em que você usa o Instagram e o LinkedIn (no Brave: Ctrl/Cmd+Shift+B mostra a barra):</p>
+        <p><a id="bookmarklet" class="badge pA" style="text-decoration:none" href="#">Mandar para a Prospecção</a></p>
+        <p class="dica">Ele envia para este app só o texto que está na tela (ou a lista de resultados da busca). Não clica, não segue, não manda mensagem. Funciona em perfil do Instagram, perfil ou página de empresa do LinkedIn, site e página de busca do Google ou do Bing.</p>
+      </details>
+    </div>
+
+    <div id="painelTriagem" class="oculto"></div>
 
     <div class="card">
       <h2>Novo lead</h2>
@@ -188,7 +209,7 @@ $('#btAnalisar').onclick = async () => {
 
 function acompanhar(id) {
   atual = id; clearTimeout(timer);
-  $('#painel').classList.remove('oculto'); $('#resultado').classList.add('oculto');
+  $('#painel').classList.remove('oculto'); $('#resultado').classList.add('oculto'); $('#painelTriagem').classList.add('oculto');
   $('#painel').scrollIntoView({ behavior: 'smooth' });
   puxar();
 }
@@ -206,7 +227,7 @@ function desenharTrabalho(t) {
   $('#btParar').classList.toggle('oculto', !['na fila', 'rodando'].includes(t.estado));
   $('#etapas').innerHTML = t.etapas.map((e) => `<li><span>${e.estado === 'rodando' ? '<span class="spin"></span>' : e.estado === 'ok' ? '✓' : '✕'}</span><span>${esc(e.nome)}</span><span class="t">${esc(e.modelo || '')} ${seg(e.ms)}</span>${e.resumo ? `<span class="r">${esc(e.resumo)}</span>` : ''}</li>`).join('');
   $('#erroTrab').textContent = t.erro || '';
-  if (t.resultado && t.estado === 'pronto') desenharResultado(t.resultado);
+  if (t.resultado && t.estado === 'pronto') (t.tipo === 'triagem' ? desenharTriagem : desenharResultado)(t.resultado);
 }
 $('#btParar').onclick = () => atual && api(`/api/trabalhos/${atual}/parar`, { method: 'POST' }).then(puxar);
 
@@ -277,10 +298,56 @@ async function historico() {
   } catch {}
 }
 
+
+// ---------- descobrir e capturar ----------
+const BOOK = `(()=>{const A='${location.origin}';const h=location.hostname;let d;if(/(^|\\.)(google|bing|duckduckgo)\\./.test(h)||h==='search.brave.com'){const it=[],v=new Set();document.querySelectorAll('a[href]').forEach(a=>{let u=a.href;try{const x=new URL(u);if(x.pathname==='/url'&&x.searchParams.get('q'))u=x.searchParams.get('q')}catch(e){}if(!/(instagram|linkedin)\\.com\\//.test(u)||v.has(u))return;v.add(u);const c=a.closest('div.g,li.b_algo,article,div.snippet,[data-hveid]')||a.parentElement;it.push({url:u,titulo:(a.innerText||'').slice(0,200),trecho:(c?c.innerText:'').slice(0,500)})});d={tipo:'busca',consulta:new URLSearchParams(location.search).get('q')||'',itens:it.slice(0,40)}}else{d={tipo:'perfil',link:location.href,texto:document.body.innerText.slice(0,12000)}}window.open(A+'/#c='+encodeURIComponent(JSON.stringify(d)),'prospec')})()`;
+$('#bookmarklet').href = 'javascript:' + encodeURIComponent(BOOK);
+$('#bookmarklet').onclick = (ev) => { ev.preventDefault(); alert('Arraste este botão para a barra de favoritos.'); };
+
+document.querySelectorAll('[data-busca]').forEach((b) => b.onclick = () => {
+  const n = $('#nicho').value.trim(), c = $('#cidade').value.trim();
+  if (!n) { $('#nicho').focus(); return; }
+  const q = { ig: `site:instagram.com "${n}"${c ? ` "${c}"` : ''}`, lic: `site:linkedin.com/company ${n}${c ? ` ${c}` : ''}`, lin: `site:linkedin.com/in (sócio OR dono OR proprietário OR diretor OR gestor) "${n}"${c ? ` "${c}"` : ''}` }[b.dataset.busca];
+  window.open('https://www.google.com/search?num=30&q=' + encodeURIComponent(q), '_blank', 'noopener');
+});
+
+async function receberCaptura() {
+  const m = location.hash.match(/^#c=(.+)$/);
+  if (!m) return;
+  history.replaceState(null, '', location.pathname);
+  let d;
+  try { d = JSON.parse(decodeURIComponent(m[1])); } catch { return; }
+  if (d.tipo === 'busca') {
+    if (!d.itens?.length) { alert('Não achei links do Instagram ou do LinkedIn nesta página de busca.'); return; }
+    try { const { id } = await api('/api/candidatos', { method: 'POST', body: JSON.stringify({ itens: d.itens, nicho: d.consulta }) }); acompanhar(id); }
+    catch (e) { alert(e.message); }
+  } else if (d.tipo === 'perfil') {
+    $('#link').value = d.link || '';
+    $('#link').oninput();
+    $('#texto').value = d.texto || '';
+    $('#btAnalisar').click();
+  }
+}
+window.addEventListener('hashchange', receberCaptura);
+
+function desenharTriagem(r) {
+  const cs = r.candidatos || [];
+  $('#painelTriagem').innerHTML = `<div class="card"><h2>Possíveis clientes${r.nicho ? ': ' + esc(r.nicho) : ''}</h2>
+    <p class="dica" style="margin-top:0">Triagem feita só com o título e o trecho da busca. Abra os melhores e clique em <b>Mandar para a Prospecção</b> no perfil para a análise completa.</p>
+    ${cs.length ? cs.map((c) => `<div class="ens ${c.encaixe >= 7 && c.e_empresa !== false && !c.ja_conhecido && !c.nao_contatar ? 'esc' : ''}">
+      <b>${esc(c.empresa || c.titulo || c.url)}</b> ${c.encaixe != null ? `<span class="badge ${c.encaixe >= 7 ? 'pA' : c.encaixe >= 5 ? 'pB' : 'pC'}" style="font-size:12px">${c.encaixe}/10</span>` : ''}
+      ${c.ja_conhecido ? '<span class="aviso"> · já está na planilha</span>' : ''}${c.nao_contatar ? '<span class="erro"> · não contatar</span>' : ''}${c.e_empresa === false ? '<span class="dica"> · não parece empresa</span>' : ''}<br>
+      <span class="dica">${esc(c.segmento || '')}${c.segmento ? ' · ' : ''}${esc(c.motivo || '')}</span><br>
+      <a href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">${esc(c.url)}</a>
+    </div>`).join('') : '<p class="dica">Nenhum perfil do Instagram ou do LinkedIn nos resultados.</p>'}</div>`;
+  $('#painelTriagem').classList.remove('oculto');
+}
+
 async function iniciar() {
   $('#app').classList.remove('oculto');
   await estado();
   historico();
+  receberCaptura();
 }
 api('/api/estado').then(() => iniciar()).catch(() => {});
 </script>

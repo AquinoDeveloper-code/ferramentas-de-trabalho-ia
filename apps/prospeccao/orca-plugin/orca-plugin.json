@@ -1,0 +1,20 @@
+{
+  "manifestVersion": 2,
+  "id": "prospeccao-local",
+  "name": "Prospecção local",
+  "version": "0.1.0",
+  "description": "Painel do app de prospecção com agentes do Ollama (apps/prospeccao): analisar lead, acompanhar e ver as mensagens sem sair do Orca.",
+  "engines": { "orca": ">=1.4.246" },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      { "id": "prospeccao", "title": "Prospecção", "icon": "search", "entry": "src/panel.tsx", "ui": "components" }
+    ],
+    "settings": [
+      { "key": "endereco", "title": "Endereço do app de prospecção", "type": "string", "default": "http://127.0.0.1:4330" }
+    ]
+  },
+  "capabilities": [ { "kind": "settings:own" } ]
+}

@@ -10,7 +10,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { modelos, disponivel } from './ollama.mjs';
 import { Contexto } from './contexto.mjs';
-import { analisar, linhaPlanilha, canalDoLink } from './agentes.mjs';
+import { analisar, linhaPlanilha, canalDoLink, triar } from './agentes.mjs';
 
 const AQUI = import.meta.dirname;
 const PORTA = Number(process.env.PROSPEC_PORTA || 4330);
@@ -38,13 +38,30 @@ function carregarPerfil() {
 
 // ---------- fila de trabalhos (só em memória) ----------
 const trabalhos = new Map();
+
+// Perfis que já estão na planilha (cópia local indicada em perfil.planilha_copia), para a triagem marcar "já conhecido".
+function conhecidos() {
+  const set = new Set();
+  const arq = perfil.planilha_copia?.replace(/^~(?=\/)/, process.env.HOME || '');
+  if (!arq || !fs.existsSync(arq)) return set;
+  try {
+    const d = JSON.parse(fs.readFileSync(arq, 'utf8'));
+    for (const l of d.leads || d) {
+      const ig = String(l.instagram || '').trim().replace(/^@/, '').replace(/^https?:\/\/(www\.)?instagram\.com\//, '').split(/[/?\s]/)[0].toLowerCase();
+      if (ig) set.add('ig:' + ig);
+      const m = String(l.site_ou_link || '').match(/linkedin\.com\/((?:company|in)\/[^/?\s]+)/i);
+      if (m) set.add('li:' + m[1].toLowerCase());
+    }
+  } catch {}
+  return set;
+}
 const fila = [];
 let atual = null;
 const hoje = () => new Date().toLocaleDateString('pt-BR');
 
-function novoTrabalho(entrada) {
+function novoTrabalho(entrada, tipo = 'analise') {
   const id = new Date().toISOString().replace(/\D/g, '').slice(0, 14) + '-' + crypto.randomBytes(2).toString('hex');
-  const t = { id, criado: Date.now(), estado: 'na fila', entrada: { link: entrada.link, canal: entrada.canal, temTexto: !!entrada.texto, imagens: entrada.imagens?.length || 0 }, etapas: [], resultado: null, erro: null, ctl: new AbortController(), _entrada: entrada };
+  const t = { id, tipo, criado: Date.now(), estado: 'na fila', entrada: tipo === 'triagem' ? { nicho: entrada.nicho, itens: entrada.itens.length } : { link: entrada.link, canal: entrada.canal, temTexto: !!entrada.texto, imagens: entrada.imagens?.length || 0 }, etapas: [], resultado: null, erro: null, ctl: new AbortController(), _entrada: entrada };
   trabalhos.set(id, t);
   fila.push(t);
   // guarda só os 30 mais recentes
@@ -76,8 +93,12 @@ async function rodar() {
     }
   };
   try {
-    const r = await analisar({ entrada: t._entrada, perfil, contexto, sinal: t.ctl.signal, etapa });
-    r.linha = r.lead ? linhaPlanilha(r, perfil, hoje()) : '';
+    let r;
+    if (t.tipo === 'triagem') r = await triar({ itens: t._entrada.itens, nicho: t._entrada.nicho, perfil, conhecidos: conhecidos(), sinal: t.ctl.signal, etapa });
+    else {
+      r = await analisar({ entrada: t._entrada, perfil, contexto, sinal: t.ctl.signal, etapa });
+      r.linha = r.lead ? linhaPlanilha(r, perfil, hoje()) : '';
+    }
     t.resultado = r;
     t.estado = 'pronto';
   } catch (err) {
@@ -91,7 +112,7 @@ async function rodar() {
   }
 }
 
-const publico = (t) => ({ id: t.id, criado: t.criado, inicio: t.inicio, fim: t.fim, estado: t.estado, entrada: t.entrada, etapas: t.etapas, resultado: t.resultado, erro: t.erro, posicao: fila.indexOf(t) + 1 || null });
+const publico = (t) => ({ id: t.id, tipo: t.tipo, criado: t.criado, inicio: t.inicio, fim: t.fim, estado: t.estado, entrada: t.entrada, etapas: t.etapas, resultado: t.resultado, erro: t.erro, posicao: fila.indexOf(t) + 1 || null });
 
 // ---------- HTTP ----------
 const sessoes = new Set();
@@ -154,7 +175,7 @@ const srv = http.createServer(async (req, res) => {
         fila: fila.length, rodando: atual?.id || null,
       });
     }
-    if (rota === '/api/trabalhos' && req.method === 'GET') return json(res, 200, { trabalhos: [...trabalhos.values()].reverse().map((t) => ({ id: t.id, estado: t.estado, criado: t.criado, empresa: t.resultado?.lead?.empresa || t.entrada.link || '(texto colado)', canal: t.resultado?.canal || t.entrada.canal, prioridade: t.resultado?.prioridade, nota: t.resultado?.nota })) });
+    if (rota === '/api/trabalhos' && req.method === 'GET') return json(res, 200, { trabalhos: [...trabalhos.values()].reverse().map((t) => ({ id: t.id, tipo: t.tipo, estado: t.estado, criado: t.criado, empresa: t.tipo === 'triagem' ? `Triagem: ${t.entrada.nicho || 'busca'} (${t.entrada.itens} resultados)` : t.resultado?.lead?.empresa || t.entrada.link || '(texto colado)', canal: t.resultado?.canal || t.entrada.canal, prioridade: t.resultado?.prioridade, nota: t.resultado?.nota })) });
     const m = rota.match(/^\/api\/trabalhos\/([\w-]+)$/);
     if (m && req.method === 'GET') { const t = trabalhos.get(m[1]); return t ? json(res, 200, publico(t)) : json(res, 404, { erro: 'não existe (o app foi reiniciado?)' }); }
     const p = rota.match(/^\/api\/trabalhos\/([\w-]+)\/parar$/);
@@ -178,6 +199,14 @@ const srv = http.createServer(async (req, res) => {
       const canal = ['instagram', 'linkedin'].includes(b.canal) ? b.canal : canalDoLink(link) || 'instagram';
       const site = /^https?:\/\//i.test(String(b.site || '')) ? String(b.site).slice(0, 500) : '';
       const t = novoTrabalho({ link, texto, imagens, canal, site });
+      return json(res, 200, { id: t.id });
+    }
+    if (rota === '/api/candidatos' && req.method === 'POST') {
+      const b = await corpo(req, 2 * 1024 * 1024);
+      const itens = (Array.isArray(b.itens) ? b.itens : []).slice(0, 80).map((x) => ({ url: String(x?.url || '').slice(0, 600), titulo: String(x?.titulo || '').slice(0, 300), trecho: String(x?.trecho || '').slice(0, 800) }));
+      if (!itens.length) return json(res, 400, { erro: 'nenhum resultado de busca recebido' });
+      if (fila.length >= 10) return json(res, 429, { erro: 'fila cheia (10)' });
+      const t = novoTrabalho({ itens, nicho: String(b.nicho || '').slice(0, 200) }, 'triagem');
       return json(res, 200, { id: t.id });
     }
     if (rota === '/api/reindexar' && req.method === 'POST') { await carregarPerfil(); return json(res, 200, { contexto: contexto.resumo() }); }
