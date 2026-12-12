@@ -21,5 +21,6 @@ tags: [video, video/leva-4]
 ## Conferência
 
 - [x] Imagem conferida (sem sobreposição)
+- **Uso:** story de 29/12/2026, logo depois do carrossel L4-18 no feed (`story.png`, 1080×1920, na mesma pasta). O plano reserva imagem única para os stories.
 - [ ] Vista no celular
 - [ ] Publicada (anotar data e link)

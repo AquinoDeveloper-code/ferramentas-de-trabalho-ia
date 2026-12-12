@@ -35,4 +35,4 @@ tags: [video, video/leva-4]
 
 - [x] Frames conferidos
 - [ ] Visto no celular
-- [ ] Publicado (anotar data e link)
+- [ ] Publicado (anotar data e link). Marcado para 29/12/2026 às 12h, com a imagem [[L4-30 Três lugares onde o cliente procura (imagem)]] no story do mesmo dia. Hashtags reduzidas para 5 em 12/12/2026.
