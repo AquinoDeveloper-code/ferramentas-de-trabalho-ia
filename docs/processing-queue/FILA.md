@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 12/12/2026 17:15 (Brasília)
+Atualização: 12/12/2026 17:22 (Brasília)
 
-Em análise: 1 · Concluído: 50 · Pendente: 5
+Em análise: 1 · Concluído: 53 · Pendente: 2
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -56,10 +56,10 @@ Em análise: 1 · Concluído: 50 · Pendente: 5
 | 48 | [Abrir fonte](https://www.instagram.com/reel/DggKHY4geKK/) | — | Concluído | [Relatório](resultados/048-obscura-navegador-agentes.md) |
 | 49 | [Abrir fonte](https://www.instagram.com/dracintialettieri/) | — | Concluído | [Relatório](resultados/049-perfil-dracintialettieri.md) |
 | 50 | [Abrir fonte](https://www.instagram.com/reel/Dg0pb-WBB4V/) | — | Concluído | [Relatório](resultados/050-plane-projetos-documentacao.md) |
-| 51 | [Abrir fonte](https://www.instagram.com/reel/Dg0-57TPSuA/) | — | Em análise | — |
-| 52 | [Abrir fonte](https://www.instagram.com/reel/DgxGrGzSxM7/) | — | Pendente | — |
-| 53 | [Abrir fonte](https://www.instagram.com/reel/DfbA0DYidJQ/) | — | Pendente | — |
-| 54 | [Abrir fonte](https://www.instagram.com/reel/Dg0pjw6xpZb/) | — | Pendente | — |
+| 51 | [Abrir fonte](https://www.instagram.com/reel/Dg0-57TPSuA/) | — | Concluído | [Relatório](resultados/051-cap-gravacao-tela.md) |
+| 52 | [Abrir fonte](https://www.instagram.com/reel/DgxGrGzSxM7/) | — | Concluído | [Relatório](resultados/052-scrapling-coleta-agentes.md) |
+| 53 | [Abrir fonte](https://www.instagram.com/reel/DfbA0DYidJQ/) | — | Concluído | [Relatório](resultados/053-mensagem-metricas-relacionamento.md) |
+| 54 | [Abrir fonte](https://www.instagram.com/reel/Dg0pjw6xpZb/) | — | Em análise | — |
 | 55 | [Abrir fonte](https://www.instagram.com/reel/Dc1BzHRyZap/) | — | Pendente | — |
 | 56 | [Abrir fonte](https://www.instagram.com/alepaness/) | — | Pendente | — |
 

@@ -15,7 +15,7 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-12T20:15:03.986751+00:00",
+    "snapshot_generated_at": "2026-12-12T20:22:01.408424+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
@@ -23,8 +23,8 @@
     "total": 56,
     "counts": {
       "analyzing": 1,
-      "done": 50,
-      "pending": 5
+      "done": 53,
+      "pending": 2
     },
     "single_active_limit": 1,
     "jobs": [
@@ -491,34 +491,34 @@
         "url": "https://www.instagram.com/reel/Dg0-57TPSuA/",
         "kind": "reel",
         "requested_images": [],
-        "status": "analyzing",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/051-cap-gravacao-tela.md"
       },
       {
         "id": 52,
         "url": "https://www.instagram.com/reel/DgxGrGzSxM7/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/052-scrapling-coleta-agentes.md"
       },
       {
         "id": 53,
         "url": "https://www.instagram.com/reel/DfbA0DYidJQ/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/053-mensagem-metricas-relacionamento.md"
       },
       {
         "id": 54,
         "url": "https://www.instagram.com/reel/Dg0pjw6xpZb/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },

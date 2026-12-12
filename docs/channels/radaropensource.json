@@ -225,13 +225,13 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-12.md",
       "url": "https://www.instagram.com/reel/Dg0-57TPSuA/",
       "queue_id": 51,
-      "queue_status": "analyzing",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/051-cap-gravacao-tela.md",
+      "coverage": "reviewed_public_video_analysis"
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 11,
+  "reviewed_videos": 12,
   "catalogued_urls": 18,
-  "queue_snapshot_generated_at": "2026-12-12T20:15:03.986751+00:00"
+  "queue_snapshot_generated_at": "2026-12-12T20:22:01.408424+00:00"
 }
