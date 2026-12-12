@@ -4,7 +4,7 @@
 
 Histórico **v0.46.0 · 09/12/2026**: [Processamento contínuo](docs/processing-queue/EXECUCAO_CONTINUA.md), drenagem serial e antigo acionamento automático a cada 10 minutos (pausado em 10/12/2026). [Histórico](CHANGELOG.md).
 
-**11/12/2026:** [retomada manual concluída](docs/processing-queue/CONCLUSAO_2026-12-11.md): 29 itens naquela rodada histórica; a [nova rodada concluiu até41](docs/processing-queue/CONCLUSAO_ATE_41.md), sem pendências atuais. [Notas no Obsidian](docs/wiki/Obsidian.md).
+**11/12/2026:** [retomada manual concluída](docs/processing-queue/CONCLUSAO_2026-12-11.md): 29 itens naquela rodada histórica; a [nova rodada concluiu até41](docs/processing-queue/CONCLUSAO_ATE_41.md), sem pendências ao encerrar aquela rodada. [Notas no Obsidian](docs/wiki/Obsidian.md).
 
 **Contexto para o Orca:** [entrada](ORCA.md), [estado atual](docs/context/ESTADO_ATUAL.md), [ADRs](docs/adr/README.md) e [JSON consolidado](docs/context/orca.json).
 
@@ -12,7 +12,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 
 > Comece por uma ferramenta. Os programas de terceiros citados nos guias precisam de instalação própria; não formam uma suíte integrada. Não há geração por IA habilitada apenas por baixar esta pasta.
 
-**Auditoria e destinos:** [diário Markdown](auditoria/README.md), [política](auditoria/POLITICA.md), [Hub/Mac](auditoria/DESTINOS.md). [Canal Radar e estudos](docs/channels/radaropensource.md). Estado atual:45análises concluídas,4pendentes.
+**Auditoria e destinos:** [diário Markdown](auditoria/README.md), [política](auditoria/POLITICA.md), [Hub/Mac](auditoria/DESTINOS.md). [Canal Radar e estudos](docs/channels/radaropensource.md). Estado em 12/12: **56 itens concluídos e zero pendentes**. [Rodada manual](docs/processing-queue/CONCLUSAO_2026-12-12.md).
 
 ## Navegação da wiki
 

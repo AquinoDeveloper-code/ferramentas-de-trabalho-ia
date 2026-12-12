@@ -334,3 +334,9 @@
 ## v0.1.0 — 02/12/2026
 
 Três ferramentas locais, onze grupos de guias, demonstração Remotion, wiki versionada e validações automáticas.
+
+## Rodada manual — 12/12/2026
+
+- Concluídos11pedidos: nove Reels com mídia real e dois perfis com escopo inicial delimitado.
+- Auditoria independente, evidências privadas indexadas, snapshot e contexto consolidados:56concluídos e zero pendentes.
+- Agenda permanece pausada; Hub/Mac sem confirmação de entrega.

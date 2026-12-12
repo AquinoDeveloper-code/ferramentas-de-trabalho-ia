@@ -15,16 +15,14 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-12T20:22:01.408424+00:00",
+    "snapshot_generated_at": "2026-12-12T20:28:37.307297+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
     "total": 56,
     "counts": {
-      "analyzing": 1,
-      "done": 53,
-      "pending": 2
+      "done": 56
     },
     "single_active_limit": 1,
     "jobs": [
@@ -518,27 +516,27 @@
         "url": "https://www.instagram.com/reel/Dg0pjw6xpZb/",
         "kind": "reel",
         "requested_images": [],
-        "status": "analyzing",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/054-processo-servico-posicionamento.md"
       },
       {
         "id": 55,
         "url": "https://www.instagram.com/reel/Dc1BzHRyZap/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/055-distribb-seo-agentes.md"
       },
       {
         "id": 56,
         "url": "https://www.instagram.com/alepaness/",
         "kind": "profile",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/056-perfil-alepaness.md"
       }
     ]
   },
@@ -637,7 +635,9 @@
         55,
         56
       ],
-      "scope": "execute_pending_fifo_without_reactivating_schedule"
+      "scope": "execute_pending_fifo_without_reactivating_schedule",
+      "state": "completed",
+      "result": "docs/processing-queue/CONCLUSAO_2026-12-12.md"
     },
     "schedule_reactivation_authorized": false,
     "public_repository_updates_requested": true

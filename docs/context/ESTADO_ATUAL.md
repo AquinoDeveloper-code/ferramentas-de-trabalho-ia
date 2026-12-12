@@ -1,17 +1,17 @@
-# Estado atual — 11/12/2026
+# Estado atual — 12/12/2026
 
 [Entrada Orca](../../ORCA.md) · [JSON](orca.json) · [Decisões](../adr/README.md)
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **49 itens: 45 concluídos, 4 pendentes (42, 43, 48, 49), zero bloqueados ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **56 itens concluídos; zero pendentes, bloqueados, retentativas ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 
 ## Execução e agendamentos
 
 - Processar fila de análises no ChatGPT: **pausado** por pedido explícito; última alteração confirmada na conversa em 10/12. Não reativar sem pedido.
-- Radar open source: coleta diária às 06h de Brasília, separada; coleta de 11/12 executada sem reservar itens ou lançar analistas.
+- Radar open source: coleta diária às 06h de Brasília, separada; coleta de12/12 executada sem reservar itens ou lançar analistas; duas URLs novas foram analisadas depois, nesta rodada manual.
 - Job macOS: código LaunchAgent/Codex CLI entregue e teste com agente simulado realizado. Instalação e execução no Mac **não confirmadas**; consulta local prevista a cada 600 segundos somente após instalação.
 - Cloud, GitHub, clone/Obsidian do Mac e SQLite local são camadas diferentes. Não há sincronização implementada dos bancos. O worker Mac importa snapshot uma vez; não consome mensagens desta conversa nem faz push automático.
 
@@ -23,7 +23,7 @@ O pedido de serviço para receber/analisar links foi registrado, mas escopo e im
 
 ## Próximos passos possíveis
 
-1. Registrar futuros links e seguir sua autorização de análise; a rodada atual terminou até41.
+1. Registrar futuros links e seguir sua autorização de análise; a rodada manual de 12/12 encerrou todos os 11 pendentes; novos pedidos exigem autorização própria de análise.
 2. Confirmar no Mac o caminho do clone/cofre, instalação do job e estado do SQLite local, sem presumir que sejam iguais ao Cloud.
 3. Definir serviço/integração Orca e sincronização entre filas antes de implementar ou publicar um backend.
 4. Atualizar este estado e o JSON quando os fatos mudarem; preservar a história dos ADRs.
@@ -40,7 +40,7 @@ Pedidos recuperados das capturas: itens 39 e 40, inicialmente sem análise e ago
 
 Os itens 30–41 foram analisados e revisados nesta continuação. O item 35 tem escopo audiovisual concluído e verificação da origem técnica ainda parcial; o item 39 também não teve domínio/licença da biblioteca confirmados. Esses limites constam dos relatórios, sem inventar instalador ou URL.
 
-[Verification Store](../../tools/verification-store/README.md) está utilizável neste Cloud. O banco privado contém 41 análises indexadas e uma coleta de teste independente, que não equivale a análise revisada. [Resumo sanitizado](verificacoes-resumo.json). O registro é separado da fila operacional.
+[Verification Store](../../tools/verification-store/README.md) está utilizável neste Cloud. O banco privado contém 56 análises indexadas e uma coleta de teste independente, que não equivale a análise revisada. [Resumo sanitizado](verificacoes-resumo.json). O registro é separado da fila operacional.
 
 [Esteira de seis papéis](../agents/README.md): contratos definidos, núcleo de registro/revisão/exportação implementado. Publicador Git e sincronização Obsidian não são autônomos na ferramenta; nesta colaboração o coordenador publica após validar. Instalação no Mac e leitura do Orca não foram confirmadas.
 
@@ -50,10 +50,14 @@ Novo link humano: item43, https://www.instagram.com/reel/Dg0Z1rVhDCC/ , registra
 
 ## Canal, auditoria e destinos atuais
 
-O [mapa do Radar](../channels/radaropensource.md) reúne16URLs conhecidas: dez vídeos analisados e seis referências antigas com metadados apenas. A amostra pública mais recente de seis vídeos foi coberta, com análises novas44–47; não é histórico integral do perfil.42/43 ficaram fora desse lote;48é Reel novo e49é perfil recebido, ambos pendentes sem análise.
+O [mapa do Radar](../channels/radaropensource.md) reúne18URLs conhecidas:12vídeos analisados e seis referências antigas com metadados apenas. A amostra pública de seis vídeos não constitui histórico integral do perfil. Os itens44–47 foram analisados em11/12 e50/51 em12/12;42/43 e48/49 também foram revisados na rodada de12/12.
 
 A regra atual exige [diário Markdown sanitizado](../../auditoria/README.md) para interações e decisões, auditoria por agentes, GitHub para entregas autorizadas e recibos separados por destino. O destino Mac agora é `~/Documents/Lucas/Consultoria/auditoria`, substituindo o exemplo antigoLuca. Sincronizador manual entregue com proteção a symlinks/recursão, preservação de versões e recibo de hashes/commit local. Não foi executado no Mac.
 
 Hub confirmado: https://pagguro-hub.firebaseapp.com/#/leads . Frontend público inspecionado; autenticação Firebase e áreas de acervo/decisões observadas. Sem sessão autenticada, nenhuma escrita/coleção privada acessada. [Destinos e pendências](../../auditoria/DESTINOS.md).
 
 O diário Markdown de auditoria está implementado, com guarda de histórico e recibos separados. O sincronizador Mac tem instalação opcional de LaunchAgent; nada foi instalado neste destino durante a sessão Cloud. O outbox do Hub é um plano de referências ainda não enviado.
+
+## Consolidação de 12/12/2026
+
+A [rodada manual](../processing-queue/CONCLUSAO_2026-12-12.md) concluiu42,43 e48–56. Trechos acima sobre o recebimento desses links preservam a cronologia; seus estados atuais constam no snapshot. Foram nove Reels com mídia real e dois perfis com apresentação e amostra de três legendas, sem cobertura integral dos canais. Nenhum bloqueio permaneceu. O Radar agora cataloga18URLs, sendo12Reels analisados e6referências históricas com metadados apenas. O diário registra a revisão e os limites; Hub/Mac continuam sem recibo de entrega.

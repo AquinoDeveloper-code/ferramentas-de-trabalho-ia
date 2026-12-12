@@ -103,6 +103,12 @@
       "event": "Índice de canal e lote44–47",
       "description": "Quatro novos vídeos do Radar analisados; mapa de16URLs com10vídeos estudados e6metadados históricos. Novos48/49pendentes, sem retomar42/43.",
       "source": "docs/channels/radaropensource.md"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "Rodada manual dos11pendentes encerrada",
+      "description": "Nove Reels e dois perfis em escopo público delimitado revisados.56concluídos, zero pendentes/bloqueados/ativos. Sem reativar agenda ou confirmar Hub/Mac.",
+      "source": "docs/processing-queue/CONCLUSAO_2026-12-12.md"
     }
   ]
 }

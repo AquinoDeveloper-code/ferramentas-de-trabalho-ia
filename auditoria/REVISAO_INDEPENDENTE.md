@@ -20,3 +20,9 @@ O agente revisor confirmou os casos corrigidos e quatro testes de entrega, além
 Relatórios brutos do auditor ficaram no armazenamento privado. Esta síntese sanitizada descreve achados concretos e resolução, sem copiar credenciais ou dados pessoais.
 
 A revisão estática posterior também conferiu o LaunchAgent de auditoria: sem reinstalação recursiva, pull ou acesso ao Hub. Instalação em macOS não executada.
+
+## Rodada manual de 12/12/2026
+
+Auditor separado revisou42,43 e48–56 em quatro etapas, incluindo existência e duração das mídias, transcrições/contatos, fontes técnicas, licenças, cálculos, perfis de cobertura limitada e consolidação. Não encontrou impeditivos concretos. Uma observação sobre a data da última coleta no estado narrativo foi corrigida. Relatórios detalhados permanecem privados; esta síntese não é assinatura criptográfica nem valida instalação ou eficácia de produtos.
+
+Snapshot, banco e contexto confirmaram56concluídos e zero pendentes/bloqueados/ativos. Verification Store contém56aprovações documentais e uma coleta de teste aguardando revisão. Hub e Mac/Obsidian continuam sem recibos próprios de entrega.

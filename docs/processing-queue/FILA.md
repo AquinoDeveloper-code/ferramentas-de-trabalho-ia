@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 12/12/2026 17:22 (Brasília)
+Atualização: 12/12/2026 17:28 (Brasília)
 
-Em análise: 1 · Concluído: 53 · Pendente: 2
+Concluído: 56
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -59,8 +59,8 @@ Em análise: 1 · Concluído: 53 · Pendente: 2
 | 51 | [Abrir fonte](https://www.instagram.com/reel/Dg0-57TPSuA/) | — | Concluído | [Relatório](resultados/051-cap-gravacao-tela.md) |
 | 52 | [Abrir fonte](https://www.instagram.com/reel/DgxGrGzSxM7/) | — | Concluído | [Relatório](resultados/052-scrapling-coleta-agentes.md) |
 | 53 | [Abrir fonte](https://www.instagram.com/reel/DfbA0DYidJQ/) | — | Concluído | [Relatório](resultados/053-mensagem-metricas-relacionamento.md) |
-| 54 | [Abrir fonte](https://www.instagram.com/reel/Dg0pjw6xpZb/) | — | Em análise | — |
-| 55 | [Abrir fonte](https://www.instagram.com/reel/Dc1BzHRyZap/) | — | Pendente | — |
-| 56 | [Abrir fonte](https://www.instagram.com/alepaness/) | — | Pendente | — |
+| 54 | [Abrir fonte](https://www.instagram.com/reel/Dg0pjw6xpZb/) | — | Concluído | [Relatório](resultados/054-processo-servico-posicionamento.md) |
+| 55 | [Abrir fonte](https://www.instagram.com/reel/Dc1BzHRyZap/) | — | Concluído | [Relatório](resultados/055-distribb-seo-agentes.md) |
+| 56 | [Abrir fonte](https://www.instagram.com/alepaness/) | — | Concluído | [Relatório](resultados/056-perfil-alepaness.md) |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.
