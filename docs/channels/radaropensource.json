@@ -2,15 +2,15 @@
   "version": 1,
   "channel": "radaropensource",
   "profile_url": "https://www.instagram.com/radaropensource/",
-  "observed_on": "2026-12-11",
+  "observed_on": "2026-12-12",
   "complete_history": false,
   "latest_public_sample": [
+    "Dg0-57TPSuA",
+    "Dg0pb-WBB4V",
     "Dg0U1hrhDBl",
     "Dg0AI-uK3Fm",
     "DgzywjcwYLl",
-    "DgzriySifNM",
-    "DgzW8ivPNsR",
-    "DgyZJsDNjHS"
+    "DgzriySifNM"
   ],
   "entries": [
     {
@@ -204,10 +204,34 @@
       "queue_status": "done",
       "report_ref": "docs/processing-queue/resultados/045-uai-modelos-locais.md",
       "coverage": "reviewed_public_video_analysis"
+    },
+    {
+      "shortcode": "Dg0pb-WBB4V",
+      "topic": "Gestão de projetos e sprints com hospedagem própria",
+      "published_at": "2026-12-11T21:04:07+00:00",
+      "first_seen_on": "2026-12-12",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-12.md",
+      "url": "https://www.instagram.com/reel/Dg0pb-WBB4V/",
+      "queue_id": 50,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "Dg0-57TPSuA",
+      "topic": "Gravador de tela e compartilhamento, alternativa anunciada ao Loom",
+      "published_at": "2026-12-12T00:09:55+00:00",
+      "first_seen_on": "2026-12-12",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-12.md",
+      "url": "https://www.instagram.com/reel/Dg0-57TPSuA/",
+      "queue_id": 51,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
   "reviewed_videos": 10,
-  "catalogued_urls": 16,
-  "queue_snapshot_generated_at": "2026-12-11T22:57:43.753510+00:00"
+  "catalogued_urls": 18,
+  "queue_snapshot_generated_at": "2026-12-12T08:57:59.675043+00:00"
 }

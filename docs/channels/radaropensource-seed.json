@@ -2,15 +2,15 @@
   "version": 1,
   "channel": "radaropensource",
   "profile_url": "https://www.instagram.com/radaropensource/",
-  "observed_on": "2026-12-11",
+  "observed_on": "2026-12-12",
   "complete_history": false,
   "latest_public_sample": [
+    "Dg0-57TPSuA",
+    "Dg0pb-WBB4V",
     "Dg0U1hrhDBl",
     "Dg0AI-uK3Fm",
     "DgzywjcwYLl",
-    "DgzriySifNM",
-    "DgzW8ivPNsR",
-    "DgyZJsDNjHS"
+    "DgzriySifNM"
   ],
   "entries": [
     {
@@ -124,6 +124,20 @@
       "published_at": "2026-12-11T12:01:49+00:00",
       "first_seen_on": "2026-12-11",
       "metadata_source": "https://www.instagram.com/radaropensource/embed/"
+    },
+    {
+      "shortcode": "Dg0pb-WBB4V",
+      "topic": "Gestão de projetos e sprints com hospedagem própria",
+      "published_at": "2026-12-11T21:04:07+00:00",
+      "first_seen_on": "2026-12-12",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-12.md"
+    },
+    {
+      "shortcode": "Dg0-57TPSuA",
+      "topic": "Gravador de tela e compartilhamento, alternativa anunciada ao Loom",
+      "published_at": "2026-12-12T00:09:55+00:00",
+      "first_seen_on": "2026-12-12",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-12.md"
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica."

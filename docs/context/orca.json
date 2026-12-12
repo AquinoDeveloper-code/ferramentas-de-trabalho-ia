@@ -15,15 +15,15 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-11T22:57:43.753510+00:00",
+    "snapshot_generated_at": "2026-12-12T08:57:59.675043+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 49,
+    "total": 51,
     "counts": {
       "done": 45,
-      "pending": 4
+      "pending": 6
     },
     "single_active_limit": 1,
     "jobs": [
@@ -471,6 +471,24 @@
         "id": 49,
         "url": "https://www.instagram.com/dracintialettieri/",
         "kind": "profile",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 50,
+        "url": "https://www.instagram.com/reel/Dg0pb-WBB4V/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 51,
+        "url": "https://www.instagram.com/reel/Dg0-57TPSuA/",
+        "kind": "reel",
         "requested_images": [],
         "status": "pending",
         "last_error": null,

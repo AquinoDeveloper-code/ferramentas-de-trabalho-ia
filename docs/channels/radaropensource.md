@@ -4,10 +4,12 @@
 
 Catálogo construído a partir de incorporações públicas e estudos desta colaboração. A amostra mais recente expôs seis vídeos; duas referências já tinham análise, quatro foram registradas para a rodada solicitada. O histórico completo do canal não foi acessado: fixados, seleção e limitações do Instagram podem alterar a amostra.
 
-**16 URLs conhecidas; 10 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
+**18 URLs conhecidas; 10 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
 
 | Referência | Tema | Data indicada | Estado e estudo |
 |---|---|---|---|
+| [Dg0-57TPSuA](https://www.instagram.com/reel/Dg0-57TPSuA/) | Gravador de tela e compartilhamento, alternativa anunciada ao Loom | 2026-12-12T00:09:55+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dg0pb-WBB4V](https://www.instagram.com/reel/Dg0pb-WBB4V/) | Gestão de projetos e sprints com hospedagem própria | 2026-12-11T21:04:07+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [Dg0U1hrhDBl](https://www.instagram.com/reel/Dg0U1hrhDBl/) | OpenInbox: e-mail com Cloudflare | 2026-12-11T18:06:20+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/047-openinbox-email-cloudflare.md) |
 | [Dg0AI-uK3Fm](https://www.instagram.com/reel/Dg0AI-uK3Fm/) | Assinatura eletrônica com hospedagem própria | 2026-12-11T15:01:34+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/046-signudoc-assinatura-eletronica.md) |
 | [DgzywjcwYLl](https://www.instagram.com/reel/DgzywjcwYLl/) | Sistema para escritórios de advocacia | 2026-12-11T13:04:45+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/044-rito-gestao-advocacia.md) |
