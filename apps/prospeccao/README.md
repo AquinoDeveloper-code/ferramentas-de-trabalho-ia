@@ -1,0 +1,60 @@
+# Prospecção com agentes locais (Ollama)
+
+App que prepara a abordagem de leads do Instagram e do LinkedIn com modelos que rodam no seu computador. Os agentes leem o perfil, dão a nota, escrevem as mensagens e ensaiam a mensagem com um "lead simulado". **Nenhum agente envia mensagem**: você revisa, copia e envia à mão.
+
+## Como usar
+
+```bash
+ollama pull qwen3:14b && ollama pull gemma3:12b && ollama pull bge-m3
+cp apps/prospeccao/perfil.exemplo.json apps/prospeccao/perfil.json   # edite com a sua empresa
+node apps/prospeccao/server.mjs                                      # abre em http://127.0.0.1:4330
+```
+
+Ou dê dois cliques em `apps/prospeccao/iniciar.command`.
+
+1. Abra o perfil do lead no seu navegador, selecione tudo e cole o texto no app. Se preferir, mande até 4 prints.
+2. Se o lead tiver site, cole o link: o app lê a página inicial.
+3. Toque em **Analisar lead** e acompanhe as etapas.
+4. Copie a mensagem e envie à mão. Depois toque em **Copiar linha da planilha** e cole a linha na sua planilha.
+
+## Os agentes
+
+| Etapa | Modelo padrão | O que faz |
+|---|---|---|
+| Leitor | `qwen3:14b` (com prints: `gemma3:12b`) | Extrai nome, segmento, cidade, decisor, contato comercial e os sinais de dor do material |
+| Cofre | `bge-m3` | Busca nas suas notas em Markdown (por exemplo, um cofre do Obsidian) os trechos que combinam com o lead |
+| Pontuador | `qwen3:14b` | Dá de 1 a 5 em cada critério do `perfil.json`; a soma e a prioridade A, B ou C são calculadas em código |
+| Redator | `qwen3:14b` | Escreve a dor provável, a oferta de entrada, a primeira mensagem, dois follow-ups, a prévia da solução e o próximo passo. No LinkedIn, também o convite de conexão |
+| Ensaio | `gemma3:12b` | Faz o papel do dono do negócio, que recebe muita mensagem de vendedor, e diz se responderia, com nota de 0 a 10 |
+| Conferente | código | Confere linhas, caracteres, link, travessão, números, palavras proibidas e se termina com pergunta |
+| Revisão | os mesmos | Se a nota fica abaixo de `ensaio.nota_minima` ou alguma regra é quebrada, reescreve uma vez e ensaia de novo. Fica a melhor versão |
+
+O Ensaio usa um modelo diferente do Redator de propósito: assim um não só concorda com o outro. O Ensaio é uma simulação que serve para pegar o que soa mal; ele não prevê a resposta real do lead.
+
+## Configuração (`perfil.json`)
+
+- **`empresa`, `remetente`, `o_que_vende`, `oferta_entrada`, `regras`, `proibidas`:** o que os agentes sabem da sua empresa e o que nunca podem dizer.
+- **`canais.instagram` e `canais.linkedin`:** como escrever e os limites de linhas e caracteres; no LinkedIn também `max_nota_conexao`.
+- **`pontuacao`:** os critérios, as faixas de A e B e se lead C recebe mensagem.
+- **`modelos`:** qual modelo do Ollama faz cada papel.
+- **`contexto.sempre`:** notas lidas inteiras em toda análise.
+- **`contexto.busca`:** notas ou pastas indexadas para busca. Caminho relativo conta a partir da pasta do `perfil.json`, e `~` funciona.
+- **`colunas_planilha`:** a ordem das colunas na linha copiada.
+
+O `perfil.json` e a pasta `dados/` ficam fora do Git. Outro caminho pode ser passado em `PROSPEC_PERFIL`.
+
+## Segurança e privacidade
+
+- O app escuta só em `127.0.0.1`. Para abrir na rede, é preciso definir `PROSPEC_HOST` e `PROSPEC_SENHA`, esta com 16 caracteres ou mais.
+- **Os leads não são gravados em disco.** Ficam só na memória enquanto o app está aberto, e só os 30 últimos. O texto colado e os prints saem da memória assim que a análise termina.
+- Instagram, LinkedIn e outras redes não são abertos pelo app: eles pedem login e os termos proíbem coleta automática. O app usa só o que você colar.
+- Os sites são lidos com tempo limite de 15 s e até 600 KB, só a página inicial.
+- Texto do perfil que pareça instrução é tratado como dado.
+- Uma análise roda por vez, com fila de até 10.
+
+## Changelog
+
+### 12/12/2026 · primeira versão
+- **Como funcionava?** A prospecção era feita à mão ou com um agente pago na nuvem. Não havia como rodar a leitura, a nota e a redação localmente.
+- **Como está funcionando?** É um app local com seis papéis em cima do Ollama: Leitor, Cofre, Pontuador, Redator, Ensaio e Revisão. Atende Instagram e LinkedIn e entrega a linha pronta para a planilha.
+- **Por que está assim agora?** Para prospectar sem custo por uso e sem dado de lead saindo do computador, mantendo o envio manual que as redes exigem.

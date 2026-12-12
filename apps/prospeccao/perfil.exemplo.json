@@ -1,0 +1,58 @@
+{
+  "empresa": "Exemplo Consultoria",
+  "remetente": "Ana, da Exemplo Consultoria",
+  "site": "https://exemplo.com.br",
+  "o_que_vende": [
+    "Atendimento automatizado por WhatsApp e Instagram (assistente virtual que responde dúvidas frequentes e agenda)",
+    "Integrações entre sistemas e automação de rotinas repetidas",
+    "Calendário e produção de conteúdo para redes sociais"
+  ],
+  "oferta_entrada": "Diagnóstico gratuito de uma conversa, pedido pelo WhatsApp depois que o lead responde",
+  "regras": [
+    "Nunca invente número, cliente, depoimento, preço ou prazo.",
+    "Não prometa resultado (mais clientes, mais vendas, redução de custo). Fale do que o serviço faz.",
+    "Toda dor é hipótese até o lead confirmar.",
+    "Em saúde, advocacia e finanças o assistente virtual só trata de horário, endereço, documentos e agenda.",
+    "A oferta de entrada só aparece depois que o lead responde, nunca na primeira mensagem."
+  ],
+  "proibidas": ["super rápido", "garantido", "espero que esteja bem", "revolucionar", "alavancar"],
+  "canais": {
+    "instagram": {
+      "instrucoes": "DM enviada à mão. Três ou quatro linhas: quem é e uma observação verdadeira sobre o perfil; a hipótese de dor com 'parece' ou 'imagino'; uma pergunta fácil de responder. Sem link, sem áudio, sem lista de serviços, sem pedir reunião.",
+      "max_linhas": 4,
+      "max_caracteres": 450
+    },
+    "linkedin": {
+      "instrucoes": "Para empresas e decisores. Primeiro o convite de conexão, curto e sem venda, citando algo concreto do perfil ou da empresa. Depois do aceite, a primeira mensagem: três ou quatro linhas, tom profissional e direto, hipótese de dor e uma pergunta fácil. Enviado à mão, nunca por automação.",
+      "max_linhas": 5,
+      "max_caracteres": 600,
+      "max_nota_conexao": 200
+    }
+  },
+  "pontuacao": {
+    "criterios": [
+      { "id": "dor", "descricao": "Sinais públicos de atendimento manual ou de trabalho repetido (agende pelo direct, perguntas sem resposta, sem agendamento online, postagem irregular)." },
+      { "id": "acesso", "descricao": "Chance de a mensagem ser lida por quem decide (perfil pequeno, dono que responde, decisor identificado)." },
+      { "id": "capacidade", "descricao": "Capacidade de pagar: porte, unidades, tempo de mercado, ticket do serviço." },
+      { "id": "encaixe", "descricao": "O problema provável é algo que a empresa declara fazer." }
+    ],
+    "faixas": { "A": 16, "B": 12 },
+    "mensagem_para_c": false
+  },
+  "ensaio": { "nota_minima": 7, "rodadas": 1 },
+  "modelos": {
+    "leitor": "qwen3:14b",
+    "visao": "gemma3:12b",
+    "pontuador": "qwen3:14b",
+    "redator": "qwen3:14b",
+    "ensaio": "gemma3:12b",
+    "embed": "bge-m3"
+  },
+  "contexto": {
+    "sempre": [],
+    "busca": ["exemplo-cofre"],
+    "trechos": 6
+  },
+  "status_inicial": "A abordar",
+  "colunas_planilha": ["empresa", "instagram", "segmento", "cidade_uf", "seguidores", "prioridade", "status", "dor_provavel", "oferta_de_entrada", "primeira_mensagem", "proximo_passo", "proximo_contato", "site_ou_link", "contato_comercial", "observacoes", "nota_de_20", "previa_da_solucao"]
+}

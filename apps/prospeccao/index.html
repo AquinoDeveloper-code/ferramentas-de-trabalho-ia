@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prospecção local</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --tx:#16181d; --mut:#646b78; --bd:#e2e5ea; --pri:#1f5eff; --ok:#11845b; --warn:#b26a00; --err:#c22f2f; --a:#11845b; --b:#b26a00; --c:#7b8190; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#111317; --card:#1a1d23; --tx:#eceef2; --mut:#9aa1ad; --bd:#2b3039; --pri:#6d95ff; } }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.45 -apple-system, system-ui, "Segoe UI", sans-serif; background:var(--bg); color:var(--tx); }
+  main { max-width: 760px; margin: 0 auto; padding: 16px 14px 80px; }
+  h1 { font-size: 20px; margin: 4px 0 2px; }
+  h2 { font-size: 15px; margin: 0 0 8px; color: var(--mut); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+  .sub { color: var(--mut); font-size: 14px; margin: 0 0 14px; }
+  .card { background: var(--card); border: 1px solid var(--bd); border-radius: 12px; padding: 14px; margin: 12px 0; }
+  label { display:block; font-weight:600; font-size:14px; margin: 12px 0 4px; }
+  .dica { font-weight: 400; color: var(--mut); font-size: 13px; }
+  input[type=url], textarea { width:100%; font: inherit; padding: 10px 12px; border:1px solid var(--bd); border-radius: 10px; background: var(--bg); color: var(--tx); }
+  textarea { min-height: 130px; resize: vertical; }
+  .seg { display:flex; gap:8px; }
+  .seg label { flex:1; margin:0; text-align:center; padding:10px; border:1px solid var(--bd); border-radius:10px; cursor:pointer; font-weight:600; }
+  .seg input { display:none; }
+  .seg input:checked + span { color: var(--pri); }
+  .seg label:has(input:checked) { border-color: var(--pri); background: color-mix(in srgb, var(--pri) 8%, transparent); }
+  button { font: inherit; font-weight: 600; border: 0; border-radius: 10px; padding: 12px 16px; cursor: pointer; background: var(--pri); color: #fff; }
+  button.sec { background: transparent; color: var(--pri); border: 1px solid var(--bd); padding: 8px 12px; font-size: 14px; }
+  button:disabled { opacity: .5; cursor: default; }
+  .linha { display:flex; gap:8px; align-items:center; flex-wrap: wrap; }
+  .grande { width: 100%; margin-top: 14px; font-size: 17px; }
+  .status { font-size: 13px; color: var(--mut); display:flex; flex-wrap:wrap; gap:6px 12px; }
+  .ponto { display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:5px; vertical-align: middle; }
+  .thumbs { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+  .thumbs img { width:70px; height:70px; object-fit:cover; border-radius:8px; border:1px solid var(--bd); }
+  .etapas { list-style:none; padding:0; margin:0; }
+  .etapas li { padding: 7px 0; border-bottom: 1px solid var(--bd); font-size: 14px; display:grid; grid-template-columns: 22px 1fr auto; gap: 6px; }
+  .etapas li:last-child { border: 0; }
+  .etapas .r { color: var(--mut); font-size: 13px; grid-column: 2 / 4; }
+  .etapas .t { color: var(--mut); font-size: 12px; }
+  .spin { width: 14px; height: 14px; border: 2px solid var(--bd); border-top-color: var(--pri); border-radius: 50%; animation: g .8s linear infinite; display:inline-block; }
+  @keyframes g { to { transform: rotate(360deg); } }
+  .badge { display:inline-block; font-weight:700; border-radius: 8px; padding: 2px 10px; color:#fff; font-size: 15px; }
+  .pA { background: var(--a); } .pB { background: var(--b); } .pC { background: var(--c); }
+  .msg { white-space: pre-wrap; background: var(--bg); border:1px solid var(--bd); border-radius: 10px; padding: 12px; margin: 6px 0; }
+  .campo { margin: 12px 0; }
+  .campo b { display:block; font-size: 13px; color: var(--mut); margin-bottom: 3px; }
+  .notas { display:grid; grid-template-columns: auto 1fr; gap: 4px 10px; font-size: 14px; }
+  .notas span:nth-child(odd) { font-weight: 700; }
+  .aviso { color: var(--warn); font-size: 14px; }
+  .erro { color: var(--err); }
+  .ens { border-left: 3px solid var(--bd); padding-left: 10px; margin: 10px 0; font-size: 14px; }
+  .ens.esc { border-color: var(--ok); }
+  .hist button { display:block; width:100%; text-align:left; background: transparent; color: var(--tx); border:0; border-bottom:1px solid var(--bd); border-radius: 0; padding: 10px 2px; font-weight: 500; }
+  .rod { color: var(--mut); font-size: 12px; margin-top: 20px; }
+  details summary { cursor: pointer; font-weight: 600; font-size: 14px; }
+  .oculto { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Prospecção com agentes locais</h1>
+  <p class="sub">Os agentes leem o perfil, dão a nota, escrevem e ensaiam a mensagem. Quem envia é você, à mão.</p>
+
+  <div id="entrar" class="card oculto">
+    <label for="senha">Senha</label>
+    <input id="senha" type="password" autocomplete="current-password">
+    <button class="grande" id="btEntrar">Entrar</button>
+    <p id="erroEntrar" class="erro"></p>
+  </div>
+
+  <div id="app" class="oculto">
+    <div class="status" id="status">Conectando ao Ollama…</div>
+
+    <div class="card">
+      <h2>Novo lead</h2>
+      <div class="seg" role="radiogroup" aria-label="Canal">
+        <label><input type="radio" name="canal" value="instagram" checked><span>Instagram</span></label>
+        <label><input type="radio" name="canal" value="linkedin"><span>LinkedIn</span></label>
+      </div>
+
+      <label for="link">Link do perfil <span class="dica">(Instagram, LinkedIn ou site)</span></label>
+      <input id="link" type="url" placeholder="https://www.instagram.com/empresa/" autocomplete="off">
+
+      <label for="texto">Texto do perfil <span class="dica">— abra o perfil no navegador, selecione tudo e cole aqui (bio, destaques, legendas, sobre)</span></label>
+      <textarea id="texto" placeholder="Cole aqui o que aparece no perfil…"></textarea>
+
+      <label>Prints do perfil <span class="dica">(opcional, até 4; o agente lê a imagem)</span></label>
+      <div class="linha"><button class="sec" id="btPrint" type="button">Escolher prints</button><span class="dica" id="nPrints"></span></div>
+      <input id="prints" type="file" accept="image/png,image/jpeg,image/webp" multiple class="oculto">
+      <div class="thumbs" id="thumbs"></div>
+
+      <label for="site">Site da empresa <span class="dica">(opcional; o agente lê a página inicial)</span></label>
+      <input id="site" type="url" placeholder="https://empresa.com.br" autocomplete="off">
+
+      <button class="grande" id="btAnalisar">Analisar lead</button>
+      <p id="erroAnalisar" class="erro"></p>
+    </div>
+
+    <div id="painel" class="card oculto">
+      <div class="linha" style="justify-content: space-between">
+        <h2 id="tituloPainel" style="margin:0">Andamento</h2>
+        <button class="sec" id="btParar">Parar</button>
+      </div>
+      <ul class="etapas" id="etapas"></ul>
+      <p id="erroTrab" class="erro"></p>
+    </div>
+
+    <div id="resultado" class="oculto"></div>
+
+    <div class="card hist">
+      <h2>Desta sessão</h2>
+      <div id="hist"><span class="dica">Nada ainda. Os leads ficam só na memória do app e somem quando ele fecha.</span></div>
+    </div>
+    <p class="rod">Nada é enviado a ninguém. Instagram e LinkedIn não são abertos pelo app: ele usa só o que você colar. Para guardar, use “Copiar linha da planilha”.</p>
+  </div>
+</main>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+let imagens = [], atual = null, timer = null;
+
+async function api(rota, opts = {}) {
+  const r = await fetch(rota, { ...opts, headers: { 'content-type': 'application/json', ...(opts.headers || {}) } });
+  const j = await r.json().catch(() => ({}));
+  if (r.status === 401 && j.senha) { mostrarEntrar(); throw new Error('entre com a senha'); }
+  if (!r.ok) throw new Error(j.erro || r.statusText);
+  return j;
+}
+function mostrarEntrar() { $('#entrar').classList.remove('oculto'); $('#app').classList.add('oculto'); }
+$('#btEntrar').onclick = async () => {
+  try { await api('/entrar', { method: 'POST', body: JSON.stringify({ senha: $('#senha').value }) }); $('#entrar').classList.add('oculto'); iniciar(); }
+  catch (e) { $('#erroEntrar').textContent = e.message; }
+};
+
+async function estado() {
+  try {
+    const s = await api('/api/estado');
+    const pt = (ok) => `<span class="ponto" style="background:${ok ? 'var(--ok)' : 'var(--err)'}"></span>`;
+    const papeis = { leitor: 'leitor', visao: 'prints', pontuador: 'nota', redator: 'redator', ensaio: 'ensaio', embed: 'cofre' };
+    let h = `<span>${pt(s.ollama)}Ollama</span>`;
+    for (const [p, m] of Object.entries(s.modelos)) h += `<span title="${esc(p)}">${pt(m.ok)}${esc(papeis[p] || p)}: ${esc(m.nome)}</span>`;
+    const c = s.contexto;
+    h += `<span>${pt(c.pronto && !c.erro)}cofre: ${c.pronto ? `${c.arquivos} notas, ${c.trechos} trechos` : c.erro ? 'erro: ' + esc(c.erro) : 'indexando…'}${c.sempre ? ` + ${c.sempre} fixas` : ''}</span>`;
+    if (s.exemplo) h += `<span class="aviso">Usando perfil.exemplo.json: crie o perfil.json da sua empresa.</span>`;
+    if (s.faltando.length) h += `<span class="aviso">Falta baixar: ${s.faltando.map(esc).join(', ')} (ollama pull …)</span>`;
+    $('#status').innerHTML = h;
+    if (!c.pronto && !c.erro) setTimeout(estado, 4000);
+  } catch (e) { $('#status').innerHTML = `<span class="erro">${esc(e.message)}</span>`; }
+}
+
+// Prints: reduz para no máximo 1400 px e JPEG, para caber no modelo e na memória
+$('#btPrint').onclick = () => $('#prints').click();
+$('#prints').onchange = async (ev) => {
+  const arqs = [...ev.target.files].slice(0, 4 - imagens.length);
+  for (const f of arqs) {
+    const bmp = await createImageBitmap(f);
+    const k = Math.min(1, 1400 / Math.max(bmp.width, bmp.height));
+    const cv = Object.assign(document.createElement('canvas'), { width: Math.round(bmp.width * k), height: Math.round(bmp.height * k) });
+    cv.getContext('2d').drawImage(bmp, 0, 0, cv.width, cv.height);
+    imagens.push(cv.toDataURL('image/jpeg', 0.85));
+  }
+  ev.target.value = '';
+  desenharThumbs();
+};
+function desenharThumbs() {
+  $('#thumbs').innerHTML = imagens.map((d, i) => `<img src="${d}" alt="print ${i + 1}" title="Toque para tirar" data-i="${i}">`).join('');
+  $('#thumbs').querySelectorAll('img').forEach((im) => im.onclick = () => { imagens.splice(+im.dataset.i, 1); desenharThumbs(); });
+  $('#nPrints').textContent = imagens.length ? `${imagens.length} de 4` : '';
+}
+$('#link').oninput = () => {
+  const v = $('#link').value;
+  if (/linkedin\./i.test(v)) document.querySelector('input[value=linkedin]').checked = true;
+  else if (/instagram\./i.test(v)) document.querySelector('input[value=instagram]').checked = true;
+};
+
+$('#btAnalisar').onclick = async () => {
+  $('#erroAnalisar').textContent = '';
+  const corpo = { link: $('#link').value.trim(), texto: $('#texto').value, site: $('#site').value.trim(), canal: document.querySelector('input[name=canal]:checked').value, imagens };
+  $('#btAnalisar').disabled = true;
+  try {
+    const { id } = await api('/api/analisar', { method: 'POST', body: JSON.stringify(corpo) });
+    $('#link').value = ''; $('#texto').value = ''; $('#site').value = ''; imagens = []; desenharThumbs();
+    acompanhar(id);
+  } catch (e) { $('#erroAnalisar').textContent = e.message; }
+  finally { $('#btAnalisar').disabled = false; }
+};
+
+function acompanhar(id) {
+  atual = id; clearTimeout(timer);
+  $('#painel').classList.remove('oculto'); $('#resultado').classList.add('oculto');
+  $('#painel').scrollIntoView({ behavior: 'smooth' });
+  puxar();
+}
+async function puxar() {
+  try {
+    const t = await api('/api/trabalhos/' + atual);
+    desenharTrabalho(t);
+    if (['na fila', 'rodando'].includes(t.estado)) timer = setTimeout(puxar, 1500);
+    historico();
+  } catch (e) { $('#erroTrab').textContent = e.message; }
+}
+const seg = (ms) => ms ? (ms / 1000).toFixed(ms < 10000 ? 1 : 0) + ' s' : '';
+function desenharTrabalho(t) {
+  $('#tituloPainel').textContent = t.estado === 'na fila' ? `Na fila (posição ${t.posicao})` : t.estado === 'rodando' ? 'Analisando…' : t.estado === 'pronto' ? `Pronto em ${seg(t.fim - t.inicio)}` : t.estado;
+  $('#btParar').classList.toggle('oculto', !['na fila', 'rodando'].includes(t.estado));
+  $('#etapas').innerHTML = t.etapas.map((e) => `<li><span>${e.estado === 'rodando' ? '<span class="spin"></span>' : e.estado === 'ok' ? '✓' : '✕'}</span><span>${esc(e.nome)}</span><span class="t">${esc(e.modelo || '')} ${seg(e.ms)}</span>${e.resumo ? `<span class="r">${esc(e.resumo)}</span>` : ''}</li>`).join('');
+  $('#erroTrab').textContent = t.erro || '';
+  if (t.resultado && t.estado === 'pronto') desenharResultado(t.resultado);
+}
+$('#btParar').onclick = () => atual && api(`/api/trabalhos/${atual}/parar`, { method: 'POST' }).then(puxar);
+
+function copiar(txt, bt) {
+  navigator.clipboard.writeText(txt).then(() => { const o = bt.textContent; bt.textContent = 'Copiado'; setTimeout(() => bt.textContent = o, 1200); });
+}
+function bloco(rotulo, txt, copia = true) {
+  if (!txt) return '';
+  return `<div class="campo"><b>${esc(rotulo)}</b><div class="msg">${esc(txt)}</div>${copia ? `<button class="sec" data-copiar="${esc(txt)}">Copiar</button>` : ''}</div>`;
+}
+function campo(rotulo, txt) { return txt ? `<div class="campo"><b>${esc(rotulo)}</b>${esc(txt)}</div>` : ''; }
+
+function desenharResultado(r) {
+  const l = r.lead || {}, t = r.texto || {};
+  const notas = r.notas ? Object.entries(r.notas).map(([k, v]) => `<span>${esc(k)} ${v.nota}</span><span>${esc(v.motivo)}</span>`).join('') : '';
+  const ens = (r.ensaios || []).map((e) => `
+    <div class="ens ${e.versao === r.versao_escolhida ? 'esc' : ''}">
+      <b>Versão ${e.versao}${e.versao === r.versao_escolhida ? ' (escolhida)' : ''}: ${esc(e.responderia)} · ${e.nota}/10</b> <span class="dica">${esc(e.modelo)}</span><br>
+      ${e.resposta_provavel ? `<i>“${esc(e.resposta_provavel)}”</i><br>` : ''}
+      ${e.o_que_incomodou?.length ? `Incomodou: ${esc(e.o_que_incomodou.join('; '))}<br>` : ''}
+      ${e.o_que_funcionou?.length ? `Funcionou: ${esc(e.o_que_funcionou.join('; '))}<br>` : ''}
+      ${e.sugestao ? `Sugestão: ${esc(e.sugestao)}<br>` : ''}
+      ${e.problemas?.length ? `<span class="aviso">Regras: ${esc(e.problemas.join('; '))}</span>` : '<span style="color:var(--ok)">Regras ok</span>'}
+      ${e.versao !== r.versao_escolhida && e.texto?.primeira_mensagem ? `<details><summary>Ver esta versão</summary><div class="msg">${esc((e.texto.nota_conexao ? 'Convite: ' + e.texto.nota_conexao + '\n\n' : '') + e.texto.primeira_mensagem)}</div></details>` : ''}
+    </div>`).join('');
+  $('#resultado').innerHTML = `
+    <div class="card">
+      <div class="linha" style="justify-content:space-between">
+        <div><h1 style="margin:0">${esc(l.empresa || '(sem nome)')}</h1><span class="dica">${esc([l.usuario && '@' + l.usuario.replace(/^@/, ''), l.segmento, l.cidade_uf, l.seguidores && l.seguidores + ' seguidores', r.canal].filter(Boolean).join(' · '))}</span></div>
+        ${r.prioridade ? `<span class="badge p${r.prioridade}">${r.prioridade} · ${r.nota}/20</span>` : ''}
+      </div>
+      ${l.e_empresa === false ? '<p class="aviso">O leitor acha que este perfil não é de uma empresa com operação própria.</p>' : ''}
+      ${(r.avisos || []).map((a) => `<p class="aviso">${esc(a)}</p>`).join('')}
+      ${notas ? `<div class="campo"><b>Nota por critério</b><div class="notas">${notas}</div></div>` : ''}
+      ${r.falta_saber?.length ? campo('Falta saber', r.falta_saber.join('; ')) : ''}
+      ${l.sinais?.length ? campo('Sinais vistos', l.sinais.join(' · ')) : ''}
+      <button class="grande" id="btLinha">Copiar linha da planilha</button>
+    </div>
+    <div class="card">
+      <h2>Mensagens</h2>
+      ${bloco('Convite de conexão (LinkedIn)', t.nota_conexao)}
+      ${bloco(r.canal === 'linkedin' ? 'Primeira mensagem (depois do aceite)' : 'Primeira mensagem', t.primeira_mensagem)}
+      ${bloco('Follow-up 1 (D+3)', t.followup_1)}
+      ${bloco('Follow-up 2 (D+7 a D+10)', t.followup_2)}
+      ${!t.primeira_mensagem ? '<p class="dica">Prioridade C: sem mensagem, de propósito.</p>' : ''}
+    </div>
+    <div class="card">
+      <h2>Dor e proposta</h2>
+      ${campo('Dor provável (hipótese)', t.dor_provavel)}
+      ${campo('Sinal e fonte', t.sinal_e_fonte)}
+      ${campo('Oferta de entrada', t.oferta_de_entrada)}
+      ${campo('Prévia da solução (depois da resposta)', t.previa_da_solucao)}
+      ${campo('Próximo passo', t.proximo_passo)}
+      ${r.fontes?.length ? campo('Notas do cofre usadas', r.fontes.join(' · ')) : ''}
+    </div>
+    ${ens ? `<div class="card"><h2>Ensaio com o lead simulado</h2><p class="dica">Um agente fez o papel de quem recebe e reagiu. É simulação: serve para pegar o que soa mal, não prevê a resposta real.</p>${ens}</div>` : ''}`;
+  $('#resultado').classList.remove('oculto');
+  $('#resultado').querySelectorAll('[data-copiar]').forEach((b) => b.onclick = () => copiar(b.dataset.copiar, b));
+  $('#btLinha').onclick = (ev) => copiar(r.linha, ev.target);
+}
+
+async function historico() {
+  try {
+    const { trabalhos } = await api('/api/trabalhos');
+    if (!trabalhos.length) return;
+    $('#hist').innerHTML = trabalhos.map((t) => `<button data-id="${esc(t.id)}">${t.prioridade ? `<span class="badge p${t.prioridade}" style="font-size:12px">${t.prioridade} ${t.nota}</span> ` : ''}${esc(t.empresa)} <span class="dica">· ${esc(t.canal || '')} · ${esc(t.estado)}</span></button>`).join('');
+    $('#hist').querySelectorAll('button').forEach((b) => b.onclick = () => acompanhar(b.dataset.id));
+  } catch {}
+}
+
+async function iniciar() {
+  $('#app').classList.remove('oculto');
+  await estado();
+  historico();
+}
+api('/api/estado').then(() => iniciar()).catch(() => {});
+</script>
+</body>
+</html>
