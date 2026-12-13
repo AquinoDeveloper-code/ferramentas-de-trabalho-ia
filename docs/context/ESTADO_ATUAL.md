@@ -4,7 +4,7 @@
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **70 itens:68 concluídos e2pendentes (69 e70); zero ativos, bloqueados ou retentativas** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **71 itens:68 concluídos e3pendentes (69–71); zero ativos, bloqueados ou retentativas** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 
@@ -89,3 +89,5 @@ Novo Reel humano registrado como68: https://www.instagram.com/reel/Dg3by43EU8G/ 
 [Conclusão e recuperação de interrupção](../processing-queue/CONCLUSAO_60_68.md): nove Reels com mídia real, relatos próprios e revisão.69itens totais,68concluídos e novo69pendente. O Verification Store contém68análises aprovadas documentalmente e uma coleta de teste independente aguardando revisão. O mapa Radar tem24URLs:18vídeos analisados e6referências históricas só com metadados. [Nota Obsidian completa](../../auditoria/estudos/itens-60-68.md) pronta no repo, sem recibo local. As contagens anteriores neste documento são históricas.
 
 Novo Reel registrado como70: https://www.instagram.com/reel/Dg3VIBVy3OT/ . Pendente, sem análise iniciada.
+
+Novo post registrado como71: https://www.instagram.com/p/DgP3tkQJQln/ . Pendente, sem análise iniciada.
