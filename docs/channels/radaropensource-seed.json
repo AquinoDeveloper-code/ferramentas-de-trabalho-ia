@@ -2,15 +2,15 @@
   "version": 1,
   "channel": "radaropensource",
   "profile_url": "https://www.instagram.com/radaropensource/",
-  "observed_on": "2026-12-12",
+  "observed_on": "2026-12-13",
   "complete_history": false,
   "latest_public_sample": [
-    "Dg0-57TPSuA",
-    "Dg0pb-WBB4V",
-    "Dg0U1hrhDBl",
-    "Dg0AI-uK3Fm",
-    "DgzywjcwYLl",
-    "DgzriySifNM"
+    "Dg4gsHEsrg3",
+    "Dg3ivftskAX",
+    "Dg3OJnVtLxp",
+    "Dg26bhyPNVd",
+    "Dg2lCEsz0HT",
+    "Dg2QXchMwTj"
   ],
   "entries": [
     {
@@ -138,6 +138,48 @@
       "published_at": "2026-12-12T00:09:55+00:00",
       "first_seen_on": "2026-12-12",
       "metadata_source": "docs/processing-queue/coletas/2026-12-12.md"
+    },
+    {
+      "shortcode": "Dg2QXchMwTj",
+      "topic": "Aplicativo de faturas e orçamentos com uso offline anunciado",
+      "published_at": "2026-12-12T12:02:02+00:00",
+      "first_seen_on": "2026-12-13",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-13.md"
+    },
+    {
+      "shortcode": "Dg2lCEsz0HT",
+      "topic": "Jusmanizer: revisão de estilo jurídico anunciada",
+      "published_at": "2026-12-12T15:03:06+00:00",
+      "first_seen_on": "2026-12-13",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-13.md"
+    },
+    {
+      "shortcode": "Dg26bhyPNVd",
+      "topic": "scroll-craft: sites orientados por rolagem",
+      "published_at": "2026-12-12T18:09:19+00:00",
+      "first_seen_on": "2026-12-13",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-13.md"
+    },
+    {
+      "shortcode": "Dg3OJnVtLxp",
+      "topic": "Interfaces interativas para agentes em diferentes telas",
+      "published_at": "2026-12-12T21:01:36+00:00",
+      "first_seen_on": "2026-12-13",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-13.md"
+    },
+    {
+      "shortcode": "Dg3ivftskAX",
+      "topic": "Template de CRM WhatsApp com Supabase anunciado",
+      "published_at": "2026-12-13T00:01:51+00:00",
+      "first_seen_on": "2026-12-13",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-13.md"
+    },
+    {
+      "shortcode": "Dg4gsHEsrg3",
+      "topic": "Camada de compatibilidade Xbox Series no Windows anunciada",
+      "published_at": "2026-12-13T09:02:48+00:00",
+      "first_seen_on": "2026-12-13",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-13.md"
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica."

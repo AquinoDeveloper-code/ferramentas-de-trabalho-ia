@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 12/12/2026 22:51 (Brasília)
+Atualização: 13/12/2026 06:06 (Brasília)
 
-Concluído: 59 · Pendente: 2
+Concluído: 59 · Pendente: 8
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -67,5 +67,11 @@ Concluído: 59 · Pendente: 2
 | 59 | [Abrir fonte](https://www.instagram.com/reel/Dg3VM68NbRW/) | — | Concluído | [Relatório](resultados/059-comparacao-showreels-motion-design.md) |
 | 60 | [Abrir fonte](https://www.instagram.com/reel/Dg3ZzsSx93Y/) | — | Pendente | — |
 | 61 | [Abrir fonte](https://www.instagram.com/reel/Dg3dkKuhx80/) | — | Pendente | — |
+| 62 | [Abrir fonte](https://www.instagram.com/reel/Dg2QXchMwTj/) | — | Pendente | — |
+| 63 | [Abrir fonte](https://www.instagram.com/reel/Dg2lCEsz0HT/) | — | Pendente | — |
+| 64 | [Abrir fonte](https://www.instagram.com/reel/Dg26bhyPNVd/) | — | Pendente | — |
+| 65 | [Abrir fonte](https://www.instagram.com/reel/Dg3OJnVtLxp/) | — | Pendente | — |
+| 66 | [Abrir fonte](https://www.instagram.com/reel/Dg3ivftskAX/) | — | Pendente | — |
+| 67 | [Abrir fonte](https://www.instagram.com/reel/Dg4gsHEsrg3/) | — | Pendente | — |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.

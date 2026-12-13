@@ -4,7 +4,7 @@
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **61 itens: 59 concluídos e 2 pendentes (60 e61); zero bloqueados, retentativas ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **67 itens:59 concluídos e8pendentes (60–67); zero bloqueados, retentativas ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 
@@ -50,7 +50,7 @@ Novo link humano: item43, https://www.instagram.com/reel/Dg0Z1rVhDCC/ , registra
 
 ## Canal, auditoria e destinos atuais
 
-O [mapa do Radar](../channels/radaropensource.md) reúne18URLs conhecidas:12vídeos analisados e seis referências antigas com metadados apenas. A amostra pública de seis vídeos não constitui histórico integral do perfil. Os itens44–47 foram analisados em11/12 e50/51 em12/12;42/43 e48/49 também foram revisados na rodada de12/12.
+O [mapa do Radar](../channels/radaropensource.md) reúne24URLs conhecidas:12vídeos analisados, seis novos pendentes e seis referências antigas com metadados apenas. A amostra pública de seis vídeos não constitui histórico integral do perfil. Os itens44–47 foram analisados em11/12 e50/51 em12/12;42/43 e48/49 também foram revisados na rodada de12/12.
 
 A regra atual exige [diário Markdown sanitizado](../../auditoria/README.md) para interações e decisões, auditoria por agentes, GitHub para entregas autorizadas e recibos separados por destino. O destino Mac agora é `~/Documents/Lucas/Consultoria/auditoria`, substituindo o exemplo antigoLuca. Sincronizador manual entregue com proteção a symlinks/recursão, preservação de versões e recibo de hashes/commit local. Não foi executado no Mac.
 
@@ -77,3 +77,7 @@ Novo Reel recebido após a rodada detalhada: item60, https://www.instagram.com/r
 ## Ponte de consulta ao Mac
 
 [Mac Agent Bridge](../../tools/mac-agent-bridge/README.md) implementa chat CLI, histórico privado, aliases fixados, inventário de cofres/Git/recibo e agente Codex somente leitura. Não acessa sessões fixadas do aplicativo. Testes locais e modo facts passaram; SSH/Codex autenticado no Mac ainda não observados. Host SSH solicitado, sem conexão disponível nesta sessão. Novo Reel61 registrado pendente: https://www.instagram.com/reel/Dg3dkKuhx80/ .
+
+## Coleta Radar13/12
+
+[Seis URLs confirmadas](../processing-queue/coletas/2026-12-13.md) registradas como62–67, sem análise ou reserva. Catálogo agora24URLs conhecidas,12vídeos analisados e12referências com metadados/pendência. Amostra limitada a seis, sem inferir cobertura integral.
