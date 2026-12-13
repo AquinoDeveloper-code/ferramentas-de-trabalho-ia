@@ -1,0 +1,11 @@
+﻿clip_id,tema,duracao_alvo_s,proporcao,acao_e_camera,fala_proposta,referencia,estado
+01,Apresentação,8,9:16,"Plano médio, olhar para a câmera e aceno curto. Preservar referência, roupa e cenário aprovados; sem texto gerado na imagem.",Vamos transformar uma ideia em um projeto simples.,PENDENTE_APROVACAO,brief_nao_gerado
+02,Rotina,8,9:16,"Detalhe das mãos anotando uma única linha em caderno. Preservar referência, roupa e cenário aprovados; sem texto gerado na imagem.",,PENDENTE_APROVACAO,brief_nao_gerado
+03,Problema,8,9:16,"Plano médio, observa notebook com interface abstrata. Preservar referência, roupa e cenário aprovados; sem texto gerado na imagem.",Muitas tarefas? Escolha primeiro uma prioridade.,PENDENTE_APROVACAO,brief_nao_gerado
+04,Organização,8,9:16,"Coloca um cartão neutro em um quadro, movimento simples. Preservar referência, roupa e cenário aprovados; sem texto gerado na imagem.",Uma etapa de cada vez ajuda a organizar.,PENDENTE_APROVACAO,brief_nao_gerado
+05,Produto fictício,8,9:16,"Segura cartão neutro sem marca em altura confortável. Preservar referência, roupa e cenário aprovados; sem texto gerado na imagem.",Este é apenas um exemplo visual.,PENDENTE_APROVACAO,brief_nao_gerado
+06,Explicação,8,9:16,"Plano médio, expressão calma e gesto discreto. Preservar referência, roupa e cenário aprovados; sem texto gerado na imagem.",Divida o projeto em pequenas entregas.,PENDENTE_APROVACAO,brief_nao_gerado
+07,Bastidor,8,9:16,"Câmera aproxima lentamente da mesa e notebook neutro. Preservar referência, roupa e cenário aprovados; sem texto gerado na imagem.",,PENDENTE_APROVACAO,brief_nao_gerado
+08,Comparação,8,9:16,"Apresenta dois cartões neutros, um de cada vez. Preservar referência, roupa e cenário aprovados; sem texto gerado na imagem.",Vamos comparar duas possibilidades.,PENDENTE_APROVACAO,brief_nao_gerado
+09,Pergunta,8,9:16,"Olha para a câmera, sem movimento de mãos complexo. Preservar referência, roupa e cenário aprovados; sem texto gerado na imagem.",Qual etapa você gostaria de aprender primeiro?,PENDENTE_APROVACAO,brief_nao_gerado
+10,Encerramento,8,9:16,"Sorriso discreto, aceno curto e câmera estável. Preservar referência, roupa e cenário aprovados; sem texto gerado na imagem.",Salve esta ideia para testar depois.,PENDENTE_APROVACAO,brief_nao_gerado

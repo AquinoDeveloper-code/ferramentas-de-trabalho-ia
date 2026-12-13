@@ -2,11 +2,17 @@
 
 **Laboratório de ferramentas locais, produção de conteúdo e mecânicas de jogos assistidas por IA.**
 
-Atualização documental **v0.31.0 · 07/12/2026**: [find-skills](docs/guias/43-find-skills/README.md) e [histórico](CHANGELOG.md).
+Histórico **v0.46.0 · 09/12/2026**: [Processamento contínuo](docs/processing-queue/EXECUCAO_CONTINUA.md), drenagem serial e antigo acionamento automático a cada 10 minutos (pausado em 10/12/2026). [Histórico](CHANGELOG.md).
+
+**11/12/2026:** [retomada manual concluída](docs/processing-queue/CONCLUSAO_2026-12-11.md): 29 itens naquela rodada histórica; a [nova rodada concluiu até41](docs/processing-queue/CONCLUSAO_ATE_41.md), sem pendências ao encerrar aquela rodada. [Notas no Obsidian](docs/wiki/Obsidian.md).
+
+**Contexto para o Orca:** [entrada](ORCA.md), [estado atual](docs/context/ESTADO_ATUAL.md), [ADRs](docs/adr/README.md) e [JSON consolidado](docs/context/orca.json).
 
 Código utilizável, guias em português e exemplos organizados por finalidade. O repositório foi preparado para [AquinoDeveloper-code](https://github.com/AquinoDeveloper-code).
 
 > Comece por uma ferramenta. Os programas de terceiros citados nos guias precisam de instalação própria; não formam uma suíte integrada. Não há geração por IA habilitada apenas por baixar esta pasta.
+
+**Auditoria e destinos:** [diário Markdown](auditoria/README.md), [política](auditoria/POLITICA.md), [Hub/Mac](auditoria/DESTINOS.md). [Canal Radar e estudos](docs/channels/radaropensource.md). Estado após novos pedidos: **59 itens concluídos e zero pendentes**. [Rodada manual](docs/processing-queue/CONCLUSAO_2026-12-12.md).
 
 ## Navegação da wiki
 
@@ -14,10 +20,11 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 |---|---|
 | [Início e mapa](docs/wiki/Inicio.md) | Como escolher um caminho e localizar os arquivos |
 | [Primeiros passos no Mac](docs/wiki/MacBook.md) | Download, organização na Mesa e execução local |
+| [URL Research Lab](docs/wiki/URL-Research-Lab.md) | URLs, frames, transcrição, análise opcional e PR no GitHub |
 | [Editor de capas](tools/editor-de-capas/README.md) | Foto, textos, cores, profundidade e PNG |
 | [Vídeos com Remotion](tools/motion-remotion/README.md) | Prévia, configuração e renderização MP4 |
 | [NPC Memory Lab](tools/npc-memory-lab/README.md) | Memória, relações e encontros persistentes |
-| [Catálogo de guias](docs/guias/README.md) | Quarenta e três grupos de estudos com PDF, TXT e prompts |
+| [Catálogo de guias](docs/guias/README.md) | 55 grupos de estudos com PDF, TXT e prompts |
 | [Biblioteca de prompts](docs/prompts/README.md) | Pedidos por assunto e ferramenta |
 | [Arquitetura e integração](docs/wiki/Arquitetura.md) | O que se conecta hoje e o que ainda é proposta |
 | [Estado e limitações](docs/wiki/Estado.md) | Entregue, testado e pendente |
@@ -52,6 +59,19 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Animação Buzzy](docs/wiki/Buzzy-Animacao.md) | Personagens, imagens, clipes e piloto original |
 | [Cinco repositórios](docs/wiki/Cinco-Repos-Agentes.md) | Escolha por tarefa e pilotos propostos |
 | [Descobrir skills](docs/wiki/Find-Skills.md) | Busca, escopo e teste de candidatas |
+| [Resumo e chat com vídeo](docs/wiki/Resumo-Chat-Video.md) | Evidências, timestamps e flashcards |
+| [Formatos narrativos](docs/wiki/Tres-Formatos-Narrativos.md) | Causa, investigação e exploração |
+| [Ferramentas por etapa](docs/wiki/Ferramentas-Video-Etapas.md) | Modelos, serviços, agentes e infraestrutura |
+| [Outliers YouTube](docs/wiki/Outliers-YouTube.md) | Mediana, transcrição e adaptação original |
+| [Equipe de agentes](docs/wiki/Equipe-Agentes-Empresa.md) | Ciclos, aprovação e piloto independente |
+| [Influenciadora Buzzy MCP](docs/wiki/Influenciadora-Buzzy-MCP.md) | Referência visual, conexão e clipes em lote |
+| [Dashboard por conversa](docs/wiki/Dashboard-Conversa.md) | Estudo parcial, briefing e dados fictícios |
+| [Roteiros e aberturas](docs/wiki/Story-Loop-Roteiros.md) | Skill original, revisão e comparação exploratória |
+| [Dez ajustes CSS](docs/wiki/UI-Polish-Lab.md) | Demonstrações, snippets e limites de aplicação |
+| [Toca do coelho editorial](docs/wiki/Toca-Coelho-Editorial.md) | Núcleo, variações e avaliação de resultados |
+| [Animação com Three.js](docs/wiki/Threejs-Animacao-Claude.md) | Cena original, captura e MP4 demonstrativo |
+| [Auditoria de 42 recursos](docs/wiki/Auditoria-42-Recursos-Claude.md) | Endereços, tipos e alternativas oficiais |
+| [Lista de processamento](docs/processing-queue/README.md) | Pedidos, gestor e encaminhamento individual |
 | [Atualizações](docs/wiki/Atualizacoes.md) | Novidades por versão |
 | [Perguntas frequentes](docs/wiki/FAQ.md) | Conta, internet, chaves, custos e privacidade |
 | [Downloads](downloads/README.md) | Pacotes locais e geração de ZIPs |
@@ -60,8 +80,15 @@ Essas páginas vivem no próprio Git: os links funcionam no GitHub e depois do d
 
 ## Ferramentas disponíveis
 
+[Verification Store](tools/verification-store/README.md): evidências, hashes, histórico, afirmações e revisão; [esteira de agentes](docs/agents/README.md).
+
 | Projeto | Uso | Requisito para começar | Estado |
 |---|---|---|---|
+| [Processing Queue](tools/processing-queue/) | Persistir pedidos e reservar uma análise por vez | Python 3.10+ | SQLite e concorrência testados; encaminhamento feito por agente |
+| [Three Tornado Lab](tools/three-tornado-lab/) | Explorar cena 3D e capturar quadros/MP4 | Python para servidor; navegador WebGL; captura opcional Node/FFmpeg | App Chromium verificado e MP4 próprio renderizado |
+| [UI Polish Lab](tools/ui-polish-lab/) | Explorar dez técnicas de CSS e exportar snippets | Navegador atual; abrir index.html | Interface local verificada em Chromium; iOS/Safari pendentes |
+| [Story Loop original](tools/story-loop-original/) | Revisar roteiros e propor aberturas | Assistente que aceite instruções ou documentos | Skill textual; sem experimento de retenção |
+| [URL Research Lab](tools/url-research-lab/) | Estudar URLs e vídeos; gerar passo a passo e ZIP | Python 3.10+; FFmpeg/Whisper e chave de IA opcionais | CLI utilizável; integrações e limites no manual |
 | [Editor de capas](tools/editor-de-capas/) | Montar capas com foto e texto | Navegador; abrir `index.html` | MVP local; sem geração IA ou recorte automático |
 | [Motion Remotion](tools/motion-remotion/) | Produzir vídeos com código | Node/npm; instalar dependências | Demonstração de 15 s renderizada |
 | [NPC Memory Lab](tools/npc-memory-lab/) | Simular memória e consequências de ações | Navegador; abrir `index.html` | Núcleo testado; integração com engines pendente |
@@ -144,3 +171,9 @@ Veja [publicação e conteúdo excluído](docs/wiki/Publicacao.md), [segurança]
 ## Próximas etapas
 
 Consulte o [roadmap](ROADMAP.md). As prioridades são validar as interfaces no navegador, integrar o núcleo NPC na engine escolhida e testar edição de uma gravação real. Geração de imagens por IA e recorte automático do editor de capas continuam pendentes.
+
+## Atualização de pedidos — 10/12/2026
+
+A consulta automática da fila está **pausada**. [Estado e últimos pedidos](docs/processing-queue/ATUALIZACAO_2026-12-10.md): relatório 12 revisado; quatro links preservados como pendentes; proposta de serviço ainda sem escopo confirmado.
+
+[Estudos detalhados57–59](docs/processing-queue/CONCLUSAO_57_59.md) · [Nota completa para Obsidian](auditoria/estudos/itens-57-59.md). Sincronização no Mac ainda não confirmada.

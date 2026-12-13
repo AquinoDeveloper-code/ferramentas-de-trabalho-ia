@@ -1,5 +1,12 @@
-# v0.31.0 — Find-skills
+# v0.46.0 — Fila com avanço contínuo
 
-Guia próprio de descoberta, avaliação e escopo, com documentação oficial consultada. Referência baseada na legenda do Reel DgpkDr6xfJy, sem verificação audiovisual ou das cifras anunciadas.
+- Corrige a parada por rodada: advance conclui ou bloqueia e reserva o próximo elegível imediatamente.
+- Processador real do ChatGPT agendado a cada 10 minutos; coletor @radaropensource às 06h agora somente adiciona novidades.
+- Reservas de encaminhamento padrão de 180 s e análise de 900 s renováveis; arquivo de handoff privado gravado atomicamente.
+- Tabela pública gerada da mesma fonte do snapshot, com relatórios vinculados sem caminhos privados.
+- Drenagem real desta correção concluiu os três pedidos restantes; seis análises documentais disponíveis e nenhum pendente ao publicar.
+- Treze testes da fila passam, incluindo drenagem de três jobs sem novas mensagens e avanço após bloqueio.
+- Mantidos os55 grupos de estudos e relatórios da fila separados. Não é daemon no Mac nem correção do servidor Codex.
 
-README, wiki, catálogo e ZIPs passam a quarenta e três grupos. Nenhuma skill instalada ou busca CLI executada; código externo não redistribuído.
+
+A agenda foi criada no ChatGPT; a CLI não chama modelo sozinha. Estados e impedimentos são preservados, sem bancos, tokens, capturas pessoais ou mídia externa nos ZIPs.

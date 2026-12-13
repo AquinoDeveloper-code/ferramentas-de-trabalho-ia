@@ -1,0 +1,7 @@
+{
+  "name": "three-tornado-lab",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {"render": "node capture.cjs"},
+  "devDependencies": {"playwright": "^1.56.0"}
+}

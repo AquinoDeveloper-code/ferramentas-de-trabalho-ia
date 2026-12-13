@@ -1,0 +1,46 @@
+{
+  "type": "specification_only_not_n8n_workflow",
+  "version": 1,
+  "timezone_example": "America/Sao_Paulo",
+  "external_actions_default": "awaiting_approval",
+  "flows": [
+    {
+      "id": "lead-triage",
+      "trigger": "fictional_lead_received",
+      "output": "draft_reply",
+      "requires_approval": true
+    },
+    {
+      "id": "weekly-content",
+      "trigger": "monday_09_local",
+      "output": "draft_calendar",
+      "requires_approval": true
+    },
+    {
+      "id": "approval",
+      "trigger": "review_decision",
+      "output": "version_bound_decision",
+      "requires_approval": false
+    },
+    {
+      "id": "daily-digest",
+      "trigger": "configured_business_day_07_local",
+      "output": "internal_digest_draft",
+      "requires_approval": true
+    },
+    {
+      "id": "weekly-review",
+      "trigger": "friday_17_local",
+      "output": "metrics_review_draft",
+      "requires_approval": true
+    }
+  ],
+  "acceptance_criteria": [
+    "deduplicate event_id",
+    "approval bound to task version",
+    "deny and expiry never execute",
+    "check remote outcome before retry",
+    "missing data differs from zero"
+  ],
+  "integrations_implemented": []
+}

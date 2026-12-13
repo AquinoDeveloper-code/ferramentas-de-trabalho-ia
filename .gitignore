@@ -16,6 +16,15 @@ save*.json
 npc-memory-save.json
 tools/motion-remotion/output/
 
+tools/three-tornado-lab/output/
+
+# Estado operacional privado da fila
+.state/
+handoffs/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
 # Runtime e segredos dos apps locais
 .senha
 *.pid
@@ -47,3 +56,5 @@ tools/instagram-pagguro/estado.json
 # Central: link da planilha de prospecção (fora do Git)
 apps/central/.planilha
 apps/central/.navegador
+/auditoria/.journal.lock
+/auditoria/manifest.json.tmp

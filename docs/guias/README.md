@@ -1,6 +1,6 @@
 # Guias e referências
 
-Quarenta e três grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
+55 grupos de análises e instruções próprias. Confira a base de evidências de cada estudo e as fontes antes de executar.
 
 - [01 - Animacao e Lemo-Opuscar](./01-animacao-e-lemo-opuscar/README.md)
 - [02 - Last30Days](./02-last30days/README.md)
@@ -45,3 +45,15 @@ Quarenta e três grupos de análises e instruções próprias. Confira a base de
 - [41 - Buzzy animacao original](./41-buzzy-animacao/README.md)
 - [42 - Cinco repositorios agentes](./42-cinco-repos-agentes/README.md)
 - [43 - Find Skills](./43-find-skills/README.md)
+- [44 - Resumo e perguntas sobre video](./44-resumo-chat-video/README.md)
+- [45 - Tres formatos narrativos](./45-tres-formatos-narrativos/README.md)
+- [46 - Ferramentas video por etapa](./46-ferramentas-video-por-etapa/README.md)
+- [47 - Outliers YouTube](./47-outliers-youtube/README.md)
+- [48 - Equipe de agentes para empresa](./48-equipe-agentes-empresa/README.md)
+- [49 - Influenciadora virtual Buzzy MCP](./49-influenciadora-buzzy-mcp/README.md)
+- [50 - Dashboard por conversa (estudo parcial)](./50-dashboard-por-conversa/README.md)
+- [51 - Story Loop original e aberturas](./51-story-loop-roteiros/README.md)
+- [52 - Dez ajustes CSS e UI Polish Lab](./52-dez-ajustes-css/README.md)
+- [53 - Toca do coelho editorial](./53-toca-coelho-editorial/README.md)
+- [54 - Animacao Three.js e Claude](./54-threejs-animacao-claude/README.md)
+- [55 - Auditoria de 42 recursos Claude](./55-auditoria-42-recursos-claude/README.md)

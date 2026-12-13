@@ -21,12 +21,14 @@ const ITER = 600000
 const LIMITE_VIDEO = 10 * 1024 * 1024
 
 const MIDIA = new Set([".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg", ".pdf", ".mp4", ".txt", ".csv"])
-// Leads só existem na planilha do usuário: nada disto vai para o site.
+// Regras privadas de cada vault (fora do Git), em tools/vault-site/.privado.json:
+// { "fora": ["^pasta/privada/"], "cortar": "termo|outro", "pastasSensiveis": ["pasta/privada"] }
+//   fora: caminhos que não entram no site; cortar: linhas e seções com o termo são removidas,
+//   e o termo não pode aparecer no site; pastasSensiveis: nomes, perfis e telefones dessas pastas são procurados no site.
+const ARQ_PRIVADO = path.join(AQUI, ".privado.json")
+const PRIV = { fora: [], cortar: "", pastasSensiveis: [], ...(fs.existsSync(ARQ_PRIVADO) ? JSON.parse(fs.readFileSync(ARQ_PRIVADO, "utf8")) : {}) }
 const FORA = [
-  /^notas\/prospeccao\//i,
-  /^notas\/Prospec[^/]*\.md$/i,
-  /^notas\/hubs\/Hub Veículos premium/,
-  /^notas\/hubs\/Hub Joalherias/,
+  ...PRIV.fora.map((r) => new RegExp(r, "i")),
   /(^|\/)node_modules\//,
   /(^|\/)dist\//,
   /(^|\/)dados\//,
@@ -35,7 +37,7 @@ const FORA = [
   /^tools\/vault-site\//,
   /(^|\/)\.[^/]+/, // qualquer arquivo ou pasta oculta (.senha, .env, .obsidian, .github)
 ]
-const RE_LEAD = /prospec|\[\[Lead /i
+const RE_LEAD = PRIV.cortar ? new RegExp(PRIV.cortar, "i") : /(?!)/
 
 const run = (cmd, args, opts = {}) => execFileSync(cmd, args, { stdio: "inherit", ...opts })
 const sh = (cmd, args, opts = {}) =>
@@ -56,7 +58,7 @@ function tunnel() {
   return t.trim().replace(/\/+$/, "")
 }
 
-// Tira seções e linhas que falam de leads.
+// Tira seções e linhas com os termos reservados.
 function limpar(md) {
   const saida = []
   let cortando = 0
@@ -169,7 +171,7 @@ function listar(dir, base = dir, out = []) {
 // Procura no site em claro tudo o que não pode ser publicado.
 function conferir() {
   const proibidos = [
-    [/prospec/i, "menção a prospecção"],
+    ...(PRIV.cortar ? [[RE_LEAD, "termo reservado"]] : []),
     [/(?<![A-Za-z0-9+\/=_-])(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|sk-[A-Za-z0-9_-]{24,}|AIza[0-9A-Za-z_-]{35}|xox[abprs]-[A-Za-z0-9-]{10,}|EAA[A-Za-z0-9]{40,}|-----BEGIN [A-Z ]*PRIVATE KEY)/, "formato de token ou chave"],
   ]
   const literais = new Map()
@@ -184,8 +186,10 @@ function conferir() {
       if (s.length >= 8 && !/^(true|false|localhost|https?:\/\/(localhost|127\.0\.0\.1)[:/\d]*)$/i.test(s)) literais.set(s, `valor de ${f}`)
     }
   }
-  // Nomes, perfis e telefones dos leads que ainda estão no repositório.
-  const leads = sh("git", ["-c", "core.quotepath=off", "ls-tree", "-r", "--name-only", "HEAD", "--", "notas/prospeccao", "notas/Prospecção.md"], { cwd: RAIZ }).split("\n").filter(Boolean)
+  // Nomes, perfis e telefones das pastas sensíveis que ainda estão no repositório.
+  const leads = PRIV.pastasSensiveis.length
+    ? sh("git", ["-c", "core.quotepath=off", "ls-tree", "-r", "--name-only", "HEAD", "--", ...PRIV.pastasSensiveis], { cwd: RAIZ }).split("\n").filter(Boolean)
+    : []
   const fones = new Set()
   for (const f of leads) {
     const txt = sh("git", ["show", `HEAD:${f}`], { cwd: RAIZ })
@@ -193,20 +197,20 @@ function conferir() {
       const d = m[0].replace(/\D/g, "")
       if (d.length >= 10) fones.add(d.replace(/^55/, ""))
     }
-    for (const m of txt.matchAll(/instagram\.com\/([A-Za-z0-9._]+)/g)) literais.set(m[1], "perfil de lead")
+    for (const m of txt.matchAll(/instagram\.com\/([A-Za-z0-9._]+)/g)) literais.set(m[1], "perfil de pasta sensível")
     const nome = /^Lead (.+)\.md$/.exec(path.basename(f))
-    if (nome) literais.set(nome[1], "nome de lead")
+    if (nome) literais.set(nome[1], "nome de pasta sensível")
   }
   const achados = []
   for (const rel of listar(SITE)) {
-    if (/prospec/i.test(nfc(rel))) achados.push(`${rel}: nome de arquivo`)
+    if (RE_LEAD.test(nfc(rel))) achados.push(`${rel}: nome de arquivo`)
     if (!/\.(html|json|xml|txt|csv|js|css|md)$/i.test(rel)) continue
     const txt = fs.readFileSync(path.join(SITE, rel), "utf8")
     for (const [re, oque] of proibidos) if (re.test(txt)) achados.push(`${rel}: ${oque}`)
     for (const [lit, oque] of literais) if (txt.toLowerCase().includes(lit.toLowerCase())) achados.push(`${rel}: ${oque}`)
     if (fones.size) {
       const digitos = txt.replace(/[\s().+-]/g, "")
-      for (const f of fones) if (digitos.includes(f)) achados.push(`${rel}: telefone de lead`)
+      for (const f of fones) if (digitos.includes(f)) achados.push(`${rel}: telefone de pasta sensível`)
     }
   }
   if (achados.length) {
@@ -273,5 +277,5 @@ run("npx", ["quartz", "build", "-d", CONTEUDO, "-o", SITE], { cwd: QUARTZ })
 const conf = conferir()
 const total = empacotar()
 console.log(`Notas: ${exp.notas}. Arquivos no site: ${total}, todos cifrados em dist/d.`)
-console.log(`Conferência sem achados (${conf.literais} valores sensíveis e ${conf.fones} telefones de lead procurados).`)
+console.log(`Conferência sem achados (${conf.literais} valores sensíveis e ${conf.fones} telefones procurados).`)
 console.log(`Vídeos grandes fora do site: ${exp.grandes.length}.`)
