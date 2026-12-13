@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 13/12/2026 12:20 (Brasília)
+Atualização: 13/12/2026 12:51 (Brasília)
 
-Concluído: 68 · Pendente: 1
+Concluído: 68 · Pendente: 2
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -75,5 +75,6 @@ Concluído: 68 · Pendente: 1
 | 67 | [Abrir fonte](https://www.instagram.com/reel/Dg4gsHEsrg3/) | — | Concluído | [Relatório](resultados/067-vodka-compatibilidade-documentada.md) |
 | 68 | [Abrir fonte](https://www.instagram.com/reel/Dg3by43EU8G/) | — | Concluído | [Relatório](resultados/068-j-cut-l-cut-edicao.md) |
 | 69 | [Abrir fonte](https://www.instagram.com/p/DgpiMY4o8lc/) | — | Pendente | — |
+| 70 | [Abrir fonte](https://www.instagram.com/reel/Dg3VIBVy3OT/) | — | Pendente | — |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.
