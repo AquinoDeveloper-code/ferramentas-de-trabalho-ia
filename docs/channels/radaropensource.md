@@ -4,15 +4,15 @@
 
 Catálogo construído a partir de incorporações públicas e estudos desta colaboração. A amostra mais recente expôs seis vídeos; duas referências já tinham análise, quatro foram registradas para a rodada solicitada. O histórico completo do canal não foi acessado: fixados, seleção e limitações do Instagram podem alterar a amostra.
 
-**24 URLs conhecidas; 13 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
+**24 URLs conhecidas; 16 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
 
 | Referência | Tema | Data indicada | Estado e estudo |
 |---|---|---|---|
 | [Dg4gsHEsrg3](https://www.instagram.com/reel/Dg4gsHEsrg3/) | Camada de compatibilidade Xbox Series no Windows anunciada | 2026-12-13T09:02:48+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [Dg3ivftskAX](https://www.instagram.com/reel/Dg3ivftskAX/) | Template de CRM WhatsApp com Supabase anunciado | 2026-12-13T00:01:51+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [Dg3OJnVtLxp](https://www.instagram.com/reel/Dg3OJnVtLxp/) | Interfaces interativas para agentes em diferentes telas | 2026-12-12T21:01:36+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [Dg26bhyPNVd](https://www.instagram.com/reel/Dg26bhyPNVd/) | scroll-craft: sites orientados por rolagem | 2026-12-12T18:09:19+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [Dg2lCEsz0HT](https://www.instagram.com/reel/Dg2lCEsz0HT/) | Jusmanizer: revisão de estilo jurídico anunciada | 2026-12-12T15:03:06+00:00 | Na fila: analyzing · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dg3ivftskAX](https://www.instagram.com/reel/Dg3ivftskAX/) | Template de CRM WhatsApp com Supabase anunciado | 2026-12-13T00:01:51+00:00 | Na fila: analyzing · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dg3OJnVtLxp](https://www.instagram.com/reel/Dg3OJnVtLxp/) | Interfaces interativas para agentes em diferentes telas | 2026-12-12T21:01:36+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/065-it-interfaces-agentes.md) |
+| [Dg26bhyPNVd](https://www.instagram.com/reel/Dg26bhyPNVd/) | scroll-craft: sites orientados por rolagem | 2026-12-12T18:09:19+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/064-scroll-craft-paginas-rolagem.md) |
+| [Dg2lCEsz0HT](https://www.instagram.com/reel/Dg2lCEsz0HT/) | Jusmanizer: revisão de estilo jurídico anunciada | 2026-12-12T15:03:06+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/063-jusmanizer-revisao-juridica.md) |
 | [Dg2QXchMwTj](https://www.instagram.com/reel/Dg2QXchMwTj/) | Aplicativo de faturas e orçamentos com uso offline anunciado | 2026-12-12T12:02:02+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/062-invoice-builder-faturas.md) |
 | [Dg0-57TPSuA](https://www.instagram.com/reel/Dg0-57TPSuA/) | Gravador de tela e compartilhamento, alternativa anunciada ao Loom | 2026-12-12T00:09:55+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/051-cap-gravacao-tela.md) |
 | [Dg0pb-WBB4V](https://www.instagram.com/reel/Dg0pb-WBB4V/) | Gestão de projetos e sprints com hospedagem própria | 2026-12-11T21:04:07+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/050-plane-projetos-documentacao.md) |

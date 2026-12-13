@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 13/12/2026 10:39 (Brasília)
+Atualização: 13/12/2026 10:49 (Brasília)
 
-Em análise: 1 · Concluído: 62 · Pendente: 5
+Em análise: 1 · Concluído: 65 · Pendente: 2
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -68,10 +68,10 @@ Em análise: 1 · Concluído: 62 · Pendente: 5
 | 60 | [Abrir fonte](https://www.instagram.com/reel/Dg3ZzsSx93Y/) | — | Concluído | [Relatório](resultados/060-orcamento-teste-oferta.md) |
 | 61 | [Abrir fonte](https://www.instagram.com/reel/Dg3dkKuhx80/) | — | Concluído | [Relatório](resultados/061-agentes-esteira-conteudo.md) |
 | 62 | [Abrir fonte](https://www.instagram.com/reel/Dg2QXchMwTj/) | — | Concluído | [Relatório](resultados/062-invoice-builder-faturas.md) |
-| 63 | [Abrir fonte](https://www.instagram.com/reel/Dg2lCEsz0HT/) | — | Em análise | — |
-| 64 | [Abrir fonte](https://www.instagram.com/reel/Dg26bhyPNVd/) | — | Pendente | — |
-| 65 | [Abrir fonte](https://www.instagram.com/reel/Dg3OJnVtLxp/) | — | Pendente | — |
-| 66 | [Abrir fonte](https://www.instagram.com/reel/Dg3ivftskAX/) | — | Pendente | — |
+| 63 | [Abrir fonte](https://www.instagram.com/reel/Dg2lCEsz0HT/) | — | Concluído | [Relatório](resultados/063-jusmanizer-revisao-juridica.md) |
+| 64 | [Abrir fonte](https://www.instagram.com/reel/Dg26bhyPNVd/) | — | Concluído | [Relatório](resultados/064-scroll-craft-paginas-rolagem.md) |
+| 65 | [Abrir fonte](https://www.instagram.com/reel/Dg3OJnVtLxp/) | — | Concluído | [Relatório](resultados/065-it-interfaces-agentes.md) |
+| 66 | [Abrir fonte](https://www.instagram.com/reel/Dg3ivftskAX/) | — | Em análise | — |
 | 67 | [Abrir fonte](https://www.instagram.com/reel/Dg4gsHEsrg3/) | — | Pendente | — |
 | 68 | [Abrir fonte](https://www.instagram.com/reel/Dg3by43EU8G/) | — | Pendente | — |
 

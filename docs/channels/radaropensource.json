@@ -249,9 +249,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-13.md",
       "url": "https://www.instagram.com/reel/Dg2lCEsz0HT/",
       "queue_id": 63,
-      "queue_status": "analyzing",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/063-jusmanizer-revisao-juridica.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg26bhyPNVd",
@@ -261,9 +261,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-13.md",
       "url": "https://www.instagram.com/reel/Dg26bhyPNVd/",
       "queue_id": 64,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/064-scroll-craft-paginas-rolagem.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg3OJnVtLxp",
@@ -273,9 +273,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-13.md",
       "url": "https://www.instagram.com/reel/Dg3OJnVtLxp/",
       "queue_id": 65,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/065-it-interfaces-agentes.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg3ivftskAX",
@@ -285,7 +285,7 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-13.md",
       "url": "https://www.instagram.com/reel/Dg3ivftskAX/",
       "queue_id": 66,
-      "queue_status": "pending",
+      "queue_status": "analyzing",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
     },
@@ -303,7 +303,7 @@
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 13,
+  "reviewed_videos": 16,
   "catalogued_urls": 24,
-  "queue_snapshot_generated_at": "2026-12-13T13:39:22.886741+00:00"
+  "queue_snapshot_generated_at": "2026-12-13T13:49:46.948187+00:00"
 }
