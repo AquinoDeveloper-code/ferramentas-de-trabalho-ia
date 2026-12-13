@@ -1,6 +1,6 @@
 # Fluxo de trabalho deste repositório
 
-**Rodada manual69–73 autorizada:** executar cinco pendências após pedido explícito. Post/carrossel requer mídias e cobertura verificadas. Um analista por vez, revisão e publicação; não reativa agenda nem abrange futuros links.
+**Rodada manual69–73 autorizada:** rodada concluída: carrosséis69/71com2/2 e7/7imagens e Reels70/72/73analisados. Total74itens,73concluídos e novoThreads74pendente, sem ativos/bloqueados. Lease73expirada recuperada pelaCLI; não reativa agenda nem abrange futuros links.
 
 **Rodada manual60–68 autorizada em13/12/2026:** rodada encerrada: nove Reels revisados,68concluídos no total e novo69pendente. Interrupção no67recuperada por CLI antes de análise real. Nota Obsidian preparada sem recibo local. Não reativa agenda nem abrange futuros links.
 
@@ -27,3 +27,5 @@ O gestor organiza e encaminha, o analista reúne evidências e produz relatório
 ## Protocolo histórico de avanço (suspenso)
 
 O usuário corrigiu o fluxo: a fila deve andar sem depender de novas mensagens. Quando uma análise for revisada/concluída ou bloqueada, encaminhe imediatamente o próximo elegível, um por vez. Não pare a rodada apenas porque processou um item. Leia docs/processing-queue/EXECUCAO_CONTINUA.md. O processador agendado verifica a fila a cada 10 minutos; a coleta do perfil às 06h é separada e só adiciona novidades. Bloqueios de um item não impedem os demais. A preferência atual de avanço automático substitui a antiga prática de um encaminhamento por mensagem/rodada.
+
+Links `threads.com/share/ID` agora podem ser registrados como `threads_share`; não inferir destino ou conteúdo nem iniciar análise por mero registro. Outros caminhos Threads não são suportados.

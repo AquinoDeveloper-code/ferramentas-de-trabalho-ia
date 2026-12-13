@@ -17,6 +17,28 @@ class QueueTests(unittest.TestCase):
         b=self.q.add('https://instagram.com/p/AbcDEfg1234/?img_index=2')
         self.assertEqual(a['id'],b['id']);self.assertTrue(b['duplicate'])
         job=self.q.snapshot()['jobs'][0];self.assertEqual(job['requested_images'],[2,6]);self.assertNotIn('token',job['url'])
+    def test_threads_share_tracking_dedup_and_restore(self):
+        import json,subprocess,sys
+        first=self.q.add('https://www.threads.com/share/BCRiwg0Za3?tracking=1')
+        second=self.q.add('http://threads.com/share/BCRiwg0Za3/#ignored')
+        self.assertEqual(first['id'],second['id']);self.assertTrue(second['duplicate'])
+        job=self.q.snapshot()['jobs'][0]
+        self.assertEqual(job['url'],'https://www.threads.com/share/BCRiwg0Za3')
+        self.assertEqual(job['kind'],'threads_share');self.assertEqual(job['requested_images'],[])
+        snapshot=Path(self.tmp.name)/'threads.json';snapshot.write_text(json.dumps(self.q.snapshot()))
+        target=Path(self.tmp.name)/'threads-restored.sqlite3'
+        run=subprocess.run([sys.executable,str(Path(__file__).with_name('manager.py')),'--db',str(target),'restore','--snapshot',str(snapshot)],capture_output=True,text=True)
+        self.assertEqual(run.returncode,0,run.stderr)
+        restored=mod.Queue(target)
+        try:self.assertEqual(restored.snapshot()['jobs'][0]['url'],job['url'])
+        finally:restored.db.close()
+    def test_threads_rejects_other_paths_hosts_and_credentials(self):
+        for url in ['https://www.threads.com.evil/share/BCRiwg0Za3',
+                    'https://user:pass@www.threads.com/share/BCRiwg0Za3',
+                    'https://www.threads.com/share/abc/extra',
+                    'https://www.threads.com/@someone',
+                    'https://www.threads.com:9999/share/BCRiwg0Za3']:
+            with self.assertRaises(ValueError):mod.canonical(url)
     def test_durability_and_single_active(self):
         self.add();self.add('BBBBB678901')
         first=self.q.claim('one',60);self.assertTrue(first['claimed']);self.q.start(first['id'],first['token'])

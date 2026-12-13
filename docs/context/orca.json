@@ -15,16 +15,15 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-13T18:38:47.343077+00:00",
+    "snapshot_generated_at": "2026-12-13T22:14:44.670724+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 73,
+    "total": 74,
     "counts": {
-      "analyzing": 1,
-      "done": 70,
-      "pending": 2
+      "done": 73,
+      "pending": 1
     },
     "single_active_limit": 1,
     "jobs": [
@@ -671,23 +670,32 @@
         "url": "https://www.instagram.com/p/DgP3tkQJQln/",
         "kind": "post",
         "requested_images": [],
-        "status": "analyzing",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/071-skills-procedencia-adocao.md"
       },
       {
         "id": 72,
         "url": "https://www.instagram.com/reel/DgM3aHPOvpO/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/072-prompt-director-conteudo-marca.md"
       },
       {
         "id": 73,
         "url": "https://www.instagram.com/reel/DcpRPPhPl0v/",
         "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/073-agentes-producao-youtube.md"
+      },
+      {
+        "id": 74,
+        "url": "https://www.threads.com/share/BCRiwg0Za3",
+        "kind": "threads_share",
         "requested_images": [],
         "status": "pending",
         "last_error": null,
@@ -834,8 +842,13 @@
         72,
         73
       ],
-      "state": "in_progress",
-      "scope": "real_media_analysis_serial_review_publish"
+      "state": "completed",
+      "scope": "real_media_analysis_serial_review_publish",
+      "result": "docs/processing-queue/CONCLUSAO_69_73.md",
+      "obsidian_note": "auditoria/estudos/itens-69-73.md",
+      "new_request_after_start_pending": [
+        74
+      ]
     },
     "schedule_reactivation_authorized": false,
     "public_repository_updates_requested": true
@@ -1332,6 +1345,20 @@
       "sources": [
         "tools/mac-agent-bridge/README.md",
         "auditoria/DESTINOS.md"
+      ]
+    },
+    {
+      "id": "ADR-0011",
+      "title": "Preservar compartilhamentos Threads na fila",
+      "status": "accepted",
+      "record_type": "implementation",
+      "recorded_on": "2026-12-13",
+      "path": "docs/adr/0011-threads-compartilhamento-fila.md",
+      "decision": "Normalizar e registrar threads.com/share/ID como threads_share, sem resolver destino ou inferir conteúdo. Nova URL não amplia autorização da rodada ativa.",
+      "consequences": "Dedup por mesmo ID de compartilhamento; diferentes IDs ainda podem duplicar conteúdo. Rotas diretas e monitoramento Threads não implementados.",
+      "sources": [
+        "tools/processing-queue/README.md",
+        "tools/processing-queue/manager.py"
       ]
     }
   ],

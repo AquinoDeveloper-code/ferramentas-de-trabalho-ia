@@ -145,6 +145,20 @@
         "tools/mac-agent-bridge/README.md",
         "auditoria/DESTINOS.md"
       ]
+    },
+    {
+      "id": "ADR-0011",
+      "title": "Preservar compartilhamentos Threads na fila",
+      "status": "accepted",
+      "record_type": "implementation",
+      "recorded_on": "2026-12-13",
+      "path": "docs/adr/0011-threads-compartilhamento-fila.md",
+      "decision": "Normalizar e registrar threads.com/share/ID como threads_share, sem resolver destino ou inferir conteúdo. Nova URL não amplia autorização da rodada ativa.",
+      "consequences": "Dedup por mesmo ID de compartilhamento; diferentes IDs ainda podem duplicar conteúdo. Rotas diretas e monitoramento Threads não implementados.",
+      "sources": [
+        "tools/processing-queue/README.md",
+        "tools/processing-queue/manager.py"
+      ]
     }
   ]
 }

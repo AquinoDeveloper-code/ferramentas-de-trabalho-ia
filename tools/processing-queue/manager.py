@@ -20,8 +20,13 @@ ANALYSIS_LEASE = 900
 
 def canonical(raw):
     u = urlparse(raw.strip())
+    if u.scheme in ('http', 'https') and u.hostname in ('threads.com', 'www.threads.com') and not u.username and not u.password:
+        parts = [x for x in u.path.split('/') if x]
+        if u.port not in (None, 80, 443) or len(parts) != 2 or parts[0] != 'share' or not re.fullmatch(r'[A-Za-z0-9_-]{5,64}', parts[1]):
+            raise ValueError('Informe link público threads.com/share/ID sem porta personalizada')
+        return 'https://www.threads.com/share/' + parts[1], 'threads_share', []
     if u.scheme not in ('http', 'https') or u.hostname not in ('instagram.com', 'www.instagram.com') or u.username or u.password:
-        raise ValueError('Use URL pública instagram.com sem credenciais')
+        raise ValueError('Use URL pública instagram.com ou threads.com/share/ID sem credenciais')
     parts = [x for x in u.path.split('/') if x]
     images = []
     if len(parts) == 2 and parts[0] in ('reel', 'p') and re.fullmatch(r'[A-Za-z0-9_-]{5,32}', parts[1]):

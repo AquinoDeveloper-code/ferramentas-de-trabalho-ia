@@ -42,3 +42,9 @@ Auditor separado identificou criação precoce de estado privado em repo/cofre e
 Auditor separado revisou os nove relatórios, mídias, transcrições/resultado ASR inconclusivo, contatos, hashes, licenças, cálculos e limites documentais. Conferiu a nota completa com nove relatórios, alterando somente níveis de títulos. Nenhum impeditivo concreto ao fechamento. A interrupção de uso e recuperação da lease67estão registradas; o relatório completo veio de nova análise real, não do parcial.
 
 Banco, snapshot e contexto:69itens,68concluídos e novo69pendente; zero ativos, bloqueados ou retentativas. Verification Store:68aprovações documentais e uma coleta de teste aguardando revisão. Checagens do repo passaram. Entrega ao Mac/Obsidian e Hub segue sem recibo próprio.
+
+## Rodada69–73 e compartilhamentoThreads
+
+Auditor separado revisou cinco relatórios, carrosséis2/2e7/7, três Reels, fontes/licenças, hashes e limites de identidade corporativa, comandos e execução. Nota completa conferida contra os cinco originais, alterando somente níveis de títulos. Extensão do normalizador para Threads/share passou15testes da fila e verificações de rejeição de URLs. Nenhum impeditivo concreto ao fechamento.
+
+Eventos confirmam lease73vencida, recuperaçãoCLI e novo start/complete com mídia real. Estado74total,73concluídos e novoThreads74pendente, sem ativos/bloqueados/retentativas. Checagens do repo e cópia temporária da nota no Cloud passaram; não equivalem a entrega no Mac/Hub.

@@ -36,3 +36,7 @@ Em 11/12/2026, após nova rodada manual, a fila Cloud tem 49 itens: 45 concluíd
 ## Atualização de13/12/2026
 
 [Rodada60–68](../processing-queue/CONCLUSAO_60_68.md) concluída após recuperação de interrupção.69itens:68concluídos e novo69pendente; zero ativos/bloqueados/retentativas. Agenda pausada e entregas Mac/Hub sem recibos.
+
+## Rodada69–73
+
+[Conclusão](../processing-queue/CONCLUSAO_69_73.md):74itens,73concluídos e1novoThreads pendente74. Sem ativos/bloqueados/retentativas. Duas publicações com todas as imagens e três Reels analisados. Agenda pausada; Mac/Hub sem recibo de entrega.

@@ -233,6 +233,22 @@
     {
       "file": "registros/20261213T183847Z-d1be9a5e.md",
       "sha256": "003e06d8aa8a7a0191af092e10d76865c26765cedf418a91f1901142716fc817"
+    },
+    {
+      "file": "registros/20261213T184153Z-3f2ec95a.md",
+      "sha256": "f3178ea8691fe041fe843d8a584687e2d7af3433810689bda3a1db79c58cb5f1"
+    },
+    {
+      "file": "registros/20261213T221225Z-f14cd090.md",
+      "sha256": "9c0d362085cc0795bfc831fc9dd49a8995d7cf2f00e6d35e84cdf6ce58fe5fab"
+    },
+    {
+      "file": "registros/20261213T221603Z-ee02c0eb.md",
+      "sha256": "72ff026566630729b6d93c3971cf42a14ce8447081664d7f7fd39b0e916c34fb"
+    },
+    {
+      "file": "registros/20261213T221729Z-083d1563.md",
+      "sha256": "cd6bd11706b37ca75669f2fb1131bedb7bf43e69b016425880b678b31bc989b8"
     }
   ]
 }

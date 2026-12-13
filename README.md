@@ -12,7 +12,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 
 > Comece por uma ferramenta. Os programas de terceiros citados nos guias precisam de instalação própria; não formam uma suíte integrada. Não há geração por IA habilitada apenas por baixar esta pasta.
 
-**Auditoria e destinos:** [diário Markdown](auditoria/README.md), [política](auditoria/POLITICA.md), [Hub/Mac](auditoria/DESTINOS.md). [Canal Radar e estudos](docs/channels/radaropensource.md). Estado após novos pedidos: **73 itens: 70 concluídos, 2 pendentes e 1 ativo; 0 bloqueados**. [Rodada manual](docs/processing-queue/CONCLUSAO_2026-12-12.md).
+**Auditoria e destinos:** [diário Markdown](auditoria/README.md), [política](auditoria/POLITICA.md), [Hub/Mac](auditoria/DESTINOS.md). [Canal Radar e estudos](docs/channels/radaropensource.md). Estado após novos pedidos: **74 itens:73 concluídos e1pendente (74); zero ativos, bloqueados ou retentativas**. [Rodada manual](docs/processing-queue/CONCLUSAO_2026-12-12.md).
 
 ## Navegação da wiki
 
@@ -181,3 +181,5 @@ A consulta automática da fila está **pausada**. [Estado e últimos pedidos](do
 [Mac Agent Bridge](tools/mac-agent-bridge/README.md): conversas persistentes pelo Terminal e consultas ao Obsidian via SSH; instalação no Mac pendente.
 
 [Rodada60–68 concluída](docs/processing-queue/CONCLUSAO_60_68.md) · [Nota completa para Obsidian](auditoria/estudos/itens-60-68.md). Novo post69pendente.
+
+[Rodada69–73 concluída](docs/processing-queue/CONCLUSAO_69_73.md) · [Nota completa para Obsidian](auditoria/estudos/itens-69-73.md). Novo compartilhamentoThreads74pendente.

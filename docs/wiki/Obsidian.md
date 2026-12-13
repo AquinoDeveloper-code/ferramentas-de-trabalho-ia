@@ -39,3 +39,7 @@ A diretiva atual usa `~/Documents/Lucas/Consultoria/auditoria`, substituindo o e
 ## Lote60–68
 
 [Nota completa dos nove estudos](../../auditoria/estudos/itens-60-68.md), incluída pelo sincronizador de auditoria. Novo post69não analisado. Conteúdo preparado no repo; sem confirmação de cópia/abertura no Mac.
+
+## Lote69–73
+
+[Nota integral dos cinco estudos](../../auditoria/estudos/itens-69-73.md), incluída pelo sincronizador de auditoria. Conteúdo preparado no repo; sem confirmação de cópia no cofre local. Threads74não analisado.

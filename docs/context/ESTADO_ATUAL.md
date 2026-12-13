@@ -4,7 +4,7 @@
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **73 itens: 70 concluídos, 2 pendentes e 1 ativo; 0 bloqueados** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **74 itens:73 concluídos e1pendente (74); zero ativos, bloqueados ou retentativas** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 
@@ -95,3 +95,7 @@ Novo post registrado como71: https://www.instagram.com/p/DgP3tkQJQln/ . Pendente
 Novo Reel registrado como72: https://www.instagram.com/reel/DgM3aHPOvpO/ . Pendente, sem análise iniciada.
 
 Novo Reel registrado como73: https://www.instagram.com/reel/DcpRPPhPl0v/ . Pendente, sem análise iniciada.
+
+## Rodada69–73 e Threads
+
+[Cinco análises concluídas](../processing-queue/CONCLUSAO_69_73.md), com carrosséis completos2/2 e7/7e três Reels. A lease73expirada foi recuperada pelaCLI e uma nova análise real concluída.74itens:73concluídos e novo74Threads pendente, zero ativos/bloqueados/retentativas. [Normalização Threads](../adr/0011-threads-compartilhamento-fila.md) registra compartilhamento sem resolver destino. Verification Store:73análises documentais e1coleta de teste independente não revisada. [Nota Obsidian completa](../../auditoria/estudos/itens-69-73.md), sem recibo local. Contagens anteriores são históricas.

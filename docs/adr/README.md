@@ -16,3 +16,5 @@ Registros retrospectivos da colaboração; datas indicam a consolidação, não 
 - [ADR-0009 — Auditoria contínua e destinos](0009-auditoria-e-destinos.md)
 
 - [ADR-0010 — Ponte de consulta ao Mac pelo Terminal](0010-chat-terminal-mac.md)
+
+- [ADR-0011 — Links de compartilhamento do Threads na fila](0011-threads-compartilhamento-fila.md)

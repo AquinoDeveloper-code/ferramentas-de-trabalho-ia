@@ -4,6 +4,8 @@
 
 CLI Python 3.10+ com SQLite, sem dependências adicionais. Guarda URLs antes da análise, remove tracking, preserva índices do carrossel e permite **um encaminhamento ativo por banco**. O agente gestor organiza e encaminha; outro agente analisa.
 
+Aceita Reels, posts e perfis do Instagram e links `https://www.threads.com/share/ID`. Threads entra como `threads_share`: o identificador de compartilhamento é preservado, tracking é descartado e o destino ainda não foi resolvido ou analisado. Dois links de compartilhamento diferentes podem levar ao mesmo post; não se presume deduplicação por conteúdo sem conferir o destino. Essa entrada não ativa monitoramento do Threads nem garante acesso ao conteúdo. URLs Threads de perfil/post direto ainda não são aceitas por esta versão.
+
 ## O que resolve
 
 - Pedidos repetidos viram um item com histórico de recebimento.

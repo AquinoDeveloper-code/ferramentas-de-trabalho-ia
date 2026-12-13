@@ -43,3 +43,7 @@ O [Radar confirmou seis URLs recém-descobertas](coletas/2026-12-11.md), registr
 ## Canal e regra de auditoria
 
 Lote44–47 do Radar concluído;49registros totais,45concluídos e42/43/48/49pendentes. [Índice do canal](../channels/radaropensource.md). [Diário e recibos por destino](../../auditoria/README.md). Nenhum job pausado foi reativado.
+
+## Compartilhamentos Threads
+
+A CLI agora registra `threads.com/share/ID` como `threads_share`, sem analisar ou resolver o destino automaticamente. [Escopo e limites](../../tools/processing-queue/README.md) · [ADR-0011](../adr/0011-threads-compartilhamento-fila.md). Novo item74pendente, fora da autorização69–73.

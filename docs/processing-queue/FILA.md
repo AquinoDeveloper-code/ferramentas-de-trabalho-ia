@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 13/12/2026 15:38 (Brasília)
+Atualização: 13/12/2026 19:14 (Brasília)
 
-Em análise: 1 · Concluído: 70 · Pendente: 2
+Concluído: 73 · Pendente: 1
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -76,8 +76,9 @@ Em análise: 1 · Concluído: 70 · Pendente: 2
 | 68 | [Abrir fonte](https://www.instagram.com/reel/Dg3by43EU8G/) | — | Concluído | [Relatório](resultados/068-j-cut-l-cut-edicao.md) |
 | 69 | [Abrir fonte](https://www.instagram.com/p/DgpiMY4o8lc/) | — | Concluído | [Relatório](resultados/069-muse-comandos-instagram.md) |
 | 70 | [Abrir fonte](https://www.instagram.com/reel/Dg3VIBVy3OT/) | — | Concluído | [Relatório](resultados/070-rem-investigacao-marketing.md) |
-| 71 | [Abrir fonte](https://www.instagram.com/p/DgP3tkQJQln/) | — | Em análise | — |
-| 72 | [Abrir fonte](https://www.instagram.com/reel/DgM3aHPOvpO/) | — | Pendente | — |
-| 73 | [Abrir fonte](https://www.instagram.com/reel/DcpRPPhPl0v/) | — | Pendente | — |
+| 71 | [Abrir fonte](https://www.instagram.com/p/DgP3tkQJQln/) | — | Concluído | [Relatório](resultados/071-skills-procedencia-adocao.md) |
+| 72 | [Abrir fonte](https://www.instagram.com/reel/DgM3aHPOvpO/) | — | Concluído | [Relatório](resultados/072-prompt-director-conteudo-marca.md) |
+| 73 | [Abrir fonte](https://www.instagram.com/reel/DcpRPPhPl0v/) | — | Concluído | [Relatório](resultados/073-agentes-producao-youtube.md) |
+| 74 | [Abrir fonte](https://www.threads.com/share/BCRiwg0Za3) | — | Pendente | — |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.

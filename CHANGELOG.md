@@ -352,3 +352,9 @@ Três ferramentas locais, onze grupos de guias, demonstração Remotion, wiki ve
 - Nove Reels analisados com mídia real e revisão independente; relatórios detalhados e nota completa para Obsidian.
 - Interrupção de uso/lease67recuperada pela CLI, sem perda dos resultados.
 -69itens:68concluídos e novo69pendente; agenda pausada e Mac/Hub sem entrega confirmada.
+
+## Rodada69–73 e Threads — 13/12/2026
+
+- Cinco análises revisadas: dois carrosséis completos e três Reels; nota integral para Obsidian.
+- Links Threads/share agora registrados como tipo próprio, sem resolução/análise automática.15testes da fila passaram.
+-74itens:73concluídos e novoThreads74pendente; recuperação da lease73documentada. Mac/Hub sem recibo.
