@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:14:24.975660+00:00",
+  "generated_at": "2026-12-13T18:19:10.847821+00:00",
   "single_active_limit": 1,
   "jobs": [
     {
@@ -1157,6 +1157,22 @@
       "created_at": "2026-12-13T18:14:24.911276+00:00",
       "updated_at": "2026-12-13T18:14:24.911276+00:00",
       "available_at": "2026-12-13T18:14:24.911276+00:00",
+      "lease_until": null,
+      "last_error": null,
+      "result_available": false,
+      "result_ref": null
+    },
+    {
+      "id": 73,
+      "url": "https://www.instagram.com/reel/DcpRPPhPl0v/",
+      "kind": "reel",
+      "requested_images": [],
+      "status": "pending",
+      "attempts": 0,
+      "occurrences": 1,
+      "created_at": "2026-12-13T18:19:10.782069+00:00",
+      "updated_at": "2026-12-13T18:19:10.782069+00:00",
+      "available_at": "2026-12-13T18:19:10.782069+00:00",
       "lease_until": null,
       "last_error": null,
       "result_available": false,
