@@ -4,7 +4,7 @@
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **73 itens:68 concluídos e5pendentes (69–73); zero ativos, bloqueados ou retentativas** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **73 itens: 70 concluídos, 2 pendentes e 1 ativo; 0 bloqueados** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 

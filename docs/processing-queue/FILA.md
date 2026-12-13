@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 13/12/2026 15:19 (Brasília)
+Atualização: 13/12/2026 15:38 (Brasília)
 
-Concluído: 68 · Pendente: 5
+Em análise: 1 · Concluído: 70 · Pendente: 2
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -74,9 +74,9 @@ Concluído: 68 · Pendente: 5
 | 66 | [Abrir fonte](https://www.instagram.com/reel/Dg3ivftskAX/) | — | Concluído | [Relatório](resultados/066-wacrm-whatsapp-supabase.md) |
 | 67 | [Abrir fonte](https://www.instagram.com/reel/Dg4gsHEsrg3/) | — | Concluído | [Relatório](resultados/067-vodka-compatibilidade-documentada.md) |
 | 68 | [Abrir fonte](https://www.instagram.com/reel/Dg3by43EU8G/) | — | Concluído | [Relatório](resultados/068-j-cut-l-cut-edicao.md) |
-| 69 | [Abrir fonte](https://www.instagram.com/p/DgpiMY4o8lc/) | — | Pendente | — |
-| 70 | [Abrir fonte](https://www.instagram.com/reel/Dg3VIBVy3OT/) | — | Pendente | — |
-| 71 | [Abrir fonte](https://www.instagram.com/p/DgP3tkQJQln/) | — | Pendente | — |
+| 69 | [Abrir fonte](https://www.instagram.com/p/DgpiMY4o8lc/) | — | Concluído | [Relatório](resultados/069-muse-comandos-instagram.md) |
+| 70 | [Abrir fonte](https://www.instagram.com/reel/Dg3VIBVy3OT/) | — | Concluído | [Relatório](resultados/070-rem-investigacao-marketing.md) |
+| 71 | [Abrir fonte](https://www.instagram.com/p/DgP3tkQJQln/) | — | Em análise | — |
 | 72 | [Abrir fonte](https://www.instagram.com/reel/DgM3aHPOvpO/) | — | Pendente | — |
 | 73 | [Abrir fonte](https://www.instagram.com/reel/DcpRPPhPl0v/) | — | Pendente | — |
 

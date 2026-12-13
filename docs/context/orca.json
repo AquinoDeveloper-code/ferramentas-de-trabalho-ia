@@ -15,15 +15,16 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-13T18:19:10.847821+00:00",
+    "snapshot_generated_at": "2026-12-13T18:38:47.343077+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
     "total": 73,
     "counts": {
-      "done": 68,
-      "pending": 5
+      "analyzing": 1,
+      "done": 70,
+      "pending": 2
     },
     "single_active_limit": 1,
     "jobs": [
@@ -652,25 +653,25 @@
         "url": "https://www.instagram.com/p/DgpiMY4o8lc/",
         "kind": "post",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/069-muse-comandos-instagram.md"
       },
       {
         "id": 70,
         "url": "https://www.instagram.com/reel/Dg3VIBVy3OT/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/070-rem-investigacao-marketing.md"
       },
       {
         "id": 71,
         "url": "https://www.instagram.com/p/DgP3tkQJQln/",
         "kind": "post",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },
@@ -805,7 +806,7 @@
       "obsidian_note": "auditoria/estudos/itens-57-59.md",
       "schedule_reactivation_authorized": false
     },
-    "current_manual_round": {
+    "previous_round_60_68": {
       "requested_jobs": [
         60,
         61,
@@ -824,6 +825,17 @@
       "new_request_after_start_pending": [
         69
       ]
+    },
+    "current_manual_round": {
+      "requested_jobs": [
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "state": "in_progress",
+      "scope": "real_media_analysis_serial_review_publish"
     },
     "schedule_reactivation_authorized": false,
     "public_repository_updates_requested": true

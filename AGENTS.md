@@ -1,5 +1,7 @@
 # Fluxo de trabalho deste repositório
 
+**Rodada manual69–73 autorizada:** executar cinco pendências após pedido explícito. Post/carrossel requer mídias e cobertura verificadas. Um analista por vez, revisão e publicação; não reativa agenda nem abrange futuros links.
+
 **Rodada manual60–68 autorizada em13/12/2026:** rodada encerrada: nove Reels revisados,68concluídos no total e novo69pendente. Interrupção no67recuperada por CLI antes de análise real. Nota Obsidian preparada sem recibo local. Não reativa agenda nem abrange futuros links.
 
 **Rodada manual57–59 autorizada:** usuário solicitou análises detalhadas e publicação no repo e Obsidian. Rodada encerrada:57–59 revisados,59concluídos e zero pendentes. Nota completa para Obsidian preparada, sem recibo de cópia local. Entrega ao Mac exige recibo local; não reativa agenda nem autoriza futuros links.
