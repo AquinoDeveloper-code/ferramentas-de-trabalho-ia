@@ -31,3 +31,7 @@ A diretiva atual usa `~/Documents/Lucas/Consultoria/auditoria`, substituindo o e
 ## Lote detalhado57–59
 
 [Nota completa dos três estudos](../../auditoria/estudos/itens-57-59.md), incluída pelo sincronizador de auditoria. Conteúdo pronto no repo; cofre local não acessível por esta sessão Cloud. Depois de atualizar o clone correto preservando mudanças locais, execute `python3 scripts/sync_auditoria_mac.py` para emitir recibo de cópia.
+
+## Perguntar ao agente local
+
+[Mac Agent Bridge](../../tools/mac-agent-bridge/README.md) fornece chat de consulta com histórico privado e nomes fixados. Ele pode consultar cofres configurados, clone e recibos no próprio Mac; sem conexão real, não confirma instalação ou sincronização. Não acessa as conversas fixadas do aplicativo.

@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 12/12/2026 22:49 (Brasília)
+Atualização: 12/12/2026 22:51 (Brasília)
 
-Concluído: 59 · Pendente: 1
+Concluído: 59 · Pendente: 2
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -66,5 +66,6 @@ Concluído: 59 · Pendente: 1
 | 58 | [Abrir fonte](https://www.instagram.com/reel/DgtvjElS_N8/) | — | Concluído | [Relatório](resultados/058-blender-greybox-happywan.md) |
 | 59 | [Abrir fonte](https://www.instagram.com/reel/Dg3VM68NbRW/) | — | Concluído | [Relatório](resultados/059-comparacao-showreels-motion-design.md) |
 | 60 | [Abrir fonte](https://www.instagram.com/reel/Dg3ZzsSx93Y/) | — | Pendente | — |
+| 61 | [Abrir fonte](https://www.instagram.com/reel/Dg3dkKuhx80/) | — | Pendente | — |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.

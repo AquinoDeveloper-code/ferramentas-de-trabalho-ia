@@ -14,3 +14,5 @@ Registros retrospectivos da colaboração; datas indicam a consolidação, não 
 - [ADR-0008 — Verificação e esteira auditável](0008-verificacao-e-esteira.md)
 
 - [ADR-0009 — Auditoria contínua e destinos](0009-auditoria-e-destinos.md)
+
+- [ADR-0010 — Ponte de consulta ao Mac pelo Terminal](0010-chat-terminal-mac.md)

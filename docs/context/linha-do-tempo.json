@@ -115,6 +115,12 @@
       "event": "Rodada detalhada57–59",
       "description": "Três Reels revisados com mídia real.59concluídos, zero pendentes. Nota completa Obsidian preparada, cópia local sem recibo.",
       "source": "docs/processing-queue/CONCLUSAO_57_59.md"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "Chat de consulta ao Mac pelo Terminal",
+      "description": "Ponte CLI própria com aliases e histórico privado, inventário e Codex somente leitura. SSH/Mac sem conexão confirmada. Reel61 registrado sem análise.",
+      "source": "docs/adr/0010-chat-terminal-mac.md"
     }
   ]
 }

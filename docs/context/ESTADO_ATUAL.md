@@ -4,7 +4,7 @@
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **60 itens: 59 concluídos e 1 pendente (60); zero bloqueados, retentativas ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **61 itens: 59 concluídos e 2 pendentes (60 e61); zero bloqueados, retentativas ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 
@@ -73,3 +73,7 @@ Novo Reel registrado como59: https://www.instagram.com/reel/Dg3VM68NbRW/ . Sem a
 Os três novos Reels foram analisados após autorização explícita. [Conclusão e escopo](../processing-queue/CONCLUSAO_57_59.md), [nota completa preparada para Obsidian](../../auditoria/estudos/itens-57-59.md). Os registros acima de recebimento como pendentes são históricos. O Verification Store contém59análises revisadas e uma coleta de teste não revisada. Sem sessão Mac conectada, o cofre segue sem recibo de entrega; agenda permanece pausada.
 
 Novo Reel recebido após a rodada detalhada: item60, https://www.instagram.com/reel/Dg3ZzsSx93Y/ . Registrado pendente, sem análise iniciada.
+
+## Ponte de consulta ao Mac
+
+[Mac Agent Bridge](../../tools/mac-agent-bridge/README.md) implementa chat CLI, histórico privado, aliases fixados, inventário de cofres/Git/recibo e agente Codex somente leitura. Não acessa sessões fixadas do aplicativo. Testes locais e modo facts passaram; SSH/Codex autenticado no Mac ainda não observados. Host SSH solicitado, sem conexão disponível nesta sessão. Novo Reel61 registrado pendente: https://www.instagram.com/reel/Dg3dkKuhx80/ .

@@ -32,3 +32,7 @@ Snapshot, banco e contexto confirmaram56concluídos e zero pendentes/bloqueados/
 Auditor separado conferiu as três mídias, metadados, transcrições/resultado inconclusivo do ASR no59, contatos, hashes, fontes e limitações. Conferiu que a nota completa para Obsidian preserva os três relatórios, alterando somente níveis de títulos; sem mídia embutida ou transcrição integral. Snapshot, banco e contexto:59concluídos, zero pendentes. Nenhum impeditivo concreto identificado.
 
 Checagens do repo passaram; cópia temporária no Cloud confirmou inclusão e hash da nota, sem equivaler a execução no Mac. Entrega local ao Obsidian continua pendente de acesso e recibo próprio.
+
+## Mac Agent Bridge
+
+Auditor separado identificou criação precoce de estado privado em repo/cofre e entradas RPC inválidas; ambos foram corrigidos antes da publicação. Reauditoria e nove testes passaram. Verificados SSH por stdin, sandbox somente leitura, histórico persistente e Markdown privado0600 com retentativa sem duplicação. Limite de repetição após queda antes do recibo está documentado. Testes com Codex/SSH simulados e inventário real no Cloud não comprovam instalação ou conexão no Mac, nem acesso a sessões fixadas do aplicativo.

@@ -131,6 +131,20 @@
         "auditoria/DESTINOS.md",
         "scripts/sync_auditoria_mac.py"
       ]
+    },
+    {
+      "id": "ADR-0010",
+      "title": "Ponte de consulta ao Mac pelo Terminal",
+      "status": "accepted",
+      "record_type": "implementation",
+      "recorded_on": "2026-12-12",
+      "path": "docs/adr/0010-chat-terminal-mac.md",
+      "decision": "Criar chat CLI com aliases persistentes próprios, inventário local e Codex somente leitura, via SSH autenticado existente. Não equivale a sessões fixadas do aplicativo.",
+      "consequences": "Estado privado fora do repo/cofre. Instalação e acesso ao Mac dependem de conexão real; sem confirmação nesta entrega.",
+      "sources": [
+        "tools/mac-agent-bridge/README.md",
+        "auditoria/DESTINOS.md"
+      ]
     }
   ]
 }

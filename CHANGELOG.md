@@ -340,3 +340,9 @@ Três ferramentas locais, onze grupos de guias, demonstração Remotion, wiki ve
 - Concluídos11pedidos: nove Reels com mídia real e dois perfis com escopo inicial delimitado.
 - Auditoria independente, evidências privadas indexadas, snapshot e contexto consolidados:56concluídos e zero pendentes.
 - Agenda permanece pausada; Hub/Mac sem confirmação de entrega.
+
+## Mac Agent Bridge
+
+- Chat CLI persistente com aliases fixados próprios, histórico SQLite/Markdown privado e transporte SSH.
+- Inventário de cofres Obsidian, Git e recibo histórico; Codex em consulta somente leitura.
+- Nove testes, auditoria independente e execução local facts verificadas; instalação/conexão Mac pendentes. Reel61 registrado, sem análise.
