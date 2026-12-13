@@ -54,6 +54,9 @@ Dez peças em `examples/motion-remotion/pagguro/`, em três modelos: comercial e
 | [[L4-35 Planilha no bolso (pôster animado)]] | Reel narrado, 17 s | Equipe externa registra num app de celular. Não publicado. | — |
 | [[L4-36 Da planilha ao app (showreel)]] | Reel com trilha, 16 s | Showreel em cinco telas, da planilha ao app. Não publicado. | — |
 | [[L4-37 Relatório que se monta sozinho (pôster animado)]] | Reel narrado, 17 s | Relatório da segunda vira painel com o número de hoje. Não publicado. | — |
+| [[L4-38 Agenda de doca (pôster animado)]] | Reel narrado, 17 s | Agenda de doca organiza o recebimento de carga. Publicado em 13/12/2026. | https://www.instagram.com/paggurotech/reel/Dg5DsMnTYPi/ |
+| [[L4-39 Canhoto no app do motorista (pôster animado)]] | Reel narrado, 17 s | Canhoto fotografado no app libera o faturamento. Publicado em 13/12/2026. | https://www.instagram.com/paggurotech/reel/Dg5DifcT6Bx/ |
+| [[L4-40 Cadê minha carga (showreel)]] | Reel com trilha, 16 s | Status da entrega no WhatsApp com IA. Publicado em 13/12/2026. | https://www.instagram.com/paggurotech/reel/Dg5DXVpzkB2/ |
 | [[L4-19 Agente de IA é funcionário novo (Reel)]] | Cinético, 19 s | Hub agentes de IA: você daria todas as chaves no primeiro dia? | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
 | [[L4-20 O que delegar ao agente (Reel)]] | Cinético, 19 s | Hub agentes de IA: comece pelo repetitivo; a decisão continua com você. | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
 | [[L4-21 Enquete do agente de IA (Story)]] | Story estático | Pergunta para a figurinha de enquete. | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
