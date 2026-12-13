@@ -1,6 +1,119 @@
 # Atualizações da biblioteca
 
+## 11/12/2026 — conclusão documental da fila
+
+- Todos os 29 itens operacionais analisados e revisados; zero pendentes, bloqueados ou ativos no Cloud.
+- Recuperadas as mídias dos antigos bloqueios 9 e 11, com foco de carrossel conferido nos itens 22 e 26.
+- Novos relatórios próprios e índice do Obsidian; sem mídias externas ou credenciais no Git.
+- Agenda do ChatGPT mantida pausada; execução manual e fila do Mac independentes.
+
 [Wiki inicial](../../README.md)
+
+## 09/12/2026 — v0.46.0
+
+- Corrige a parada por rodada: advance conclui ou bloqueia e reserva o próximo elegível imediatamente.
+- Processador real do ChatGPT agendado a cada10min; coletor @radaropensource às06h agora somente adiciona novidades.
+- Reservas de encaminhamento padrão180s e análise900s renováveis; arquivo de handoff privado gravado atomicamente.
+- Tabela pública gerada da mesma fonte do snapshot, com relatórios vinculados sem caminhos privados.
+- Drenagem real desta correção concluiu os três pedidos restantes; seis análises documentais disponíveis e nenhum pendente ao publicar.
+- Treze testes da fila passam, incluindo drenagem de três jobs sem novas mensagens e avanço após bloqueio.
+- Mantidos os55 grupos de estudos e relatórios da fila separados. Não é daemon no Mac nem correção do servidor Codex.
+
+## 09/12/2026 — v0.45.0
+
+- Fila persistente SQLite com quatro pedidos recuperados, tracking deduplicado e foco no carrossel preservado.
+- Gestor exclusivo de organização e encaminhamento, com análise separada e limite de uma tarefa ativa por banco.
+- Reserva atômica, lease, recuperação de abandono, retentativa crescente, artefato obrigatório e snapshot sanitizado.
+- Rotina @radaropensource configurada às 06h de America/Sao_Paulo na automação do ChatGPT; não é daemon incluído no ZIP.
+- Primeiro item encaminhado ao analista e concluído após revisão documental; outros três preservados como pendentes.
+- Nove testes de fila e verificações existentes passam. Mantidos os 55 grupos de estudos.
+
+## 09/12/2026 — v0.44.0
+
+- Auditoria das nove imagens de um carrossel, incluindo a segunda indicada.
+- 42 cartões e 41 endereços únicos: 18 públicos e 23 com HTTP 404 na consulta; n8n repetido.
+- Catálogo próprio em CSV/JSON e tabela, com tipo, escopo e alternativas oficiais separadas; PDF e prompt.
+- Nenhum recurso externo instalado ou executado. Catálogo da coleção passa a 55 grupos.
+
+## 09/12/2026 — v0.43.0
+
+- Novo Three Tornado Lab original com Three.js 0.187.0 MIT, cena temporal, controles e PNG.
+- Captura opcional verificada e MP4 próprio de seis segundos renderizado/decodificado; sem áudio.
+- Estudo do Reel em inglês, PDF, prompt e distinção entre prévia web e exportação.
+- Catálogo passa a 54 grupos; novo ZIP da ferramenta e dependência com licença e integridade preservadas.
+
+## 09/12/2026 — v0.42.0
+
+- Estudo de aprofundamento editorial com vídeo acessado, frames e transcrição automática.
+- Mapa próprio com dez variações de um núcleo e CSV de planejamento sem resultados inventados.
+- Critérios de comparação, continuidade e pausa, sem promessa de crescimento ou automação executada.
+- Catálogo e pacotes passam a 53 grupos; ferramentas anteriores preservadas.
+
+## 08/12/2026 — v0.41.0
+
+- Novo UI Polish Lab com dez exemplos próprios, temas, raio ajustável e exportação CSS.
+- Estudo do Reel, PDF, checklist e prompt; três referências MDN consultadas.
+- Teste Chromium real para controles, snippets, movimento reduzido e mobile; Safari/iOS não testados.
+- Catálogo passa a 52 grupos; novo ZIP da ferramenta e demais pacotes atualizados.
+
+## 08/12/2026 — v0.40.0
+
+- Estudo de Story Loop com vídeo acessado, frames inspecionados e transcrição automática.
+- Skill textual própria, independente da oferta do autor; exemplo de roteiro e plano de três aberturas.
+- Resumo científico conferido via Crossref, sem extrapolar curiosidade para retenção garantida.
+- Catálogo passa a 51 grupos. Novo ZIP da skill, sem instalação ou experimento de público realizado.
+
+## 08/12/2026 — v0.39.0
+
+- Estudo parcial de dashboard por conversa: apenas capa e legenda acessadas; quinta imagem pendente.
+- Roteiro de briefing, prompt, PDF e seis registros fictícios próprios para planejar validação.
+- Não atribui ferramenta ou instruções ao carrossel não acessado. Nenhum dashboard executável ou API conectada.
+- Catálogo e pacotes passam a 50 grupos; demais ferramentas preservadas.
+
+## 08/12/2026 — v0.38.0
+
+- Guia de influenciadora virtual: vídeo acessado, amostragem visual e transcrição automática.
+- Página oficial Buzzy MCP conferida; configuração documentada, sem autorização de conta.
+- Ficha fictícia, dez briefs em CSV, PDF e prompt próprios. Nenhuma imagem ou vídeo gerado.
+- Catálogo e pacotes passam a 49 grupos; demais ferramentas preservadas.
+
+## 08/12/2026 — v0.37.0
+
+- Guia de equipe de agentes: vídeo acessado, frames inspecionados e transcrição automática realizada.
+- Distingue a oferta comercial de um piloto independente com cinco fluxos, aprovação e critérios de aceite.
+- Documentação n8n conferida; JSON de especificação, PDF e prompt próprios. Nenhum canal conectado.
+- Catálogo e pacotes passam a 48 grupos, preservando o URL Research Lab.
+
+## 08/12/2026 — v0.36.0
+
+- Nova ferramenta URL Research Lab: coleta de páginas, frames e áudio; transcrição local e análise multimodal opcionais.
+- Pesquisa READMEs de links GitHub encontrados no texto e aceita referências oficiais adicionais.
+- Relatórios com evidências, falhas explícitas, passos documentados/propostos, ZIP e publicação em branch/PR.
+- Testes de regressão, processamento FFmpeg real, manual Mac e limitações de integração documentadas. Mantidos os 47 grupos anteriores.
+
+## 08/12/2026 — v0.35.0
+
+- Guia Outliers com identificação visual e documentação do projeto conferida.
+- Explica score por mediana, limites da amostra e truncamento de transcrição documentado.
+- Catálogo e pacotes passam a quarenta e sete grupos; sem instalação ou pesquisa YouTube executada.
+
+## 08/12/2026 — v0.34.0
+
+- Guia de ferramentas por etapa e CSV com vinte nomes observados na referência visual.
+- Distingue modelos, serviços, edição, agentes e infraestrutura; produtos não testados individualmente.
+- Catálogo e pacotes passam a quarenta e seis grupos, sem instalação ou contratação.
+
+## 08/12/2026 — v0.33.0
+
+- Guia de três formatos narrativos, baseado na legenda, com propostas próprias para tecnologia.
+- Inclui piloto original e critérios de evidência, sem validar cifras dos canais.
+- Catálogo e pacotes passam a quarenta e cinco grupos; sem episódio novo ou pesquisa de mercado.
+
+## 07/12/2026 — v0.32.0
+
+- Guia de resumo e perguntas com timestamps, com referência audiovisual acessada e amostrada.
+- Acrescenta cinco flashcards próprios e distinção entre modalidades e cobertura.
+- Catálogo e pacotes passam a quarenta e quatro grupos; sem novo serviço de chat/indexação.
 
 ## 07/12/2026 — v0.31.0
 

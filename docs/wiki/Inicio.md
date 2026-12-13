@@ -6,6 +6,16 @@
 
 | Quero… | Comece por… |
 |---|---|
+| Planejar funções de IA para uma empresa individual | [Equipe de agentes](Equipe-Agentes-Empresa.md) |
+| Planejar clipes de uma influenciadora fictícia | [Buzzy MCP](Influenciadora-Buzzy-MCP.md) |
+| Estruturar briefing para dashboard | [Dashboard por conversa — estudo parcial](Dashboard-Conversa.md) |
+| Revisar roteiro e comparar três aberturas | [Story Loop original](Story-Loop-Roteiros.md) |
+| Explorar e copiar ajustes de CSS | [UI Polish Lab](UI-Polish-Lab.md) |
+| Aprofundar um tema com variações úteis | [Toca do coelho editorial](Toca-Coelho-Editorial.md) |
+| Explorar uma cena 3D e capturar MP4 | [Three Tornado Lab](Threejs-Animacao-Claude.md) |
+| Conferir uma lista de ferramentas para Claude | [Auditoria de 42 recursos](Auditoria-42-Recursos-Claude.md) |
+| Acompanhar pedidos pendentes | [Fila de processamento](../processing-queue/README.md) |
+| Analisar um link ou vídeo e gerar um pacote | [URL Research Lab](URL-Research-Lab.md) |
 | Montar uma capa com foto | [Editor de capas](../../tools/editor-de-capas/README.md) |
 | Aprender a pedir movimentos precisos | [Vocabulário de motion](Vocabulario-Motion.md) |
 | Planejar produção semanal | [Produção com aprovação](Producao-com-Aprovacao.md) |
@@ -35,6 +45,10 @@
 | Produzir meu primeiro desenho animado | [Buzzy e kit de produção](Buzzy-Animacao.md) |
 | Escolher ferramentas por tarefa | [Cinco repositórios](Cinco-Repos-Agentes.md) |
 | Encontrar e avaliar uma skill | [Find-skills](Find-Skills.md) |
+| Resumir vídeos e estudar com evidências | [Resumo e perguntas](Resumo-Chat-Video.md) |
+| Escolher uma estrutura de episódio | [Três formatos narrativos](Tres-Formatos-Narrativos.md) |
+| Escolher ferramentas para cada etapa do vídeo | [Ferramentas por etapa](Ferramentas-Video-Etapas.md) |
+| Avaliar vídeos acima da mediana | [Outliers YouTube](Outliers-YouTube.md) |
 | Criar tipografia e gráficos animados | [Motion Remotion](../../tools/motion-remotion/README.md) |
 | Editar gravações e selecionar cortes | [Guia dos quatro editores](../guias/07-quatro-editores/README.md) |
 | Analisar cenas de uma referência | [Watch e análise visual](Analise-de-Video.md) |
@@ -62,3 +76,13 @@ Defina mensagem, formato e estilo antes de solicitar a exportação. Teste um tr
 5. Revise o resultado e registre as limitações.
 
 Não publique resultados sintéticos como validação de clientes reais, nem trate métricas de outro computador como benchmark local.
+
+[Uso no Obsidian do Mac](Obsidian.md) · [Fila e relatórios atualizados](../processing-queue/FILA.md)
+
+## Continuidade para agentes
+
+[Entrada Orca](../../ORCA.md) · [Contexto atual](../context/ESTADO_ATUAL.md) · [ADRs](../adr/README.md) · [Dados estruturados](../context/orca.json)
+
+[Esteira auditável de agentes](../agents/README.md) · [Verification Store](../../tools/verification-store/README.md)
+
+[Canal Radar Open Source](../channels/radaropensource.md) · [Auditoria contínua](../../auditoria/README.md) · [Hub e entregas](../../auditoria/DESTINOS.md)

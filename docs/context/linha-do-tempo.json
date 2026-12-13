@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "date_precision": "Datas históricas não verificadas permanecem historico; datas UTC/Brasília seguem cada fonte.",
+  "events": [
+    {
+      "date": "historico",
+      "event": "Referências e MVPs",
+      "description": "Solicitações de imagens, vídeos, game, ferramentas locais e ZIPs evoluíram para catálogo público de55 grupos.",
+      "source": "README.md"
+    },
+    {
+      "date": "historico",
+      "event": "Publicação GitHub",
+      "description": "Autorização para repositório público e Markdown como wiki; credenciais fora do Git.",
+      "source": "CONTRIBUTING.md"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Fila persistente",
+      "description": "Gestor e analista separados; serialização, leases e snapshot sanitizado.",
+      "source": "docs/processing-queue/AGENTE_GESTOR.md"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Agenda periódica",
+      "description": "Processador a cada dez minutos e Radar diário separado foram configurados.",
+      "source": "CHANGELOG.md"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Pausa solicitada",
+      "description": "Usuário pediu parar consultas recorrentes; processador confirmado pausado.",
+      "source": "docs/processing-queue/ATUALIZACAO_2026-12-10.md"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Job Mac",
+      "description": "Instalador LaunchAgent e worker Codex CLI entregues; instalação Mac não confirmada.",
+      "source": "tools/processing-queue/macos/README.md"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Rodada manual autorizada",
+      "description": "Pedido para concluir todos os pendentes/bloqueados sem reativar agenda.",
+      "source": "AGENTS.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Conclusão manual",
+      "description": "29 itens analisados; antigos bloqueios9/11 resolvidos; focos22/26 conferidos.",
+      "source": "docs/processing-queue/CONCLUSAO_2026-12-11.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Obsidian informado",
+      "description": "Usuário informou cofre conectado ao repo; acesso/sync não verificados.",
+      "source": "docs/wiki/Obsidian.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Radar coleta",
+      "description": "Seis recém-descobertos30–35 adicionados sem análise; cobertura parcial do feed.",
+      "source": "docs/processing-queue/coletas/2026-12-11.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Consolidação Orca",
+      "description": "Pedido de atualizar ADRs, decisões, Markdown e JSON para continuidade.",
+      "source": "ORCA.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Recuperação de capturas",
+      "description": "Dois links confirmados e registrados39/40; pedido de pasta única documentado sem migração remota.",
+      "source": "docs/context/CENTRALIZACAO_MAC.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Ferramenta de verificação e esteira",
+      "description": "Usuário solicitou registro auditável e agentes; Verification Store implementada, contratos documentados; publicação automática completa e sincronização Mac não implantadas.",
+      "source": "docs/adr/0008-verificacao-e-esteira.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Conclusão manual até41",
+      "description": "Nova rodada concluiu30–41, sem reativar agenda.41análises indexadas na Verification Store; coleta de teste permanece separada.",
+      "source": "docs/processing-queue/CONCLUSAO_ATE_41.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Integração remota preservada",
+      "description": "Commit remoto4e93722 mesclado após recusa fast-forward. Vídeos/composições e vault-site preservados; sem deploy ou renderização executados nesta sessão.",
+      "source": "tools/vault-site/README.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Diretiva de auditoria e Hub",
+      "description": "Usuário confirmou Pagguro Hub e destino Lucas/Consultoria/auditoria. Diário Markdown e preparo de cópia com recibo implementados; auditor separado realizou inspeção. Hub não autenticado, Mac não acessado.",
+      "source": "docs/adr/0009-auditoria-e-destinos.md"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Índice de canal e lote44–47",
+      "description": "Quatro novos vídeos do Radar analisados; mapa de16URLs com10vídeos estudados e6metadados históricos. Novos48/49pendentes, sem retomar42/43.",
+      "source": "docs/channels/radaropensource.md"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "Rodada manual dos11pendentes encerrada",
+      "description": "Nove Reels e dois perfis em escopo público delimitado revisados.56concluídos, zero pendentes/bloqueados/ativos. Sem reativar agenda ou confirmar Hub/Mac.",
+      "source": "docs/processing-queue/CONCLUSAO_2026-12-12.md"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "Rodada detalhada57–59",
+      "description": "Três Reels revisados com mídia real.59concluídos, zero pendentes. Nota completa Obsidian preparada, cópia local sem recibo.",
+      "source": "docs/processing-queue/CONCLUSAO_57_59.md"
+    }
+  ]
+}

@@ -6,10 +6,10 @@ import hashlib,json
 ROOT=Path(__file__).resolve().parent.parent
 OUT=ROOT/'downloads'
 OUT.mkdir(exist_ok=True)
-EXCLUDED={'.git','node_modules','.venv','__pycache__','.cache','output'}
+EXCLUDED={'.git','node_modules','.venv','__pycache__','.cache','output','.state','handoffs'}
 def include(path):
     rel=path.relative_to(ROOT)
-    return path.is_file() and not any(p in EXCLUDED or p.startswith('.env') for p in rel.parts) and path.suffix not in {'.zip','.log','.pyc'}
+    return path.is_file() and not any(p in EXCLUDED or p.startswith('.env') for p in rel.parts) and path.suffix not in {'.zip','.log','.pyc','.sqlite3','.db'} and not path.name.endswith(('.sqlite3-wal','.sqlite3-shm'))
 def write(name, files):
     target=OUT/name
     with ZipFile(target,'w',ZIP_DEFLATED) as z:

@@ -7,3 +7,4 @@ dist/
 .firebase/
 .firebaserc
 *.log
+.privado.json

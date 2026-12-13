@@ -1,0 +1,25 @@
+# Fluxo de trabalho deste repositório
+
+**Rodada manual57–59 autorizada:** usuário solicitou análises detalhadas e publicação no repo e Obsidian. Rodada encerrada:57–59 revisados,59concluídos e zero pendentes. Nota completa para Obsidian preparada, sem recibo de cópia local. Entrega ao Mac exige recibo local; não reativa agenda nem autoriza futuros links.
+
+**Rodada manual autorizada — 12/12/2026:** o usuário solicitou executar os pendentes42,43,48–56. Rodada encerrada: todos os11itens revisados,56concluídos e zero pendentes no fechamento. Nove Reels com mídia real e dois perfis com escopo inicial delimitado; esta autorização não reativa a agenda nem abrange futuros pedidos.
+
+**Regra permanente de auditoria — 11/12/2026:** cada novo pedido recebido, decisão relevante, implementação, validação, erro e entrega desta colaboração deve ter síntese sanitizada em `auditoria/registros/*.md`, com manifesto por `python3 scripts/audit_journal.py record ...`. Nunca publicar conversa bruta, credenciais ou dados pessoais. Conferir com `check`. Atualizar contexto/ADRs quando o contrato mudar. Ferramentas e propostas de ferramentas autorizadas devem ter código/documentos no repo; publicar após revisão e confirmar SHA remoto. Destino Obsidian/Mac: `~/Documents/Lucas/Consultoria/auditoria`; Hub: https://pagguro-hub.firebaseapp.com/ . Só marcar entrega a cada destino com recibo próprio. Sem acesso ao Mac/Hub, registrar pendência, preparar artefatos e não declarar sincronização. Auditor separado revisa mudanças estruturais. Essa regra não reativa jobs pausados.
+
+**Estado atual — 10/12/2026:** a automação “Processar fila de análises” foi pausada a pedido do usuário. Não reativar polling, encaminhar pendentes ou retomar análises sem novo pedido explícito. Preservar registros e relatórios. A coleta Radar open source às 06h é uma rotina separada; não foi desativada por esse pedido.
+
+**Nova rodada manual autorizada — 11/12/2026:** a rodada “Rode os vídeos pendentes”/“Continue” concluiu os itens 30–41. Não a perpetue como autorização automática sobre futuros links. Agenda permanece pausada. Use Verification Store para proveniência quando aplicável e regenere o contexto após mudanças.
+
+**Histórico anterior — 11/12/2026:** a rodada manual até o item 29 foi concluída. Depois, o Radar coletou 30–35 como pendentes sem autorização de análise nesse acionamento. Consulte [ORCA.md](ORCA.md) e [estado atual](docs/context/ESTADO_ATUAL.md) antes de agir. Não perpetue a autorização da rodada encerrada como polling ou autorização automática de novos candidatos. Ao mudar snapshot/catálogo/decisões, regenere `python3 scripts/orca_context.py` e confira `--check`.
+
+Para novos links enviados pelo usuário: registre primeiro na fila persistente com tools/processing-queue/manager.py. Consulte docs/processing-queue/AGENTE_GESTOR.md. O usuário pediu um gestor exclusivo de fila, separado dos agentes de análise.
+
+Não inicie mais de uma análise por vez nesse banco. Use reserva atômica, não somente mensagens entre agentes. Preserve os pedidos, deduplique tracking e mantenha foco em índices de carrossel. Em conflito de turno ou falha transitória, mantenha retry_wait; não afirme conclusão e não apague o pedido.
+
+Banco privado neste Cloud: /workspace/.state/ferramentas-ia/queue.sqlite3. Se ausente, restaure não concluídos do snapshot docs/processing-queue/estado.json antes de adicionar. Nunca versione SQLite, leases, tokens de handoff, credenciais ou capturas pessoais.
+
+O gestor organiza e encaminha, o analista reúne evidências e produz relatório, e o coordenador verifica e publica. Se o usuário solicitar apenas enfileirar, preserve os itens até encaminhamento autorizado. Não altere análises históricas para done apenas por existirem documentos parciais.
+
+## Protocolo histórico de avanço (suspenso)
+
+O usuário corrigiu o fluxo: a fila deve andar sem depender de novas mensagens. Quando uma análise for revisada/concluída ou bloqueada, encaminhe imediatamente o próximo elegível, um por vez. Não pare a rodada apenas porque processou um item. Leia docs/processing-queue/EXECUCAO_CONTINUA.md. O processador agendado verifica a fila a cada 10 minutos; a coleta do perfil às 06h é separada e só adiciona novidades. Bloqueios de um item não impedem os demais. A preferência atual de avanço automático substitui a antiga prática de um encaminhamento por mensagem/rodada.

@@ -213,5 +213,65 @@
     "title": "43 - Find Skills",
     "path": "docs/guias/43-find-skills",
     "files": 4
+  },
+  {
+    "title": "44 - Resumo e perguntas sobre video",
+    "path": "docs/guias/44-resumo-chat-video",
+    "files": 5
+  },
+  {
+    "title": "45 - Tres formatos narrativos",
+    "path": "docs/guias/45-tres-formatos-narrativos",
+    "files": 4
+  },
+  {
+    "title": "46 - Ferramentas video por etapa",
+    "path": "docs/guias/46-ferramentas-video-por-etapa",
+    "files": 5
+  },
+  {
+    "title": "47 - Outliers YouTube",
+    "path": "docs/guias/47-outliers-youtube",
+    "files": 4
+  },
+  {
+    "title": "48 - Equipe de agentes para empresa",
+    "path": "docs/guias/48-equipe-agentes-empresa",
+    "files": 5
+  },
+  {
+    "title": "49 - Influenciadora virtual Buzzy MCP",
+    "path": "docs/guias/49-influenciadora-buzzy-mcp",
+    "files": 6
+  },
+  {
+    "title": "50 - Dashboard por conversa (estudo parcial)",
+    "path": "docs/guias/50-dashboard-por-conversa",
+    "files": 6
+  },
+  {
+    "title": "51 - Story Loop original e aberturas",
+    "path": "docs/guias/51-story-loop-roteiros",
+    "files": 7
+  },
+  {
+    "title": "52 - Dez ajustes CSS e UI Polish Lab",
+    "path": "docs/guias/52-dez-ajustes-css",
+    "files": 5
+  },
+  {
+    "title": "53 - Toca do coelho editorial",
+    "path": "docs/guias/53-toca-coelho-editorial",
+    "files": 6
+  },
+  {
+    "title": "54 - Animacao Three.js e Claude",
+    "path": "docs/guias/54-threejs-animacao-claude",
+    "files": 4
+  },
+  {
+    "title": "55 - Auditoria de 42 recursos Claude",
+    "path": "docs/guias/55-auditoria-42-recursos-claude",
+    "files": 7
   }
 ]
