@@ -4,7 +4,7 @@
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **58 itens: 56 concluídos e 2 pendentes (57 e 58); zero bloqueados, retentativas ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **59 itens: 56 concluídos e 3 pendentes (57, 58 e 59); zero bloqueados, retentativas ou ativos** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 
@@ -65,3 +65,5 @@ A [rodada manual](../processing-queue/CONCLUSAO_2026-12-12.md) concluiu42,43 e48
 Após encerrar a rodada manual, novo Reel recebido como57: https://www.instagram.com/reel/Dg029r5R0Ej/ . Registrado pendente, sem nova análise automática.
 
 Novo Reel registrado como58: https://www.instagram.com/reel/DgtvjElS_N8/ . Sem análise iniciada. Pedido sobre produzir vídeos continua sem escopo definido entre produção e análise.
+
+Novo Reel registrado como59: https://www.instagram.com/reel/Dg3VM68NbRW/ . Sem análise iniciada.

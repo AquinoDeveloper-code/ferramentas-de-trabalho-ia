@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 12/12/2026 21:51 (Brasília)
+Atualização: 12/12/2026 21:54 (Brasília)
 
-Concluído: 56 · Pendente: 2
+Concluído: 56 · Pendente: 3
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -64,5 +64,6 @@ Concluído: 56 · Pendente: 2
 | 56 | [Abrir fonte](https://www.instagram.com/alepaness/) | — | Concluído | [Relatório](resultados/056-perfil-alepaness.md) |
 | 57 | [Abrir fonte](https://www.instagram.com/reel/Dg029r5R0Ej/) | — | Pendente | — |
 | 58 | [Abrir fonte](https://www.instagram.com/reel/DgtvjElS_N8/) | — | Pendente | — |
+| 59 | [Abrir fonte](https://www.instagram.com/reel/Dg3VM68NbRW/) | — | Pendente | — |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.
