@@ -15,14 +15,15 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-13T01:31:07.421335+00:00",
+    "snapshot_generated_at": "2026-12-13T01:49:59.828002+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 59,
+    "total": 60,
     "counts": {
-      "done": 59
+      "done": 59,
+      "pending": 1
     },
     "single_active_limit": 1,
     "jobs": [
@@ -564,6 +565,15 @@
         "status": "done",
         "last_error": null,
         "result_ref": "docs/processing-queue/resultados/059-comparacao-showreels-motion-design.md"
+      },
+      {
+        "id": 60,
+        "url": "https://www.instagram.com/reel/Dg3ZzsSx93Y/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
       }
     ]
   },
