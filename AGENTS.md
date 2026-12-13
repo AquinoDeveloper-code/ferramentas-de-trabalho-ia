@@ -1,5 +1,7 @@
 # Fluxo de trabalho deste repositório
 
+**Rodada manual60–68 autorizada em13/12/2026:** usuário solicitou executar os nove pendentes. Análise serial com mídia real, relatório e revisão; publicar resultados próprios e preservar limites. Não reativa agenda nem abrange futuros links.
+
 **Rodada manual57–59 autorizada:** usuário solicitou análises detalhadas e publicação no repo e Obsidian. Rodada encerrada:57–59 revisados,59concluídos e zero pendentes. Nota completa para Obsidian preparada, sem recibo de cópia local. Entrega ao Mac exige recibo local; não reativa agenda nem autoriza futuros links.
 
 **Rodada manual autorizada — 12/12/2026:** o usuário solicitou executar os pendentes42,43,48–56. Rodada encerrada: todos os11itens revisados,56concluídos e zero pendentes no fechamento. Nove Reels com mídia real e dois perfis com escopo inicial delimitado; esta autorização não reativa a agenda nem abrange futuros pedidos.

@@ -15,15 +15,16 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-13T13:27:35.778188+00:00",
+    "snapshot_generated_at": "2026-12-13T13:39:22.886741+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
     "total": 68,
     "counts": {
-      "done": 59,
-      "pending": 9
+      "analyzing": 1,
+      "done": 62,
+      "pending": 5
     },
     "single_active_limit": 1,
     "jobs": [
@@ -571,34 +572,34 @@
         "url": "https://www.instagram.com/reel/Dg3ZzsSx93Y/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/060-orcamento-teste-oferta.md"
       },
       {
         "id": 61,
         "url": "https://www.instagram.com/reel/Dg3dkKuhx80/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/061-agentes-esteira-conteudo.md"
       },
       {
         "id": 62,
         "url": "https://www.instagram.com/reel/Dg2QXchMwTj/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/062-invoice-builder-faturas.md"
       },
       {
         "id": 63,
         "url": "https://www.instagram.com/reel/Dg2lCEsz0HT/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },
@@ -748,7 +749,7 @@
       "state": "completed",
       "result": "docs/processing-queue/CONCLUSAO_2026-12-12.md"
     },
-    "current_manual_round": {
+    "previous_detailed_round": {
       "requested_jobs": [
         57,
         58,
@@ -759,6 +760,21 @@
       "result": "docs/processing-queue/CONCLUSAO_57_59.md",
       "obsidian_note": "auditoria/estudos/itens-57-59.md",
       "schedule_reactivation_authorized": false
+    },
+    "current_manual_round": {
+      "requested_jobs": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68
+      ],
+      "state": "in_progress",
+      "scope": "run_pending_serial_review_publish"
     },
     "schedule_reactivation_authorized": false,
     "public_repository_updates_requested": true

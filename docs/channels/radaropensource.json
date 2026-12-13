@@ -237,9 +237,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-13.md",
       "url": "https://www.instagram.com/reel/Dg2QXchMwTj/",
       "queue_id": 62,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/062-invoice-builder-faturas.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg2lCEsz0HT",
@@ -249,7 +249,7 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-13.md",
       "url": "https://www.instagram.com/reel/Dg2lCEsz0HT/",
       "queue_id": 63,
-      "queue_status": "pending",
+      "queue_status": "analyzing",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
     },
@@ -303,7 +303,7 @@
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 12,
+  "reviewed_videos": 13,
   "catalogued_urls": 24,
-  "queue_snapshot_generated_at": "2026-12-13T13:27:35.778188+00:00"
+  "queue_snapshot_generated_at": "2026-12-13T13:39:22.886741+00:00"
 }
