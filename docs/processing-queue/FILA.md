@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 13/12/2026 10:49 (Brasília)
+Atualização: 13/12/2026 12:20 (Brasília)
 
-Em análise: 1 · Concluído: 65 · Pendente: 2
+Concluído: 68 · Pendente: 1
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -71,8 +71,9 @@ Em análise: 1 · Concluído: 65 · Pendente: 2
 | 63 | [Abrir fonte](https://www.instagram.com/reel/Dg2lCEsz0HT/) | — | Concluído | [Relatório](resultados/063-jusmanizer-revisao-juridica.md) |
 | 64 | [Abrir fonte](https://www.instagram.com/reel/Dg26bhyPNVd/) | — | Concluído | [Relatório](resultados/064-scroll-craft-paginas-rolagem.md) |
 | 65 | [Abrir fonte](https://www.instagram.com/reel/Dg3OJnVtLxp/) | — | Concluído | [Relatório](resultados/065-it-interfaces-agentes.md) |
-| 66 | [Abrir fonte](https://www.instagram.com/reel/Dg3ivftskAX/) | — | Em análise | — |
-| 67 | [Abrir fonte](https://www.instagram.com/reel/Dg4gsHEsrg3/) | — | Pendente | — |
-| 68 | [Abrir fonte](https://www.instagram.com/reel/Dg3by43EU8G/) | — | Pendente | — |
+| 66 | [Abrir fonte](https://www.instagram.com/reel/Dg3ivftskAX/) | — | Concluído | [Relatório](resultados/066-wacrm-whatsapp-supabase.md) |
+| 67 | [Abrir fonte](https://www.instagram.com/reel/Dg4gsHEsrg3/) | — | Concluído | [Relatório](resultados/067-vodka-compatibilidade-documentada.md) |
+| 68 | [Abrir fonte](https://www.instagram.com/reel/Dg3by43EU8G/) | — | Concluído | [Relatório](resultados/068-j-cut-l-cut-edicao.md) |
+| 69 | [Abrir fonte](https://www.instagram.com/p/DgpiMY4o8lc/) | — | Pendente | — |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.

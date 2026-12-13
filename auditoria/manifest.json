@@ -185,6 +185,26 @@
     {
       "file": "registros/20261213T134947Z-ef9d6b6a.md",
       "sha256": "1dee85e8bb78cf2c425917d61ef27cd670b3f3b9731f0ff4f642ac938bf41a6a"
+    },
+    {
+      "file": "registros/20261213T135255Z-6d5de5b2.md",
+      "sha256": "b495e4d541c8348b0ed5a3c3021b78248928e758ed38be156773502e2ad0d952"
+    },
+    {
+      "file": "registros/20261213T151348Z-4d74bae0.md",
+      "sha256": "e86407e62d6db857c881f55dddc91d0e150bd8e1d1d95fd1104ed01f2bf32b8c"
+    },
+    {
+      "file": "registros/20261213T151722Z-a2d83ad5.md",
+      "sha256": "cdc2d4f1fe1aebe888aff8a9ed30ae66358b43d8ca348eea019462e5940b7fef"
+    },
+    {
+      "file": "registros/20261213T152151Z-bda240ce.md",
+      "sha256": "3564b17683a1809cb238a0a288129c1a9558f4ea0eb0a6031f33afefceacc4dd"
+    },
+    {
+      "file": "registros/20261213T152258Z-b47c98e4.md",
+      "sha256": "dd6979c1a13454bfe13a9e5d851edb8e9ab1494b99e5a68fdf492f76ad14c8fb"
     }
   ]
 }

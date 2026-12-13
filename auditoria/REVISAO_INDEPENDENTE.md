@@ -36,3 +36,9 @@ Checagens do repo passaram; cópia temporária no Cloud confirmou inclusão e ha
 ## Mac Agent Bridge
 
 Auditor separado identificou criação precoce de estado privado em repo/cofre e entradas RPC inválidas; ambos foram corrigidos antes da publicação. Reauditoria e nove testes passaram. Verificados SSH por stdin, sandbox somente leitura, histórico persistente e Markdown privado0600 com retentativa sem duplicação. Limite de repetição após queda antes do recibo está documentado. Testes com Codex/SSH simulados e inventário real no Cloud não comprovam instalação ou conexão no Mac, nem acesso a sessões fixadas do aplicativo.
+
+## Rodada60–68
+
+Auditor separado revisou os nove relatórios, mídias, transcrições/resultado ASR inconclusivo, contatos, hashes, licenças, cálculos e limites documentais. Conferiu a nota completa com nove relatórios, alterando somente níveis de títulos. Nenhum impeditivo concreto ao fechamento. A interrupção de uso e recuperação da lease67estão registradas; o relatório completo veio de nova análise real, não do parcial.
+
+Banco, snapshot e contexto:69itens,68concluídos e novo69pendente; zero ativos, bloqueados ou retentativas. Verification Store:68aprovações documentais e uma coleta de teste aguardando revisão. Checagens do repo passaram. Entrega ao Mac/Obsidian e Hub segue sem recibo próprio.

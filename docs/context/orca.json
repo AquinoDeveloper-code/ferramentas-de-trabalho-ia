@@ -1,7 +1,7 @@
 {
   "$schema": "./orca.schema.json",
   "schema_version": 1,
-  "consolidated_on": "2026-12-12",
+  "consolidated_on": "2026-12-13",
   "purpose": "Contexto público de continuidade para Orca; não comprova ingestão ou integração.",
   "language": "pt-BR",
   "repository": "https://github.com/AquinoDeveloper-code/ferramentas-de-trabalho-ia",
@@ -15,16 +15,15 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-13T13:49:46.948187+00:00",
+    "snapshot_generated_at": "2026-12-13T15:20:45.264674+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 68,
+    "total": 69,
     "counts": {
-      "analyzing": 1,
-      "done": 65,
-      "pending": 2
+      "done": 68,
+      "pending": 1
     },
     "single_active_limit": 1,
     "jobs": [
@@ -626,23 +625,32 @@
         "url": "https://www.instagram.com/reel/Dg3ivftskAX/",
         "kind": "reel",
         "requested_images": [],
-        "status": "analyzing",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/066-wacrm-whatsapp-supabase.md"
       },
       {
         "id": 67,
         "url": "https://www.instagram.com/reel/Dg4gsHEsrg3/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/067-vodka-compatibilidade-documentada.md"
       },
       {
         "id": 68,
         "url": "https://www.instagram.com/reel/Dg3by43EU8G/",
         "kind": "reel",
+        "requested_images": [],
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/068-j-cut-l-cut-edicao.md"
+      },
+      {
+        "id": 69,
+        "url": "https://www.instagram.com/p/DgpiMY4o8lc/",
+        "kind": "post",
         "requested_images": [],
         "status": "pending",
         "last_error": null,
@@ -773,8 +781,13 @@
         67,
         68
       ],
-      "state": "in_progress",
-      "scope": "run_pending_serial_review_publish"
+      "state": "completed",
+      "scope": "run_pending_serial_review_publish",
+      "result": "docs/processing-queue/CONCLUSAO_60_68.md",
+      "obsidian_note": "auditoria/estudos/itens-60-68.md",
+      "new_request_after_start_pending": [
+        69
+      ]
     },
     "schedule_reactivation_authorized": false,
     "public_repository_updates_requested": true

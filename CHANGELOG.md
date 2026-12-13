@@ -346,3 +346,9 @@ Três ferramentas locais, onze grupos de guias, demonstração Remotion, wiki ve
 - Chat CLI persistente com aliases fixados próprios, histórico SQLite/Markdown privado e transporte SSH.
 - Inventário de cofres Obsidian, Git e recibo histórico; Codex em consulta somente leitura.
 - Nove testes, auditoria independente e execução local facts verificadas; instalação/conexão Mac pendentes. Reel61 registrado, sem análise.
+
+## Rodada60–68 — 13/12/2026
+
+- Nove Reels analisados com mídia real e revisão independente; relatórios detalhados e nota completa para Obsidian.
+- Interrupção de uso/lease67recuperada pela CLI, sem perda dos resultados.
+-69itens:68concluídos e novo69pendente; agenda pausada e Mac/Hub sem entrega confirmada.

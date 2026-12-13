@@ -35,3 +35,7 @@ A diretiva atual usa `~/Documents/Lucas/Consultoria/auditoria`, substituindo o e
 ## Perguntar ao agente local
 
 [Mac Agent Bridge](../../tools/mac-agent-bridge/README.md) fornece chat de consulta com histórico privado e nomes fixados. Ele pode consultar cofres configurados, clone e recibos no próprio Mac; sem conexão real, não confirma instalação ou sincronização. Não acessa as conversas fixadas do aplicativo.
+
+## Lote60–68
+
+[Nota completa dos nove estudos](../../auditoria/estudos/itens-60-68.md), incluída pelo sincronizador de auditoria. Novo post69não analisado. Conteúdo preparado no repo; sem confirmação de cópia/abertura no Mac.

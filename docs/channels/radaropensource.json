@@ -285,9 +285,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-13.md",
       "url": "https://www.instagram.com/reel/Dg3ivftskAX/",
       "queue_id": 66,
-      "queue_status": "analyzing",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/066-wacrm-whatsapp-supabase.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg4gsHEsrg3",
@@ -297,13 +297,13 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-13.md",
       "url": "https://www.instagram.com/reel/Dg4gsHEsrg3/",
       "queue_id": 67,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/067-vodka-compatibilidade-documentada.md",
+      "coverage": "reviewed_public_video_analysis"
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 16,
+  "reviewed_videos": 18,
   "catalogued_urls": 24,
-  "queue_snapshot_generated_at": "2026-12-13T13:49:46.948187+00:00"
+  "queue_snapshot_generated_at": "2026-12-13T15:20:45.264674+00:00"
 }

@@ -121,6 +121,12 @@
       "event": "Chat de consulta ao Mac pelo Terminal",
       "description": "Ponte CLI própria com aliases e histórico privado, inventário e Codex somente leitura. SSH/Mac sem conexão confirmada. Reel61 registrado sem análise.",
       "source": "docs/adr/0010-chat-terminal-mac.md"
+    },
+    {
+      "date": "2026-12-13",
+      "event": "Rodada60–68 e novo post69",
+      "description": "Nove Reels revisados; interrupção por quota e lease67recuperadas porCLI.68concluídos,1pendente novo69. Obsidian preparado sem recibo.",
+      "source": "docs/processing-queue/CONCLUSAO_60_68.md"
     }
   ]
 }
