@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 12/12/2026 21:54 (Brasília)
+Atualização: 12/12/2026 22:31 (Brasília)
 
-Concluído: 56 · Pendente: 3
+Concluído: 59
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -62,8 +62,8 @@ Concluído: 56 · Pendente: 3
 | 54 | [Abrir fonte](https://www.instagram.com/reel/Dg0pjw6xpZb/) | — | Concluído | [Relatório](resultados/054-processo-servico-posicionamento.md) |
 | 55 | [Abrir fonte](https://www.instagram.com/reel/Dc1BzHRyZap/) | — | Concluído | [Relatório](resultados/055-distribb-seo-agentes.md) |
 | 56 | [Abrir fonte](https://www.instagram.com/alepaness/) | — | Concluído | [Relatório](resultados/056-perfil-alepaness.md) |
-| 57 | [Abrir fonte](https://www.instagram.com/reel/Dg029r5R0Ej/) | — | Pendente | — |
-| 58 | [Abrir fonte](https://www.instagram.com/reel/DgtvjElS_N8/) | — | Pendente | — |
-| 59 | [Abrir fonte](https://www.instagram.com/reel/Dg3VM68NbRW/) | — | Pendente | — |
+| 57 | [Abrir fonte](https://www.instagram.com/reel/Dg029r5R0Ej/) | — | Concluído | [Relatório](resultados/057-poster-animado-tipografia-cinetica.md) |
+| 58 | [Abrir fonte](https://www.instagram.com/reel/DgtvjElS_N8/) | — | Concluído | [Relatório](resultados/058-blender-greybox-happywan.md) |
+| 59 | [Abrir fonte](https://www.instagram.com/reel/Dg3VM68NbRW/) | — | Concluído | [Relatório](resultados/059-comparacao-showreels-motion-design.md) |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.

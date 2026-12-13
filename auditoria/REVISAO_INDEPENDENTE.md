@@ -26,3 +26,9 @@ A revisão estática posterior também conferiu o LaunchAgent de auditoria: sem 
 Auditor separado revisou42,43 e48–56 em quatro etapas, incluindo existência e duração das mídias, transcrições/contatos, fontes técnicas, licenças, cálculos, perfis de cobertura limitada e consolidação. Não encontrou impeditivos concretos. Uma observação sobre a data da última coleta no estado narrativo foi corrigida. Relatórios detalhados permanecem privados; esta síntese não é assinatura criptográfica nem valida instalação ou eficácia de produtos.
 
 Snapshot, banco e contexto confirmaram56concluídos e zero pendentes/bloqueados/ativos. Verification Store contém56aprovações documentais e uma coleta de teste aguardando revisão. Hub e Mac/Obsidian continuam sem recibos próprios de entrega.
+
+## Estudos detalhados57–59
+
+Auditor separado conferiu as três mídias, metadados, transcrições/resultado inconclusivo do ASR no59, contatos, hashes, fontes e limitações. Conferiu que a nota completa para Obsidian preserva os três relatórios, alterando somente níveis de títulos; sem mídia embutida ou transcrição integral. Snapshot, banco e contexto:59concluídos, zero pendentes. Nenhum impeditivo concreto identificado.
+
+Checagens do repo passaram; cópia temporária no Cloud confirmou inclusão e hash da nota, sem equivaler a execução no Mac. Entrega local ao Obsidian continua pendente de acesso e recibo próprio.

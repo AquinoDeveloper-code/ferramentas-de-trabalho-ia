@@ -12,7 +12,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 
 > Comece por uma ferramenta. Os programas de terceiros citados nos guias precisam de instalação própria; não formam uma suíte integrada. Não há geração por IA habilitada apenas por baixar esta pasta.
 
-**Auditoria e destinos:** [diário Markdown](auditoria/README.md), [política](auditoria/POLITICA.md), [Hub/Mac](auditoria/DESTINOS.md). [Canal Radar e estudos](docs/channels/radaropensource.md). Estado após novos pedidos: **56 itens concluídos e 3 pendentes (57, 58 e 59)**. [Rodada manual](docs/processing-queue/CONCLUSAO_2026-12-12.md).
+**Auditoria e destinos:** [diário Markdown](auditoria/README.md), [política](auditoria/POLITICA.md), [Hub/Mac](auditoria/DESTINOS.md). [Canal Radar e estudos](docs/channels/radaropensource.md). Estado após novos pedidos: **59 itens concluídos e zero pendentes**. [Rodada manual](docs/processing-queue/CONCLUSAO_2026-12-12.md).
 
 ## Navegação da wiki
 
@@ -175,3 +175,5 @@ Consulte o [roadmap](ROADMAP.md). As prioridades são validar as interfaces no n
 ## Atualização de pedidos — 10/12/2026
 
 A consulta automática da fila está **pausada**. [Estado e últimos pedidos](docs/processing-queue/ATUALIZACAO_2026-12-10.md): relatório 12 revisado; quatro links preservados como pendentes; proposta de serviço ainda sem escopo confirmado.
+
+[Estudos detalhados57–59](docs/processing-queue/CONCLUSAO_57_59.md) · [Nota completa para Obsidian](auditoria/estudos/itens-57-59.md). Sincronização no Mac ainda não confirmada.

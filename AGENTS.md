@@ -1,5 +1,7 @@
 # Fluxo de trabalho deste repositório
 
+**Rodada manual57–59 autorizada:** usuário solicitou análises detalhadas e publicação no repo e Obsidian. Rodada encerrada:57–59 revisados,59concluídos e zero pendentes. Nota completa para Obsidian preparada, sem recibo de cópia local. Entrega ao Mac exige recibo local; não reativa agenda nem autoriza futuros links.
+
 **Rodada manual autorizada — 12/12/2026:** o usuário solicitou executar os pendentes42,43,48–56. Rodada encerrada: todos os11itens revisados,56concluídos e zero pendentes no fechamento. Nove Reels com mídia real e dois perfis com escopo inicial delimitado; esta autorização não reativa a agenda nem abrange futuros pedidos.
 
 **Regra permanente de auditoria — 11/12/2026:** cada novo pedido recebido, decisão relevante, implementação, validação, erro e entrega desta colaboração deve ter síntese sanitizada em `auditoria/registros/*.md`, com manifesto por `python3 scripts/audit_journal.py record ...`. Nunca publicar conversa bruta, credenciais ou dados pessoais. Conferir com `check`. Atualizar contexto/ADRs quando o contrato mudar. Ferramentas e propostas de ferramentas autorizadas devem ter código/documentos no repo; publicar após revisão e confirmar SHA remoto. Destino Obsidian/Mac: `~/Documents/Lucas/Consultoria/auditoria`; Hub: https://pagguro-hub.firebaseapp.com/ . Só marcar entrega a cada destino com recibo próprio. Sem acesso ao Mac/Hub, registrar pendência, preparar artefatos e não declarar sincronização. Auditor separado revisa mudanças estruturais. Essa regra não reativa jobs pausados.

@@ -15,15 +15,14 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-13T00:54:22.928861+00:00",
+    "snapshot_generated_at": "2026-12-13T01:31:07.421335+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
     "total": 59,
     "counts": {
-      "done": 56,
-      "pending": 3
+      "done": 59
     },
     "single_active_limit": 1,
     "jobs": [
@@ -544,27 +543,27 @@
         "url": "https://www.instagram.com/reel/Dg029r5R0Ej/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/057-poster-animado-tipografia-cinetica.md"
       },
       {
         "id": 58,
         "url": "https://www.instagram.com/reel/DgtvjElS_N8/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/058-blender-greybox-happywan.md"
       },
       {
         "id": 59,
         "url": "https://www.instagram.com/reel/Dg3VM68NbRW/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/059-comparacao-showreels-motion-design.md"
       }
     ]
   },
@@ -648,7 +647,7 @@
       48,
       49
     ],
-    "current_manual_round": {
+    "previous_manual_round": {
       "requested_on": "2026-12-12",
       "requested_jobs": [
         42,
@@ -666,6 +665,18 @@
       "scope": "execute_pending_fifo_without_reactivating_schedule",
       "state": "completed",
       "result": "docs/processing-queue/CONCLUSAO_2026-12-12.md"
+    },
+    "current_manual_round": {
+      "requested_jobs": [
+        57,
+        58,
+        59
+      ],
+      "scope": "detailed_analysis_and_repo_obsidian_delivery",
+      "state": "analysis_completed_obsidian_delivery_pending",
+      "result": "docs/processing-queue/CONCLUSAO_57_59.md",
+      "obsidian_note": "auditoria/estudos/itens-57-59.md",
+      "schedule_reactivation_authorized": false
     },
     "schedule_reactivation_authorized": false,
     "public_repository_updates_requested": true

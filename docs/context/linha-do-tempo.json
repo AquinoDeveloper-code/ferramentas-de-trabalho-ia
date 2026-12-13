@@ -109,6 +109,12 @@
       "event": "Rodada manual dos11pendentes encerrada",
       "description": "Nove Reels e dois perfis em escopo público delimitado revisados.56concluídos, zero pendentes/bloqueados/ativos. Sem reativar agenda ou confirmar Hub/Mac.",
       "source": "docs/processing-queue/CONCLUSAO_2026-12-12.md"
+    },
+    {
+      "date": "2026-12-12",
+      "event": "Rodada detalhada57–59",
+      "description": "Três Reels revisados com mídia real.59concluídos, zero pendentes. Nota completa Obsidian preparada, cópia local sem recibo.",
+      "source": "docs/processing-queue/CONCLUSAO_57_59.md"
     }
   ]
 }

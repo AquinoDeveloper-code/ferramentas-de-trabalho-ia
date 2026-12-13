@@ -27,3 +27,7 @@ A sincronização de Markdown não sincroniza o banco privado da fila local, nã
 ## Destino confirmado de auditoria
 
 A diretiva atual usa `~/Documents/Lucas/Consultoria/auditoria`, substituindo o exemplo antigo Luca. [Política, diário e cópia com recibo](../../auditoria/README.md). A ferramenta local ainda precisa ser executada no Mac; ter commit remoto não comprova recepção pelo cofre.
+
+## Lote detalhado57–59
+
+[Nota completa dos três estudos](../../auditoria/estudos/itens-57-59.md), incluída pelo sincronizador de auditoria. Conteúdo pronto no repo; cofre local não acessível por esta sessão Cloud. Depois de atualizar o clone correto preservando mudanças locais, execute `python3 scripts/sync_auditoria_mac.py` para emitir recibo de cópia.
