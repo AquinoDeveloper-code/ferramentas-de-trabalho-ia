@@ -48,6 +48,8 @@ Dez peças em `examples/motion-remotion/pagguro/`, em três modelos: comercial e
 | [[L4-17 A IA indicou a sua empresa (Reel)]] | Cinético, 22 s | Presença digital: o cliente perguntou à IA; a sua empresa apareceu? | [[Referência Hello Search Marketing (SEO maior que o Google)]] |
 | [[L4-18 A IA indicou a sua empresa (carrossel)]] | Carrossel de feed, 5 imagens | Um teste e três cuidados, com legenda pronta. | [[Referência Hello Search Marketing (SEO maior que o Google)]] |
 | [[L4-31 Perto de mim, SEO local (Reel narrado)]] | Reel narrado, 34 s | SEO local: o que o Google olha no resultado do mapa e quatro cuidados. Publicado em 12/12/2026. | [[Referência Hello Search Marketing (SEO maior que o Google)]] |
+| [[L4-32 Processo na cabeça (pôster animado)]] | Reel narrado, 16 s | Processo que mora na cabeça de uma pessoa; formato do estudo 57. Não publicado. | — |
+| [[L4-33 Showreel da Pagguro (motion design)]] | Reel com trilha, 16 s | Showreel em cinco telas; formato do estudo 59. Não publicado. | — |
 | [[L4-19 Agente de IA é funcionário novo (Reel)]] | Cinético, 19 s | Hub agentes de IA: você daria todas as chaves no primeiro dia? | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
 | [[L4-20 O que delegar ao agente (Reel)]] | Cinético, 19 s | Hub agentes de IA: comece pelo repetitivo; a decisão continua com você. | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
 | [[L4-21 Enquete do agente de IA (Story)]] | Story estático | Pergunta para a figurinha de enquete. | [[Referência Samuel Martinez (cuidados com agente de IA)]] |
