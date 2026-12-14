@@ -178,7 +178,7 @@ http.createServer(async (req, res) => {
     }
     // WhatsApp em lote: o serviço tools/whatsapp-lote escuta só em 127.0.0.1; a Central repassa, sempre com a senha.
     // Até o estado pede senha: mostra o QR Code (que conectaria o número) e o histórico com telefones.
-    if (req.method === 'POST' && ['/api/whatsapp/estado', '/api/whatsapp/lote', '/api/whatsapp/parar', '/api/whatsapp/limpar'].includes(rota)) {
+    if (req.method === 'POST' && ['/api/whatsapp/estado', '/api/whatsapp/lote', '/api/whatsapp/parar', '/api/whatsapp/limpar', '/api/whatsapp/reconectar'].includes(rota)) {
       const b = await corpo(req, 120000);
       const negado = conferirSenha(ipDe(req), b.senha);
       if (negado) return json(res, 401, { erro: negado });

@@ -586,6 +586,8 @@ function pintaZap() {
   const c = Z.conexao; const L = Z.limites;
   const parar = el('button', { className: 'btn', textContent: 'Parar o lote' });
   parar.onclick = () => comSenha('Senha para parar', async (senha) => { Z = await api('/api/whatsapp/parar', { senha }); pintaZap(); });
+  const novoQr = el('button', { className: 'btn', textContent: 'Gerar novo QR Code' });
+  novoQr.onclick = () => comSenha('Senha para reconectar', async (senha) => { Z = await api('/api/whatsapp/reconectar', { senha }); pintaZap(); aviso('Gerando um QR Code novo'); });
   const prox = Z.lote?.proximoEm ? Math.max(0, Math.round((new Date(Z.lote.proximoEm) - Date.now()) / 1000)) : null;
   $('zapConexao').replaceChildren(el('div', { className: 'cartao' },
     el('span', { className: 'selo ' + (c.estado === 'conectado' ? 'ok' : c.estado === 'qr' || c.estado === 'iniciando' || c.estado === 'autenticado' ? 'fila' : 'erro'), textContent: CONEXAO[c.estado] ? (c.estado === 'qr' ? 'Precisa conectar' : CONEXAO[c.estado]) : c.estado }),
@@ -595,7 +597,9 @@ function pintaZap() {
     c.qr ? el('img', { src: c.qr, alt: 'QR Code para conectar o WhatsApp', style: 'width:260px;max-width:100%;margin-top:10px;border-radius:12px;background:#fff;padding:8px' }) : null,
     c.erro && c.estado !== 'conectado' ? el('p', { textContent: c.erro, style: 'margin-top:8px;color:var(--alerta)' }) : null,
     Z.lote ? el('p', { textContent: `Lote em andamento (${Z.lote.total} mensagens).${prox !== null ? ` Próxima em ${Math.floor(prox / 60)} min ${String(prox % 60).padStart(2, '0')} s.` : ''}`, style: 'margin-top:10px;color:var(--texto)' }) : null,
-    Z.lote ? el('div', { className: 'linha' }, parar) : null));
+    Z.lote ? el('div', { className: 'linha' }, parar) : null,
+    c.estado !== 'conectado' && c.estado !== 'autenticado' ? el('div', { className: 'linha' }, novoQr) : null,
+    c.estado === 'qr' ? el('p', { className: 'sub', textContent: 'O código muda sozinho a cada 20 segundos; a tela acompanha. Se não ler, gere outro.', style: 'margin-top:8px' }) : null));
   const limpar = el('button', { className: 'chip', textContent: 'Limpar histórico' });
   limpar.onclick = () => { if (confirm('Apagar o histórico de envios? As conversas no WhatsApp não são apagadas.')) comSenha('Senha para limpar', async (senha) => { Z = await api('/api/whatsapp/limpar', { senha }); pintaZap(); }); };
   $('zapHist').replaceChildren(el('h2', { textContent: 'Histórico de envios', style: 'font-size:18px;margin:22px 0 10px' }), Z.historico.length ? el('div', { className: 'chips' }, limpar) : '',

@@ -6,6 +6,7 @@
 //   POST /lote  {itens:[{nome, telefone, mensagem}], aprovadoPor}
 //   POST /parar             interrompe o lote; o que não saiu fica como "cancelado"
 //   POST /limpar            apaga o histórico (não mexe no lote em andamento)
+//   POST /reconectar        reinicia a conexão e gera um QR Code novo
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -37,7 +38,9 @@ gravarHist();
 
 // ── Conexão ─────────────────────────────────────────────────────────────────
 const conexao = { estado: 'iniciando', qr: null, numero: null, nome: null, erro: null };
-const cliente = new Client({
+let cliente = null;
+function conectar() {
+cliente = new Client({
   authStrategy: new LocalAuth({ clientId: 'lote', dataPath: path.join(AQUI, '.wwebjs_auth') }),
   puppeteer: { headless: true, executablePath: CHROME, args: ['--no-sandbox'] },
 });
@@ -51,6 +54,15 @@ cliente.on('ready', () => {
 });
 cliente.on('disconnected', (motivo) => { conexao.estado = 'desconectado'; conexao.erro = String(motivo); pararLote('O WhatsApp desconectou.'); });
 cliente.initialize().catch((e) => { conexao.estado = 'falhou'; conexao.erro = e.message; });
+}
+conectar();
+// Recomeça a conexão do zero: sai um QR Code novo (a sessão salva, se houver, é mantida).
+async function reconectar() {
+  pararLote('A conexão foi reiniciada.');
+  Object.assign(conexao, { estado: 'iniciando', qr: null, erro: null });
+  try { await cliente.destroy(); } catch {}
+  conectar();
+}
 
 // ── Lote ────────────────────────────────────────────────────────────────────
 let lote = null; // { id, criado, aprovadoPor, itens: [ids], proximoEm, timer }
@@ -140,6 +152,7 @@ http.createServer(async (req, res) => {
   try {
     if (req.method === 'GET' && req.url === '/estado') return json(res, 200, estado());
     if (req.method === 'POST' && req.url === '/lote') { const b = await corpo(req); const r = criarLote(b.itens, b.aprovadoPor); return json(res, r.erro ? 400 : 200, { ...r, ...estado() }); }
+    if (req.method === 'POST' && req.url === '/reconectar') { await reconectar(); return json(res, 200, estado()); }
     if (req.method === 'POST' && req.url === '/parar') { pararLote('Parado por quem aprovou.'); return json(res, 200, estado()); }
     if (req.method === 'POST' && req.url === '/limpar') { historico = historico.filter((h) => lote && h.lote === lote.id); gravarHist(); return json(res, 200, estado()); }
     json(res, 404, { erro: 'Não encontrado' });
