@@ -121,3 +121,7 @@ Novo Reel registrado como85: https://www.instagram.com/reel/DfDBJfGvKWM/ . Pende
 Novo Reel registrado como86: https://www.instagram.com/reel/Dg5XXc0pCmE/ . Pendente, sem análise iniciada.
 
 Usuário informou que o Orca está ligado no CLI e pediu transferência de conversas. Pacote de continuidade é viável; comando/interface e ingestão ainda não verificados. Exportação da conversa bruta não foi realizada.
+
+## Extração local com Ollama no Mac
+
+Usuário confirmou destino Mac. [Ollama Video Lab](../../tools/ollama-video-lab/README.md) implementa extração de frames, Whisper local, visão e síntese Ollama com evidências privadas e revisão pendente. Sem acesso confirmado ao Mac, RAM ou inferência real: código testado em Linux com vídeo sintético e modelos simulados. Não instala agenda nem consome a fila.

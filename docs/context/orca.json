@@ -1285,6 +1285,11 @@
         "title": "NPC Memory Lab"
       },
       {
+        "name": "ollama-video-lab",
+        "readme": "tools/ollama-video-lab/README.md",
+        "title": "Ollama Video Lab — Mac"
+      },
+      {
         "name": "processing-queue",
         "readme": "tools/processing-queue/README.md",
         "title": "Processing Queue — gestor de pedidos"
