@@ -24,6 +24,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 | [Editor de capas](tools/editor-de-capas/README.md) | Foto, textos, cores, profundidade e PNG |
 | [Vídeos com Remotion](tools/motion-remotion/README.md) | Prévia, configuração e renderização MP4 |
 | [NPC Memory Lab](tools/npc-memory-lab/README.md) | Memória, relações e encontros persistentes |
+| [WhatsApp em lote](tools/whatsapp-lote/README.md) | Envio de lista aprovada, com intervalo e limite por dia |
 | [Catálogo de guias](docs/guias/README.md) | 55 grupos de estudos com PDF, TXT e prompts |
 | [Biblioteca de prompts](docs/prompts/README.md) | Pedidos por assunto e ferramenta |
 | [Arquitetura e integração](docs/wiki/Arquitetura.md) | O que se conecta hoje e o que ainda é proposta |
@@ -92,6 +93,7 @@ Essas páginas vivem no próprio Git: os links funcionam no GitHub e depois do d
 | [Editor de capas](tools/editor-de-capas/) | Montar capas com foto e texto | Navegador; abrir `index.html` | MVP local; sem geração IA ou recorte automático |
 | [Motion Remotion](tools/motion-remotion/) | Produzir vídeos com código | Node/npm; instalar dependências | Demonstração de 15 s renderizada |
 | [NPC Memory Lab](tools/npc-memory-lab/) | Simular memória e consequências de ações | Navegador; abrir `index.html` | Núcleo testado; integração com engines pendente |
+| [WhatsApp em lote](tools/whatsapp-lote/) | Enviar pelo WhatsApp uma lista aprovada, uma mensagem por vez | Node 18+, Google Chrome; QR Code no celular | Conexão por QR e validações testadas; envio real depende do número conectado |
 
 ### Quero testar agora
 

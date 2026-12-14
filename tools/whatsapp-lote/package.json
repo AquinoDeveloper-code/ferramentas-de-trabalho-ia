@@ -1,0 +1,10 @@
+{
+  "name": "whatsapp-lote",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Envia um lote de mensagens de WhatsApp aprovado por uma pessoa, com intervalo entre os envios",
+  "type": "module",
+  "main": "servidor.mjs",
+  "scripts": { "start": "node servidor.mjs" },
+  "dependencies": { "qrcode": "^1.5.4", "whatsapp-web.js": "^1.26.0" }
+}
