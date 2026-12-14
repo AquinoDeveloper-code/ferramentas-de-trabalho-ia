@@ -12,7 +12,7 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 
 > Comece por uma ferramenta. Os programas de terceiros citados nos guias precisam de instalação própria; não formam uma suíte integrada. Não há geração por IA habilitada apenas por baixar esta pasta.
 
-**Auditoria e destinos:** [diário Markdown](auditoria/README.md), [política](auditoria/POLITICA.md), [Hub/Mac](auditoria/DESTINOS.md). [Canal Radar e estudos](docs/channels/radaropensource.md). Estado após novos pedidos: **82 itens: 73 concluídos e 9 pendentes (74–82); zero ativos, bloqueados ou retentativas**. [Rodada manual](docs/processing-queue/CONCLUSAO_2026-12-12.md).
+**Auditoria e destinos:** [diário Markdown](auditoria/README.md), [política](auditoria/POLITICA.md), [Hub/Mac](auditoria/DESTINOS.md). [Canal Radar e estudos](docs/channels/radaropensource.md). Estado após novos pedidos: **83 itens: 73 concluídos e 10 pendentes (74–83); zero ativos, bloqueados ou retentativas**. [Rodada manual](docs/processing-queue/CONCLUSAO_2026-12-12.md).
 
 ## Navegação da wiki
 

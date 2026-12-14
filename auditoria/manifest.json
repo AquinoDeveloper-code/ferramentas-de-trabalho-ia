@@ -265,6 +265,10 @@
     {
       "file": "registros/20261214T120152Z-32b352cb.md",
       "sha256": "976c34c247613f06117e7a8bb7be6307f7eeeed801cb057845d05665aa4f3183"
+    },
+    {
+      "file": "registros/20261214T120549Z-745f9107.md",
+      "sha256": "72774ccae04960d83315ce681832a6981ac6fe0fe1b5b4d80a237499f48512a0"
     }
   ]
 }
