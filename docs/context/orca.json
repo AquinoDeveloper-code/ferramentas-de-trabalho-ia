@@ -833,6 +833,15 @@
     "mac_sync_script": "scripts/sync_auditoria_mac.py",
     "hub_url": "https://pagguro-hub.firebaseapp.com/",
     "hub_delivery": "not_authenticated_not_sent",
+    "https_context_bridge": {
+      "readme": "tools/context-data-bridge/README.md",
+      "protocol": "tools/context-data-bridge/PROTOCOL.md",
+      "state": "implemented_locally_tested_not_deployed",
+      "cloudflare": "not_provisioned",
+      "supabase": "not_provisioned",
+      "mac_installation": "not_verified",
+      "codex_remote_ask_default": false
+    },
     "centralization_guide": "docs/context/CENTRALIZACAO_MAC.md"
   },
   "authorization": {
@@ -1233,6 +1242,11 @@
     ],
     "tools": [
       {
+        "name": "context-data-bridge",
+        "readme": "tools/context-data-bridge/README.md",
+        "title": "Context Data Bridge — contexto do Obsidian por HTTPS"
+      },
+      {
         "name": "editor-de-capas",
         "readme": "tools/editor-de-capas/README.md",
         "title": "Editor de capas"
@@ -1449,6 +1463,21 @@
       "sources": [
         "tools/processing-queue/README.md",
         "tools/processing-queue/manager.py"
+      ]
+    },
+    {
+      "id": "ADR-0012",
+      "title": "Ponte HTTPS de contextos e verificações",
+      "status": "accepted",
+      "record_type": "implementation",
+      "recorded_on": "2026-12-14",
+      "path": "docs/adr/0012-contexto-https-cloudflare-supabase.md",
+      "decision": "CloudflareWorker autenticado, Supabase/Postgres e agenteMac de saída com allowlist explícita, facts e perguntas locais com recibos. Codexaskoff por padrão; sem shell remoto.",
+      "consequences": "Código e testes locais concluídos; implantação externa e Mac pendentes. Allowlist de upload não é sandbox de leitura do modoCodex opcional.",
+      "sources": [
+        "tools/context-data-bridge/README.md",
+        "tools/context-data-bridge/PROTOCOL.md",
+        "docs/adr/0010-chat-terminal-mac.md"
       ]
     }
   ],

@@ -48,3 +48,9 @@ Banco, snapshot e contexto:69itens,68concluídos e novo69pendente; zero ativos, 
 Auditor separado revisou cinco relatórios, carrosséis2/2e7/7, três Reels, fontes/licenças, hashes e limites de identidade corporativa, comandos e execução. Nota completa conferida contra os cinco originais, alterando somente níveis de títulos. Extensão do normalizador para Threads/share passou15testes da fila e verificações de rejeição de URLs. Nenhum impeditivo concreto ao fechamento.
 
 Eventos confirmam lease73vencida, recuperaçãoCLI e novo start/complete com mídia real. Estado74total,73concluídos e novoThreads74pendente, sem ativos/bloqueados/retentativas. Checagens do repo e cópia temporária da nota no Cloud passaram; não equivalem a entrega no Mac/Hub.
+
+## Context Data Bridge — 14/12/2026
+
+Auditor separado revisou Worker, SQL, coletorMac, cliente, protocolo e documentação. Encontrou e acompanhou correções para falso reciboHTTP200, bloqueio por payload permanente, outbox enviada a novo destino após reconfiguração e perda de requestID no cliente. Reauditoria sem impeditivos remanescentes.
+
+Verificação independente:7testesWorker,20Mac e5operador; testeHTTPS com certificado verificado e código real, usando storagefake explicitamente limitado; PostgreSQL16real descartável com migração/grants/RPCservice_role, cinco claims concorrentes com único vencedor e CAS/replay. Contêiner e processos de teste removidos. ConfiguraçãoCodexopt-in e allowlist não equivalente a sandbox de leitura estão documentadas. Nenhum deployCloudflare/Supabase, Mac conectado, modelo autenticado ou entrega aoHub foi confirmado.

@@ -1,0 +1,11 @@
+{
+  "name": "context-data-bridge",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "observability": {"enabled": false},
+  "vars": {"DEVICE_ID": "replace-with-mac-device-id"}
+  // Supply SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY, OPERATOR_TOKEN_SHA256,
+  // DEVICE_TOKEN_SHA256 as Worker secrets. No account/project IDs are bundled.
+  // Configure an authenticated deployment's custom domain/route separately.
+}

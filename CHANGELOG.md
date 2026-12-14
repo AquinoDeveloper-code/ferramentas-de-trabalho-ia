@@ -358,3 +358,9 @@ Três ferramentas locais, onze grupos de guias, demonstração Remotion, wiki ve
 - Cinco análises revisadas: dois carrosséis completos e três Reels; nota integral para Obsidian.
 - Links Threads/share agora registrados como tipo próprio, sem resolução/análise automática.15testes da fila passaram.
 -74itens:73concluídos e novoThreads74pendente; recuperação da lease73documentada. Mac/Hub sem recibo.
+
+## Context Data Bridge — 14/12/2026
+
+- PonteHTTPS com WorkerCloudflare, migraçãoSupabase/Postgres, coletorMac de saída e CLIoperador.
+- Contextos selecionados, hashes/frescor, perguntas/leases e recibos com outbox/cache; Codexask desativado por padrão.
+-32testes e integrações locaisTLS/Postgres aprovados, com auditoria independente. Código pronto; implantação externa eMac pendentes.

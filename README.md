@@ -183,3 +183,5 @@ A consulta automática da fila está **pausada**. [Estado e últimos pedidos](do
 [Rodada60–68 concluída](docs/processing-queue/CONCLUSAO_60_68.md) · [Nota completa para Obsidian](auditoria/estudos/itens-60-68.md). Novo post69pendente.
 
 [Rodada69–73 concluída](docs/processing-queue/CONCLUSAO_69_73.md) · [Nota completa para Obsidian](auditoria/estudos/itens-69-73.md). Novo compartilhamentoThreads74pendente.
+
+[Context Data Bridge](tools/context-data-bridge/README.md): canalHTTPS para contextos/verificações do Mac com Cloudflare/Supabase. Código e testes concluídos; produção e instalaçãoMac pendentes.

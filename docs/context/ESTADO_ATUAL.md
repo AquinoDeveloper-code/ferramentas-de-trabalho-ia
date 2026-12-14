@@ -111,3 +111,7 @@ Novo Reel registrado como82: https://www.instagram.com/reel/Dg6aT5ZM58A/ . Pende
 Novo Reel registrado como83: https://www.instagram.com/reel/Dg58x3IhlRh/ . Pendente, sem análise iniciada.
 
 Novo Reel registrado como84: https://www.instagram.com/reel/DgGePOlCt2H/ . Pendente, sem análise iniciada.
+
+## Ponte HTTPS — código concluído em14/12
+
+[Context Data Bridge](../../tools/context-data-bridge/README.md) implementada por agentesCodex e revisada: Worker, migraçãoSupabase, coletorMac, clienteCLI, allowlist, pedidos/leases/recibos e contexto com frescor.32testes novos e integrações locaisHTTPS/Postgres passaram. Produção Cloudflare/Supabase não foi ativada e Mac não recebeu instalação. Continuidade não equivale a Obsidian ou Hub sincronizados. [ADR-0012](../adr/0012-contexto-https-cloudflare-supabase.md).

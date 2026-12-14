@@ -139,6 +139,12 @@
       "event": "Coleta Radar: seis URLs novas",
       "description": "Embeds públicos confirmaram75–80; cinco datas13/12 e uma14/12 em Brasília. Sem mídia, reserva ou analistas.80itens:73concluídos e7pendentes.",
       "source": "docs/processing-queue/coletas/2026-12-14.md"
+    },
+    {
+      "date": "2026-12-14",
+      "event": "PonteHTTPS implementada e validada localmente",
+      "description": "Dois agentesCodex implementaram Worker/Supabase e coletorMac.32testes, integraçãoTLS ePostgres temporário passaram; deploy eMac não ativados.",
+      "source": "docs/adr/0012-contexto-https-cloudflare-supabase.md"
     }
   ]
 }

@@ -159,6 +159,21 @@
         "tools/processing-queue/README.md",
         "tools/processing-queue/manager.py"
       ]
+    },
+    {
+      "id": "ADR-0012",
+      "title": "Ponte HTTPS de contextos e verificações",
+      "status": "accepted",
+      "record_type": "implementation",
+      "recorded_on": "2026-12-14",
+      "path": "docs/adr/0012-contexto-https-cloudflare-supabase.md",
+      "decision": "CloudflareWorker autenticado, Supabase/Postgres e agenteMac de saída com allowlist explícita, facts e perguntas locais com recibos. Codexaskoff por padrão; sem shell remoto.",
+      "consequences": "Código e testes locais concluídos; implantação externa e Mac pendentes. Allowlist de upload não é sandbox de leitura do modoCodex opcional.",
+      "sources": [
+        "tools/context-data-bridge/README.md",
+        "tools/context-data-bridge/PROTOCOL.md",
+        "docs/adr/0010-chat-terminal-mac.md"
+      ]
     }
   ]
 }

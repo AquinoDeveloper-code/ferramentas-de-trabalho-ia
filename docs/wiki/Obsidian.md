@@ -43,3 +43,7 @@ A diretiva atual usa `~/Documents/Lucas/Consultoria/auditoria`, substituindo o e
 ## Lote69–73
 
 [Nota integral dos cinco estudos](../../auditoria/estudos/itens-69-73.md), incluída pelo sincronizador de auditoria. Conteúdo preparado no repo; sem confirmação de cópia no cofre local. Threads74não analisado.
+
+## CanalHTTPS de contexto
+
+[Context Data Bridge](../../tools/context-data-bridge/README.md) prepara consultas semSSH por um agente de saída no Mac. Allowlist padrão vazia; nenhum cofre inteiro é enviado automaticamente. Código/testes entregues; Worker/banco e agenteMac ainda precisam de implantação verificada.

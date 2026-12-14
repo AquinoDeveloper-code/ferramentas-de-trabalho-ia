@@ -1,0 +1,11 @@
+{
+  "api_url": "https://YOUR-WORKER.YOUR-SUBDOMAIN.workers.dev",
+  "device_id": "mac-consultoria",
+  "workspace": "/absolute/path/to/ferramentas-de-trabalho-ia",
+  "vault": null,
+  "files": [],
+  "token_env": "CONTEXT_BRIDGE_DEVICE_TOKEN",
+  "token_env_file": null,
+  "allow_codex_ask": false,
+  "interval_seconds": 60
+}

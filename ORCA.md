@@ -9,3 +9,5 @@ O estado atual prevalece sobre planos e contagens históricas. Não interprete a
 [Esteira de agentes e auditoria](docs/agents/README.md) · [Registro de verificações](tools/verification-store/README.md)
 
 **Auditoria obrigatória:** leia [política](auditoria/POLITICA.md), [diário](auditoria/manifest.json) e [destinos](auditoria/DESTINOS.md). A diretiva atual substitui o exemplo antigo `Luca` por `Lucas` e requer recibos independentes GitHub, Mac/Obsidian e Hub.
+
+[PonteHTTPS de contextos](tools/context-data-bridge/README.md) · [Decisão e limites](docs/adr/0012-contexto-https-cloudflare-supabase.md). Implementada e testada localmente; não confundir com implantação ou conexão no Mac.
