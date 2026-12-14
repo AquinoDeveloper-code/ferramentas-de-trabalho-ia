@@ -4,7 +4,7 @@
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **80 itens: 73 concluídos e 7 pendentes (74–80); zero ativos, bloqueados ou retentativas** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **81 itens: 73 concluídos e 8 pendentes (74–81); zero ativos, bloqueados ou retentativas** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 
@@ -103,3 +103,5 @@ Novo Reel registrado como73: https://www.instagram.com/reel/DcpRPPhPl0v/ . Pende
 ## Coleta Radar de 14/12
 
 [Seis URLs confirmadas](../processing-queue/coletas/2026-12-14.md), registradas como75–80 sem análise ou reserva. O catálogo Radar reúne30URLs conhecidas:18vídeos analisados,6referências históricas com metadados e6novos pendentes. A amostra pública de seis não cobre todo o perfil. Threads74segue pendente.
+
+Novo Reel registrado como81: https://www.instagram.com/reel/Dg5JZmOt-Ft/ . Pendente, sem análise iniciada.
