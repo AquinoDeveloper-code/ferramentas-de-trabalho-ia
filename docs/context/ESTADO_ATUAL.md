@@ -4,7 +4,7 @@
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **84 itens: 73 concluídos e 11 pendentes (74–84); zero ativos, bloqueados ou retentativas** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **85 itens: 73 concluídos e 12 pendentes (74–85); zero ativos, bloqueados ou retentativas** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 
@@ -115,3 +115,5 @@ Novo Reel registrado como84: https://www.instagram.com/reel/DgGePOlCt2H/ . Pende
 ## Ponte HTTPS — código concluído em14/12
 
 [Context Data Bridge](../../tools/context-data-bridge/README.md) implementada por agentesCodex e revisada: Worker, migraçãoSupabase, coletorMac, clienteCLI, allowlist, pedidos/leases/recibos e contexto com frescor.32testes novos e integrações locaisHTTPS/Postgres passaram. Produção Cloudflare/Supabase não foi ativada e Mac não recebeu instalação. Continuidade não equivale a Obsidian ou Hub sincronizados. [ADR-0012](../adr/0012-contexto-https-cloudflare-supabase.md).
+
+Novo Reel registrado como85: https://www.instagram.com/reel/DfDBJfGvKWM/ . Pendente, sem análise iniciada.
