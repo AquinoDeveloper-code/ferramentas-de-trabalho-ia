@@ -21,7 +21,8 @@ Usa o Google Chrome instalado (`CHROME_PATH` para outro caminho). Escuta só em 
 | `POST /lote` | `{"itens":[{"nome","telefone","mensagem","ref"}]}`: valida tudo antes e só então enfileira; `ref` (opcional) volta no histórico para quem pediu achar o resultado |
 | `POST /parar` | para o lote; o que não saiu fica "cancelado" |
 | `POST /limpar` | apaga o histórico |
-| `POST /reconectar` | reinicia a conexão e gera um QR Code novo |
+| `GET  /respostas         o que cada contato respondeu depois do envio (só leitura, não marca como lida)
+POST /reconectar` | reinicia a conexão e gera um QR Code novo |
 
 Telefone sem DDI vira +55. Número sem WhatsApp é pulado ("sem whatsapp").
 
