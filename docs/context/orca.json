@@ -15,15 +15,15 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-14T12:05:36.881814+00:00",
+    "snapshot_generated_at": "2026-12-14T12:08:28.143450+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 83,
+    "total": 84,
     "counts": {
       "done": 73,
-      "pending": 10
+      "pending": 11
     },
     "single_active_limit": 1,
     "jobs": [
@@ -776,6 +776,15 @@
       {
         "id": 83,
         "url": "https://www.instagram.com/reel/Dg58x3IhlRh/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 84,
+        "url": "https://www.instagram.com/reel/DgGePOlCt2H/",
         "kind": "reel",
         "requested_images": [],
         "status": "pending",
