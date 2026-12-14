@@ -7,6 +7,7 @@
 //   POST /parar             interrompe o lote; o que não saiu fica como "cancelado"
 //   POST /limpar            apaga o histórico (não mexe no lote em andamento)
 //   POST /reconectar        reinicia a conexão e gera um QR Code novo
+//   GET  /respostas         o que cada contato do histórico respondeu depois do envio (só leitura)
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -140,6 +141,26 @@ function pararLote(motivo) {
   gravarHist(); lote = null;
 }
 
+// Lê, sem marcar como lida, o que cada número do histórico mandou depois do envio.
+async function respostas() {
+  if (conexao.estado !== 'conectado') return { erro: 'WhatsApp não está conectado.' };
+  const enviados = historico.filter((h) => h.estado === 'enviado');
+  const saida = [];
+  for (const h of enviados) {
+    try {
+      const wid = await cliente.getNumberId(h.telefone);
+      if (!wid) continue;
+      const chat = await cliente.getChatById(wid._serialized);
+      const msgs = await chat.fetchMessages({ limit: 30 });
+      const desde = Date.parse(h.fim || h.inicio || h.quando) / 1000;
+      const conversa = msgs.filter((m) => m.timestamp >= desde - 5)
+        .map((m) => ({ de: m.fromMe ? 'nós' : 'contato', quando: new Date(m.timestamp * 1000).toISOString(), tipo: m.type, texto: m.body }));
+      if (conversa.some((m) => m.de === 'contato')) saida.push({ nome: h.nome, telefone: h.telefone, ref: h.ref, conversa });
+    } catch (e) { saida.push({ nome: h.nome, telefone: h.telefone, erro: String(e.message || e) }); }
+  }
+  return { respostas: saida };
+}
+
 // ── API ─────────────────────────────────────────────────────────────────────
 const json = (res, cod, v) => { res.writeHead(cod, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }); res.end(JSON.stringify(v)); };
 const corpo = (req) => new Promise((ok, erro) => { let b = ''; req.on('data', (c) => { b += c; if (b.length > 200000) req.destroy(); }); req.on('end', () => { try { ok(JSON.parse(b || '{}')); } catch (e) { erro(e); } }); });
@@ -153,6 +174,7 @@ const estado = () => ({
 http.createServer(async (req, res) => {
   try {
     if (req.method === 'GET' && req.url === '/estado') return json(res, 200, estado());
+    if (req.method === 'GET' && req.url === '/respostas') return json(res, 200, await respostas());
     if (req.method === 'POST' && req.url === '/lote') { const b = await corpo(req); const r = criarLote(b.itens, b.aprovadoPor); return json(res, r.erro ? 400 : 200, { ...r, ...estado() }); }
     if (req.method === 'POST' && req.url === '/reconectar') { await reconectar(); return json(res, 200, estado()); }
     if (req.method === 'POST' && req.url === '/parar') { pararLote('Parado por quem aprovou.'); return json(res, 200, estado()); }
