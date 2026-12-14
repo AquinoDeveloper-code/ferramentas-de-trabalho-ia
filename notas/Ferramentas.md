@@ -16,6 +16,7 @@ Voltar para [[Home]]. Guias relacionados em [[Guias]].
 | [[Editor de capas]] | `tools/editor-de-capas` | Capa com foto, texto e profundidade, exporta PNG |
 | [[NPC Memory Lab]] | `tools/npc-memory-lab` | Simular memória e relações de NPCs |
 | [[Instagram Pagguro]] | `tools/instagram-pagguro` | Skill do Claude: agenda, publicação e Insights do @paggurotech |
+| [[WhatsApp em lote]] | `tools/whatsapp-lote` | Envia lotes de WhatsApp aprovados na Central, com intervalo e limite por dia |
 | [[Site do vault]] | `tools/vault-site` | Publica este vault na web, só leitura e com senha, pelo Firebase Hosting |
 
 ## Técnicas reutilizáveis

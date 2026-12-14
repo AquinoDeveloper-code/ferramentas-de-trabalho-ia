@@ -16,6 +16,8 @@ Voltar para [[Home]]. Interface única para pedir, assistir e consultar, feita p
 | Assistir | Ver os vídeos e as imagens por grupo (Paggurotech, Dicas, Cortes, Pedidos) |
 | Catálogo | Todas as peças num lugar só, com a data de criação, busca, filtro por grupo e ordem |
 | Guias | Consultar os [[Guias]] |
+| Prospectar | Colar link de perfil, post ou site; um agente qualifica e cadastra o lead na planilha (com senha) |
+| WhatsApp | Montar, revisar e aprovar lotes de mensagens para quem já respondeu; envia pelo [[WhatsApp em lote]] (com senha) |
 | Pedidos | Fila, andamento ao vivo, resultado e os botões Executar e Parar |
 
 ## Como funciona
@@ -27,7 +29,7 @@ Voltar para [[Home]]. Interface única para pedir, assistir e consultar, feita p
 
 ## Limites
 
-- A rota `/prospeccao.csv` (download do CSV de leads, sem senha) é anterior à regra [[Leads só na planilha do usuário]] e aguarda a confirmação do Lucas para ser removida.
+- A rota `/prospeccao.csv` (download do CSV de leads, sem senha) foi removida em 11/12/2026, pela regra [[Leads só na planilha do usuário]].
 - O link de download direto de uma peça é o endereço do arquivo com `?baixar=nome-do-arquivo`.
 
 - A senha é pedida a cada execução e para parar; não fica guardada no navegador. Ver [[Senha a cada execução na Central]].

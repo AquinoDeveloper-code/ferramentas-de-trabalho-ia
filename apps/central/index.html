@@ -160,6 +160,16 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--painel);border:1
     <div id="listaGuias"></div>
   </section>
 
+  <section class="tela" id="whatsapp" hidden>
+    <h1>WhatsApp</h1>
+    <p class="sub">Monte um lote, revise cada mensagem e aprove. O número da Pagguro envia uma por vez, com alguns minutos entre elas. Só para quem já respondeu no Instagram (regra ADR-0023).</p>
+    <div id="zapConexao"></div>
+    <label class="rotulo" for="zapEntrada">Leads do lote: uma linha por lead, no formato Nome | telefone | mensagem. Também aceita linhas copiadas da planilha.</label>
+    <textarea class="campo" id="zapEntrada" placeholder="Clínica Exemplo | (11) 98765-4321 | Oi, aqui é o Lucas da Pagguro..."></textarea>
+    <div class="dupla"><button class="btn" id="zapMontar">Montar lote</button><button class="btn" id="zapVer">Ver conexão e histórico</button></div>
+    <div id="zapLote"></div>
+    <div id="zapHist"></div>
+  </section>
   <section class="tela" id="prospectar" hidden>
     <h1>Prospectar</h1>
     <p class="sub">Cole o link de um perfil, post ou Reel do Instagram, ou de um site. Um agente lê os dados públicos, qualifica o lead e cadastra a linha na planilha da Pagguro.</p>
@@ -183,6 +193,7 @@ pre{white-space:pre-wrap;word-break:break-word;background:var(--painel);border:1
   <button data-tela="catalogo"><i></i>Catálogo</button>
   <button data-tela="guias"><i></i>Guias</button>
   <button data-tela="prospectar"><i></i>Prospectar</button>
+  <button data-tela="whatsapp"><i></i>WhatsApp</button>
   <button data-tela="pedidos"><i></i><span>Pedidos<em class="conta" id="conta" hidden></em></span></button>
 </nav>
 
@@ -531,6 +542,77 @@ function pintaProspec() {
   }) : [el('p', { className: 'vazio', textContent: P2.itens.length ? 'Nada nesta situação.' : 'Nenhum link enviado ainda.' })]));
 }
 
+
+/* WhatsApp em lote */
+// Usa a mesma senha em memória da aba Prospectar.
+let Z = null; let loteZap = [];
+const SIT_ZAP = { 'na fila': ['Na fila', 'fila'], enviando: ['Enviando', 'fila'], enviado: ['Enviado', 'ok'], 'sem whatsapp': ['Sem WhatsApp', 'erro'], falhou: ['Erro', 'erro'], cancelado: ['Cancelado', 'erro'], interrompido: ['Interrompido', 'erro'] };
+const CONEXAO = { iniciando: 'Abrindo o WhatsApp…', qr: 'Escaneie o QR Code com o celular da Pagguro: WhatsApp › Aparelhos conectados › Conectar um aparelho.', autenticado: 'Conectando…', conectado: 'Conectado', desconectado: 'Desconectado', falhou: 'Falhou ao conectar' };
+async function zapEstado(senha) { Z = await api('/api/whatsapp/estado', { senha }); pintaZap(); }
+// Linha copiada da planilha (colunas separadas por tab): A = empresa, N = contato comercial, J = 1ª mensagem.
+function lerLinhaZap(l) {
+  const t = l.split('\t');
+  if (t.length >= 14) return { nome: t[0].trim(), telefone: (t[13].match(/\+?\d[\d\s().-]{8,}\d/) || [''])[0], mensagem: (t[9] || '').trim() };
+  const [nome = '', telefone = '', ...resto] = l.split('|').map((x) => x.trim());
+  return { nome, telefone, mensagem: resto.join(' | ') };
+}
+$('zapMontar').onclick = () => {
+  const novos = $('zapEntrada').value.split('\n').filter((l) => l.trim()).map(lerLinhaZap);
+  if (!novos.length) return aviso('Cole pelo menos um lead');
+  loteZap.push(...novos); $('zapEntrada').value = ''; pintaLoteZap();
+};
+$('zapVer').onclick = () => { senhaProspec = ''; comSenha('Senha para ver o WhatsApp', zapEstado); };
+function pintaLoteZap() {
+  if (!loteZap.length) return $('zapLote').replaceChildren();
+  const confirma = el('input', { type: 'checkbox', id: 'zapConfirma' });
+  const aprova = el('button', { className: 'btn forte', textContent: `Aprovar e enviar ${loteZap.length} mensage${loteZap.length > 1 ? 'ns' : 'm'}` });
+  aprova.onclick = () => {
+    if (!confirma.checked) return aviso('Confirme que todos já responderam');
+    const vazio = loteZap.findIndex((i) => !i.telefone.trim() || !i.mensagem.trim());
+    if (vazio >= 0) return aviso(`Falta telefone ou mensagem no lead ${vazio + 1}`);
+    comSenha('Senha para enviar o lote', async (senha) => { Z = await api('/api/whatsapp/lote', { senha, itens: loteZap }); loteZap = []; pintaLoteZap(); pintaZap(); aviso('Lote aprovado'); });
+  };
+  const descarta = el('button', { className: 'btn', textContent: 'Descartar lote' }); descarta.onclick = () => { loteZap = []; pintaLoteZap(); };
+  $('zapLote').replaceChildren(el('h2', { textContent: 'Revise antes de aprovar', style: 'font-size:18px;margin:22px 0 10px' }), ...loteZap.map((it, i) => {
+    const nome = el('input', { className: 'campo', value: it.nome, placeholder: 'Nome' }); nome.oninput = () => (it.nome = nome.value);
+    const tel = el('input', { className: 'campo', value: it.telefone, placeholder: 'Telefone com DDD', inputMode: 'tel' }); tel.oninput = () => (it.telefone = tel.value);
+    const msg = el('textarea', { className: 'campo', value: it.mensagem, placeholder: 'Mensagem' }); msg.value = it.mensagem; msg.oninput = () => (it.mensagem = msg.value);
+    const tira = el('button', { textContent: 'Tirar do lote' }); tira.onclick = () => { loteZap.splice(i, 1); pintaLoteZap(); };
+    return el('div', { className: 'cartao' }, el('span', { className: 'selo', textContent: `${i + 1} de ${loteZap.length}` }), nome, tel, msg, el('div', { className: 'linha' }, tira));
+  }), el('label', { style: 'display:flex;gap:10px;align-items:flex-start;margin:14px 0' }, confirma, el('span', { textContent: 'Todos estes leads já responderam no Instagram e toparam conversar pelo WhatsApp.' })), el('div', { className: 'dupla' }, aprova, descarta));
+}
+function pintaZap() {
+  if (!Z) return $('zapConexao').replaceChildren(el('p', { className: 'sub', textContent: 'A conexão e o histórico têm telefones, então pedem a senha.' }));
+  const c = Z.conexao; const L = Z.limites;
+  const parar = el('button', { className: 'btn', textContent: 'Parar o lote' });
+  parar.onclick = () => comSenha('Senha para parar', async (senha) => { Z = await api('/api/whatsapp/parar', { senha }); pintaZap(); });
+  const prox = Z.lote?.proximoEm ? Math.max(0, Math.round((new Date(Z.lote.proximoEm) - Date.now()) / 1000)) : null;
+  $('zapConexao').replaceChildren(el('div', { className: 'cartao' },
+    el('span', { className: 'selo ' + (c.estado === 'conectado' ? 'ok' : c.estado === 'qr' || c.estado === 'iniciando' || c.estado === 'autenticado' ? 'fila' : 'erro'), textContent: CONEXAO[c.estado] ? (c.estado === 'qr' ? 'Precisa conectar' : CONEXAO[c.estado]) : c.estado }),
+    c.numero ? el('span', { className: 'selo', textContent: `${c.nome || ''} · +${c.numero}` }) : null,
+    el('span', { className: 'selo', textContent: `hoje: ${L.enviadosHoje} de ${L.porDia} · até ${L.porLote} por lote` }),
+    c.estado === 'qr' ? el('p', { textContent: CONEXAO.qr, style: 'margin-top:10px' }) : null,
+    c.qr ? el('img', { src: c.qr, alt: 'QR Code para conectar o WhatsApp', style: 'width:260px;max-width:100%;margin-top:10px;border-radius:12px;background:#fff;padding:8px' }) : null,
+    c.erro && c.estado !== 'conectado' ? el('p', { textContent: c.erro, style: 'margin-top:8px;color:var(--alerta)' }) : null,
+    Z.lote ? el('p', { textContent: `Lote em andamento (${Z.lote.total} mensagens).${prox !== null ? ` Próxima em ${Math.floor(prox / 60)} min ${String(prox % 60).padStart(2, '0')} s.` : ''}`, style: 'margin-top:10px;color:var(--texto)' }) : null,
+    Z.lote ? el('div', { className: 'linha' }, parar) : null));
+  const limpar = el('button', { className: 'chip', textContent: 'Limpar histórico' });
+  limpar.onclick = () => { if (confirm('Apagar o histórico de envios? As conversas no WhatsApp não são apagadas.')) comSenha('Senha para limpar', async (senha) => { Z = await api('/api/whatsapp/limpar', { senha }); pintaZap(); }); };
+  $('zapHist').replaceChildren(el('h2', { textContent: 'Histórico de envios', style: 'font-size:18px;margin:22px 0 10px' }), Z.historico.length ? el('div', { className: 'chips' }, limpar) : '',
+    ...(Z.historico.length ? Z.historico.map((h) => { const [r, cl] = SIT_ZAP[h.estado] || [h.estado, ''];
+      return el('div', { className: 'cartao' }, el('span', { className: 'selo ' + cl, textContent: r }),
+        el('span', { className: 'selo', textContent: new Date(h.fim || h.quando).toLocaleString('pt-BR', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }) }),
+        el('h3', { textContent: (h.nome || 'Sem nome') + ' · +' + h.telefone, style: 'margin-top:8px' }),
+        el('p', { textContent: h.mensagem, style: 'white-space:pre-wrap' }),
+        h.erro ? el('p', { textContent: h.erro, style: 'margin-top:8px;color:var(--alerta)' }) : null); })
+      : [el('p', { className: 'vazio', textContent: 'Nenhum envio ainda.' })]));
+}
+setInterval(async () => {
+  if (!senhaProspec || !Z || $('whatsapp').hidden) return;
+  if (!(Z.lote || ['qr', 'iniciando', 'autenticado'].includes(Z.conexao.estado))) return;
+  try { await zapEstado(senhaProspec); } catch {}
+}, 5000);
+
 /* Navegação */
 function ir(tela) {
   document.querySelectorAll('.tela').forEach((t) => (t.hidden = t.id !== tela));
@@ -545,8 +627,8 @@ document.querySelectorAll('#nav button').forEach((b) => (b.onclick = () => ir(b.
 (async () => {
   pintaPedir();
   try { const n = await api('/api/estado'); n.prospeccao = { ...n.prospeccao, itens: [] }; E = n; } catch { aviso('Sem conexão com a Central'); }
-  pintaPedir(); pintaGuias(); pintaPedidos(); pintaProspec();
-  const inicio = location.hash.slice(1); ir(['pedir', 'assistir', 'catalogo', 'guias', 'prospectar', 'pedidos'].includes(inicio) ? inicio : 'pedir');
+  pintaPedir(); pintaGuias(); pintaPedidos(); pintaProspec(); pintaZap();
+  const inicio = location.hash.slice(1); ir(['pedir', 'assistir', 'catalogo', 'guias', 'prospectar', 'whatsapp', 'pedidos'].includes(inicio) ? inicio : 'pedir');
 })();
 </script>
 </body>

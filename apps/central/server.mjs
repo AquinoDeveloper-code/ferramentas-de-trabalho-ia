@@ -12,6 +12,7 @@ import { prospectar, pararProspeccao, prospeccao, limparHistorico } from './pros
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(AQUI, '..', '..');
 const PORT = Number(process.env.PORT || 8765);
+const WHATSAPP_PORTA = Number(process.env.WHATSAPP_LOTE_PORTA || 8781);
 const DADOS = path.join(AQUI, 'dados');
 // A última raiz é a pasta onde o executor grava os pedidos prontos (worktree da branch exec/central).
 const RAIZES = [path.join(REPO, 'examples'), ...(process.env.CENTRAL_VIDEOS_EXTRA || '').split(':').filter(Boolean).map((p) => path.resolve(p)), SAIDAS];
@@ -117,9 +118,9 @@ function servirArquivo(req, res, arq, tipo) {
 }
 
 const json = (res, cod, v) => { res.writeHead(cod, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }); res.end(JSON.stringify(v)); };
-function corpo(req) {
+function corpo(req, max = 16384) {
   return new Promise((ok, erro) => {
-    let b = ''; req.on('data', (c) => { b += c; if (b.length > 16384) { erro(new Error('grande')); req.destroy(); } });
+    let b = ''; req.on('data', (c) => { b += c; if (b.length > max) { erro(new Error('grande')); req.destroy(); } });
     req.on('end', () => { try { ok(JSON.parse(b || '{}')); } catch (e) { erro(e); } });
   });
 }
@@ -174,6 +175,18 @@ http.createServer(async (req, res) => {
       if (rota === '/api/prospectar/parar') { const erro = pararProspeccao(txt(b.id, 40)); return erro ? json(res, 409, { erro }) : json(res, 200, { prospeccao: prospeccao() }); }
       const r = prospectar(txt(b.link, 400));
       return r.erro ? json(res, 400, { erro: r.erro }) : json(res, 200, { prospeccao: prospeccao() });
+    }
+    // WhatsApp em lote: o serviço tools/whatsapp-lote escuta só em 127.0.0.1; a Central repassa, sempre com a senha.
+    // Até o estado pede senha: mostra o QR Code (que conectaria o número) e o histórico com telefones.
+    if (req.method === 'POST' && ['/api/whatsapp/estado', '/api/whatsapp/lote', '/api/whatsapp/parar', '/api/whatsapp/limpar'].includes(rota)) {
+      const b = await corpo(req, 120000);
+      const negado = conferirSenha(ipDe(req), b.senha);
+      if (negado) return json(res, 401, { erro: negado });
+      const destino = rota.replace('/api/whatsapp', '');
+      try {
+        const r = await fetch(`http://127.0.0.1:${WHATSAPP_PORTA}${destino}`, destino === '/estado' ? {} : { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ itens: b.itens, aprovadoPor: 'Central' }) });
+        return json(res, r.status, await r.json());
+      } catch { return json(res, 503, { erro: 'O serviço de WhatsApp não está ligado. Rode: npm start em tools/whatsapp-lote.' }); }
     }
     if (req.method === 'POST' && (rota === '/api/pedidos' || rota === '/api/feedback')) {
       if (!podeEscrever()) return json(res, 429, { erro: 'Muitos envios. Espere um minuto.' });
