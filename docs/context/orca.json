@@ -1318,6 +1318,11 @@
         "name": "verification-store",
         "readme": "tools/verification-store/README.md",
         "title": "Verification Store"
+      },
+      {
+        "name": "whatsapp-lote",
+        "readme": "tools/whatsapp-lote/README.md",
+        "title": "WhatsApp em lote"
       }
     ],
     "wiki_index": "docs/wiki/Inicio.md",
