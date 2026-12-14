@@ -18,7 +18,7 @@ Usa o Google Chrome instalado (`CHROME_PATH` para outro caminho). Escuta só em 
 | Rota | O que faz |
 |---|---|
 | `GET /estado` | conexão (com o QR Code quando falta conectar), lote em andamento, limites e histórico |
-| `POST /lote` | `{"itens":[{"nome","telefone","mensagem"}]}`: valida tudo antes e só então enfileira |
+| `POST /lote` | `{"itens":[{"nome","telefone","mensagem","ref"}]}`: valida tudo antes e só então enfileira; `ref` (opcional) volta no histórico para quem pediu achar o resultado |
 | `POST /parar` | para o lote; o que não saiu fica "cancelado" |
 | `POST /limpar` | apaga o histórico |
 | `POST /reconectar` | reinicia a conexão e gera um QR Code novo |
