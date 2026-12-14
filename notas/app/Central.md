@@ -36,7 +36,7 @@ Voltar para [[Home]]. Interface única para pedir, assistir e consultar, feita p
 - Um pedido por vez, limite de 30 minutos, sem push e sem acesso à web.
 - Faz vídeo animado e capa. Corte de vídeo longo não é executado por aqui.
 - O resultado fica na branch `exec/central`, não na principal.
-- O endereço público é temporário e muda quando o túnel cai.
+- Em 11/12/2026, havia um túnel temporário apontando para a porta 8765. A meta de acesso fora da rede e os critérios de validação estão em [[Acesso externo à Central da Pagguro]]. Consulte [[Contexto do hub Pagguro Tech]] para o estado da fila.
 
 ## Ligações
 

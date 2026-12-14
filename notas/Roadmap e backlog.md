@@ -8,6 +8,11 @@ atualizado: 2026-12-11
 
 Voltar para [[Home]]. O roadmap oficial do repositório continua em `ROADMAP.md`; aqui fica o backlog de trabalho do dia a dia.
 
+## Hub Pagguro Tech
+
+- [ ] Validar acesso autenticado à Central fora da rede, com endereço estável. Ver [[Acesso externo à Central da Pagguro]].
+- [ ] Exibir na Central o acompanhamento da fila de análises do GitHub e ligar a navegação do vault. Ver [[Contexto do hub Pagguro Tech]].
+
 ## Publicação
 
 - [ ] **Publicar no Instagram pela API da Meta.** Passos a confirmar na documentação atual da Meta antes de implementar:
@@ -35,6 +40,7 @@ Voltar para [[Home]]. O roadmap oficial do repositório continua em `ROADMAP.md`
 - [ ] Tornar a paleta um parâmetro da [[Tipografia cinética]], para servir a outras marcas.
 - [ ] Ouvir as junções de [[C-01 Corte de 30 s da nutricionista]] e decidir sobre a trilha.
 - [ ] Decidir sobre narração (voz própria ou autorizada).
+- [ ] Aprovar e começar o [[Plano de agentes para ganhar tempo]] (proposto em 14/12/2026).
 - [ ] Rever o terço de baixo vazio nos vídeos da leva 2.
 - [ ] Embutir uma fonte com serifa no projeto (o vídeo 5 da leva 3 usa a Georgia do sistema).
 - [ ] Próxima leva: definir temas.

@@ -30,6 +30,7 @@ Vídeo por código com Remotion. Os estilos são variações do mesmo estúdio.
 - [[37 Documentário animado]] #revisar
 - [[39 Prompts para comercial]] #revisar → vídeos L4-01, L4-02, L4-03, L4-04
 - [[41 Buzzy primeira animação]] #revisar
+- [[44 Reel de sistema para consultório]] — Telas branco e verde, voz profissional, mostrar o que se fala, citar que é personalizável. #estado/especificacao → vídeos L4-41, L4-42, L4-43
 
 ## Edição de gravações
 

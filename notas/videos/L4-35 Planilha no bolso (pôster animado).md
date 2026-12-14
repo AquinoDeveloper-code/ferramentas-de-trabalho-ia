@@ -22,3 +22,4 @@ tags: [video, video/leva-4]
 - [x] Quadros conferidos
 - [ ] Áudio ouvido
 - [x] Agendado em 13/12/2026 pelo próprio Instagram (Programar conteúdo) para 14/12/2026 às 19h, com capa e corte 9:16
+- [x] Movido em 14/12/2026 para 15/12/2026 às 19h, a pedido do Lucas, para não sair no mesmo horário do [[L4-43 Painel do consultório (showreel)]].

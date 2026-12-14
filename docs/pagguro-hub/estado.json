@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "observado_em": "2026-12-11",
+  "fuso": "America/Sao_Paulo",
+  "acesso_fora_da_rede": {
+    "requisito_confirmado": true,
+    "tunel_temporario_ativo": true,
+    "validado_de_rede_externa": false,
+    "adr": "../adr/0001-acesso-externo-central-pagguro.md"
+  },
+  "servicos": {
+    "obsidian_em_execucao": true,
+    "claude_em_execucao": true,
+    "central": {
+      "porta": 8765,
+      "http": 200
+    },
+    "estudio": {
+      "porta": 4323,
+      "respondeu": false
+    },
+    "vault_local": {
+      "porta": 4331,
+      "respondeu": false
+    }
+  },
+  "firebase_hosting": {
+    "projeto": "pagguro-vault",
+    "endpoints": [
+      {
+        "url": "https://pagguro-vault.web.app/",
+        "http": 200
+      },
+      {
+        "url": "https://pagguro-vault.firebaseapp.com/",
+        "http": 200
+      }
+    ]
+  },
+  "fila_analises": {
+    "snapshot_em": "2026-12-10T19:32:00-03:00",
+    "total": 25,
+    "concluidos": 20,
+    "encaminhados": [
+      21
+    ],
+    "pendentes": [
+      22,
+      23,
+      24,
+      25
+    ],
+    "automacao_agendada": "pausada",
+    "fonte_git": "21c26d2741badc56da904aeaded9d3e620a79219:docs/processing-queue/FILA.md"
+  },
+  "fila_producao": {
+    "entradas_catalogo": 120,
+    "execucao_ativa": null,
+    "pedidos": [
+      {
+        "id": "20261208170243-fb03",
+        "tema": "Atendimento ao cliente personalizado com IA e gerenciamento via app",
+        "estado": "na fila"
+      },
+      {
+        "id": "20261208122206-a30a",
+        "tema": "Um cavalo com dor no Pé",
+        "estado": "concluído",
+        "commit": "053f276",
+        "arquivo": "examples/pedidos/20261208122206-a30a.mp4"
+      }
+    ]
+  },
+  "git": {
+    "branch_local": "feat/dicas-marketing-pacote",
+    "head_local_na_verificacao": "9da4641",
+    "origin_main": "21c26d2741badc56da904aeaded9d3e620a79219",
+    "commits_exclusivos_locais": 35,
+    "commits_exclusivos_origin_main": 29,
+    "alteracoes_locais": true
+  }
+}

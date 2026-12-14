@@ -48,13 +48,6 @@
         "a": 1,
         "rgb": 16735354
       }
-    },
-    {
-      "query": "path:notas/referencias",
-      "color": {
-        "a": 1,
-        "rgb": 2282478
-      }
     }
   ],
   "collapse-display": true,
@@ -67,6 +60,6 @@
   "repelStrength": 12,
   "linkStrength": 1,
   "linkDistance": 180,
-  "scale": 0.8,
+  "scale": 0.41799443348318094,
   "close": false
 }

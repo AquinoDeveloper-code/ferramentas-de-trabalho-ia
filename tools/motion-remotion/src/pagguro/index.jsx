@@ -8,6 +8,8 @@ import {Projeto, Oferta} from './imagens';
 import {cineticos, Cinetico} from './cinetico';
 import {Agenda} from './agenda';
 import {Carrossel, StoryAgente} from './carrossel';
+import {Criativos} from './criativos';
+import tempos from './criativos.tempos.json';
 
 // As imagens entram como composições de 1080×1920; a oferta 4:5 é exportada com --height=1350.
 const ANUNCIO = 540; // 18 s
@@ -16,6 +18,8 @@ const pecas = [...videos, {id: 'Pagguro-img-projeto', imagem: 'projeto'}, {id: '
   {id: 'Pagguro-anuncio-projeto-01', anuncio: 'projeto', n: 0, frames: ANUNCIO}, {id: 'Pagguro-anuncio-projeto-02', anuncio: 'projeto', n: 1, frames: ANUNCIO}, {id: 'Pagguro-anuncio-oferta', anuncio: 'oferta', frames: ANUNCIO},
   // Tipografia cinética (uma ideia por batida).
   ...cineticos,
+  // Comercial com personagem ilustrada e narração (ideias, Stories e cronograma), normal e acelerado.
+  ...tempos.map((t) => ({id: t.id, criativos: t, frames: t.frames})),
   // Agenda Pagguro: Story (imagem), vídeo de 18 s e feed 4:5 (exportar com --height=1350).
   {id: 'Pagguro-agenda-story', agenda: 'story'}, {id: 'Pagguro-agenda-video', agenda: 'story', animado: true, frames: ANUNCIO}, {id: 'Pagguro-agenda-feed', agenda: 'feed'},
   // Carrossel de feed (um slide por quadro; exportar com --height=1350).
@@ -38,11 +42,12 @@ if (typeof document !== 'undefined') {
 export {pecas, FRAMES};
 export const Pagguro = ({id}) => {
   const f = useCurrentFrame();
-  const {cenas, imagem, anuncio, n, batidas, frames, agenda, animado} = pecas.find((p) => p.id === id);
+  const {cenas, imagem, anuncio, n, batidas, frames, criativos, agenda, animado} = pecas.find((p) => p.id === id);
   const serie = pecas.find((p) => p.id === id).carrossel;
   if (serie) return <Carrossel n={f} serie={serie} />;
   if (pecas.find((p) => p.id === id).story) return <StoryAgente guia={f === 1} />;
   if (agenda) return animado ? <AbsoluteFill><Agenda a={f} formato={agenda} /><Audio src={staticFile('trilha-pagguro.wav')} volume={(t) => .55 * Math.min(1, (ANUNCIO - t) / 30)} /></AbsoluteFill> : <Agenda formato={agenda} />;
+  if (criativos) return <AbsoluteFill><Fundo f={f} /><Criativos f={f} dur={criativos.dur} /><Grao o={.035} /><Audio src={staticFile(criativos.audio)} /></AbsoluteFill>;
   if (batidas) return <AbsoluteFill><Cinetico f={f} batidas={batidas} /><Audio src={staticFile('trilha-pagguro-cinetico.wav')} volume={(t) => .6 * Math.min(1, (frames - t) / 30)} /></AbsoluteFill>;
   if (anuncio) return <AbsoluteFill>{anuncio === 'oferta' ? <Oferta a={f} /> : <Projeto n={n} a={f} />}<Audio src={staticFile('trilha-pagguro.wav')} volume={(t) => .55 * Math.min(1, (ANUNCIO - t) / 30)} /></AbsoluteFill>;
   if (imagem) return imagem === 'oferta' ? <Oferta /> : <Projeto n={f} />;

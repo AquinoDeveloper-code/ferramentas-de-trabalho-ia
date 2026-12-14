@@ -14,6 +14,10 @@ Código utilizável, guias em português e exemplos organizados por finalidade. 
 
 **Auditoria e destinos:** [diário Markdown](auditoria/README.md), [política](auditoria/POLITICA.md), [Hub/Mac](auditoria/DESTINOS.md). [Canal Radar e estudos](docs/channels/radaropensource.md). Estado após novos pedidos: **59 itens concluídos e 1 pendente (60)**. [Rodada manual](docs/processing-queue/CONCLUSAO_2026-12-12.md).
 
+## Hub Pagguro Tech
+
+O [contexto do hub no Obsidian e no Orca](notas/Contexto%20do%20hub%20Pagguro%20Tech.md) reúne a arquitetura, o estado das filas e o acesso externo. O [snapshot JSON](docs/pagguro-hub/estado.json) registra os dados da verificação.
+
 ## Navegação da wiki
 
 | Página | O que você encontra |

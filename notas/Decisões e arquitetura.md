@@ -26,8 +26,11 @@ Voltar para [[Home]]. A arquitetura descrita pelo próprio repositório está em
 | 2026-12-09 | [[Leads só na planilha do usuário]] |
 | 2026-12-11 | [[Auditoria de ponta a ponta]] |
 | 2026-12-10 | [[Site do vault cifrado no navegador]] |
+| 2026-12-11 | [[Acesso externo à Central da Pagguro]] |
 
-## Mapa de branches (08/12/2026, nada enviado ao GitHub)
+## Mapa histórico de branches em 08/12/2026
+
+Para a comparação verificada em 11/12/2026 com o GitHub, consulte [[Contexto do hub Pagguro Tech]].
 
 **Em uso: `feat/dicas-marketing-pacote`.** É a branch em checkout na pasta do repositório, a que o Obsidian mostra e a que a [[Central]] serve. Tem o vault completo ([[Vault completo na branch em uso]]).
 

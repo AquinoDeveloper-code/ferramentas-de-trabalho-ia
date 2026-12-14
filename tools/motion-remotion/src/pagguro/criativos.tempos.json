@@ -1,0 +1,30 @@
+[
+ {
+  "id": "Pagguro-criativos",
+  "dur": [
+   150,
+   180,
+   110,
+   100,
+   95,
+   140,
+   205
+  ],
+  "frames": 980,
+  "audio": "audio-pagguro-criativos.wav"
+ },
+ {
+  "id": "Pagguro-criativos-rapido",
+  "dur": [
+   128,
+   161,
+   92,
+   88,
+   84,
+   127,
+   193
+  ],
+  "frames": 873,
+  "audio": "audio-pagguro-criativos-rapido.wav"
+ }
+]

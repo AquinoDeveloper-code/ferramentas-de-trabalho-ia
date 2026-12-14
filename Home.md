@@ -14,6 +14,7 @@ atualizado: 2026-12-11
 | Guias | 43 estudos, uma nota legível por guia | [[Guias]] |
 | Ferramentas e engines | Remotion, editor de capas, NPC Memory Lab, a skill do Instagram, o [[Site do vault]] (este vault na web, com senha), a técnica de [[Tipografia cinética]] e engines citadas nos guias | [[Ferramentas]] |
 | App | Central (em uso), Estúdio de pedidos e portal | [[Central]] · [[Estúdio]] · [[Portal]] |
+| Pagguro Tech | Contexto operacional, filas, acesso externo e sessões no Orca | [[Contexto do hub Pagguro Tech]] · [[Sessões da Pagguro Tech]] |
 | Vídeos produzidos | 5 levas (28 peças com nota) e 1 corte de gravação, com player | [[Vídeos produzidos]] |
 | Referências | 7 posts analisados e o que se aprendeu de cada um | [[Referências]] |
 | Hubs | Nichos que a Pagguro pode atacar, com público, dores, ângulos e kit de peças | [[Hubs]] |
@@ -42,3 +43,7 @@ Ficam fora do grafo de propósito; abra pelo explorador de arquivos ou pelo sele
 - **Decisão nova:** crie a nota em `notas/decisoes/` e acrescente a linha em [[Decisões e arquitetura]].
 - **Tags em uso:** `#moc`, `#indice`, `#guia/…`, `#ferramenta`, `#video/leva-N`, `#video/corte`, `#referencia`, `#tecnica`, `#decisao`, `#app`, `#estado/…`, `#revisar`.
 - **Não mover:** `docs/`, `tools/`, `examples/` e `apps/` são lidos por scripts e pelo portal; renomear pelo Obsidian quebra esses caminhos.
+
+## Auditoria
+
+[[Auditoria do hub Pagguro Tech]]

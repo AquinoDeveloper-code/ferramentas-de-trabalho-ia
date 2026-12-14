@@ -16,6 +16,10 @@ done
 for par in Pagguro-cinetico-rotina:08-cinetico-rotina Pagguro-cinetico-crescer:09-cinetico-crescer-sem-inchar Pagguro-cinetico-prova:10-cinetico-prova; do
   npx remotion render src/index.jsx "${par%%:*}" "output/pagguro/${par##*:}.mp4" --codec=h264 --pixel-format=yuv420p "$@"
 done
+# Comercial com personagem ilustrada e narração (11), normal e acelerado.
+for par in Pagguro-criativos:11-criativos-o-que-eu-posto-hoje Pagguro-criativos-rapido:11-criativos-acelerado; do
+  npx remotion render src/index.jsx "${par%%:*}" "output/pagguro/${par##*:}.mp4" --codec=h264 --pixel-format=yuv420p "$@"
+done
 # Agenda Pagguro (12 a 14): Story em imagem, vídeo de 18 s e feed 4:5.
 npx remotion still src/index.jsx Pagguro-agenda-story output/pagguro/12-agenda-story.png --frame=0 "$@"
 npx remotion render src/index.jsx Pagguro-agenda-video output/pagguro/13-agenda-video.mp4 --codec=h264 --pixel-format=yuv420p "$@"

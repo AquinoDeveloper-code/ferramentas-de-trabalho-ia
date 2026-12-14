@@ -23,3 +23,5 @@ def gerar(nome,passo,raiz,notas,duration=24):
 gerar('pagguro',.5,98,[294,370,392,440])
 # Tipografia cinética: pulso de 0,4 s (12 quadros), o mesmo passo das batidas.
 gerar('pagguro-cinetico',.4,110,[330,392,440,494],27)
+# Comercial de 34 s (Pagguro-criativos).
+gerar('pagguro-criativos',.5,98,[294,370,392,440,494,440],36)
