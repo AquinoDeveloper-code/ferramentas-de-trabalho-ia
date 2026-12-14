@@ -3,7 +3,7 @@
 // quem expõe para fora (com senha) é o painel que chama esta API.
 //
 //   GET  /estado            conexão, QR Code (quando precisa conectar), lote atual e histórico
-//   POST /lote  {itens:[{nome, telefone, mensagem}], aprovadoPor}
+//   POST /lote  {itens:[{nome, telefone, mensagem, ref?}], aprovadoPor}   (ref: id de quem pediu, volta no histórico)
 //   POST /parar             interrompe o lote; o que não saiu fica como "cancelado"
 //   POST /limpar            apaga o histórico (não mexe no lote em andamento)
 //   POST /reconectar        reinicia a conexão e gera um QR Code novo
@@ -44,8 +44,10 @@ cliente = new Client({
   authStrategy: new LocalAuth({ clientId: 'lote', dataPath: path.join(AQUI, '.wwebjs_auth') }),
   puppeteer: { headless: true, executablePath: CHROME, args: ['--no-sandbox'] },
 });
-cliente.on('qr', async (qr) => { conexao.estado = 'qr'; conexao.qr = await QRCode.toDataURL(qr, { margin: 1, width: 320 }); });
-cliente.on('authenticated', () => { conexao.estado = 'autenticado'; conexao.qr = null; });
+cliente.on('qr', async (qr) => { console.log(new Date().toLocaleTimeString('pt-BR'), 'QR Code novo'); conexao.estado = 'qr'; conexao.qr = await QRCode.toDataURL(qr, { margin: 1, width: 320 }); });
+cliente.on('loading_screen', (p, m) => console.log('carregando', p, m));
+cliente.on('change_state', (e) => console.log('estado', e));
+cliente.on('authenticated', () => { console.log('autenticado'); conexao.estado = 'autenticado'; conexao.qr = null; });
 cliente.on('auth_failure', (m) => { conexao.estado = 'falhou'; conexao.erro = String(m); });
 cliente.on('ready', () => {
   conexao.estado = 'conectado'; conexao.qr = null; conexao.erro = null;
@@ -93,7 +95,7 @@ function criarLote(itens, aprovadoPor) {
     if (!tel) return { erro: `Linha ${i + 1}: telefone inválido.` };
     if (msg.length < 2) return { erro: `Linha ${i + 1}: mensagem vazia.` };
     if (vistos.has(tel)) return { erro: `Linha ${i + 1}: o número ${tel} aparece duas vezes.` };
-    vistos.add(tel); prontos.push({ nome, telefone: tel, mensagem: msg });
+    vistos.add(tel); prontos.push({ nome, telefone: tel, mensagem: msg, ref: limpa(it.ref, 80) || null });
   }
   const id = new Date().toISOString().replace(/\D/g, '').slice(0, 14);
   const quando = new Date().toISOString();
