@@ -133,6 +133,12 @@
       "event": "Rodada69–73 concluída e registroThreads74",
       "description": "Carrosséis2/2 e7/7mais três Reels analisados. Lease73recuperada após intervalo.74itens:73concluídos eThreads74pendente. CLI registra share sem resolver destino.",
       "source": "docs/processing-queue/CONCLUSAO_69_73.md"
+    },
+    {
+      "date": "2026-12-14",
+      "event": "Coleta Radar: seis URLs novas",
+      "description": "Embeds públicos confirmaram75–80; cinco datas13/12 e uma14/12 em Brasília. Sem mídia, reserva ou analistas.80itens:73concluídos e7pendentes.",
+      "source": "docs/processing-queue/coletas/2026-12-14.md"
     }
   ]
 }

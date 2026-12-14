@@ -2,15 +2,15 @@
   "version": 1,
   "channel": "radaropensource",
   "profile_url": "https://www.instagram.com/radaropensource/",
-  "observed_on": "2026-12-13",
+  "observed_on": "2026-12-14",
   "complete_history": false,
   "latest_public_sample": [
-    "Dg4gsHEsrg3",
-    "Dg3ivftskAX",
-    "Dg3OJnVtLxp",
-    "Dg26bhyPNVd",
-    "Dg2lCEsz0HT",
-    "Dg2QXchMwTj"
+    "Dg7FUH9BxZL",
+    "Dg6Hne0Ijbk",
+    "Dg5y7OShuYZ",
+    "Dg5eUZAhvIi",
+    "Dg5Jti7AGht",
+    "Dg41-AcTcbC"
   ],
   "entries": [
     {
@@ -180,6 +180,48 @@
       "published_at": "2026-12-13T09:02:48+00:00",
       "first_seen_on": "2026-12-13",
       "metadata_source": "docs/processing-queue/coletas/2026-12-13.md"
+    },
+    {
+      "shortcode": "Dg41-AcTcbC",
+      "topic": "Ditado local com Whisper anunciado",
+      "published_at": "2026-12-13T12:08:44+00:00",
+      "first_seen_on": "2026-12-14",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-14.md"
+    },
+    {
+      "shortcode": "Dg5Jti7AGht",
+      "topic": "Treg: acesso a ferramentas por API anunciado",
+      "published_at": "2026-12-13T15:01:23+00:00",
+      "first_seen_on": "2026-12-14",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-14.md"
+    },
+    {
+      "shortcode": "Dg5eUZAhvIi",
+      "topic": "Tuff: projetos, documentos, conversas e MCP anunciados",
+      "published_at": "2026-12-13T18:01:20+00:00",
+      "first_seen_on": "2026-12-14",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-14.md"
+    },
+    {
+      "shortcode": "Dg5y7OShuYZ",
+      "topic": "Editor com aparência VS Code reescrito em Rust anunciado",
+      "published_at": "2026-12-13T21:01:26+00:00",
+      "first_seen_on": "2026-12-14",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-14.md"
+    },
+    {
+      "shortcode": "Dg6Hne0Ijbk",
+      "topic": "PixelPerch: dock e widgets para Windows anunciados",
+      "published_at": "2026-12-14T00:02:25+00:00",
+      "first_seen_on": "2026-12-14",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-14.md"
+    },
+    {
+      "shortcode": "Dg7FUH9BxZL",
+      "topic": "Registro de domínios em PHP/MySQL anunciado",
+      "published_at": "2026-12-14T09:01:18+00:00",
+      "first_seen_on": "2026-12-14",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-14.md"
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica."

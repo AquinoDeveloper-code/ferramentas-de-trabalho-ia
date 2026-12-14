@@ -1,10 +1,10 @@
-# Estado atual — 13/12/2026
+# Estado atual — 14/12/2026
 
 [Entrada Orca](../../ORCA.md) · [JSON](orca.json) · [Decisões](../adr/README.md)
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **74 itens:73 concluídos e1pendente (74); zero ativos, bloqueados ou retentativas** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **80 itens: 73 concluídos e 7 pendentes (74–80); zero ativos, bloqueados ou retentativas** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 
@@ -99,3 +99,7 @@ Novo Reel registrado como73: https://www.instagram.com/reel/DcpRPPhPl0v/ . Pende
 ## Rodada69–73 e Threads
 
 [Cinco análises concluídas](../processing-queue/CONCLUSAO_69_73.md), com carrosséis completos2/2 e7/7e três Reels. A lease73expirada foi recuperada pelaCLI e uma nova análise real concluída.74itens:73concluídos e novo74Threads pendente, zero ativos/bloqueados/retentativas. [Normalização Threads](../adr/0011-threads-compartilhamento-fila.md) registra compartilhamento sem resolver destino. Verification Store:73análises documentais e1coleta de teste independente não revisada. [Nota Obsidian completa](../../auditoria/estudos/itens-69-73.md), sem recibo local. Contagens anteriores são históricas.
+
+## Coleta Radar de 14/12
+
+[Seis URLs confirmadas](../processing-queue/coletas/2026-12-14.md), registradas como75–80 sem análise ou reserva. O catálogo Radar reúne30URLs conhecidas:18vídeos analisados,6referências históricas com metadados e6novos pendentes. A amostra pública de seis não cobre todo o perfil. Threads74segue pendente.

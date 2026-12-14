@@ -1,7 +1,7 @@
 {
   "$schema": "./orca.schema.json",
   "schema_version": 1,
-  "consolidated_on": "2026-12-13",
+  "consolidated_on": "2026-12-14",
   "purpose": "Contexto público de continuidade para Orca; não comprova ingestão ou integração.",
   "language": "pt-BR",
   "repository": "https://github.com/AquinoDeveloper-code/ferramentas-de-trabalho-ia",
@@ -15,15 +15,15 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-13T22:14:44.670724+00:00",
+    "snapshot_generated_at": "2026-12-14T09:12:47.557058+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 74,
+    "total": 80,
     "counts": {
       "done": 73,
-      "pending": 1
+      "pending": 7
     },
     "single_active_limit": 1,
     "jobs": [
@@ -700,6 +700,60 @@
         "status": "pending",
         "last_error": null,
         "result_ref": null
+      },
+      {
+        "id": 75,
+        "url": "https://www.instagram.com/reel/Dg41-AcTcbC/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 76,
+        "url": "https://www.instagram.com/reel/Dg5Jti7AGht/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 77,
+        "url": "https://www.instagram.com/reel/Dg5eUZAhvIi/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 78,
+        "url": "https://www.instagram.com/reel/Dg5y7OShuYZ/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 79,
+        "url": "https://www.instagram.com/reel/Dg6Hne0Ijbk/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 80,
+        "url": "https://www.instagram.com/reel/Dg7FUH9BxZL/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
       }
     ]
   },
@@ -715,7 +769,7 @@
       "state": "configured_daily_collection",
       "local_time": "06:00",
       "timezone": "America/Sao_Paulo",
-      "last_documented_collection": "docs/processing-queue/coletas/2026-12-13.md",
+      "last_documented_collection": "docs/processing-queue/coletas/2026-12-14.md",
       "may_analyze_or_reserve": false
     },
     {
