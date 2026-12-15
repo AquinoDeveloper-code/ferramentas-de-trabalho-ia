@@ -145,6 +145,12 @@
       "event": "PonteHTTPS implementada e validada localmente",
       "description": "Dois agentesCodex implementaram Worker/Supabase e coletorMac.32testes, integraçãoTLS ePostgres temporário passaram; deploy eMac não ativados.",
       "source": "docs/adr/0012-contexto-https-cloudflare-supabase.md"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "Integração local Ollama e continuidade CLI",
+      "description": "Usuário autorizou integrar fila, revisão e destinos no Mac e acesso SSH; host ausente. Implementação e handoff sanitizado, sem alegar instalação.",
+      "source": "docs/adr/0013-fila-local-ollama.md"
     }
   ]
 }

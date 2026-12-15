@@ -54,3 +54,11 @@ Eventos confirmam lease73vencida, recuperaçãoCLI e novo start/complete com mí
 Auditor separado revisou Worker, SQL, coletorMac, cliente, protocolo e documentação. Encontrou e acompanhou correções para falso reciboHTTP200, bloqueio por payload permanente, outbox enviada a novo destino após reconfiguração e perda de requestID no cliente. Reauditoria sem impeditivos remanescentes.
 
 Verificação independente:7testesWorker,20Mac e5operador; testeHTTPS com certificado verificado e código real, usando storagefake explicitamente limitado; PostgreSQL16real descartável com migração/grants/RPCservice_role, cinco claims concorrentes com único vencedor e CAS/replay. Contêiner e processos de teste removidos. ConfiguraçãoCodexopt-in e allowlist não equivalente a sandbox de leitura estão documentadas. Nenhum deployCloudflare/Supabase, Mac conectado, modelo autenticado ou entrega aoHub foi confirmado.
+
+## Fila local Ollama — 15/12/2026
+
+Auditor separado revisou coordenador, trabalhador, instalador e protocolos de revisão/entrega. Confirmou correções para reutilização após novo vínculo, publicação repetida, commits locais alheios, retomada de resultado completo após queda, lock/heartbeat do trabalhador e recibos individuais no diretório Obsidian.
+
+Teste independente com Git real e remoto bare temporário passou publicação e SHA remoto, repetição, falha de push preservando commit/artefatos, retomada do mesmo commit e recusa de commit alheio. Exportação não adicionou SQLite, MP4 ou WAV. Somente o transporte Git foi remapeado para o bare; staging, commit e diário foram reais. Suite local inclui trabalhador subprocesso, FFmpeg sintético, modelos simulados e interrupção de grupo de processo; launchers passaram checagem de sintaxe.
+
+Não houve conexão SSH ou instalação no Mac, inferência real Ollama, coleta pública no Mac, cópia no cofre real nem envio ao Hub. As validações simuladas não são recibos desses destinos. Nenhum pendente real foi marcado concluído pelos testes.

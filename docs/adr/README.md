@@ -20,3 +20,5 @@ Registros retrospectivos da colaboração; datas indicam a consolidação, não 
 - [ADR-0011 — Links de compartilhamento do Threads na fila](0011-threads-compartilhamento-fila.md)
 
 - [ADR-0012 — Contextos e verificações por HTTPS](0012-contexto-https-cloudflare-supabase.md)
+
+- [ADR-0013 — Fila local com Ollama](0013-fila-local-ollama.md)

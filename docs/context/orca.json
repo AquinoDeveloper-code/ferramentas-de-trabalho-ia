@@ -1561,6 +1561,20 @@
         "tools/context-data-bridge/PROTOCOL.md",
         "docs/adr/0010-chat-terminal-mac.md"
       ]
+    },
+    {
+      "id": "ADR-0013",
+      "title": "Fila local de vídeos Ollama no Mac",
+      "status": "accepted",
+      "record_type": "implementation",
+      "recorded_on": "2026-12-15",
+      "path": "docs/adr/0013-fila-local-ollama.md",
+      "decision": "Coordenador serial e analista subprocesso, revisão por evidência, snapshot Mac separado e recibos por destino; sem agenda automática.",
+      "consequences": "Instalação e inferência reais no Mac ainda exigem validação; host SSH não fornecido.",
+      "sources": [
+        "tools/ollama-video-lab/README.md",
+        "docs/context/CONTINUAR_NO_MAC.md"
+      ]
     }
   ],
   "timeline": "docs/context/linha-do-tempo.json",

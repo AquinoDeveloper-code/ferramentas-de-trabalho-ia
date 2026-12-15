@@ -187,3 +187,5 @@ A consulta automática da fila está **pausada**. [Estado e últimos pedidos](do
 [Rodada69–73 concluída](docs/processing-queue/CONCLUSAO_69_73.md) · [Nota completa para Obsidian](auditoria/estudos/itens-69-73.md). Novo compartilhamentoThreads74pendente.
 
 [Context Data Bridge](tools/context-data-bridge/README.md): canalHTTPS para contextos/verificações do Mac com Cloudflare/Supabase. Código e testes concluídos; produção e instalaçãoMac pendentes.
+
+[Ollama Video Lab no Mac](tools/ollama-video-lab/README.md): instalador, fila serial, analista local separado, revisão e entregas verificadas. [Continuar este trabalho no Codex CLI do Mac](docs/context/CONTINUAR_NO_MAC.md). Instalação e inferência reais no Mac ainda não confirmadas.

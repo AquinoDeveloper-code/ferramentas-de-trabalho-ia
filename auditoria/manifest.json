@@ -301,6 +301,14 @@
     {
       "file": "registros/20261215T090617Z-a956c7fa.md",
       "sha256": "62b291a71fc1b973fb2af2e09c00c3e3da824c60f43cab0abfc1d5420e54c291"
+    },
+    {
+      "file": "registros/20261215T143654Z-3b6d822d.md",
+      "sha256": "4597c524b12a369406e96fb9983c68475002937c8564439dde1ae328ca8d96f3"
+    },
+    {
+      "file": "registros/20261215T143859Z-778eac6e.md",
+      "sha256": "90cd23f06cd075e1d96aa123622abac4b2b3d5cc92144e4948efc652222a58ff"
     }
   ]
 }

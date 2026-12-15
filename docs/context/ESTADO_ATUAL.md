@@ -125,3 +125,7 @@ Usuário informou que o Orca está ligado no CLI e pediu transferência de conve
 ## Extração local com Ollama no Mac
 
 Usuário confirmou destino Mac. [Ollama Video Lab](../../tools/ollama-video-lab/README.md) implementa extração de frames, Whisper local, visão e síntese Ollama com evidências privadas e revisão pendente. Sem acesso confirmado ao Mac, RAM ou inferência real: código testado em Linux com vídeo sintético e modelos simulados. Não instala agenda nem consome a fila.
+
+## Continuidade local — 15/12/2026
+
+[Handoff para o Mac/Codex CLI](CONTINUAR_NO_MAC.md): usuário autorizou integrar e instalar a fila local Ollama. Coordenador com importação de IDs, analista subprocesso, recuperação, revisão e recibos GitHub/Obsidian implementado; execução real no Mac não confirmada. SSH autorizado, mas sem endereço de conexão disponível. [ADR-0013](../adr/0013-fila-local-ollama.md). Nenhuma agenda reativada e nenhum pendente promovido por teste sintético.

@@ -37,4 +37,16 @@ class Tests(unittest.TestCase):
             self.assertEqual(state['audio_status'],'no_audio_stream')
             self.assertEqual(len(state['frames']),1)
             self.assertTrue((folder/'frame-0000.jpg').exists())
+    def test_large_evidence_keeps_all_parts_in_bounded_batches(self):
+        descriptions=[{'id':f'E{i:04d}','seconds':i,'description':'ação '*1500} for i in range(5)]
+        sizes=[]
+        def fake(model,prompt,images=None):
+            sizes.append(len(prompt.encode()));return 'Detalhe do bloco com IDs e tempos.'
+        with tempfile.TemporaryDirectory() as d,patch.object(v,'chat',side_effect=fake):
+            report=v.synthesize({'frames':descriptions,'audio_status':'no_audio_stream'},[],'mock',Path(d))
+            info=json.loads((Path(d)/'synthesis-batches.json').read_text())
+            self.assertGreater(info['batches'],1)
+            self.assertEqual(info['records'],20)
+            self.assertTrue(all(x<17500 for x in sizes))
+            self.assertEqual(report.count('## Bloco'),info['batches'])
 if __name__=='__main__':unittest.main()
