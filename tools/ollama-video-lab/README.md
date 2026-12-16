@@ -78,3 +78,5 @@ Leia os caminhos de relatório exibidos no resultado. Confira origem, cobertura 
 ### Validação desta entrega
 
 Testes cobrem importação transacional com IDs, concluídos e conflitos; ausência de modelos sem reserva; reserva alheia; trabalhador subprocesso com vídeo sintético real e inferência simulada; avanço ao próximo; recuperação de manifesto/relatório; revisão e cópia verificada; adulteração e invalidação por novo vínculo. Ainda não demonstram qualidade de inferência Ollama real, acesso ao Instagram no Mac, instalação SSH ou sincronização do cofre real. Leia o [handoff do desktop](../../docs/context/CONTINUAR_NO_MAC.md).
+
+O launcher calcula a rodada pelos itens pending/retry_wait presentes no início, com teto de100, em vez de manter limite fixo de19. Não instala polling; bloqueados continuam exigindo correção/revisão.

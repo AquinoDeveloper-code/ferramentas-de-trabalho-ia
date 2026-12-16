@@ -4,7 +4,7 @@
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **92 itens: 73 concluídos e 19 pendentes (74–92); zero ativos, bloqueados ou retentativas** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **93 itens: 73 concluídos e 20 pendentes (74–93); zero ativos, bloqueados ou retentativas** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 
@@ -129,3 +129,7 @@ Usuário confirmou destino Mac. [Ollama Video Lab](../../tools/ollama-video-lab/
 ## Continuidade local — 15/12/2026
 
 [Handoff para o Mac/Codex CLI](CONTINUAR_NO_MAC.md): usuário autorizou integrar e instalar a fila local Ollama. Coordenador com importação de IDs, analista subprocesso, recuperação, revisão e recibos GitHub/Obsidian implementado; execução real no Mac não confirmada. SSH autorizado, mas sem endereço de conexão disponível. [ADR-0013](../adr/0013-fila-local-ollama.md). Nenhuma agenda reativada e nenhum pendente promovido por teste sintético.
+
+## Novo pedido preservado — item93
+
+https://www.instagram.com/p/DfsnifUjD_8/ registrado sem tracking, pendente. O pedido “Continue” mantém a preparação local; SSH segue autorizado, mas sem host disponível. Launcher agora calcula o tamanho da rodada pela fila atual, com teto de100; posts/carrosséis ainda requerem coletor próprio, sem conclusão simulada.
