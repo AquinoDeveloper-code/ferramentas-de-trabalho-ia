@@ -105,13 +105,21 @@ class LocalQueue:
         if process.returncode not in (0,101) or len(candidates)!=1:raise ValueError('source_unavailable')
         return candidates[0]
     def wait(self,process,job,timeout):
-        deadline=time.monotonic()+timeout
+        import video_lab
+        deadline = time.monotonic() + timeout
+        renew_at = time.monotonic() + 30
         try:
             while True:
-                try:return process.wait(timeout=min(30,max(.1,deadline-time.monotonic())))
+                try:
+                    return process.wait(timeout=min(5, max(.1, deadline - time.monotonic())))
                 except subprocess.TimeoutExpired:
-                    self.q.heartbeat(job['id'],job['token'])
-                    if time.monotonic()>=deadline:raise TimeoutError('Limite do processo local')
+                    video_lab.check_resources(self.state)
+                    now = time.monotonic()
+                    if now >= deadline:
+                        raise TimeoutError('Limite do processo local')
+                    if now >= renew_at:
+                        self.q.heartbeat(job['id'], job['token'])
+                        renew_at = now + 30
         finally:
             if process.poll() is None:
                 try:os.killpg(process.pid,signal.SIGTERM)
@@ -151,9 +159,12 @@ class LocalQueue:
         if state.get('audio_status')=='asr_empty_inconclusive':raise ValueError('Áudio inconclusivo; corrigir transcrição antes da aprovação')
         return row,evidence
     def run(self,args):
+        import video_lab
         self.preflight(args.vision,args.text)
         results=[]
         for _ in range(args.max_items):
+            video_lab.check_resources(self.state)
+            video_lab.check_runner(args.vision)
             job=self.q.claim('ollama-local-coordinator')
             if not job['claimed']:return {'results':results,'stop':job['reason']}
             id=job['id'];folder=self.state/'runs'/f'{id}-{uuid.uuid4().hex[:12]}'
@@ -187,6 +198,8 @@ class LocalQueue:
                     process=subprocess.Popen([sys.executable,str(Path(__file__).with_name('queue_worker.py')),str(folder/'request.json')],stdout=log,stderr=subprocess.STDOUT,pass_fds=(self.lock_fd,) if hasattr(self,'lock_fd') else (),start_new_session=True)
                     self.wait(process,job,timeout=args.item_timeout)
                 result=json.loads((folder/'result.json').read_text())
+                if result.get('resource_limit'):
+                    raise video_lab.ResourceLimit(result['error'])
                 if process.returncode or result['status']!='awaiting_review':raise ValueError('analysis_failed')
                 evidence=Path(result['directory']).resolve()
                 if folder not in evidence.parents:raise ValueError('analysis_failed')
@@ -198,10 +211,14 @@ class LocalQueue:
                 results.append({'id':id,'status':'awaiting_review','report':str(evidence/'report.md')})
             except (Exception,KeyboardInterrupt) as error:
                 reason=str(error) if str(error) in {'needs_user_input','source_unavailable'} else 'analysis_failed'
+                if isinstance(error, video_lab.ResourceLimit):
+                    reason = 'resource_limit'
                 partial.write_text(f'# Item {id}: parcial\n\nOrigem: {job["url"]}\nMotivo: {reason}. Detalhes privados em logs.\n')
-                settled=self.q.fail(id,job['token'],reason,transient=reason=='analysis_failed',result=str(partial))
+                settled=self.q.fail(id,job['token'],reason,transient=reason in ('analysis_failed', 'resource_limit'),result=str(partial))
                 results.append({'id':id,'status':settled['status'],'reason':reason})
                 print(json.dumps({'event':settled['status'],'id':id,'reason':reason}),file=sys.stderr,flush=True)
+                if isinstance(error, video_lab.ResourceLimit):
+                    raise
                 if isinstance(error,KeyboardInterrupt):break
         return {'results':results,'stop':'round_limit'}
     def review(self,id,report,note):
@@ -298,6 +315,7 @@ class LocalQueue:
         return {'github_verified':True,'sha':head,'reports':len(rows)}
 
 def main():
+    from video_lab import LIGHT_MODEL
     os.umask(0o077)
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--state',default=str(DEFAULT))
     sub=parser.add_subparsers(dest='command',required=True)
@@ -305,7 +323,7 @@ def main():
     sub.add_parser('status')
     a=sub.add_parser('bind');a.add_argument('id',type=int);a.add_argument('video')
     a=sub.add_parser('run');a.add_argument('--max-items',type=int,default=19);a.add_argument('--download',action='store_true')
-    a.add_argument('--vision',default='qwen3-vl:8b');a.add_argument('--text',default='qwen3:8b');a.add_argument('--whisper',default='large-v3')
+    a.add_argument('--vision',default=LIGHT_MODEL);a.add_argument('--text',default=LIGHT_MODEL);a.add_argument('--whisper',default='small')
     a.add_argument('--item-timeout',type=int,default=7200);a.add_argument('--allow-model-download',action='store_true')
     a=sub.add_parser('review');a.add_argument('id',type=int);a.add_argument('--report',required=True);a.add_argument('--note',required=True)
     a=sub.add_parser('deliver');a.add_argument('--vault',default=str(Path.home()/'Documents/Lucas/Consultoria/auditoria'))

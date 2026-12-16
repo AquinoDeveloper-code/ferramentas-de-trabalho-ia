@@ -12,31 +12,40 @@ ollama serve
 # Em outro Terminal:
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-ollama pull qwen3-vl:8b
-ollama pull qwen3:8b
+ollama pull gemma3:4b
 .venv/bin/python video_lab.py doctor
-.venv/bin/python video_lab.py analyze /caminho/video.mp4 --allow-model-download
+.venv/bin/python video_lab.py analyze /caminho/video.mp4 --vision gemma3:4b --text gemma3:4b --whisper small --allow-model-download
 ```
 
 `--allow-model-download` permite baixar o Whisper na primeira execução. Sem a opção, exige cache local. O processamento subsequente é local; o arquivo de mídia não é enviado a provedores. Ollama é acessado exclusivamente em `127.0.0.1:11434`, sem proxies/redirecionamentos. Instalação de dependências/modelos usa rede.
 
 Para abrir por duplo clique, configure `ORCA_VIDEO_PYTHON` no ambiente do Terminal ou execute `ORCA_VIDEO_PYTHON="$PWD/.venv/bin/python" ./Iniciar.command`. O launcher abre o seletor nativo de arquivos e permite download do Whisper. Usa a `.venv` local por padrão.
 
+## Extração leve sem Ollama
+
+Para preparar uma revisão em um Mac ocupado, use `.venv/bin/python video_lab.py analyze /caminho/video.mp4 --evidence-only --whisper small`. Na primeira execução com Whisper sem cache, inclua `--allow-model-download`. O comando produz `evidence.md`, folhas de contato, texto da tela quando disponível, transcrição, tempos e hashes. O estado `evidence_only` identifica uma extração para revisão. A fila exige um relatório completo antes de permitir aprovação.
+
 ## Modelos e cobertura
 
-Qwen3-VL 8B é a opção inicial de visão; Qwen3 8B faz síntese. Referências: [Qwen3-VL](https://ollama.com/library/qwen3-vl), [Qwen3](https://ollama.com/library/qwen3), [Gemma3](https://ollama.com/library/gemma3). Não há ranking universal nem benchmark neste Mac. `--vision gemma3:4b` é uma alternativa menor; modelos maiores exigem memória livre e teste local. `doctor` informa RAM no macOS e modelos instalados. Sem RAM/GPU confirmadas, não garantimos que os padrões caibam. Whisper large-v3 roda em CPU int8, podendo ser lento; `--whisper small` reduz custo com possível perda de precisão.
+Por padrão, o instalador do Mac, o seletor e os comandos de análise e fila usam Gemma 3 4B em visão e texto e Whisper Small no áudio. A CLI aceita outros modelos explicitamente. Em instalações existentes, a fila lê as chaves `vision`, `text` e `whisper` de `~/Library/Application Support/Orca/video-queue/models.json`. Para usar o perfil leve, selecione `gemma3:4b` nas duas primeiras e `small` na última.
 
-Padrão: um frame a cada aproximadamente 3 segundos, até 60 frames distribuídos pelo vídeo. Até 60 minutos; `--interval` e `--max-frames` ajustáveis. Em um vídeo de uma hora, 60 frames representam apenas uma imagem por minuto. A síntese divide evidências em blocos limitados, solicitando contexto de 32768 tokens por chamada e preservando os capítulos. É amostragem: cortes, texto rápido e movimento podem passar despercebidos. ASR vazio é inconclusivo. Não verifica alegações na internet nem identifica autor com garantia. O relatório permanece `awaiting_review`, nunca conclui a fila automaticamente.
+Com Gemma 3 4B nas duas etapas, clipes de até 60 segundos com até 20 quadros previstos e transcrição curta usam uma chamada conjunta. O programa organiza os quadros em folhas de até seis amostras e inclui os tempos e a fala. Em clipes curtos, aumenta a amostragem até 12 quadros quando a duração e `--max-frames` permitem. O contexto é de 8.192 tokens e o limite de resposta é de 1.400 tokens. Se a resposta exceder o orçamento, o processamento segue quadro a quadro. Os limites do perfil conjunto para a fala são 80 segmentos e 3.000 bytes de texto.
+
+No Mac com Swift disponível, o Vision lê o texto das imagens localmente. `state.json` preserva o texto detectado por quadro e registra o estado do OCR. A síntese usa até quatro linhas distintas e 130 caracteres de OCR por quadro, com redução de repetições. Verifique grafias, nomes e legendas contra a imagem original. O áudio mono PCM de 16 kHz do FFmpeg vai diretamente para o Whisper como amostras numéricas.
+
+Antes de reservar cada item, o programa verifica a pressão de memória do macOS e exige pelo menos 20 GiB livres no volume de trabalho. Repete a verificação antes da transcrição, do OCR e das chamadas de inferência. Durante downloads e análise da fila, o coordenador confere espaço e pressão de memória a cada cinco segundos e encerra o processo do item se atingir o limite. Se houver outro modelo carregado no Ollama, a fila encerra a rodada para retomada manual após a liberação. Se o limite for atingido durante um item, o coordenador registra a tentativa e interrompe a rodada. A verificação mede os recursos nesses instantes. O consumo pode variar durante uma chamada. O modelo recebe `keep_alive=0` para descarregar ao concluir.
+
+Nos demais casos, a análise usa uma chamada por quadro. O padrão amostra a cada três segundos, até 60 quadros e 60 minutos de duração. Ajuste `--interval` e `--max-frames` para outra cobertura. A síntese divide evidências em blocos limitados, com contexto de 8.192 tokens no Gemma 3 4B e 32.768 nos demais modelos e preservando os capítulos. É amostragem: cortes, texto rápido e movimento podem passar despercebidos. ASR vazio é inconclusivo. Não verifica alegações na internet nem identifica autor com garantia. O relatório permanece `awaiting_review`, nunca conclui a fila automaticamente.
 
 ## Evidências e auditoria
 
 Saída privada em `~/Library/Application Support/Orca/video-lab/<execução>/`: metadata, frames, áudio, transcrição com tempos, respostas visuais, relatório, estado e hashes. Falhas preservam `partial_error` e parciais; exit code 1. A CLI de arquivo isolado não publica; o coordenador local descrito abaixo integra fila, revisão e entregas explícitas. Não há polling automático. Revise e sanitize antes de publicar relatório próprio. Mídia/transcrição ficam privadas. Não selecione saída dentro do repo.
 
-Teste: `python3 -m unittest discover -s tools/ollama-video-lab -p 'test_*.py'` a partir da raiz. Inclui extração real de vídeo sintético e inferência simulada; não valida qualidade de modelo real. Instalação/execução no Mac dependem de acesso local e ainda não foram confirmadas.
+Teste: `python3 -m unittest discover -s tools/ollama-video-lab -p 'test_*.py'` a partir da raiz. Inclui extração real de vídeo sintético e inferência simulada; não valida qualidade de modelo real.
 
 ## Fila local integrada
 
-No clone existente do Mac, atualize com `git pull --ff-only`, abra `Instalar-Mac.command` e depois `Rodar-Pendentes.command`. O instalador prepara a `.venv`, FFmpeg/Ollama e baixa modelos; requer Homebrew previamente instalado. Pode consumir vários GB. Não instala LaunchAgent nem reativa a automação pausada. A escolha inicial usa RAM: abaixo de 16 GiB, Gemma3 4B/Qwen3 4B; a partir disso, Qwen3-VL 8B/Qwen3 8B. É uma heurística, não garantia de desempenho ou capacidade. Os modelos são descarregados após cada chamada para reduzir concorrência na memória. Whisper `small` é o padrão do launcher para viabilidade em CPU; aumente após medir no Mac.
+No clone existente do Mac, atualize com `git pull --ff-only`, abra `Instalar-Mac.command` e depois `Rodar-Pendentes.command`. O instalador prepara a `.venv`, FFmpeg/Ollama e baixa modelos; requer Homebrew previamente instalado. Pode consumir vários GB. Não instala LaunchAgent nem reativa a automação pausada. O perfil leve descrito acima é o padrão do instalador. O comando `Rodar-Pendentes.command` respeita o arquivo privado de configuração da fila.
 
 A importação preserva IDs e concluídos e não renumera pedidos. A base local fica em `~/Library/Application Support/Orca/video-queue/queue.sqlite3`. A base Cloud continua separada: não existe sincronização SQLite bidirecional. Conflitos de ID, mudança de foco e conclusões remotas divergentes interrompem a importação para reconciliação. Não execute outro processador sobre essa base fora deste coordenador.
 
@@ -77,6 +86,6 @@ Leia os caminhos de relatório exibidos no resultado. Confira origem, cobertura 
 
 ### Validação desta entrega
 
-Testes cobrem importação transacional com IDs, concluídos e conflitos; ausência de modelos sem reserva; reserva alheia; trabalhador subprocesso com vídeo sintético real e inferência simulada; avanço ao próximo; recuperação de manifesto/relatório; revisão e cópia verificada; adulteração e invalidação por novo vínculo. Ainda não demonstram qualidade de inferência Ollama real, acesso ao Instagram no Mac, instalação SSH ou sincronização do cofre real. Leia o [handoff do desktop](../../docs/context/CONTINUAR_NO_MAC.md).
+Testes cobrem importação transacional com IDs, concluídos e conflitos; ausência de modelos sem reserva; reserva alheia; trabalhador subprocesso com vídeo sintético real e inferência simulada; avanço ao próximo; recuperação de manifesto/relatório; revisão e cópia verificada; adulteração e invalidação por novo vínculo. Para medir a qualidade em um Mac, confira as evidências temporais do relatório contra as mídias de origem. Leia o [handoff do desktop](../../docs/context/CONTINUAR_NO_MAC.md).
 
 O launcher calcula a rodada pelos itens pending/retry_wait presentes no início, com teto de100, em vez de manter limite fixo de19. Não instala polling; bloqueados continuam exigindo correção/revisão.
