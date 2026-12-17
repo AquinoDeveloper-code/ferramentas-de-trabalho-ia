@@ -10,8 +10,9 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 |---|---|---|
 | 74 | Concluído após revisão | [074-threads-paginas-produto-interativas](resultados/074-threads-paginas-produto-interativas.md) |
 | 75 | Concluído após revisão | [075-handy-ditado-local](resultados/075-handy-ditado-local.md) |
+| 76 | Concluído após revisão | [076-treg-catalogo-apis-agentes](resultados/076-treg-catalogo-apis-agentes.md) |
 
-Snapshot da rodada: 109 itens: 75 concluídos e 33 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 109 itens: 76 concluídos e 32 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 

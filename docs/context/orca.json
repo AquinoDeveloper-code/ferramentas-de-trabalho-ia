@@ -15,7 +15,7 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-17T17:38:13.215438+00:00",
+    "snapshot_generated_at": "2026-12-17T17:41:16.974038+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
@@ -23,8 +23,8 @@
     "total": 109,
     "counts": {
       "analyzing": 1,
-      "done": 75,
-      "pending": 33
+      "done": 76,
+      "pending": 32
     },
     "single_active_limit": 1,
     "jobs": [
@@ -716,16 +716,16 @@
         "url": "https://www.instagram.com/reel/Dg5Jti7AGht/",
         "kind": "reel",
         "requested_images": [],
-        "status": "analyzing",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/076-treg-catalogo-apis-agentes.md"
       },
       {
         "id": 77,
         "url": "https://www.instagram.com/reel/Dg5eUZAhvIi/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },
