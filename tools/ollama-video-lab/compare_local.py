@@ -78,14 +78,10 @@ def guard(output, start_swap, model=None):
     return sum(m['size'] for m in active)
 
 
-def compare(folder, output, model, start_swap, individual=False):
-    guard(output, start_swap)
-    if model not in {m['name'] for m in lab.api('/api/tags')['models']}:
-        raise ValueError('Modelo indisponível localmente. Nenhum download foi iniciado.')
-    message = inputs(folder, individual)
+def infer(message, model, output, start_swap, context=6144, limit=720):
     guard(output, start_swap)
     body = {'model': model, 'keep_alive': 0, 'stream': False, 'messages': [message],
-            'options': {'num_ctx': 6144, 'num_predict': 720, 'num_thread': 3, 'seed': 42, 'temperature': 0.3, 'repeat_penalty': 1.12}}
+            'options': {'num_ctx': context, 'num_predict': limit, 'num_thread': 3, 'seed': 42, 'temperature': 0.3, 'repeat_penalty': 1.12}}
     if model.startswith('qwen3.5:'):
         body['think'] = False
     started = time.monotonic()
@@ -115,10 +111,20 @@ def compare(folder, output, model, start_swap, individual=False):
     result = json.loads(response)
     text = result['message']['content'].strip()
     metrics = {k: result.get(k) for k in ('model','prompt_eval_count','eval_count','done_reason')}
-    metrics.update(view='frames' if individual else 'sheets', seconds=round(time.monotonic()-started, 2), loaded_bytes_sampled=peak,
-                   manifest_sha256=lab.file_digest(folder/'manifest.json'), status='draft')
-    if not text or result.get('done_reason') != 'stop' or result.get('prompt_eval_count',6144) > 5424:
+    metrics.update(seconds=round(time.monotonic()-started, 2), loaded_bytes_sampled=peak, status='draft')
+    if not text or result.get('done_reason') != 'stop' or result.get('prompt_eval_count', context) > context-limit:
         metrics['status'] = 'incomplete'
+    return text, metrics
+
+
+def compare(folder, output, model, start_swap, individual=False):
+    guard(output, start_swap)
+    if model not in {m['name'] for m in lab.api('/api/tags')['models']}:
+        raise ValueError('Modelo indisponível localmente. Nenhum download foi iniciado.')
+    message = inputs(folder, individual)
+    text, metrics = infer(message, model, output, start_swap)
+    metrics.update(view='frames' if individual else 'sheets',
+                   manifest_sha256=lab.file_digest(folder/'manifest.json'))
     dest = output / uuid.uuid4().hex[:10]
     dest.mkdir(mode=0o700)
     lab.save(dest/'metrics.json', metrics)
@@ -131,7 +137,9 @@ def compare(folder, output, model, start_swap, individual=False):
 def main():
     os.umask(0o077)
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--frames', action='store_true', help='Até quatro quadros individuais')
+    views = p.add_mutually_exclusive_group()
+    views.add_argument('--timeline', action='store_true', help='Uma descrição por quadro com fala alinhada')
+    views.add_argument('--frames', action='store_true', help='Até quatro quadros individuais')
     p.add_argument('--model', choices=MODELS, required=True)
     p.add_argument('--output', type=Path, required=True)
     p.add_argument('packages', type=Path, nargs='+')
@@ -144,7 +152,14 @@ def main():
     output.mkdir(parents=True, exist_ok=True, mode=0o700)
     start_swap = swap_mb()
     for folder in folders:
-        compare(folder, output, args.model, start_swap, args.frames)
+        if args.timeline:
+            from frame_match import timeline
+            guard(output, start_swap)
+            if args.model not in {m['name'] for m in lab.api('/api/tags')['models']}:
+                raise ValueError('Modelo ausente')
+            timeline(folder, output, args.model, start_swap, infer)
+        else:
+            compare(folder, output, args.model, start_swap, args.frames)
 
 
 if __name__ == '__main__':

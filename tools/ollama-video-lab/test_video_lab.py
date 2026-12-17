@@ -55,6 +55,7 @@ class Tests(unittest.TestCase):
             folder=next(p for p in Path(d).iterdir() if p.is_dir())
             self.assertEqual(json.loads((folder/'state.json').read_text())['status'],'partial_error')
             self.assertTrue((folder/'manifest.json').exists())
+    @patch.object(v, 'check_resources', new=lambda path: None)
     def test_actual_ffmpeg_extraction(self):
         if not v.shutil.which('ffmpeg'):self.skipTest('ffmpeg absent')
         from argparse import Namespace
@@ -135,6 +136,7 @@ class Tests(unittest.TestCase):
             self.assertEqual(state['frames'][0]['description'], 'visual')
             self.assertEqual(state['status'], 'awaiting_review')
 
+    @patch.object(v, 'check_resources', new=lambda path: None)
     def test_joint_inference_uses_all_frames_and_audio(self):
         frames = [{'id': f'E{i}', 'seconds': i, 'file': f'{i}.jpg'} for i in range(12)]
         with tempfile.TemporaryDirectory() as temp, patch.object(v, 'read_screen', return_value='unavailable'), patch.object(v, 'contact_sheets', return_value=['a','b']), patch.object(v, 'chat', return_value='report') as chat:

@@ -49,6 +49,28 @@ No Mac, a comparação verifica pressão, disco e aumento de swap superior a 512
 
 A métrica `seconds` inclui a chamada local e o carregamento, sem a extração ou a preparação das imagens. `loaded_bytes_sampled` é o maior tamanho de modelo observado na API do Ollama durante a chamada. Não representa o consumo total ou o pico de RAM do Mac. Zero indica que o monitor não observou um tamanho positivo. Compare a qualidade com o [roteiro de revisão](REVISAO.md) antes de mudar qualquer configuração da fila.
 
+## Descrição por quadro e fala correspondente
+
+O modo experimental `--timeline` aceita um pacote local `evidence_only` com 1 a 20 quadros. Cada imagem amostrada recebe uma chamada separada ao mesmo modelo local. O modelo vê apenas a imagem e a instrução de descrevê-la. Depois, o programa acrescenta o OCR e associa todos os segmentos de transcrição em que o início é menor ou igual ao instante do quadro e o fim é posterior a ele.
+
+```sh
+.venv/bin/python compare_local.py --timeline --model qwen3-vl:2b-instruct --output "$HOME/Library/Application Support/Orca/video-lab/drafts" /caminho/pacote
+```
+
+A opção é alternativa a `--frames`. A chamada por quadro usa 3.072 tokens de contexto e até 210 de resposta. O tempo aumenta com o número de amostras. O processamento grava `timeline.json` a cada resposta e cria `timeline.md` ao terminar. Os trechos de fala entre amostras aparecem separados e um quadro em uma pausa permanece sem fala. O alinhamento usa intervalos do transcritor, não tempos de palavras. Uma coincidência de tempo não comprova que a fala descreva a imagem. Confira os quadros vizinhos em caso de cortes, ironia ou contradições. A saída é um rascunho privado para revisão, sem síntese adicional ou alteração da fila.
+
+### Conferência nativa no Mac
+
+Para verificar se faltam imagens em trechos de fala, use um pacote local de evidências, o vídeo original e uma pasta privada já existente. Requer as ferramentas de linha de comando do Xcode. O script confere o SHA-256 do vídeo, compila o leitor temporariamente e reutiliza a transcrição do pacote.
+
+```sh
+.venv/bin/python native_match.py /caminho/pacote /caminho/original.mp4 /caminho/privado --extra 8
+```
+
+O AVFoundation busca os quadros originais e até oito pontos extras por padrão, no meio dos intervalos sem amostra. Use `--extra 0` para manter os tempos originais ou até 20 para ampliar a busca. A saída em `native-*/` contém JPEGs, pontos solicitados e `aligned.json` com o tempo real de cada quadro, OCR rápido do Vision, IDs de fala e intervalos ainda sem imagem. O tempo decodificado pode diferir do solicitado. Um trecho muito curto pode continuar descoberto.
+
+O OCR bruto pode errar palavras. Confira as imagens antes de usar o texto. Nenhum modelo de linguagem é chamado nessa etapa. A pasta não entra na fila e contém material privado. Se o comando falhar, descarte a execução incompleta.
+
 ## Modelos e cobertura
 
 Por padrão, o instalador do Mac, o seletor e os comandos de análise e fila usam Gemma 3 4B em visão e texto e Whisper Small no áudio. A CLI aceita outros modelos explicitamente. Em instalações existentes, a fila lê as chaves `vision`, `text` e `whisper` de `~/Library/Application Support/Orca/video-queue/models.json`. Para usar o perfil leve, selecione `gemma3:4b` nas duas primeiras e `small` na última.

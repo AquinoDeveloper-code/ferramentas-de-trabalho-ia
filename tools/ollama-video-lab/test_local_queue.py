@@ -47,11 +47,13 @@ class Tests(unittest.TestCase):
         with patch.object(self.q,'preflight',side_effect=ValueError('no models')):
             with self.assertRaises(ValueError):self.q.run(argparse.Namespace(vision='v',text='t'))
         self.assertEqual(self.q.job(87)['attempts'],0)
+    @patch('video_lab.check_resources', new=lambda path: None)
     def test_valid_reservation_not_stolen(self):
         self.q.bootstrap(self.snapshot([self.job()]));self.q.q.claim('other')
         with patch.object(self.q,'preflight'), patch('video_lab.check_runner'):
             result=self.q.run(argparse.Namespace(vision='v',text='t',max_items=1))
         self.assertEqual(result['stop'],'active_job')
+    @patch('video_lab.check_resources', new=lambda path: None)
     def test_serial_worker_review_delivery_and_tamper(self):
         import video_lab
         if not video_lab.shutil.which('ffmpeg'):self.skipTest('ffmpeg absent')
@@ -62,7 +64,7 @@ class Tests(unittest.TestCase):
         real_popen=subprocess.Popen
         def isolated_fake_models(cmd,**kwargs):
             if 'queue_worker.py' in cmd[1]:
-                code="import sys;sys.path.insert(0,sys.argv[1]);import video_lab;video_lab.chat=lambda *a,**k:'Mock visual evidence E0000 at 0.5s';video_lab.doctor=lambda:{};import queue_worker;sys.argv=['worker',sys.argv[2]];raise SystemExit(queue_worker.main())"
+                code="import sys;sys.path.insert(0,sys.argv[1]);import video_lab;video_lab.chat=lambda *a,**k:'Mock visual evidence E0000 at 0.5s';video_lab.doctor=lambda:{};video_lab.check_resources=lambda path:None;import queue_worker;sys.argv=['worker',sys.argv[2]];raise SystemExit(queue_worker.main())"
                 return real_popen([sys.executable,'-c',code,str(HERE),cmd[2]],**kwargs)
             return real_popen(cmd,**kwargs)
         args=argparse.Namespace(vision='mock',text='mock',whisper='small',max_items=2,download=False,allow_model_download=False,item_timeout=30)
@@ -90,6 +92,7 @@ class Tests(unittest.TestCase):
         self.q.q.db.execute('INSERT INTO local_runs(job_id,url,images,folder) VALUES(?,?,?,?)',(87,self.job()['url'],'[]',str(self.base)))
         self.q.q.db.commit();self.q.bind(87,source)
         self.assertIsNone(self.q.q.db.execute('SELECT * FROM local_runs WHERE job_id=87').fetchone())
+    @patch('video_lab.check_resources', new=lambda path: None)
     def test_timeout_terminates_private_process_group(self):
         self.q.bootstrap(self.snapshot([self.job()]))
         job=self.q.q.claim('test');self.q.q.start(job['id'],job['token'])
