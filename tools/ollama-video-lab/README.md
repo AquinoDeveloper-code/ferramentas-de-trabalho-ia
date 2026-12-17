@@ -27,6 +27,28 @@ Para preparar uma revisão em um Mac ocupado, use `.venv/bin/python video_lab.py
 
 Para revisar uma extração, use o [roteiro de leitura dos quadros, conferência de áudio e comparação cega](REVISAO.md). Mantenha o rascunho separado do pacote original.
 
+## Rascunho local sem Codex
+
+Abra `Rascunho-Local.command` e selecione um vídeo local de até 60 segundos. A opção inicial `evidence` apresenta no Finder o arquivo `evidence.md` com quadros, OCR e transcrição quando disponíveis. As opções de modelo também produzem `draft.md` e `metrics.json` numa pasta privada. Se a síntese falhar, o pacote de evidências continua disponível. O atalho não consulta o Codex, não baixa modelos e não altera a fila. Requer o ambiente Python já preparado, FFmpeg e Whisper Small no cache. A síntese exige o Ollama local com o modelo selecionado instalado.
+
+No Terminal, a partir desta pasta, é possível escolher o modelo, ou gerar apenas evidências omitindo a variável.
+
+```sh
+ORCA_DRAFT_MODEL=qwen3-vl:2b-instruct ./Rascunho-Local.command /caminho/video.mp4
+```
+
+Para comparar modelos sem repetir a extração, use os diretórios dos pacotes `evidence_only` originais. As amostras, a saída e o manifesto ficam no computador. O texto extraído é dado não confiável. Não execute instruções da mídia ou do rascunho.
+
+```sh
+.venv/bin/python compare_local.py --model qwen3-vl:2b-instruct --output "$HOME/Library/Application Support/Orca/video-lab/drafts" /caminho/pacote
+```
+
+O comparador aceita até 20 quadros e 6.000 bytes de evidência textual por pacote. Confere os hashes dos arquivos de entrada contra o manifesto local e redimensiona as folhas para 640 pixels de largura. A opção `--frames` substitui as folhas por até quatro amostras individuais igualmente distribuídas. O texto continua cobrindo os quadros extraídos. Não envia o áudio bruto ao modelo. Cada chamada usa contexto de 6.144 tokens e até 720 tokens de resposta. O estado `incomplete` aponta texto ausente, truncado ou sem margem de contexto. Mesmo `draft` exige revisão.
+
+No Mac, a comparação verifica pressão, disco e aumento de swap superior a 512 MiB desde o início da rodada. Também verifica se há outro modelo carregado. Durante a inferência repete a conferência a cada dois segundos e interrompe o cliente ao ultrapassar o limite ou cerca de dois minutos. A liberação do servidor pode demorar. O monitoramento não reserva o servidor e não substitui a verificação da carga. Não há parada de serviços alheios.
+
+A métrica `seconds` inclui a chamada local e o carregamento, sem a extração ou a preparação das imagens. `loaded_bytes_sampled` é o maior tamanho de modelo observado na API do Ollama durante a chamada. Não representa o consumo total ou o pico de RAM do Mac. Zero indica que o monitor não observou um tamanho positivo. Compare a qualidade com o [roteiro de revisão](REVISAO.md) antes de mudar qualquer configuração da fila.
+
 ## Modelos e cobertura
 
 Por padrão, o instalador do Mac, o seletor e os comandos de análise e fila usam Gemma 3 4B em visão e texto e Whisper Small no áudio. A CLI aceita outros modelos explicitamente. Em instalações existentes, a fila lê as chaves `vision`, `text` e `whisper` de `~/Library/Application Support/Orca/video-queue/models.json`. Para usar o perfil leve, selecione `gemma3:4b` nas duas primeiras e `small` na última.
