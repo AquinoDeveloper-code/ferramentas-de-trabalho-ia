@@ -5,12 +5,12 @@
   "observed_on": "2026-12-15",
   "complete_history": false,
   "latest_public_sample": [
-    "DhAO6w-MOd7",
-    "Dg_RHv3zROm",
-    "Dg-9pYvhVuX",
-    "Dg-oFN_Bsbo",
-    "Dg-TZnLhAd1",
-    "Dg9-u9UK02L"
+    "DhB2pIjJSFk",
+    "DhBhUuCMUt_",
+    "DhBM4R1q1pu",
+    "DhA4PJ6IVyR",
+    "DhAj2-9A5ar",
+    "DhAO6w-MOd7"
   ],
   "entries": [
     {
@@ -516,10 +516,70 @@
       "queue_status": "pending",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhAj2-9A5ar",
+      "topic": "Ferramentas de auditoria LGPD no código anunciadas",
+      "published_at": "2026-12-16T09:07:00-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-complementar.md",
+      "url": "https://www.instagram.com/reel/DhAj2-9A5ar/",
+      "queue_id": 103,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhA4PJ6IVyR",
+      "topic": "Captura, gravação e histórico de clipboard local anunciados",
+      "published_at": "2026-12-16T12:03:47-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-complementar.md",
+      "url": "https://www.instagram.com/reel/DhA4PJ6IVyR/",
+      "queue_id": 104,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhBM4R1q1pu",
+      "topic": "Controle de computador por IA em Rust/MCP anunciado",
+      "published_at": "2026-12-16T15:05:03-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-complementar.md",
+      "url": "https://www.instagram.com/reel/DhBM4R1q1pu/",
+      "queue_id": 105,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhBhUuCMUt_",
+      "topic": "Acervo de normas brasileiras em Markdown/Git anunciado",
+      "published_at": "2026-12-16T18:01:30-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-complementar.md",
+      "url": "https://www.instagram.com/reel/DhBhUuCMUt_/",
+      "queue_id": 106,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhB2pIjJSFk",
+      "topic": "Template SaaS React/Node com autenticação e cobrança anunciado",
+      "published_at": "2026-12-16T21:07:51-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-complementar.md",
+      "url": "https://www.instagram.com/reel/DhB2pIjJSFk/",
+      "queue_id": 107,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
   "reviewed_videos": 18,
-  "catalogued_urls": 42,
-  "queue_snapshot_generated_at": "2026-12-17T01:58:34.208266+00:00"
+  "catalogued_urls": 47,
+  "queue_snapshot_generated_at": "2026-12-17T09:04:08.953180+00:00"
 }
