@@ -4,10 +4,15 @@
 
 Catálogo construído a partir de incorporações públicas e estudos desta colaboração. A amostra mais recente expôs seis vídeos; duas referências já tinham análise, quatro foram registradas para a rodada solicitada. O histórico completo do canal não foi acessado: fixados, seleção e limitações do Instagram podem alterar a amostra.
 
-**42 URLs conhecidas; 18 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
+**47 URLs conhecidas; 18 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
 
 | Referência | Tema | Data indicada | Estado e estudo |
 |---|---|---|---|
+| [DhB2pIjJSFk](https://www.instagram.com/reel/DhB2pIjJSFk/) | Template SaaS React/Node com autenticação e cobrança anunciado | 2026-12-16T21:07:51-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DhBhUuCMUt_](https://www.instagram.com/reel/DhBhUuCMUt_/) | Acervo de normas brasileiras em Markdown/Git anunciado | 2026-12-16T18:01:30-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DhBM4R1q1pu](https://www.instagram.com/reel/DhBM4R1q1pu/) | Controle de computador por IA em Rust/MCP anunciado | 2026-12-16T15:05:03-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DhA4PJ6IVyR](https://www.instagram.com/reel/DhA4PJ6IVyR/) | Captura, gravação e histórico de clipboard local anunciados | 2026-12-16T12:03:47-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DhAj2-9A5ar](https://www.instagram.com/reel/DhAj2-9A5ar/) | Ferramentas de auditoria LGPD no código anunciadas | 2026-12-16T09:07:00-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [DhAO6w-MOd7](https://www.instagram.com/reel/DhAO6w-MOd7/) | Arquivo privado pesquisável de recibos/documentos anunciado | 2026-12-16T06:01:26-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [Dg_RHv3zROm](https://www.instagram.com/reel/Dg_RHv3zROm/) | Templates em código para vídeos explicativos anunciados | 2026-12-15T21:01:54-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [Dg-9pYvhVuX](https://www.instagram.com/reel/Dg-9pYvhVuX/) | Revisão adversarial de peças jurídicas com IA anunciada | 2026-12-15T18:11:21-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |

@@ -15,15 +15,15 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-17T01:58:34.208266+00:00",
+    "snapshot_generated_at": "2026-12-17T15:27:42.509657+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 102,
+    "total": 109,
     "counts": {
       "done": 73,
-      "pending": 29
+      "pending": 36
     },
     "single_active_limit": 1,
     "jobs": [
@@ -947,6 +947,69 @@
       {
         "id": 102,
         "url": "https://www.instagram.com/reel/DgNW_XRvJiz/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 103,
+        "url": "https://www.instagram.com/reel/DhAj2-9A5ar/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 104,
+        "url": "https://www.instagram.com/reel/DhA4PJ6IVyR/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 105,
+        "url": "https://www.instagram.com/reel/DhBM4R1q1pu/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 106,
+        "url": "https://www.instagram.com/reel/DhBhUuCMUt_/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 107,
+        "url": "https://www.instagram.com/reel/DhB2pIjJSFk/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 108,
+        "url": "https://www.instagram.com/p/Dg8bt2nkYgc/",
+        "kind": "post",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 109,
+        "url": "https://www.instagram.com/reel/DhB7P2mxQhg/",
         "kind": "reel",
         "requested_images": [],
         "status": "pending",
