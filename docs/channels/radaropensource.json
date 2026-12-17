@@ -309,7 +309,7 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14.md",
       "url": "https://www.instagram.com/reel/Dg41-AcTcbC/",
       "queue_id": 75,
-      "queue_status": "pending",
+      "queue_status": "analyzing",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
     },
@@ -581,5 +581,5 @@
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
   "reviewed_videos": 18,
   "catalogued_urls": 47,
-  "queue_snapshot_generated_at": "2026-12-17T15:27:42.509657+00:00"
+  "queue_snapshot_generated_at": "2026-12-17T17:34:54.445178+00:00"
 }
