@@ -25,6 +25,8 @@ Para abrir por duplo clique, configure `ORCA_VIDEO_PYTHON` no ambiente do Termin
 
 Para preparar uma revisão em um Mac ocupado, use `.venv/bin/python video_lab.py analyze /caminho/video.mp4 --evidence-only --whisper small`. Na primeira execução com Whisper sem cache, inclua `--allow-model-download`. O comando produz `evidence.md`, folhas de contato, texto da tela quando disponível, transcrição, tempos e hashes. O estado `evidence_only` identifica uma extração para revisão. A fila exige um relatório completo antes de permitir aprovação.
 
+Para revisar uma extração, use o [roteiro de leitura dos quadros, conferência de áudio e comparação cega](REVISAO.md). Mantenha o rascunho separado do pacote original.
+
 ## Modelos e cobertura
 
 Por padrão, o instalador do Mac, o seletor e os comandos de análise e fila usam Gemma 3 4B em visão e texto e Whisper Small no áudio. A CLI aceita outros modelos explicitamente. Em instalações existentes, a fila lê as chaves `vision`, `text` e `whisper` de `~/Library/Application Support/Orca/video-queue/models.json`. Para usar o perfil leve, selecione `gemma3:4b` nas duas primeiras e `small` na última.
