@@ -4,7 +4,7 @@
 
 Catálogo construído a partir de incorporações públicas e estudos desta colaboração. A amostra mais recente expôs seis vídeos; duas referências já tinham análise, quatro foram registradas para a rodada solicitada. O histórico completo do canal não foi acessado: fixados, seleção e limitações do Instagram podem alterar a amostra.
 
-**47 URLs conhecidas; 18 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
+**47 URLs conhecidas; 19 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
 
 | Referência | Tema | Data indicada | Estado e estudo |
 |---|---|---|---|
@@ -29,8 +29,8 @@ Catálogo construído a partir de incorporações públicas e estudos desta cola
 | [Dg6Hne0Ijbk](https://www.instagram.com/reel/Dg6Hne0Ijbk/) | PixelPerch: dock e widgets para Windows anunciados | 2026-12-14T00:02:25+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [Dg5y7OShuYZ](https://www.instagram.com/reel/Dg5y7OShuYZ/) | Editor com aparência VS Code reescrito em Rust anunciado | 2026-12-13T21:01:26+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [Dg5eUZAhvIi](https://www.instagram.com/reel/Dg5eUZAhvIi/) | Tuff: projetos, documentos, conversas e MCP anunciados | 2026-12-13T18:01:20+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [Dg5Jti7AGht](https://www.instagram.com/reel/Dg5Jti7AGht/) | Treg: acesso a ferramentas por API anunciado | 2026-12-13T15:01:23+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [Dg41-AcTcbC](https://www.instagram.com/reel/Dg41-AcTcbC/) | Ditado local com Whisper anunciado | 2026-12-13T12:08:44+00:00 | Na fila: analyzing · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dg5Jti7AGht](https://www.instagram.com/reel/Dg5Jti7AGht/) | Treg: acesso a ferramentas por API anunciado | 2026-12-13T15:01:23+00:00 | Na fila: analyzing · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dg41-AcTcbC](https://www.instagram.com/reel/Dg41-AcTcbC/) | Ditado local com Whisper anunciado | 2026-12-13T12:08:44+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/075-handy-ditado-local.md) |
 | [Dg4gsHEsrg3](https://www.instagram.com/reel/Dg4gsHEsrg3/) | Camada de compatibilidade Xbox Series no Windows anunciada | 2026-12-13T09:02:48+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/067-vodka-compatibilidade-documentada.md) |
 | [Dg3ivftskAX](https://www.instagram.com/reel/Dg3ivftskAX/) | Template de CRM WhatsApp com Supabase anunciado | 2026-12-13T00:01:51+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/066-wacrm-whatsapp-supabase.md) |
 | [Dg3OJnVtLxp](https://www.instagram.com/reel/Dg3OJnVtLxp/) | Interfaces interativas para agentes em diferentes telas | 2026-12-12T21:01:36+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/065-it-interfaces-agentes.md) |

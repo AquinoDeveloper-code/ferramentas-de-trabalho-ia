@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 17/12/2026 14:34 (Brasília)
+Atualização: 17/12/2026 14:38 (Brasília)
 
-Em análise: 1 · Concluído: 74 · Pendente: 34
+Em análise: 1 · Concluído: 75 · Pendente: 33
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -80,8 +80,8 @@ Em análise: 1 · Concluído: 74 · Pendente: 34
 | 72 | [Abrir fonte](https://www.instagram.com/reel/DgM3aHPOvpO/) | — | Concluído | [Relatório](resultados/072-prompt-director-conteudo-marca.md) |
 | 73 | [Abrir fonte](https://www.instagram.com/reel/DcpRPPhPl0v/) | — | Concluído | [Relatório](resultados/073-agentes-producao-youtube.md) |
 | 74 | [Abrir fonte](https://www.threads.com/share/BCRiwg0Za3) | — | Concluído | [Relatório](resultados/074-threads-paginas-produto-interativas.md) |
-| 75 | [Abrir fonte](https://www.instagram.com/reel/Dg41-AcTcbC/) | — | Em análise | — |
-| 76 | [Abrir fonte](https://www.instagram.com/reel/Dg5Jti7AGht/) | — | Pendente | — |
+| 75 | [Abrir fonte](https://www.instagram.com/reel/Dg41-AcTcbC/) | — | Concluído | [Relatório](resultados/075-handy-ditado-local.md) |
+| 76 | [Abrir fonte](https://www.instagram.com/reel/Dg5Jti7AGht/) | — | Em análise | — |
 | 77 | [Abrir fonte](https://www.instagram.com/reel/Dg5eUZAhvIi/) | — | Pendente | — |
 | 78 | [Abrir fonte](https://www.instagram.com/reel/Dg5y7OShuYZ/) | — | Pendente | — |
 | 79 | [Abrir fonte](https://www.instagram.com/reel/Dg6Hne0Ijbk/) | — | Pendente | — |
