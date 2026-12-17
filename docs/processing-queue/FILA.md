@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 15/12/2026 21:40 (Brasília)
+Atualização: 16/12/2026 22:08 (Brasília)
 
-Concluído: 73 · Pendente: 20
+Concluído: 73 · Pendente: 28
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -99,5 +99,13 @@ Concluído: 73 · Pendente: 20
 | 91 | [Abrir fonte](https://www.instagram.com/reel/Dg8sbD4BUwO/) | — | Pendente | — |
 | 92 | [Abrir fonte](https://www.instagram.com/reel/Dg9qLXVhJI-/) | — | Pendente | — |
 | 93 | [Abrir fonte](https://www.instagram.com/p/DfsnifUjD_8/) | — | Pendente | — |
+| 94 | [Abrir fonte](https://www.instagram.com/reel/Dg9-u9UK02L/) | — | Pendente | — |
+| 95 | [Abrir fonte](https://www.instagram.com/reel/Dg-TZnLhAd1/) | — | Pendente | — |
+| 96 | [Abrir fonte](https://www.instagram.com/reel/Dg-oFN_Bsbo/) | — | Pendente | — |
+| 97 | [Abrir fonte](https://www.instagram.com/reel/Dg-9pYvhVuX/) | — | Pendente | — |
+| 98 | [Abrir fonte](https://www.instagram.com/reel/Dg_RHv3zROm/) | — | Pendente | — |
+| 99 | [Abrir fonte](https://www.instagram.com/reel/DhAO6w-MOd7/) | — | Pendente | — |
+| 100 | [Abrir fonte](https://www.instagram.com/reel/Dg7UwLwRS7x/) | — | Pendente | — |
+| 101 | [Abrir fonte](https://www.instagram.com/reel/DhAWgKkNOMZ/) | — | Pendente | — |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.

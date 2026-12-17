@@ -2,15 +2,15 @@
   "version": 1,
   "channel": "radaropensource",
   "profile_url": "https://www.instagram.com/radaropensource/",
-  "observed_on": "2026-12-14",
+  "observed_on": "2026-12-15",
   "complete_history": false,
   "latest_public_sample": [
-    "Dg9qLXVhJI-",
-    "Dg8sbD4BUwO",
-    "Dg8YJKpuYTS",
-    "Dg8DbGcCwyq",
-    "Dg7u3x4hAEI",
-    "Dg7j2QrB0nw"
+    "DhAO6w-MOd7",
+    "Dg_RHv3zROm",
+    "Dg-9pYvhVuX",
+    "Dg-oFN_Bsbo",
+    "Dg-TZnLhAd1",
+    "Dg9-u9UK02L"
   ],
   "entries": [
     {
@@ -264,6 +264,48 @@
       "published_at": "2026-12-15T06:02:50-03:00",
       "first_seen_on": "2026-12-14",
       "metadata_source": "docs/processing-queue/coletas/2026-12-14-complementar.md"
+    },
+    {
+      "shortcode": "Dg9-u9UK02L",
+      "topic": "Assistente de voz e tela para macOS anunciado",
+      "published_at": "2026-12-15T09:01:35-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15.md"
+    },
+    {
+      "shortcode": "Dg-TZnLhAd1",
+      "topic": "Clara: tarefas Markdown e agentes via MCP anunciados",
+      "published_at": "2026-12-15T12:03:21-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15.md"
+    },
+    {
+      "shortcode": "Dg-oFN_Bsbo",
+      "topic": "Skill de redação jurídica no estilo do autor anunciada",
+      "published_at": "2026-12-15T15:03:18-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15.md"
+    },
+    {
+      "shortcode": "Dg-9pYvhVuX",
+      "topic": "Revisão adversarial de peças jurídicas com IA anunciada",
+      "published_at": "2026-12-15T18:11:21-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15.md"
+    },
+    {
+      "shortcode": "Dg_RHv3zROm",
+      "topic": "Templates em código para vídeos explicativos anunciados",
+      "published_at": "2026-12-15T21:01:54-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15.md"
+    },
+    {
+      "shortcode": "DhAO6w-MOd7",
+      "topic": "Arquivo privado pesquisável de recibos/documentos anunciado",
+      "published_at": "2026-12-16T06:01:26-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15.md"
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica."
