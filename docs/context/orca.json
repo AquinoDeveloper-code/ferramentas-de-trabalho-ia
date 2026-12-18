@@ -15,16 +15,16 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-18T10:49:57.102523+00:00",
+    "snapshot_generated_at": "2026-12-18T18:54:24.687196+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 117,
+    "total": 123,
     "counts": {
       "analyzing": 1,
-      "done": 82,
-      "pending": 34
+      "done": 84,
+      "pending": 38
     },
     "single_active_limit": 1,
     "jobs": [
@@ -779,25 +779,25 @@
         "url": "https://www.instagram.com/reel/Dg58x3IhlRh/",
         "kind": "reel",
         "requested_images": [],
-        "status": "analyzing",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/083-cinco-skills-claude-cloudflare.md"
       },
       {
         "id": 84,
         "url": "https://www.instagram.com/reel/DgGePOlCt2H/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/084-empresa-ia-sistemas-equipe-operacoes.md"
       },
       {
         "id": 85,
         "url": "https://www.instagram.com/reel/DfDBJfGvKWM/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },
@@ -1084,6 +1084,60 @@
         "id": 117,
         "url": "https://www.instagram.com/p/DhERq76JYBx/",
         "kind": "post",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 118,
+        "url": "https://www.instagram.com/reel/Dg6x99WzwX5/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 119,
+        "url": "https://www.instagram.com/reel/DhDGxCABL_N/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 120,
+        "url": "https://www.instagram.com/reel/DfqNDAciPjN/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 121,
+        "url": "https://www.instagram.com/reel/DhDZTGHBN3W/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 122,
+        "url": "https://www.instagram.com/reel/DeuZvcPqAGV/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 123,
+        "url": "https://www.instagram.com/reel/DfLCSibu-8N/",
+        "kind": "reel",
         "requested_images": [],
         "status": "pending",
         "last_error": null,
@@ -1800,6 +1854,20 @@
       "sources": [
         "tools/ollama-video-lab/README.md",
         "docs/context/CONTINUAR_NO_MAC.md"
+      ]
+    },
+    {
+      "id": "ADR-0014",
+      "title": "Contexto compacto e custo da esteira",
+      "status": "accepted",
+      "record_type": "implementation",
+      "recorded_on": "2026-12-15",
+      "path": "docs/adr/0014-contexto-compacto-custo.md",
+      "decision": "Pacotes privados completos por item, cache íntegro por conteúdo, sessões novas sem história extensa e revisão independente; modelo padrão mantido.",
+      "consequences": "Reduz redundância sem truncar transcrição; economia de cobrança e equivalência de qualidade não medidas. RuntimeOllama/Mac ainda não confirmado.",
+      "sources": [
+        "docs/processing-queue/CUSTO_E_CONTEXTO.md",
+        "tools/ollama-video-lab/evidence_packet.py"
       ]
     }
   ],

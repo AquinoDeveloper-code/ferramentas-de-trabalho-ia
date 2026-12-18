@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 18/12/2026 07:49 (Brasília)
+Atualização: 18/12/2026 15:54 (Brasília)
 
-Em análise: 1 · Concluído: 82 · Pendente: 34
+Em análise: 1 · Concluído: 84 · Pendente: 38
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -88,9 +88,9 @@ Em análise: 1 · Concluído: 82 · Pendente: 34
 | 80 | [Abrir fonte](https://www.instagram.com/reel/Dg7FUH9BxZL/) | — | Concluído | [Relatório](resultados/080-freedns-registro-nomes-dns.md) |
 | 81 | [Abrir fonte](https://www.instagram.com/reel/Dg5JZmOt-Ft/) | — | Concluído | [Relatório](resultados/081-custo-stack-sites-ia.md) |
 | 82 | [Abrir fonte](https://www.instagram.com/reel/Dg6aT5ZM58A/) | — | Concluído | [Relatório](resultados/082-harness-multiplos-agentes-contexto.md) |
-| 83 | [Abrir fonte](https://www.instagram.com/reel/Dg58x3IhlRh/) | — | Em análise | — |
-| 84 | [Abrir fonte](https://www.instagram.com/reel/DgGePOlCt2H/) | — | Pendente | — |
-| 85 | [Abrir fonte](https://www.instagram.com/reel/DfDBJfGvKWM/) | — | Pendente | — |
+| 83 | [Abrir fonte](https://www.instagram.com/reel/Dg58x3IhlRh/) | — | Concluído | [Relatório](resultados/083-cinco-skills-claude-cloudflare.md) |
+| 84 | [Abrir fonte](https://www.instagram.com/reel/DgGePOlCt2H/) | — | Concluído | [Relatório](resultados/084-empresa-ia-sistemas-equipe-operacoes.md) |
+| 85 | [Abrir fonte](https://www.instagram.com/reel/DfDBJfGvKWM/) | — | Em análise | — |
 | 86 | [Abrir fonte](https://www.instagram.com/reel/Dg5XXc0pCmE/) | — | Pendente | — |
 | 87 | [Abrir fonte](https://www.instagram.com/reel/Dg7j2QrB0nw/) | — | Pendente | — |
 | 88 | [Abrir fonte](https://www.instagram.com/reel/Dg7u3x4hAEI/) | — | Pendente | — |
@@ -123,5 +123,11 @@ Em análise: 1 · Concluído: 82 · Pendente: 34
 | 115 | [Abrir fonte](https://www.instagram.com/reel/DhEGZLwB7g9/) | — | Pendente | — |
 | 116 | [Abrir fonte](https://www.instagram.com/reel/DhEa6DiPvqo/) | — | Pendente | — |
 | 117 | [Abrir fonte](https://www.instagram.com/p/DhERq76JYBx/) | — | Pendente | — |
+| 118 | [Abrir fonte](https://www.instagram.com/reel/Dg6x99WzwX5/) | — | Pendente | — |
+| 119 | [Abrir fonte](https://www.instagram.com/reel/DhDGxCABL_N/) | — | Pendente | — |
+| 120 | [Abrir fonte](https://www.instagram.com/reel/DfqNDAciPjN/) | — | Pendente | — |
+| 121 | [Abrir fonte](https://www.instagram.com/reel/DhDZTGHBN3W/) | — | Pendente | — |
+| 122 | [Abrir fonte](https://www.instagram.com/reel/DeuZvcPqAGV/) | — | Pendente | — |
+| 123 | [Abrir fonte](https://www.instagram.com/reel/DfLCSibu-8N/) | — | Pendente | — |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.

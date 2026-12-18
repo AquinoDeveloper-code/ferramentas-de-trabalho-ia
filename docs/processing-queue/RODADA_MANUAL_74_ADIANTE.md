@@ -17,8 +17,10 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 80 | Concluído após revisão | [080-freedns-registro-nomes-dns](resultados/080-freedns-registro-nomes-dns.md) |
 | 81 | Concluído após revisão | [081-custo-stack-sites-ia](resultados/081-custo-stack-sites-ia.md) |
 | 82 | Concluído após revisão | [082-harness-multiplos-agentes-contexto](resultados/082-harness-multiplos-agentes-contexto.md) |
+| 83 | Concluído após revisão | [083-cinco-skills-claude-cloudflare](resultados/083-cinco-skills-claude-cloudflare.md) |
+| 84 | Concluído após revisão | [084-empresa-ia-sistemas-equipe-operacoes](resultados/084-empresa-ia-sistemas-equipe-operacoes.md) |
 
-Snapshot da rodada: 117 itens: 82 concluídos e 34 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 123 itens: 84 concluídos e 38 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 
@@ -27,3 +29,7 @@ GitHub exige confirmação do SHA remoto. Mac/Obsidian e Hub continuam exigindo 
 ## Nova autorização — fechar a lista existente
 
 O usuário solicitou “Continue com os pendentes até fechar a lista”. Escopo atual77–117, sem o antigo limite de15min nesta execução manual, mantendo serialização e revisão. Item77reaproveitado com23hashes conferidos e concluído pelaCLI após nova reserva válida. Item78encaminhado ao analista. Posts93/108/117exigem suas mídias reais. Agendamento permanece pausado; futuros links ficam registrados para autorização própria.
+
+## Ampliação e custo
+
+Usuário enviou118–123e pediu continuar com menor custo.83retomado e concluído por sessão compacta,84encaminhado. Critérios de [contexto e custo](CUSTO_E_CONTEXTO.md) mantêm mídia real/revisão; lista atual até123.

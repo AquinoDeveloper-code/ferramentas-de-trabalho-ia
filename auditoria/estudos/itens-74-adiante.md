@@ -503,3 +503,99 @@ O código de ferramentas já preparado no repo e os relatórios desta rodada sã
 O item foi analisado com mídia real, áudio, descrição pública e quadros do início ao fim. O valor principal é a separação de papéis, persistência de contexto e recuperação, não a promessa de um conjunto universal de modelos “mais insano”. Versões, planos, desempenho e integração completa não foram demonstrados.
 
 Nenhum serviço foi contratado, nenhum swarm iniciado e nenhum acesso remoto aberto. Mídia e transcrição integral ficam privadas; somente este relatório próprio é destinado ao repo. Fontes pontuais conferidas: [TailscaleSSH](https://tailscale.com/kb/1193/tailscale-ssh) e [tmuxREADME](https://github.com/tmux/tmux/blob/master/README), preservadas com hashes.
+
+
+
+## Item 83 — Cinco skills para Claude: design, programação e segurança
+
+Fonte: https://www.instagram.com/reel/Dg58x3IhlRh/
+Perfil indicado nos quadros: @euclaudecodex. Reel de 54,038 segundos; análise da mídia previamente coletada, transcrição automática completa (24 segmentos) e prancha de quadros, com detalhes em aproximadamente 5, 17 e 49 segundos.
+
+### Resultado
+
+O vídeo apresenta um ranking promocional de cinco conjuntos de instruções para Claude. A ideia útil é combinar orientação de design, simplicidade de código, processo de engenharia e revisão de segurança. A mídia demonstra essas ideias por animações; não mostra instalação, execução real, comparação reproduzível ou auditoria de aplicação. Não há evidência suficiente para validar o ranking, crescimento mensal, gratuidade integral ou eficácia.
+
+### Conteúdo e identificação
+
+| Trecho | Identificação visual e proposta | Alegação do narrador |
+|---|---|---|
+| 0–10 s | Cloudflare; abertura com GitHub Trending e gráfico Star History | Skill mais viral, cinco maiores crescimentos do mês e todas grátis |
+| 10–15,5 s | Hallmark, escrito no cartão | Remover aparência genérica de design de IA; 24 mil estrelas |
+| 15,5–23,8 s | Ponytail; cartão mostra DietrichGebert/ponytail | Programar com mínimo de código funcional; narração cita 26 mil estrelas |
+| 23,8–30,8 s | Impeccable | Revisar espaçamento e layout antes de publicar; 28 mil estrelas |
+| 30,8–37,1 s | Matt Pocock; tela mostra mattpocock/skills e seção engineering | Seguir processo de engenharia; 31 mil estrelas |
+| 37,1–51,2 s | Cloudflare, sem caminho de repositório legível confirmado | Auditoria de segurança que reconfere achados, “zero alarme falso”; 43 mil estrelas |
+| 51,2–54 s | Chamada para seguir perfil e comentar SKILLS | Envio da lista por interação social |
+
+A grafia visual corrige os erros do ASR “Hallmark”, “Ponytail” e “Matt Pocock”; referências a “Cloud” nesse contexto correspondem a Claude, escrito nos quadros. O cartão Ponytail na prancha mostra +24.535, divergindo dos 26 mil narrados. Não tratar nenhum desses números como contagem atual. Os comandos ilustrados em mattpocock/skills incluem /grill-with-docs, /to-spec, /implement, /code-review e /retro; a presença na animação não comprova comportamento executado.
+
+### Evidências e avaliação crítica
+
+A seção de design representa visualmente gradientes e aparência padronizada, depois erros de espaçamento e layout. São exemplos conceituais, sem teste antes/depois. A seção Ponytail usa uma tela app.ts com 312 linhas; isso não mede redução de código nem qualidade. O gráfico de crescimento não traz intervalo temporal verificável ou metodologia suficiente para reproduzir a classificação.
+
+Na segurança aparecem SQL injection, segredo exposto, XSS e rota sem login em uma lista animada. A narrativa atribui reconferência de achados à skill da Cloudflare, mas não identifica versão, configuração, modelo, aplicação analisada ou conjunto de avaliação. “Zero alarme falso” é uma promessa absoluta não demonstrada; uma revisão por IA pode errar e deixar vulnerabilidades sem detecção. A manchete sobre queda da Cloudflare funciona como gancho e não comprova a qualidade da ferramenta.
+
+### Fontes específicas e limites de verificação
+
+Os identificadores diretamente legíveis foram confirmados em duas fontes primárias: [Ponytail README](https://raw.githubusercontent.com/DietrichGebert/ponytail/main/README.md) e [Matt Pocock skills README](https://raw.githubusercontent.com/mattpocock/skills/main/README.md), ambos HTTP 200 em consulta pública autorizada. O bloqueio anterior era do sandbox padrão, não indisponibilidade dessas fontes. Cópias e hashes estão preservados privadamente.
+
+O README de Ponytail descreve a proposta de escrever apenas o necessário sem cortar validação, tratamento de erros, segurança ou acessibilidade. Identifica Ponytail 5 e novidades até 5.4, além de um badge MIT; isso é uma declaração documental, sem inspeção do arquivo LICENSE ou versão histórica do Reel. O README apresenta benchmarks próprios, que não foram reproduzidos e não validam o ranking do post. O README de Matt Pocock confirma skills pequenas, adaptáveis e combináveis, incluindo /grill-with-docs, /to-spec e /tdd, com ênfase em alinhamento, documentação e feedback por testes. A documentação atual não prova que todos os comandos da animação existam na mesma versão.
+
+Não se atribuiu URL exata a Hallmark ou à auditoria Cloudflare sem identificação suficiente. Impeccable está identificado pelo nome, sem confirmação independente de distribuição ou versão. As duas fontes consultadas são a branch mutável main; não foram fixadas por commit e podem diferir da época do vídeo.
+
+“Grátis” no post não estabelece licença de uso, manutenção gratuita, custo do Claude/API ou condições de terceiros. Não foram instaladas skills, executados comandos dos quadros ou testados repositórios. A amostragem visual e o ASR podem perder detalhes; a vinculação do arquivo ao URL é a fornecida pela coleta anterior, não uma autenticação independente da publicação.
+
+### Aplicação prática
+
+Como catálogo de ideias, priorizar uma necessidade concreta: design, concisão de código, processo ou segurança. Antes de adotar, confirmar proprietário, documentação, licença e versão do repositório exato; revisar o conteúdo das instruções e avaliar em projeto isolado com critérios observáveis. Para segurança, medir falsos positivos e falhas de detecção com revisão humana; não aceitar a promessa absoluta do anúncio como garantia. Nenhuma instalação é recomendada como já validada por este relatório.
+
+### Proveniência
+
+Vídeo preservado privadamente, SHA-256 `86c4cade566fbfd9c08445d2c666bcafce45eaa68f630868b3c38b3baeb26861`; transcrição automática SHA-256 `5314f51be4956c350d31abe214ef1ef0e38ba7ac1a51f9704cd5a104d969f0b8`. Todos os blocos do pacote foram lidos; mídia e transcrição integral permanecem fora do Git. Relatório sujeito à revisão do coordenador; não declara conclusão da fila, publicação remota ou entrega ao Obsidian/Mac.
+
+
+
+## Item 84 — Empresa com IA em três camadas
+
+Fonte: https://www.instagram.com/reel/DgGePOlCt2H/
+Reel de 95,552 segundos, vídeo 720×1280 com áudio real coletado da página pública. Transcrição automática em português com 24 segmentos; prancha de 12 amostras e detalhes aos 40 e 70 segundos revisados. O pacote compacto foi gerado e lido integralmente.
+
+### Resultado
+
+O post vende uma arquitetura de operação empresarial: sistemas próprios na base, agentes por função no meio e coordenação/contexto no topo, com aprovação humana para ações externas. É um mapa conceitual acompanhado de telas e oferta comercial; não é uma demonstração reproduzível de substituição de oito produtos nem prova de economia. A previsão dos “próximos 10 anos” é opinião do autor.
+
+### Estrutura apresentada
+
+| Tempo aproximado | O que aparece e é dito |
+|---|---|
+| 0–27 s | Mapa de necessidades: vender, organizar, controlar, proteger, medir, reter, divulgar e guardar; contraposto à estrutura com sistemas, funcionários de IA, cérebro do negócio e pessoa responsável |
+| 27–52 s | Camada 1: CRM, tarefas, financeiro, segurança, traqueamento, educação, marketing e vault; ferramentas alugadas representadas como fragmentadas, depois substituídas por “código nosso” |
+| 52–67 s | Camada 2: social media entrega calendário e carrosséis toda segunda; anúncios propõe criativos; vendas acompanha oportunidades; financeiro alerta problemas |
+| 67–84 s | Camada 3: operações cobra combinados e aponta bloqueios; “meu segundo cérebro” guarda contexto e orienta o trabalho; enviar, publicar, pagar e apagar dependeriam de aprovação |
+| 84–95,5 s | Oferta de Black Friday de acesso ao código e chamada para comentar SISTEMAS; montagem final de oito telas |
+
+O diagrama confirma visualmente a separação entre sistemas, equipe e coordenação. A tela ampliada aos 70 s traz “você”, “operações”, “meu segundo cérebro” e “o código inteiro fica com você”. Isso documenta a promessa do produto, sem provar que permissões e aprovações estejam implementadas tecnicamente.
+
+### Nomes e ferramentas visíveis
+
+No quadro de alternativas de CRM aparecem HubSpot, Pipedrive, Calendly, Mailchimp, RD Station CRM, Zoho CRM, ActiveCampaign e Kommo. Para tarefas aparecem ClickUp, Notion, Trello, Asana, Monday, Jira, Todoist e Google Agenda. Na parte de educação/retenção aparecem LearnWorlds, Disco, Circle, Skool, Moodle, Teachable, Kajabi e Google Classroom. Marketing é ilustrado com Instagram, Facebook, TikTok, YouTube, LinkedIn, X, Threads e Pinterest. O vault lista 1Password, LastPass, Bitwarden, Dashlane, Keeper, KeePassXC, Proton Pass e Enpass. São referências visuais de categorias, não integrações verificadas ou recomendação individual desses serviços.
+
+A prancha também mostra Google Tag Manager, Hotjar, Microsoft Clarity e Looker Studio na região de medição. A amostra aos 40 s mostra oito ícones de ferramentas em torno de “você”, incluindo os reconhecíveis HubSpot, ClickUp, Instagram e 1Password; não se inferiram nomes dos demais somente por logotipo.
+
+### Alegações e limites
+
+O narrador diz que “a academia” já opera assim e que chegou a pagar R$ 12.864 mensais por oito assinaturas. O valor aparece também no visual; não há faturas, plano de cada ferramenta, quantidade de usuários ou período que permitam auditar a conta. O ASR registra “academia”; não se atribui identidade jurídica ou perfil específico a essa expressão sem confirmação adicional.
+
+A substituição por código próprio não demonstra custo total menor: desenvolvimento, hospedagem, modelos/API, manutenção, integrações, backups e suporte não são quantificados. A afirmação de que nenhuma ferramenta alugada sabe o que a outra sabe é generalização comercial; o vídeo não examina capacidades de integração dos produtos listados.
+
+Os agentes recebem nomes de cargos, mas o material não mostra execução contínua, entregas reais ao longo de semanas, métricas, falhas ou escalonamento. O desenho de aprovação humana é uma característica desejável da proposta e deve ser testado: não basta uma caixa no diagrama para garantir bloqueio de pagamentos, exclusões ou publicações.
+
+“Abriu o código” e “o código inteiro fica com você” não estabelecem licença open source, gratuidade, direito de redistribuição ou ausência de dependências proprietárias. Não há URL de repositório/documentação específica legível confirmada para a estrutura; nenhuma fonte externa foi inventada ou atribuída. A Black Friday não tem ano ou vigência verificados. Não foram comentadas palavras-chave, contatado vendedor, comprados materiais ou instalados sistemas.
+
+### Uso prático
+
+O mapa serve para inventariar processos, definir responsáveis e separar registro de dados, execução e supervisão. Um piloto razoável começaria em uma função de baixo impacto, medindo qualidade das propostas, tempo gasto na revisão e recuperação de falhas antes de substituir sistemas existentes. Para avaliar a oferta, exigir acesso ao código e contrato/licença, lista de dependências e custos, demonstração de exportação/restauração dos dados e testes de aprovação para enviar, publicar, pagar e apagar. Essas são condições de avaliação; o relatório não afirma que o produto as atende.
+
+### Proveniência
+
+Vídeo SHA-256 `cf25a3f3285e6808b8c3a92cd78babde383a6ca2c63c22069701b47682d3e1bb`; transcrição SHA-256 `13377dd136a3d1b620e8f774823da3e8b448c5609a657c65fb7c1a869a5c05e1`. Captura pública observou mídia do Reel solicitado e recuperação preservou streams e metadados privadamente. ASR e amostragem visual podem omitir detalhes; o texto reconhecido termina em 92,04 s, sem concluir que o restante seja silêncio. Nenhuma mídia ou transcrição integral é publicada no Git. Aguarda revisão independente; não declara publicação remota nem entrega ao Mac/Obsidian.

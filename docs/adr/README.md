@@ -22,3 +22,5 @@ Registros retrospectivos da colaboração; datas indicam a consolidação, não 
 - [ADR-0012 — Contextos e verificações por HTTPS](0012-contexto-https-cloudflare-supabase.md)
 
 - [ADR-0013 — Fila local com Ollama](0013-fila-local-ollama.md)
+
+- [ADR-0014 — Contexto compacto e custo](0014-contexto-compacto-custo.md)
