@@ -16,8 +16,9 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 79 | Concluído após revisão | [079-pixelperch-dock-windows](resultados/079-pixelperch-dock-windows.md) |
 | 80 | Concluído após revisão | [080-freedns-registro-nomes-dns](resultados/080-freedns-registro-nomes-dns.md) |
 | 81 | Concluído após revisão | [081-custo-stack-sites-ia](resultados/081-custo-stack-sites-ia.md) |
+| 82 | Concluído após revisão | [082-harness-multiplos-agentes-contexto](resultados/082-harness-multiplos-agentes-contexto.md) |
 
-Snapshot da rodada: 117 itens: 81 concluídos e 35 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 117 itens: 82 concluídos e 34 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 

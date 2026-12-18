@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:46:47.684021+00:00",
+  "generated_at": "2026-12-18T10:49:57.102523+00:00",
   "single_active_limit": 1,
   "jobs": [
     {
@@ -1311,29 +1311,29 @@
       "url": "https://www.instagram.com/reel/Dg6aT5ZM58A/",
       "kind": "reel",
       "requested_images": [],
-      "status": "analyzing",
+      "status": "done",
       "attempts": 1,
       "occurrences": 1,
       "created_at": "2026-12-14T12:01:41.188260+00:00",
-      "updated_at": "2026-12-18T10:46:40.852204+00:00",
-      "available_at": "2026-12-14T12:01:41.188260+00:00",
-      "lease_until": "2026-12-18T11:01:40.852204+00:00",
+      "updated_at": "2026-12-18T10:49:26.217206+00:00",
+      "available_at": "2026-12-18T10:49:26.217206+00:00",
+      "lease_until": null,
       "last_error": null,
-      "result_available": false,
-      "result_ref": null
+      "result_available": true,
+      "result_ref": "docs/processing-queue/resultados/082-harness-multiplos-agentes-contexto.md"
     },
     {
       "id": 83,
       "url": "https://www.instagram.com/reel/Dg58x3IhlRh/",
       "kind": "reel",
       "requested_images": [],
-      "status": "pending",
-      "attempts": 0,
+      "status": "analyzing",
+      "attempts": 1,
       "occurrences": 1,
       "created_at": "2026-12-14T12:05:36.825492+00:00",
-      "updated_at": "2026-12-14T12:05:36.825492+00:00",
+      "updated_at": "2026-12-18T10:49:43.387189+00:00",
       "available_at": "2026-12-14T12:05:36.825492+00:00",
-      "lease_until": null,
+      "lease_until": "2026-12-18T11:04:43.387189+00:00",
       "last_error": null,
       "result_available": false,
       "result_ref": null

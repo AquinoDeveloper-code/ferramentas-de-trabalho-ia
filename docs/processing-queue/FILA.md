@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 18/12/2026 07:46 (Brasília)
+Atualização: 18/12/2026 07:49 (Brasília)
 
-Em análise: 1 · Concluído: 81 · Pendente: 35
+Em análise: 1 · Concluído: 82 · Pendente: 34
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -87,8 +87,8 @@ Em análise: 1 · Concluído: 81 · Pendente: 35
 | 79 | [Abrir fonte](https://www.instagram.com/reel/Dg6Hne0Ijbk/) | — | Concluído | [Relatório](resultados/079-pixelperch-dock-windows.md) |
 | 80 | [Abrir fonte](https://www.instagram.com/reel/Dg7FUH9BxZL/) | — | Concluído | [Relatório](resultados/080-freedns-registro-nomes-dns.md) |
 | 81 | [Abrir fonte](https://www.instagram.com/reel/Dg5JZmOt-Ft/) | — | Concluído | [Relatório](resultados/081-custo-stack-sites-ia.md) |
-| 82 | [Abrir fonte](https://www.instagram.com/reel/Dg6aT5ZM58A/) | — | Em análise | — |
-| 83 | [Abrir fonte](https://www.instagram.com/reel/Dg58x3IhlRh/) | — | Pendente | — |
+| 82 | [Abrir fonte](https://www.instagram.com/reel/Dg6aT5ZM58A/) | — | Concluído | [Relatório](resultados/082-harness-multiplos-agentes-contexto.md) |
+| 83 | [Abrir fonte](https://www.instagram.com/reel/Dg58x3IhlRh/) | — | Em análise | — |
 | 84 | [Abrir fonte](https://www.instagram.com/reel/DgGePOlCt2H/) | — | Pendente | — |
 | 85 | [Abrir fonte](https://www.instagram.com/reel/DfDBJfGvKWM/) | — | Pendente | — |
 | 86 | [Abrir fonte](https://www.instagram.com/reel/Dg5XXc0pCmE/) | — | Pendente | — |
