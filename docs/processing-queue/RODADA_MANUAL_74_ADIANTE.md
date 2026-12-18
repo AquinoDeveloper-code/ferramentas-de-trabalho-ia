@@ -22,8 +22,10 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 85 | Concluído após revisão | [085-noticias-chatgpt-reels-crescimento](resultados/085-noticias-chatgpt-reels-crescimento.md) |
 | 86 | Concluído após revisão | [086-agentes-edicao-video-avello](resultados/086-agentes-edicao-video-avello.md) |
 | 87 | Concluído após revisão | [087-top-cinco-radar-repositorios](resultados/087-top-cinco-radar-repositorios.md) |
+| 88 | Concluído após revisão | [088-nb3-pixel-character-craft](resultados/088-nb3-pixel-character-craft.md) |
+| 89 | Concluído após revisão | [089-tailremote](resultados/089-tailremote.md) |
 
-Snapshot da rodada: 123 itens: 87 concluídos e 35 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 123 itens: 89 concluídos e 33 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 

@@ -733,3 +733,57 @@ A seleção serve para descobrir candidatos por necessidade concreta. Antes de a
 ### Proveniência
 
 Vídeo SHA-256 `934761b23965ad16bd5637bc213aa89c0c57d8d728ea84890873cc069cc4b526`; ASR SHA-256 `4dd7af445ca3be56eda07ef34017416a1ca1e893a49e281efd1575580f61ea74`. Captura pública observou a mídia no Reel solicitado, preservando streams e metadados. ASR e amostragem visual sujeitos a omissões. Mídia/transcrição integral fora do Git. Aguarda revisão independente; não declara publicação ou entrega ao Mac/Obsidian.
+
+
+
+## 088 — Nano Banana 3 Pixel Character Craft
+
+Fonte: https://www.instagram.com/reel/Dg7u3x4hAEI/ . Análise de mídia pública real em 18/12/2026; vídeo de 26,646 s, 720×1280, com áudio. Captura Chromium e recuperação de streams preservadas em evidência privada.
+
+### O que o vídeo apresenta
+
+O Reel do Radar Open Source promove **nb3-pixel-character-craft**, apresentado como “Nano Banana 3 Pixel Character Craft”. Propõe criar personagens em pixel art a partir de estilos e descrições, aplicar a aparência a manequins animados e montar folhas de sprites para jogos. O encerramento pede comentar “pixel” para receber um link por mensagem; nenhuma interação foi enviada.
+
+### Evidências observadas
+
+A prancha completa e um quadro ampliado aos 5 s mostram documentação com o nome do projeto. O texto exibido descreve um fluxo: selecionar um estilo, remodelar no Nano Banana 3, aplicar a manequins 2-Bone IK e extrair/montar sprite sheets. A interface sobreposta informa Python e 289 estrelas; são números exibidos no vídeo, sem validação atual. Há cartões afirmando 12 estilos, animações em 8 e 4 direções e sandbox com WASD. O documento mostrado menciona Godot 4, Unity, Phaser e RPG Maker, além de 24 folhas de manequins, 1.152 frames e tamanhos de 32 a 128 px. Essas especificações são alegações da documentação filmada.
+
+A fala automática (sete blocos lidos integralmente) acompanha o visual: 0–5 s promete personagens sem desenhar frames; 5–11 s atribui geração de sprites à IA; 11–17 s descreve roupas e manequins; 17–20 s menciona exportação para Godot ou Unity; 20–25 s recomenda testar e pede comentário. A transcrição “de animados” provavelmente contém segmentação imperfeita; não foi usada como especificação técnica.
+
+### Avaliação e limites
+
+É um candidato útil para prototipação de personagens 2D e estudo de pipelines de sprite sheets. O material mistura geração de aparência por IA com animações e templates predefinidos; não demonstra que toda animação seja gerada automaticamente. O Reel exibe documentação e cartões promocionais, sem uma sessão verificável de criação, exportação ou importação em engine. “Movimento limpo”, ausência de clipping e resultado pronto para jogo permanecem promessas.
+
+O texto filmado declara manequins originais em CC0 e compatibilidade comercial, mas isso não verifica a licença de todo o código, dos estilos, dos resultados ou do serviço Nano Banana. Não há URL de repositório confirmada nas evidências examinadas; não foi inventado proprietário ou endereço. Não houve instalação, execução do projeto nem teste em engine. Antes de adotar, localizar a origem oficial, conferir licença por componente, requisitos/custo do gerador e testar consistência visual, transparência, alinhamento e animações em um sprite pequeno.
+
+### Rastreabilidade
+
+Evidências privadas: `/workspace/.state/ferramentas-ia/analyses/88/`: vídeo, metadados ffprobe, observações de rede, transcrição Whisper small, prancha, quadro ampliado e pacote `4274ece032e1a37fee5e0c301a7079a296d66a5aae1d7f66b15785ed3b66b5ab`. O Chromium inicialmente falhou por restrição local; a coleta pública foi realizada com execução autorizada fora dessa restrição. Pacote e mídia não substituem revisão independente.
+
+
+
+## 089 — TailRemote: desktop remoto pelo navegador
+
+Fonte: https://www.instagram.com/reel/Dg8DbGcCwyq/ . Coleta pública real em 18/12/2026: vídeo de 27,926 s, 720×1280, com áudio, recuperado a partir das respostas de mídia observadas pelo Chromium.
+
+### Conteúdo e identificação
+
+O Reel apresenta **TailRemote**, com nome técnico `tailremote`, como host nativo de desktop remoto pequeno e cliente acessível pelo navegador. A página filmada mostra `https://tailremote.com/SKILL.md`; esse endereço foi observado no vídeo, sem leitura ou execução das instruções. Não se trata de autorização para instalar o produto. O cartão mostra linguagem C e aproximadamente 1,1 mil estrelas, sem verificação atual dessas informações.
+
+A prancha de nove quadros e o detalhe ampliado aos 3 s foram examinados. O texto da página afirma uso de HEVC por WebRTC e dispositivos conectados por túnel WireGuard. A ilustração mostra acesso P2P, QR code e compartilhamento de tela. Os cartões prometem acesso pelo navegador, transmissão até 120 fps via P2P e transferência de arquivos por arrastar e soltar. São alegações promocionais/documentais, sem teste independente nesta análise.
+
+### Fala e confronto com o visual
+
+Os sete blocos ASR foram lidos integralmente. De 0–5 s a fala anuncia acesso remoto de meio megabyte; de 5–10 s cita Windows, Mac e Linux; de 10–21 s compara com programas de 100 MB e promete acesso por celular/tablet e até 120 quadros por segundo; de 21–24 s atribui conexão direta e segura a rede local ou termo transcrito como “Teos Kale”; de 24–27 s pede comentar “remoto” para receber link. O termo da transcrição é incerto e não deve ser tratado como nome de produto confirmado.
+
+A tabela visual delimita a compatibilidade: macOS 13+ Apple Silicon (0,50 MB), Windows 10/11 x64 (0,47 MB) e Omarchy/Arch Linux com Hyprland x86_64 (~293 KB). Portanto, a fala genérica “Linux” não demonstra suporte a toda distribuição/desktop; “qualquer navegador” também não comprova compatibilidade universal com codecs e aceleração de hardware.
+
+### Utilidade, limites e próximo teste proposto
+
+É um candidato para avaliar acesso remoto leve em máquinas próprias e redes controladas. O tamanho citado refere-se aos binários exibidos, sem medição de dependências, consumo de memória ou tráfego. O vídeo não comprova latência, estabilidade, desempenho de 120 fps nem segurança criptográfica/autenticação. A palavra “segura” permanece alegação. A evidência é principalmente documentação e cartões, sem teste verificável entre dois dispositivos nesta coleta.
+
+Não houve instalação, conexão remota, transferência de arquivos, auditoria de código ou leitura de documentação externa. O domínio aparece no quadro, mas não foi confirmado URL de repositório, proprietário ou licença; o rótulo open source no vídeo não substitui licença. Uma avaliação posterior deve confirmar origem/licença, requisitos por plataforma, codec compatível, autenticação e permissões, medir latência/fps em rede local e verificar o comportamento fora dela. Nenhum comentário ou mensagem foi enviado.
+
+### Proveniência
+
+Privados em `/workspace/.state/ferramentas-ia/analyses/89/`: captura/rede, streams e vídeo combinado, metadados ffprobe, ASR Whisper small, `contato.png`, `detalhe3.png`, relatório e hashes. Pacote de evidências lido integralmente: `bd62baecfceebed8e012735ce9a54e2db20f59542557007c749e5690d62f691e`. A coleta Chromium e os downloads públicos usaram execução autorizada fora da restrição local. Revisão independente ainda necessária.

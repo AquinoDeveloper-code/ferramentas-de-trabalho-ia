@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 18/12/2026 16:02 (Brasília)
+Atualização: 18/12/2026 16:05 (Brasília)
 
-Em análise: 1 · Concluído: 87 · Pendente: 35
+Em análise: 1 · Concluído: 89 · Pendente: 33
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -93,9 +93,9 @@ Em análise: 1 · Concluído: 87 · Pendente: 35
 | 85 | [Abrir fonte](https://www.instagram.com/reel/DfDBJfGvKWM/) | — | Concluído | [Relatório](resultados/085-noticias-chatgpt-reels-crescimento.md) |
 | 86 | [Abrir fonte](https://www.instagram.com/reel/Dg5XXc0pCmE/) | — | Concluído | [Relatório](resultados/086-agentes-edicao-video-avello.md) |
 | 87 | [Abrir fonte](https://www.instagram.com/reel/Dg7j2QrB0nw/) | — | Concluído | [Relatório](resultados/087-top-cinco-radar-repositorios.md) |
-| 88 | [Abrir fonte](https://www.instagram.com/reel/Dg7u3x4hAEI/) | — | Em análise | — |
-| 89 | [Abrir fonte](https://www.instagram.com/reel/Dg8DbGcCwyq/) | — | Pendente | — |
-| 90 | [Abrir fonte](https://www.instagram.com/reel/Dg8YJKpuYTS/) | — | Pendente | — |
+| 88 | [Abrir fonte](https://www.instagram.com/reel/Dg7u3x4hAEI/) | — | Concluído | [Relatório](resultados/088-nb3-pixel-character-craft.md) |
+| 89 | [Abrir fonte](https://www.instagram.com/reel/Dg8DbGcCwyq/) | — | Concluído | [Relatório](resultados/089-tailremote.md) |
+| 90 | [Abrir fonte](https://www.instagram.com/reel/Dg8YJKpuYTS/) | — | Em análise | — |
 | 91 | [Abrir fonte](https://www.instagram.com/reel/Dg8sbD4BUwO/) | — | Pendente | — |
 | 92 | [Abrir fonte](https://www.instagram.com/reel/Dg9qLXVhJI-/) | — | Pendente | — |
 | 93 | [Abrir fonte](https://www.instagram.com/p/DfsnifUjD_8/) | — | Pendente | — |
