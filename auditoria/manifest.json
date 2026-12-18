@@ -357,6 +357,14 @@
     {
       "file": "registros/20261217T174117Z-7542cca4.md",
       "sha256": "0e19fcc00436d91ff9ab4510381a911afeeb7796c30596ecf5fdfe3f0efeaa1e"
+    },
+    {
+      "file": "registros/20261218T085939Z-8429e567.md",
+      "sha256": "e95ec1d383a93c7358d0aeacd4b1d5fcfa2e2a26a6ead17b8b09b54451fb128a"
+    },
+    {
+      "file": "registros/20261218T090010Z-c3845212.md",
+      "sha256": "ddd86b8100f62eea082d0c1f8bfbeaebad1d722a20f1edad410604cbdb5f2192"
     }
   ]
 }

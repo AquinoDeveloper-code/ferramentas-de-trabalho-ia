@@ -15,16 +15,16 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-17T17:41:16.974038+00:00",
+    "snapshot_generated_at": "2026-12-18T08:59:39.140126+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 109,
+    "total": 116,
     "counts": {
-      "analyzing": 1,
       "done": 76,
-      "pending": 32
+      "pending": 39,
+      "retry_wait": 1
     },
     "single_active_limit": 1,
     "jobs": [
@@ -725,8 +725,8 @@
         "url": "https://www.instagram.com/reel/Dg5eUZAhvIi/",
         "kind": "reel",
         "requested_images": [],
-        "status": "analyzing",
-        "last_error": null,
+        "status": "retry_wait",
+        "last_error": "lease_expired",
         "result_ref": null
       },
       {
@@ -1011,6 +1011,69 @@
       {
         "id": 109,
         "url": "https://www.instagram.com/reel/DhB7P2mxQhg/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 110,
+        "url": "https://www.instagram.com/reel/DhAkixqBQ_m/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 111,
+        "url": "https://www.instagram.com/reel/DhCz4amB1Ka/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 112,
+        "url": "https://www.instagram.com/reel/DhDIZXRIgQ_/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 113,
+        "url": "https://www.instagram.com/reel/DhDdMQdBLrk/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 114,
+        "url": "https://www.instagram.com/reel/DhDx9TztbRZ/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 115,
+        "url": "https://www.instagram.com/reel/DhEGZLwB7g9/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 116,
+        "url": "https://www.instagram.com/reel/DhEa6DiPvqo/",
         "kind": "reel",
         "requested_images": [],
         "status": "pending",

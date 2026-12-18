@@ -4,10 +4,16 @@
 
 Catálogo construído a partir de incorporações públicas e estudos desta colaboração. As amostras coletadas expõem até seis publicações por consulta. Os estados e links da tabela seguem o snapshot atual da fila. O histórico completo do canal não foi acessado: fixados, seleção e limitações do Instagram podem alterar a amostra.
 
-**47 URLs conhecidas; 20 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
+**53 URLs conhecidas; 20 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
 
 | Referência | Tema | Data indicada | Estado e estudo |
 |---|---|---|---|
+| [DhEa6DiPvqo](https://www.instagram.com/reel/DhEa6DiPvqo/) | Redirecionamento de respostas Siri para modelos de IA anunciado | 2026-12-17T21:05:22-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DhEGZLwB7g9](https://www.instagram.com/reel/DhEGZLwB7g9/) | Conversão de referências sociais em projetos editáveis anunciada | 2026-12-17T18:05:14-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DhDx9TztbRZ](https://www.instagram.com/reel/DhDx9TztbRZ/) | Curadoria de provedores de APIs de IA anunciada | 2026-12-17T15:06:21-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DhDdMQdBLrk](https://www.instagram.com/reel/DhDdMQdBLrk/) | Biblioteca auto-hospedada de livros e audiolivros anunciada | 2026-12-17T12:04:29-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DhDIZXRIgQ_](https://www.instagram.com/reel/DhDIZXRIgQ_/) | Equipe de agentes em Rust para servidor Linux anunciada | 2026-12-17T09:02:16-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DhCz4amB1Ka](https://www.instagram.com/reel/DhCz4amB1Ka/) | StashDock: painel de arquivos, regras e prompts anunciado | 2026-12-17T06:03:05-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [DhB2pIjJSFk](https://www.instagram.com/reel/DhB2pIjJSFk/) | Template SaaS React/Node com autenticação e cobrança anunciado | 2026-12-16T21:07:51-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [DhBhUuCMUt_](https://www.instagram.com/reel/DhBhUuCMUt_/) | Acervo de normas brasileiras em Markdown/Git anunciado | 2026-12-16T18:01:30-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [DhBM4R1q1pu](https://www.instagram.com/reel/DhBM4R1q1pu/) | Controle de computador por IA em Rust/MCP anunciado | 2026-12-16T15:05:03-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
@@ -28,7 +34,7 @@ Catálogo construído a partir de incorporações públicas e estudos desta cola
 | [Dg7FUH9BxZL](https://www.instagram.com/reel/Dg7FUH9BxZL/) | Registro de domínios em PHP/MySQL anunciado | 2026-12-14T09:01:18+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [Dg6Hne0Ijbk](https://www.instagram.com/reel/Dg6Hne0Ijbk/) | PixelPerch: dock e widgets para Windows anunciados | 2026-12-14T00:02:25+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [Dg5y7OShuYZ](https://www.instagram.com/reel/Dg5y7OShuYZ/) | Editor com aparência VS Code reescrito em Rust anunciado | 2026-12-13T21:01:26+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [Dg5eUZAhvIi](https://www.instagram.com/reel/Dg5eUZAhvIi/) | Tuff: projetos, documentos, conversas e MCP anunciados | 2026-12-13T18:01:20+00:00 | Na fila: analyzing · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dg5eUZAhvIi](https://www.instagram.com/reel/Dg5eUZAhvIi/) | Tuff: projetos, documentos, conversas e MCP anunciados | 2026-12-13T18:01:20+00:00 | Na fila: retry_wait · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [Dg5Jti7AGht](https://www.instagram.com/reel/Dg5Jti7AGht/) | Treg: acesso a ferramentas por API anunciado | 2026-12-13T15:01:23+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/076-treg-catalogo-apis-agentes.md) |
 | [Dg41-AcTcbC](https://www.instagram.com/reel/Dg41-AcTcbC/) | Ditado local com Whisper anunciado | 2026-12-13T12:08:44+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/075-handy-ditado-local.md) |
 | [Dg4gsHEsrg3](https://www.instagram.com/reel/Dg4gsHEsrg3/) | Camada de compatibilidade Xbox Series no Windows anunciada | 2026-12-13T09:02:48+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/067-vodka-compatibilidade-documentada.md) |

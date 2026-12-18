@@ -186,3 +186,8 @@ Não houve instalação, login no Treg, token criado, chamada a fornecedor ou pa
 
 Fontes: [README](https://github.com/superdesigndev/treg/blob/main/README.md), [LICENSE](https://github.com/superdesigndev/treg/blob/main/LICENSE), [pyproject.toml](https://github.com/superdesigndev/treg/blob/main/pyproject.toml). As referências `main` são mutáveis; o retrato consultado foi preservado com hashes, sem afirmar equivalência a uma release executada.
 
+
+
+## Relatório77 preservado — fechamento operacional pendente
+
+[Estudo Tuff](../../docs/processing-queue/resultados/077-tuff-tarefas-documentos-agentes.md). Relatório pronto da rodada manual anterior; fila em retry_wait por lease expirada. Não foi promovido a concluído no acionamento coletor.

@@ -5,12 +5,12 @@
   "observed_on": "2026-12-15",
   "complete_history": false,
   "latest_public_sample": [
-    "DhB2pIjJSFk",
-    "DhBhUuCMUt_",
-    "DhBM4R1q1pu",
-    "DhA4PJ6IVyR",
-    "DhAj2-9A5ar",
-    "DhAO6w-MOd7"
+    "DhEa6DiPvqo",
+    "DhEGZLwB7g9",
+    "DhDx9TztbRZ",
+    "DhDdMQdBLrk",
+    "DhDIZXRIgQ_",
+    "DhCz4amB1Ka"
   ],
   "entries": [
     {
@@ -341,6 +341,48 @@
       "published_at": "2026-12-16T21:07:51-03:00",
       "first_seen_on": "2026-12-15",
       "metadata_source": "docs/processing-queue/coletas/2026-12-15-complementar.md"
+    },
+    {
+      "shortcode": "DhCz4amB1Ka",
+      "topic": "StashDock: painel de arquivos, regras e prompts anunciado",
+      "published_at": "2026-12-17T06:03:05-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md"
+    },
+    {
+      "shortcode": "DhDIZXRIgQ_",
+      "topic": "Equipe de agentes em Rust para servidor Linux anunciada",
+      "published_at": "2026-12-17T09:02:16-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md"
+    },
+    {
+      "shortcode": "DhDdMQdBLrk",
+      "topic": "Biblioteca auto-hospedada de livros e audiolivros anunciada",
+      "published_at": "2026-12-17T12:04:29-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md"
+    },
+    {
+      "shortcode": "DhDx9TztbRZ",
+      "topic": "Curadoria de provedores de APIs de IA anunciada",
+      "published_at": "2026-12-17T15:06:21-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md"
+    },
+    {
+      "shortcode": "DhEGZLwB7g9",
+      "topic": "Conversão de referências sociais em projetos editáveis anunciada",
+      "published_at": "2026-12-17T18:05:14-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md"
+    },
+    {
+      "shortcode": "DhEa6DiPvqo",
+      "topic": "Redirecionamento de respostas Siri para modelos de IA anunciado",
+      "published_at": "2026-12-17T21:05:22-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md"
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica."
