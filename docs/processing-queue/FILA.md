@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 18/12/2026 07:35 (Brasília)
+Atualização: 18/12/2026 07:37 (Brasília)
 
-Em análise: 1 · Concluído: 77 · Pendente: 39
+Encaminhado: 1 · Concluído: 78 · Pendente: 38
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -83,8 +83,8 @@ Em análise: 1 · Concluído: 77 · Pendente: 39
 | 75 | [Abrir fonte](https://www.instagram.com/reel/Dg41-AcTcbC/) | — | Concluído | [Relatório](resultados/075-handy-ditado-local.md) |
 | 76 | [Abrir fonte](https://www.instagram.com/reel/Dg5Jti7AGht/) | — | Concluído | [Relatório](resultados/076-treg-catalogo-apis-agentes.md) |
 | 77 | [Abrir fonte](https://www.instagram.com/reel/Dg5eUZAhvIi/) | — | Concluído | [Relatório](resultados/077-tuff-tarefas-documentos-agentes.md) |
-| 78 | [Abrir fonte](https://www.instagram.com/reel/Dg5y7OShuYZ/) | — | Em análise | — |
-| 79 | [Abrir fonte](https://www.instagram.com/reel/Dg6Hne0Ijbk/) | — | Pendente | — |
+| 78 | [Abrir fonte](https://www.instagram.com/reel/Dg5y7OShuYZ/) | — | Concluído | [Relatório](resultados/078-rscode-editor-rust.md) |
+| 79 | [Abrir fonte](https://www.instagram.com/reel/Dg6Hne0Ijbk/) | — | Encaminhado | — |
 | 80 | [Abrir fonte](https://www.instagram.com/reel/Dg7FUH9BxZL/) | — | Pendente | — |
 | 81 | [Abrir fonte](https://www.instagram.com/reel/Dg5JZmOt-Ft/) | — | Pendente | — |
 | 82 | [Abrir fonte](https://www.instagram.com/reel/Dg6aT5ZM58A/) | — | Pendente | — |

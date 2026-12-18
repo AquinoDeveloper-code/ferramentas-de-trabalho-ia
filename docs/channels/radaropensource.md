@@ -4,7 +4,7 @@
 
 Catálogo construído a partir de incorporações públicas e estudos desta colaboração. As amostras coletadas expõem até seis publicações por consulta. Os estados e links da tabela seguem o snapshot atual da fila. O histórico completo do canal não foi acessado: fixados, seleção e limitações do Instagram podem alterar a amostra.
 
-**53 URLs conhecidas; 21 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
+**53 URLs conhecidas; 22 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
 
 | Referência | Tema | Data indicada | Estado e estudo |
 |---|---|---|---|
@@ -32,8 +32,8 @@ Catálogo construído a partir de incorporações públicas e estudos desta cola
 | [Dg7u3x4hAEI](https://www.instagram.com/reel/Dg7u3x4hAEI/) | Geração de sprites com IA anunciada | 2026-12-14T12:05:11-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [Dg7j2QrB0nw](https://www.instagram.com/reel/Dg7j2QrB0nw/) | Resumo semanal de cinco projetos anunciado | 2026-12-14T10:28:29-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [Dg7FUH9BxZL](https://www.instagram.com/reel/Dg7FUH9BxZL/) | Registro de domínios em PHP/MySQL anunciado | 2026-12-14T09:01:18+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [Dg6Hne0Ijbk](https://www.instagram.com/reel/Dg6Hne0Ijbk/) | PixelPerch: dock e widgets para Windows anunciados | 2026-12-14T00:02:25+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [Dg5y7OShuYZ](https://www.instagram.com/reel/Dg5y7OShuYZ/) | Editor com aparência VS Code reescrito em Rust anunciado | 2026-12-13T21:01:26+00:00 | Na fila: analyzing · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dg6Hne0Ijbk](https://www.instagram.com/reel/Dg6Hne0Ijbk/) | PixelPerch: dock e widgets para Windows anunciados | 2026-12-14T00:02:25+00:00 | Na fila: dispatched · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dg5y7OShuYZ](https://www.instagram.com/reel/Dg5y7OShuYZ/) | Editor com aparência VS Code reescrito em Rust anunciado | 2026-12-13T21:01:26+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/078-rscode-editor-rust.md) |
 | [Dg5eUZAhvIi](https://www.instagram.com/reel/Dg5eUZAhvIi/) | Tuff: projetos, documentos, conversas e MCP anunciados | 2026-12-13T18:01:20+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/077-tuff-tarefas-documentos-agentes.md) |
 | [Dg5Jti7AGht](https://www.instagram.com/reel/Dg5Jti7AGht/) | Treg: acesso a ferramentas por API anunciado | 2026-12-13T15:01:23+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/076-treg-catalogo-apis-agentes.md) |
 | [Dg41-AcTcbC](https://www.instagram.com/reel/Dg41-AcTcbC/) | Ditado local com Whisper anunciado | 2026-12-13T12:08:44+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/075-handy-ditado-local.md) |

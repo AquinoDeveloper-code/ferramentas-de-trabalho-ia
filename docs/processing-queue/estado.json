@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:35:44.722410+00:00",
+  "generated_at": "2026-12-18T10:37:57.497723+00:00",
   "single_active_limit": 1,
   "jobs": [
     {
@@ -1247,29 +1247,29 @@
       "url": "https://www.instagram.com/reel/Dg5y7OShuYZ/",
       "kind": "reel",
       "requested_images": [],
-      "status": "analyzing",
+      "status": "done",
       "attempts": 1,
       "occurrences": 1,
       "created_at": "2026-12-14T09:12:47.512604+00:00",
-      "updated_at": "2026-12-18T10:35:17.860965+00:00",
-      "available_at": "2026-12-14T09:12:47.512604+00:00",
-      "lease_until": "2026-12-18T10:50:17.860965+00:00",
+      "updated_at": "2026-12-18T10:37:57.332844+00:00",
+      "available_at": "2026-12-18T10:37:57.332844+00:00",
+      "lease_until": null,
       "last_error": null,
-      "result_available": false,
-      "result_ref": null
+      "result_available": true,
+      "result_ref": "docs/processing-queue/resultados/078-rscode-editor-rust.md"
     },
     {
       "id": 79,
       "url": "https://www.instagram.com/reel/Dg6Hne0Ijbk/",
       "kind": "reel",
       "requested_images": [],
-      "status": "pending",
-      "attempts": 0,
+      "status": "dispatched",
+      "attempts": 1,
       "occurrences": 1,
       "created_at": "2026-12-14T09:12:47.512920+00:00",
-      "updated_at": "2026-12-14T09:12:47.512920+00:00",
+      "updated_at": "2026-12-18T10:37:57.334854+00:00",
       "available_at": "2026-12-14T09:12:47.512920+00:00",
-      "lease_until": null,
+      "lease_until": "2026-12-18T10:40:57.334854+00:00",
       "last_error": null,
       "result_available": false,
       "result_ref": null
