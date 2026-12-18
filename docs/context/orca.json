@@ -15,7 +15,7 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-18T19:05:30.391676+00:00",
+    "snapshot_generated_at": "2026-12-18T19:08:06.614337+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
@@ -23,8 +23,8 @@
     "total": 123,
     "counts": {
       "analyzing": 1,
-      "done": 89,
-      "pending": 33
+      "done": 90,
+      "pending": 32
     },
     "single_active_limit": 1,
     "jobs": [
@@ -842,16 +842,16 @@
         "url": "https://www.instagram.com/reel/Dg8YJKpuYTS/",
         "kind": "reel",
         "requested_images": [],
-        "status": "analyzing",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/090-pequenas-causas-ai.md"
       },
       {
         "id": 91,
         "url": "https://www.instagram.com/reel/Dg8sbD4BUwO/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },

@@ -417,9 +417,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14-complementar.md",
       "url": "https://www.instagram.com/reel/Dg8YJKpuYTS/",
       "queue_id": 90,
-      "queue_status": "analyzing",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/090-pequenas-causas-ai.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg8sbD4BUwO",
@@ -429,7 +429,7 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14-complementar.md",
       "url": "https://www.instagram.com/reel/Dg8sbD4BUwO/",
       "queue_id": 91,
-      "queue_status": "pending",
+      "queue_status": "analyzing",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
     },
@@ -651,7 +651,7 @@
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 27,
+  "reviewed_videos": 28,
   "catalogued_urls": 53,
-  "queue_snapshot_generated_at": "2026-12-18T19:05:30.391676+00:00"
+  "queue_snapshot_generated_at": "2026-12-18T19:08:06.614337+00:00"
 }

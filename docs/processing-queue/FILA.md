@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 18/12/2026 16:05 (Brasília)
+Atualização: 18/12/2026 16:08 (Brasília)
 
-Em análise: 1 · Concluído: 89 · Pendente: 33
+Em análise: 1 · Concluído: 90 · Pendente: 32
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -95,8 +95,8 @@ Em análise: 1 · Concluído: 89 · Pendente: 33
 | 87 | [Abrir fonte](https://www.instagram.com/reel/Dg7j2QrB0nw/) | — | Concluído | [Relatório](resultados/087-top-cinco-radar-repositorios.md) |
 | 88 | [Abrir fonte](https://www.instagram.com/reel/Dg7u3x4hAEI/) | — | Concluído | [Relatório](resultados/088-nb3-pixel-character-craft.md) |
 | 89 | [Abrir fonte](https://www.instagram.com/reel/Dg8DbGcCwyq/) | — | Concluído | [Relatório](resultados/089-tailremote.md) |
-| 90 | [Abrir fonte](https://www.instagram.com/reel/Dg8YJKpuYTS/) | — | Em análise | — |
-| 91 | [Abrir fonte](https://www.instagram.com/reel/Dg8sbD4BUwO/) | — | Pendente | — |
+| 90 | [Abrir fonte](https://www.instagram.com/reel/Dg8YJKpuYTS/) | — | Concluído | [Relatório](resultados/090-pequenas-causas-ai.md) |
+| 91 | [Abrir fonte](https://www.instagram.com/reel/Dg8sbD4BUwO/) | — | Em análise | — |
 | 92 | [Abrir fonte](https://www.instagram.com/reel/Dg9qLXVhJI-/) | — | Pendente | — |
 | 93 | [Abrir fonte](https://www.instagram.com/p/DfsnifUjD_8/) | — | Pendente | — |
 | 94 | [Abrir fonte](https://www.instagram.com/reel/Dg9-u9UK02L/) | — | Pendente | — |

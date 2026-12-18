@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:05:30.391676+00:00",
+  "generated_at": "2026-12-18T19:08:06.614337+00:00",
   "single_active_limit": 1,
   "jobs": [
     {
@@ -1439,29 +1439,29 @@
       "url": "https://www.instagram.com/reel/Dg8YJKpuYTS/",
       "kind": "reel",
       "requested_images": [],
-      "status": "analyzing",
+      "status": "done",
       "attempts": 1,
       "occurrences": 1,
       "created_at": "2026-12-15T09:06:17.824190+00:00",
-      "updated_at": "2026-12-18T19:05:21.908984+00:00",
-      "available_at": "2026-12-15T09:06:17.824190+00:00",
-      "lease_until": "2026-12-18T19:20:21.908984+00:00",
+      "updated_at": "2026-12-18T19:07:04.910908+00:00",
+      "available_at": "2026-12-18T19:07:04.910908+00:00",
+      "lease_until": null,
       "last_error": null,
-      "result_available": false,
-      "result_ref": null
+      "result_available": true,
+      "result_ref": "docs/processing-queue/resultados/090-pequenas-causas-ai.md"
     },
     {
       "id": 91,
       "url": "https://www.instagram.com/reel/Dg8sbD4BUwO/",
       "kind": "reel",
       "requested_images": [],
-      "status": "pending",
-      "attempts": 0,
+      "status": "analyzing",
+      "attempts": 1,
       "occurrences": 1,
       "created_at": "2026-12-15T09:06:17.851427+00:00",
-      "updated_at": "2026-12-15T09:06:17.851427+00:00",
+      "updated_at": "2026-12-18T19:07:17.337456+00:00",
       "available_at": "2026-12-15T09:06:17.851427+00:00",
-      "lease_until": null,
+      "lease_until": "2026-12-18T19:22:17.337456+00:00",
       "last_error": null,
       "result_available": false,
       "result_ref": null
