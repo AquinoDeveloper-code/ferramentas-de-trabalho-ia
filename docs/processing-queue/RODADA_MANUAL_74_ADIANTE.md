@@ -19,8 +19,10 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 82 | Concluído após revisão | [082-harness-multiplos-agentes-contexto](resultados/082-harness-multiplos-agentes-contexto.md) |
 | 83 | Concluído após revisão | [083-cinco-skills-claude-cloudflare](resultados/083-cinco-skills-claude-cloudflare.md) |
 | 84 | Concluído após revisão | [084-empresa-ia-sistemas-equipe-operacoes](resultados/084-empresa-ia-sistemas-equipe-operacoes.md) |
+| 85 | Concluído após revisão | [085-noticias-chatgpt-reels-crescimento](resultados/085-noticias-chatgpt-reels-crescimento.md) |
+| 86 | Concluído após revisão | [086-agentes-edicao-video-avello](resultados/086-agentes-edicao-video-avello.md) |
 
-Snapshot da rodada: 123 itens: 84 concluídos e 38 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 123 itens: 86 concluídos e 36 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 

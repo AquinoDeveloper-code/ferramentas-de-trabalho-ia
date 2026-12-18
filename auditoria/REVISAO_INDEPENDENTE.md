@@ -62,3 +62,7 @@ Auditor separado revisou coordenador, trabalhador, instalador e protocolos de re
 Teste independente com Git real e remoto bare temporário passou publicação e SHA remoto, repetição, falha de push preservando commit/artefatos, retomada do mesmo commit e recusa de commit alheio. Exportação não adicionou SQLite, MP4 ou WAV. Somente o transporte Git foi remapeado para o bare; staging, commit e diário foram reais. Suite local inclui trabalhador subprocesso, FFmpeg sintético, modelos simulados e interrupção de grupo de processo; launchers passaram checagem de sintaxe.
 
 Não houve conexão SSH ou instalação no Mac, inferência real Ollama, coleta pública no Mac, cópia no cofre real nem envio ao Hub. As validações simuladas não são recibos desses destinos. Nenhum pendente real foi marcado concluído pelos testes.
+
+## Contexto compacto e custo
+
+Auditor em sessão nova revisou evidence_packet.py e dez testes. Identificou inventário de mídia inicialmente restrito e cache que confiava em manifesto incompleto; ambos corrigidos. Reauditoria aprovou inventário recursivo, validação recomposta das fontes, rejeição de symlinks/adulteração e preservação integral de ASR em blocos limitados. Sem chamadas de modelo no gerador. Não é medição de economia em créditos nem prova universal de qualidade equivalente.

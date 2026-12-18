@@ -15,7 +15,7 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-18T18:54:24.687196+00:00",
+    "snapshot_generated_at": "2026-12-18T18:58:38.859992+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
@@ -23,8 +23,8 @@
     "total": 123,
     "counts": {
       "analyzing": 1,
-      "done": 84,
-      "pending": 38
+      "done": 86,
+      "pending": 36
     },
     "single_active_limit": 1,
     "jobs": [
@@ -797,25 +797,25 @@
         "url": "https://www.instagram.com/reel/DfDBJfGvKWM/",
         "kind": "reel",
         "requested_images": [],
-        "status": "analyzing",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/085-noticias-chatgpt-reels-crescimento.md"
       },
       {
         "id": 86,
         "url": "https://www.instagram.com/reel/Dg5XXc0pCmE/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/086-agentes-edicao-video-avello.md"
       },
       {
         "id": 87,
         "url": "https://www.instagram.com/reel/Dg7j2QrB0nw/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },

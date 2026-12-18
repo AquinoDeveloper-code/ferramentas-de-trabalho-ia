@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 18/12/2026 15:54 (Brasília)
+Atualização: 18/12/2026 15:58 (Brasília)
 
-Em análise: 1 · Concluído: 84 · Pendente: 38
+Em análise: 1 · Concluído: 86 · Pendente: 36
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -90,9 +90,9 @@ Em análise: 1 · Concluído: 84 · Pendente: 38
 | 82 | [Abrir fonte](https://www.instagram.com/reel/Dg6aT5ZM58A/) | — | Concluído | [Relatório](resultados/082-harness-multiplos-agentes-contexto.md) |
 | 83 | [Abrir fonte](https://www.instagram.com/reel/Dg58x3IhlRh/) | — | Concluído | [Relatório](resultados/083-cinco-skills-claude-cloudflare.md) |
 | 84 | [Abrir fonte](https://www.instagram.com/reel/DgGePOlCt2H/) | — | Concluído | [Relatório](resultados/084-empresa-ia-sistemas-equipe-operacoes.md) |
-| 85 | [Abrir fonte](https://www.instagram.com/reel/DfDBJfGvKWM/) | — | Em análise | — |
-| 86 | [Abrir fonte](https://www.instagram.com/reel/Dg5XXc0pCmE/) | — | Pendente | — |
-| 87 | [Abrir fonte](https://www.instagram.com/reel/Dg7j2QrB0nw/) | — | Pendente | — |
+| 85 | [Abrir fonte](https://www.instagram.com/reel/DfDBJfGvKWM/) | — | Concluído | [Relatório](resultados/085-noticias-chatgpt-reels-crescimento.md) |
+| 86 | [Abrir fonte](https://www.instagram.com/reel/Dg5XXc0pCmE/) | — | Concluído | [Relatório](resultados/086-agentes-edicao-video-avello.md) |
+| 87 | [Abrir fonte](https://www.instagram.com/reel/Dg7j2QrB0nw/) | — | Em análise | — |
 | 88 | [Abrir fonte](https://www.instagram.com/reel/Dg7u3x4hAEI/) | — | Pendente | — |
 | 89 | [Abrir fonte](https://www.instagram.com/reel/Dg8DbGcCwyq/) | — | Pendente | — |
 | 90 | [Abrir fonte](https://www.instagram.com/reel/Dg8YJKpuYTS/) | — | Pendente | — |

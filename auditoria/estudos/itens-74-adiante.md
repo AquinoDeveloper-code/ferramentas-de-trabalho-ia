@@ -599,3 +599,92 @@ O mapa serve para inventariar processos, definir responsáveis e separar registr
 ### Proveniência
 
 Vídeo SHA-256 `cf25a3f3285e6808b8c3a92cd78babde383a6ca2c63c22069701b47682d3e1bb`; transcrição SHA-256 `13377dd136a3d1b620e8f774823da3e8b448c5609a657c65fb7c1a869a5c05e1`. Captura pública observou mídia do Reel solicitado e recuperação preservou streams e metadados privadamente. ASR e amostragem visual podem omitir detalhes; o texto reconhecido termina em 92,04 s, sem concluir que o restante seja silêncio. Nenhuma mídia ou transcrição integral é publicada no Git. Aguarda revisão independente; não declara publicação remota nem entrega ao Mac/Obsidian.
+
+
+
+## Item 85 — Notícias e ChatGPT para criar Reels de reação
+
+Fonte: https://www.instagram.com/reel/DfDBJfGvKWM/
+Vídeo real de 48,972 segundos, 720×1280 com áudio; transcrição automática completa em português (14 segmentos), prancha com 12 amostras e detalhes aos 16 e 28 segundos. Pacote compacto lido integralmente.
+
+### Resultado
+
+A autora propõe uma rotina editorial: encontrar notícia recente do nicho, pedir ao ChatGPT ideias de reação, gravar um Reel com manchete e comentário e repetir diariamente. O método pode ajudar a gerar pautas; o vídeo não demonstra que produz 10 mil seguidores ou torna viralização inevitável. É uma dica de conteúdo acompanhada de chamada comercial para análise de perfil.
+
+### Passo a passo mostrado
+
+| Tempo | Conteúdo |
+|---|---|
+| 0–5,5 s | Hipótese de começar do zero no Instagram e repetir o formato até chegar a 10 mil seguidores |
+| 5,5–13,5 s | Buscar palavra-chave do nicho no Google Notícias e levar uma notícia recém-publicada ao ChatGPT |
+| 13,5–21,9 s | Pedir uma ideia de reação em vídeo que acrescente valor à audiência |
+| 21,9–35,6 s | Escolher a melhor ideia, capturar a manchete e gravar tela dividida: notícia acima, pessoa abaixo interpretando suas implicações |
+| 35,6–41 s | Pedir que o público siga o perfil e repetir diariamente; afirmação de viralização inevitável |
+| 41–49 s | Convite para comentar ANÁLISE, olhar o direct e seguir a autora |
+
+O texto inserido na interface é: “Essa notícia acabou de sair no meu mercado. Como eu posso reagir a ela em um vídeo e ainda gerar valor pra minha audiência?”. A tela confirma ChatGPT, corrigindo o ASR “chat de EPT”. Não há modelo, plano ou versão identificados; as abas Chat/Work visíveis não permitem inferir o modelo. A captura mostra uma notícia anexada e depois “Pesquisando em 4 sites”, mas não permite avaliar a resposta completa nem a qualidade das fontes pesquisadas.
+
+A autoria é pronunciada ao final e o ASR sugere “Jessica Porfino”; a grafia não foi confirmada por identificador visual legível, portanto não se atribui perfil exato com base apenas nessa transcrição.
+
+### Exemplo e interpretação
+
+O exemplo visual usa uma manchete atribuída à CNN Brasil: “Tomei Mounjaro e engravidei: entenda relação da tirzepatida com os anticoncepcionais”. A chamada explica possível interferência na absorção de hormônios da pílula por retardamento do esvaziamento gástrico. Aqui ela funciona como exemplo editorial, sem validação independente do artigo, sua data ou das alegações clínicas. Não se deve converter a manchete isolada em orientação médica ou apresentá-la como resultado desta análise.
+
+A tela dividida é demonstrada no próprio Reel por sobreposição da notícia sobre a imagem da autora. Isso sustenta a descrição do formato, mas não comprova que o procedimento tenha sido usado diariamente, nem seu impacto em retenção, alcance ou seguidores.
+
+### Alegações, limites e aplicação
+
+“Até bater 10 mil seguidores” é a meta proposta; “é impossível você não viralizar um vídeo” é uma promessa absoluta sem evidência de acompanhamento, amostra ou comparação. Não aparecem métricas de crescimento, período, definição de viral ou controle de outros fatores. Frequência e atualidade da pauta, sozinhas, não garantem distribuição no Instagram.
+
+A contribuição prática é relacionar uma notícia relevante a uma interpretação útil para um público definido. Antes de publicar, ler o artigo original e conferir data, fonte e contexto; revisar as ideias geradas pelo modelo para evitar extrapolações; preservar atribuição e verificar condições de reutilização da captura. A sugestão do post não concede licença de reprodução. Um teste editorial pode acompanhar retenção, compartilhamentos e conversão em seguidores por tema e formato, sem prometer resultado.
+
+Não há software ou repositório específico além dos serviços nomeados que exija documentação técnica para entender esse fluxo. Não foram realizados testes de crescimento, publicações, comentários, DMs ou pedidos de análise. Não se verificou o destino comercial anunciado.
+
+### Proveniência
+
+Vídeo SHA-256 `b34da7441e0ce68310b2ed54c2464f510d9ff896ef4db6a62f18d1722edc266e`; transcrição SHA-256 `dcc55a206f946465d9efa0667e60d5e476c1bec61c9af1ffffed4605343e4213`. Captura pública observou mídia no Reel solicitado e preservou streams e metadados privadamente. ASR pode errar nomes e a amostragem visual pode omitir detalhes. Mídia e transcrição integral permanecem fora do Git. Relatório aguarda revisão independente; não declara publicação remota ou entrega ao Mac/Obsidian.
+
+
+
+## Item 86 — Esteira de agentes para edição e oferta Avello
+
+Fonte: https://www.instagram.com/reel/Dg5XXc0pCmE/
+Vídeo real de 60,2 segundos, 720×1280 com áudio; transcrição automática completa com 20 segmentos, prancha de 12 amostras e detalhes aos 40 e 45 segundos revisados. Pacote compacto integralmente lido.
+
+### Resultado
+
+O post propõe decompor edição de vídeo em agentes especializados e um revisor final. Em seguida promove acesso comercial via Avello, com alegações de Opus 5.5 e uso sem interrupção de cinco horas. O fluxo é mostrado em diagramas animados; não há execução verificável de vinte agentes, arquivo final comparável ou documentação contratual que confirme os benefícios e limites anunciados.
+
+### Fluxo apresentado
+
+| Tempo | Evidência e proposta |
+|---|---|
+| 0–17 s | Contrapõe prompt único a vinte agentes Claude; atribui mistura de regras ao acúmulo de roteiro, corte e legenda no mesmo chat |
+| 17–28 s | Um agente por papel: gancho, cortes, legendas e cartões, passando a próxima etapa até vinte agentes |
+| 30–39 s | Revisor compara vídeo com roteiro e manda refazer erros antes da exportação; animação representa legenda/corte fora do tempo |
+| 39–49 s | Reconhece alto consumo e apresenta oferta Avello, Pix recorrente e “Opus 5.5” |
+| 49–60 s | Propõe salvar a esteira para reutilização e pede comentário para receber passo a passo no direct |
+
+A prancha confirma as grafias Claude, Claude Code e Avello, corrigindo ASR “Clod” e “na vela”. Não há comprovação de que Claude Code seja editor nativo de vídeo: o Reel não identifica renderizador, biblioteca de mídia, formato de projeto ou integração responsável pelos cortes. Os cartões são ilustrações, sem logs de processamento ou prompts completos.
+
+### Oferta e diferenças entre fala e tela
+
+O detalhe aos 45 s traz “AVELLO · CHAVE PRÓPRIA”, “OPUS 5.5 INCLUÍDO · MAX 5X”, R$ 199/mês, Pix recorrente, cota mensal fixa de 30 dias e “sem dólar/IOF”. O rodapé anuncia MAX 20X por R$ 299/mês. Esses são preços e rótulos do anúncio, sem confirmação de vigência, contrato, identidade do provedor ou associação oficial com a Anthropic.
+
+A narração diz “uso ilimitado”, enquanto os quadros exibem “cota mensal fixa” e uma barra de consumo ao longo de 30 dias. Não há definição operacional que concilie ilimitado com cota, nem quantidade de tokens, rate limits, concorrência, política de uso justo ou condições de suspensão. “Sem trava de 5h” é promessa do ofertante; não autoriza inferir remoção de limites do serviço oficial. O nome Opus 5.5 é texto do anúncio, sem verificação independente de disponibilidade, versão ou autenticidade do endpoint.
+
+No detalhe de 40 s, o painel mostra “CONSUMO DA FILA · 20 AGENTES” e 90%. Não há unidade, orçamento ou medição reproduzível; é uma ilustração de consumo e não um benchmark. A revisão mostra “100% alinhado” em uma animação, sem teste suficiente para assegurar ausência de erros.
+
+A fala/ASR final sugere comentar “Recorrente”, mas o cartão visual pede “RECORTE”. O relatório preserva essa divergência em vez de escolher uma instrução. Não foram enviados comentários ou DMs.
+
+### Avaliação prática e limites
+
+Separar responsabilidades e revisar sincronização pode organizar uma produção, mas vinte agentes não garantem maior qualidade. Cada passagem adiciona consumo, latência e risco de perder contexto. O material não enumera todos os vinte papéis nem apresenta comparação controlada com um fluxo menor, número de tentativas, custo por vídeo ou critérios de aceitação.
+
+Para avaliar a arquitetura, definir artefatos por etapa (roteiro, timecodes, legendas, cartões), garantir formato comum e avaliar um vídeo curto com revisão humana. Medir erro de sincronização, legibilidade, fidelidade ao roteiro e custo total antes de aumentar o número de agentes. Para a oferta, exigir documentação de origem do acesso, modelo efetivo, política de dados, termos, cota e cobrança. Nenhuma compra ou instalação foi feita ou considerada validada nesta análise.
+
+Não há URL específica de documentação ou repositório legível confirmado no material coletado; não foram adivinhados domínios Avello ou fontes que pudessem pertencer a outro serviço. Licença dos prompts e direitos de uso não estão demonstrados. O benefício de eliminar correções manuais permanece alegação comercial.
+
+### Proveniência
+
+Vídeo SHA-256 `0c0db601f88ce5df1cbf8fade6c92c2aa7e4a899681b1d449fe0e756c6e96143`; transcrição SHA-256 `611b04257b8691812b8937bb40051f7429822f928ff79d2f4dd14e7159bd4acc`. Captura pública observou mídia no Reel solicitado; streams e metadados preservados privadamente. ASR pode errar termos, especialmente marcas e chamada final; quadros visuais foram usados para qualificar diferenças. Mídia/transcrição integral fora do Git. Aguarda revisão independente; não declara publicação remota ou entrega ao Mac/Obsidian.

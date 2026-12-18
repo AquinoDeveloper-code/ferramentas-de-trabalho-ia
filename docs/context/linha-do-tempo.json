@@ -151,6 +151,12 @@
       "event": "Integração local Ollama e continuidade CLI",
       "description": "Usuário autorizou integrar fila, revisão e destinos no Mac e acesso SSH; host ausente. Implementação e handoff sanitizado, sem alegar instalação.",
       "source": "docs/adr/0013-fila-local-ollama.md"
+    },
+    {
+      "date": "2026-12-15",
+      "event": "Contexto compacto para reduzir custo",
+      "description": "Usuário pediu continuar os pendentes e reduzir tokens; pacotes privados sem modelos, cache íntegro e sessões curtas implementados.83reaproveitado; lista atual ampliada até123. Economia faturada ainda não medida.",
+      "source": "docs/processing-queue/CUSTO_E_CONTEXTO.md"
     }
   ]
 }
