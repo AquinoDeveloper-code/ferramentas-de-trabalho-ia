@@ -15,16 +15,16 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-18T10:33:50.640657+00:00",
+    "snapshot_generated_at": "2026-12-18T10:35:44.722410+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
     "total": 117,
     "counts": {
-      "done": 76,
-      "pending": 40,
-      "retry_wait": 1
+      "analyzing": 1,
+      "done": 77,
+      "pending": 39
     },
     "single_active_limit": 1,
     "jobs": [
@@ -725,16 +725,16 @@
         "url": "https://www.instagram.com/reel/Dg5eUZAhvIi/",
         "kind": "reel",
         "requested_images": [],
-        "status": "retry_wait",
-        "last_error": "lease_expired",
-        "result_ref": null
+        "status": "done",
+        "last_error": null,
+        "result_ref": "docs/processing-queue/resultados/077-tuff-tarefas-documentos-agentes.md"
       },
       {
         "id": 78,
         "url": "https://www.instagram.com/reel/Dg5y7OShuYZ/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },

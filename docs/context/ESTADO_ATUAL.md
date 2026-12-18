@@ -4,7 +4,7 @@
 
 ## Fonte operacional e contagens
 
-Snapshot público: [estado da fila](../processing-queue/estado.json). **117 itens: 76 concluídos e 40 pendentes; 0 ativos, 0 bloqueados e 1 em retentativa** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
+Snapshot público: [estado da fila](../processing-queue/estado.json). **117 itens: 77 concluídos e 39 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa** na exportação desta consolidação. O SQLite privado no Cloud é a fonte operacional; o JSON é um retrato, não uma API em tempo real. Há 55 grupos de estudos históricos em [catálogo](../guias/README.md), separados da fila operacional.
 
 A [rodada manual](../processing-queue/CONCLUSAO_2026-12-11.md) encerrou os itens 1–29. Depois, a [coleta Radar](../processing-queue/coletas/2026-12-11.md) registrou seis URLs sem análise. Uma nova autorização “Rode os vídeos pendentes” e o pedido “Continue” executaram depois os itens 30–41; não houve reativação do daemon.
 
@@ -149,3 +149,7 @@ Novo Reel109: https://www.instagram.com/reel/DhB7P2mxQhg/ . Registrado sem track
 Novo Reel110 DhAkixqBQ_m registrado; Radar adicionou111–116sem análise. A rodada manual publicou74–76. Relatório77Tuff preservado e publicado, mas sua reserva expirou antes de encerrar a fila: CLI recuperou para retry_wait/lease_expired, sem nova reserva neste acionamento somente coletor. Reutilizar relatório e evidências na retomada manual, sem repetir acesso. Não há analista ativo.
 
 Novo post117: https://www.instagram.com/p/DhERq76JYBx/ . Registrado sem tracking, pendente, sem análise iniciada.
+
+## Fechamento manual autorizado77–117
+
+Usuário solicitou continuar até fechar a lista atual.77reutilizado/concluído com lease válida,78encaminhado. Sem limite anterior de15min nesta nova autorização manual; serialização, revisão e publicação incremental permanecem. Não reativa agenda.

@@ -11,13 +11,14 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 74 | Concluído após revisão | [074-threads-paginas-produto-interativas](resultados/074-threads-paginas-produto-interativas.md) |
 | 75 | Concluído após revisão | [075-handy-ditado-local](resultados/075-handy-ditado-local.md) |
 | 76 | Concluído após revisão | [076-treg-catalogo-apis-agentes](resultados/076-treg-catalogo-apis-agentes.md) |
+| 77 | Concluído após revisão | [077-tuff-tarefas-documentos-agentes](resultados/077-tuff-tarefas-documentos-agentes.md) |
 
-Snapshot da rodada: 116 itens: 76 concluídos e 39 pendentes; 0 ativos, 0 bloqueados e 1 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
-
-## Interrupção e retomada
-
-A rodada manual concluiu e publicou74–76. O analista terminou o relatório77, que foi preservado; antes do fechamento na fila, a reserva expirou. CLI recuperou77para retry_wait/lease_expired. [Relatório77 pronto](resultados/077-tuff-tarefas-documentos-agentes.md), sem nova análise nesta coleta; revisão/fechamento operacional pendentes de retomada manual. Nenhuma reserva ativa.
+Snapshot da rodada: 117 itens: 77 concluídos e 39 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 
 GitHub exige confirmação do SHA remoto. Mac/Obsidian e Hub continuam exigindo recibos próprios; publicar no repo não comprova cópia no cofre local.
+
+## Nova autorização — fechar a lista existente
+
+O usuário solicitou “Continue com os pendentes até fechar a lista”. Escopo atual77–117, sem o antigo limite de15min nesta execução manual, mantendo serialização e revisão. Item77reaproveitado com23hashes conferidos e concluído pelaCLI após nova reserva válida. Item78encaminhado ao analista. Posts93/108/117exigem suas mídias reais. Agendamento permanece pausado; futuros links ficam registrados para autorização própria.

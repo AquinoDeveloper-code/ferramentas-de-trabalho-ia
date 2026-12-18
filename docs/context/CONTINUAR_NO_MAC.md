@@ -14,7 +14,7 @@ Instalar e executar localmente no Mac o processo de análise dos pendentes com O
 - [Ollama Video Lab](../../tools/ollama-video-lab/README.md)
 - [Decisão de integração](../adr/0013-fila-local-ollama.md)
 
-Último snapshot público: **117 itens: 76 concluídos e 40 pendentes; 0 ativos, 0 bloqueados e 1 em retentativa**. A automação antiga permanece pausada. O novo pedido autoriza preparar/rodar esta fila local, não reativar agenda permanente. O banco privado Cloud não é o banco Mac; importar com preservação de IDs e nunca fundir SQLite por cópia cega. Os itens74em diante estão em rodada manual finita de vídeos; consulte a fila atual para estados. Não reabra concluídos. O post93 ainda requer coletor de imagens: o trabalhador atual não substitui carrossel por vídeo.
+Último snapshot público: **117 itens: 77 concluídos e 39 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa**. A automação antiga permanece pausada. O novo pedido autoriza preparar/rodar esta fila local, não reativar agenda permanente. O banco privado Cloud não é o banco Mac; importar com preservação de IDs e nunca fundir SQLite por cópia cega. Os itens74em diante estão em rodada manual finita de vídeos; consulte a fila atual para estados. Não reabra concluídos. O post93 ainda requer coletor de imagens: o trabalhador atual não substitui carrossel por vídeo.
 
 ## Passagem para o Terminal
 
@@ -34,4 +34,4 @@ Leia os relatórios privados gerados. Para conclusão, sanitização, entrega ao
 
 Destino solicitado: `~/Documents/Lucas/Consultoria/auditoria`, a confirmar como diretório do cofre real. O Hub Pagguro é outro destino; esta ferramenta não envia dados a ele. Sem recibo próprio, mantenha pendente.
 
-Atenção à retomada77: relatório Tuff pronto e preservado, fila em retry_wait/lease_expired após interrupção do coordenador. Reaproveite os artefatos e revise antes de concluir pela CLI em uma rodada manual autorizada. A coleta Radar não reabre essa análise.
+Retomada77resolvida: relatório Tuff reutilizado após conferência e concluído com lease válida. Usuário autorizou fechar a lista atual até117; consulte snapshot para progresso. Não reativa agendamento.

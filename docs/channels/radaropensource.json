@@ -333,9 +333,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14.md",
       "url": "https://www.instagram.com/reel/Dg5eUZAhvIi/",
       "queue_id": 77,
-      "queue_status": "retry_wait",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/077-tuff-tarefas-documentos-agentes.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg5y7OShuYZ",
@@ -345,7 +345,7 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14.md",
       "url": "https://www.instagram.com/reel/Dg5y7OShuYZ/",
       "queue_id": 78,
-      "queue_status": "pending",
+      "queue_status": "analyzing",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
     },
@@ -651,7 +651,7 @@
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 20,
+  "reviewed_videos": 21,
   "catalogued_urls": 53,
-  "queue_snapshot_generated_at": "2026-12-18T10:33:50.640657+00:00"
+  "queue_snapshot_generated_at": "2026-12-18T10:35:44.722410+00:00"
 }
