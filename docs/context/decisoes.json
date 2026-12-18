@@ -188,6 +188,20 @@
         "tools/ollama-video-lab/README.md",
         "docs/context/CONTINUAR_NO_MAC.md"
       ]
+    },
+    {
+      "id": "ADR-0014",
+      "title": "Contexto compacto e custo da esteira",
+      "status": "accepted",
+      "record_type": "implementation",
+      "recorded_on": "2026-12-15",
+      "path": "docs/adr/0014-contexto-compacto-custo.md",
+      "decision": "Pacotes privados completos por item, cache íntegro por conteúdo, sessões novas sem história extensa e revisão independente; modelo padrão mantido.",
+      "consequences": "Reduz redundância sem truncar transcrição; economia de cobrança e equivalência de qualidade não medidas. RuntimeOllama/Mac ainda não confirmado.",
+      "sources": [
+        "docs/processing-queue/CUSTO_E_CONTEXTO.md",
+        "tools/ollama-video-lab/evidence_packet.py"
+      ]
     }
   ]
 }

@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 17/12/2026 12:27 (Brasília)
+Atualização: 18/12/2026 16:11 (Brasília)
 
-Concluído: 73 · Pendente: 36
+Em análise: 1 · Concluído: 92 · Pendente: 30
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -79,26 +79,26 @@ Concluído: 73 · Pendente: 36
 | 71 | [Abrir fonte](https://www.instagram.com/p/DgP3tkQJQln/) | — | Concluído | [Relatório](resultados/071-skills-procedencia-adocao.md) |
 | 72 | [Abrir fonte](https://www.instagram.com/reel/DgM3aHPOvpO/) | — | Concluído | [Relatório](resultados/072-prompt-director-conteudo-marca.md) |
 | 73 | [Abrir fonte](https://www.instagram.com/reel/DcpRPPhPl0v/) | — | Concluído | [Relatório](resultados/073-agentes-producao-youtube.md) |
-| 74 | [Abrir fonte](https://www.threads.com/share/BCRiwg0Za3) | — | Pendente | — |
-| 75 | [Abrir fonte](https://www.instagram.com/reel/Dg41-AcTcbC/) | — | Pendente | — |
-| 76 | [Abrir fonte](https://www.instagram.com/reel/Dg5Jti7AGht/) | — | Pendente | — |
-| 77 | [Abrir fonte](https://www.instagram.com/reel/Dg5eUZAhvIi/) | — | Pendente | — |
-| 78 | [Abrir fonte](https://www.instagram.com/reel/Dg5y7OShuYZ/) | — | Pendente | — |
-| 79 | [Abrir fonte](https://www.instagram.com/reel/Dg6Hne0Ijbk/) | — | Pendente | — |
-| 80 | [Abrir fonte](https://www.instagram.com/reel/Dg7FUH9BxZL/) | — | Pendente | — |
-| 81 | [Abrir fonte](https://www.instagram.com/reel/Dg5JZmOt-Ft/) | — | Pendente | — |
-| 82 | [Abrir fonte](https://www.instagram.com/reel/Dg6aT5ZM58A/) | — | Pendente | — |
-| 83 | [Abrir fonte](https://www.instagram.com/reel/Dg58x3IhlRh/) | — | Pendente | — |
-| 84 | [Abrir fonte](https://www.instagram.com/reel/DgGePOlCt2H/) | — | Pendente | — |
-| 85 | [Abrir fonte](https://www.instagram.com/reel/DfDBJfGvKWM/) | — | Pendente | — |
-| 86 | [Abrir fonte](https://www.instagram.com/reel/Dg5XXc0pCmE/) | — | Pendente | — |
-| 87 | [Abrir fonte](https://www.instagram.com/reel/Dg7j2QrB0nw/) | — | Pendente | — |
-| 88 | [Abrir fonte](https://www.instagram.com/reel/Dg7u3x4hAEI/) | — | Pendente | — |
-| 89 | [Abrir fonte](https://www.instagram.com/reel/Dg8DbGcCwyq/) | — | Pendente | — |
-| 90 | [Abrir fonte](https://www.instagram.com/reel/Dg8YJKpuYTS/) | — | Pendente | — |
-| 91 | [Abrir fonte](https://www.instagram.com/reel/Dg8sbD4BUwO/) | — | Pendente | — |
-| 92 | [Abrir fonte](https://www.instagram.com/reel/Dg9qLXVhJI-/) | — | Pendente | — |
-| 93 | [Abrir fonte](https://www.instagram.com/p/DfsnifUjD_8/) | — | Pendente | — |
+| 74 | [Abrir fonte](https://www.threads.com/share/BCRiwg0Za3) | — | Concluído | [Relatório](resultados/074-threads-paginas-produto-interativas.md) |
+| 75 | [Abrir fonte](https://www.instagram.com/reel/Dg41-AcTcbC/) | — | Concluído | [Relatório](resultados/075-handy-ditado-local.md) |
+| 76 | [Abrir fonte](https://www.instagram.com/reel/Dg5Jti7AGht/) | — | Concluído | [Relatório](resultados/076-treg-catalogo-apis-agentes.md) |
+| 77 | [Abrir fonte](https://www.instagram.com/reel/Dg5eUZAhvIi/) | — | Concluído | [Relatório](resultados/077-tuff-tarefas-documentos-agentes.md) |
+| 78 | [Abrir fonte](https://www.instagram.com/reel/Dg5y7OShuYZ/) | — | Concluído | [Relatório](resultados/078-rscode-editor-rust.md) |
+| 79 | [Abrir fonte](https://www.instagram.com/reel/Dg6Hne0Ijbk/) | — | Concluído | [Relatório](resultados/079-pixelperch-dock-windows.md) |
+| 80 | [Abrir fonte](https://www.instagram.com/reel/Dg7FUH9BxZL/) | — | Concluído | [Relatório](resultados/080-freedns-registro-nomes-dns.md) |
+| 81 | [Abrir fonte](https://www.instagram.com/reel/Dg5JZmOt-Ft/) | — | Concluído | [Relatório](resultados/081-custo-stack-sites-ia.md) |
+| 82 | [Abrir fonte](https://www.instagram.com/reel/Dg6aT5ZM58A/) | — | Concluído | [Relatório](resultados/082-harness-multiplos-agentes-contexto.md) |
+| 83 | [Abrir fonte](https://www.instagram.com/reel/Dg58x3IhlRh/) | — | Concluído | [Relatório](resultados/083-cinco-skills-claude-cloudflare.md) |
+| 84 | [Abrir fonte](https://www.instagram.com/reel/DgGePOlCt2H/) | — | Concluído | [Relatório](resultados/084-empresa-ia-sistemas-equipe-operacoes.md) |
+| 85 | [Abrir fonte](https://www.instagram.com/reel/DfDBJfGvKWM/) | — | Concluído | [Relatório](resultados/085-noticias-chatgpt-reels-crescimento.md) |
+| 86 | [Abrir fonte](https://www.instagram.com/reel/Dg5XXc0pCmE/) | — | Concluído | [Relatório](resultados/086-agentes-edicao-video-avello.md) |
+| 87 | [Abrir fonte](https://www.instagram.com/reel/Dg7j2QrB0nw/) | — | Concluído | [Relatório](resultados/087-top-cinco-radar-repositorios.md) |
+| 88 | [Abrir fonte](https://www.instagram.com/reel/Dg7u3x4hAEI/) | — | Concluído | [Relatório](resultados/088-nb3-pixel-character-craft.md) |
+| 89 | [Abrir fonte](https://www.instagram.com/reel/Dg8DbGcCwyq/) | — | Concluído | [Relatório](resultados/089-tailremote.md) |
+| 90 | [Abrir fonte](https://www.instagram.com/reel/Dg8YJKpuYTS/) | — | Concluído | [Relatório](resultados/090-pequenas-causas-ai.md) |
+| 91 | [Abrir fonte](https://www.instagram.com/reel/Dg8sbD4BUwO/) | — | Concluído | [Relatório](resultados/091-telemetrycleaner.md) |
+| 92 | [Abrir fonte](https://www.instagram.com/reel/Dg9qLXVhJI-/) | — | Concluído | [Relatório](resultados/092-keytremor.md) |
+| 93 | [Abrir fonte](https://www.instagram.com/p/DfsnifUjD_8/) | — | Em análise | — |
 | 94 | [Abrir fonte](https://www.instagram.com/reel/Dg9-u9UK02L/) | — | Pendente | — |
 | 95 | [Abrir fonte](https://www.instagram.com/reel/Dg-TZnLhAd1/) | — | Pendente | — |
 | 96 | [Abrir fonte](https://www.instagram.com/reel/Dg-oFN_Bsbo/) | — | Pendente | — |
@@ -115,5 +115,19 @@ Concluído: 73 · Pendente: 36
 | 107 | [Abrir fonte](https://www.instagram.com/reel/DhB2pIjJSFk/) | — | Pendente | — |
 | 108 | [Abrir fonte](https://www.instagram.com/p/Dg8bt2nkYgc/) | — | Pendente | — |
 | 109 | [Abrir fonte](https://www.instagram.com/reel/DhB7P2mxQhg/) | — | Pendente | — |
+| 110 | [Abrir fonte](https://www.instagram.com/reel/DhAkixqBQ_m/) | — | Pendente | — |
+| 111 | [Abrir fonte](https://www.instagram.com/reel/DhCz4amB1Ka/) | — | Pendente | — |
+| 112 | [Abrir fonte](https://www.instagram.com/reel/DhDIZXRIgQ_/) | — | Pendente | — |
+| 113 | [Abrir fonte](https://www.instagram.com/reel/DhDdMQdBLrk/) | — | Pendente | — |
+| 114 | [Abrir fonte](https://www.instagram.com/reel/DhDx9TztbRZ/) | — | Pendente | — |
+| 115 | [Abrir fonte](https://www.instagram.com/reel/DhEGZLwB7g9/) | — | Pendente | — |
+| 116 | [Abrir fonte](https://www.instagram.com/reel/DhEa6DiPvqo/) | — | Pendente | — |
+| 117 | [Abrir fonte](https://www.instagram.com/p/DhERq76JYBx/) | — | Pendente | — |
+| 118 | [Abrir fonte](https://www.instagram.com/reel/Dg6x99WzwX5/) | — | Pendente | — |
+| 119 | [Abrir fonte](https://www.instagram.com/reel/DhDGxCABL_N/) | — | Pendente | — |
+| 120 | [Abrir fonte](https://www.instagram.com/reel/DfqNDAciPjN/) | — | Pendente | — |
+| 121 | [Abrir fonte](https://www.instagram.com/reel/DhDZTGHBN3W/) | — | Pendente | — |
+| 122 | [Abrir fonte](https://www.instagram.com/reel/DeuZvcPqAGV/) | — | Pendente | — |
+| 123 | [Abrir fonte](https://www.instagram.com/reel/DfLCSibu-8N/) | — | Pendente | — |
 
 Somente um item ativo por banco. blocked não é concluído; retry_wait preserva a tentativa. Este arquivo é um snapshot, não painel em tempo real.

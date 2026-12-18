@@ -135,3 +135,7 @@ Leia os caminhos de relatório exibidos no resultado. Confira origem, cobertura 
 Testes cobrem importação transacional com IDs, concluídos e conflitos; ausência de modelos sem reserva; reserva alheia; trabalhador subprocesso com vídeo sintético real e inferência simulada; avanço ao próximo; recuperação de manifesto/relatório; revisão e cópia verificada; adulteração e invalidação por novo vínculo. Para medir a qualidade em um Mac, confira as evidências temporais do relatório contra as mídias de origem. Leia o [handoff do desktop](../../docs/context/CONTINUAR_NO_MAC.md).
 
 O launcher calcula a rodada pelos itens pending/retry_wait presentes no início, com teto de100, em vez de manter limite fixo de19. Não instala polling; bloqueados continuam exigindo correção/revisão.
+
+## Reduzir custo de contexto
+
+[Modo compacto](../../docs/processing-queue/CUSTO_E_CONTEXTO.md): `evidence_packet.py` prepara pacotes privados sem chamar modelos, com transcrição integral em blocos limitados, inventário recursivo de mídia e cache por conteúdo. Sessões novas leem evidências do item em vez da conversa completa/HTML bruto. Mantém revisão independente e modelo padrão; economia de créditos e equivalência de qualidade ainda não foram medidas. [Contrato curto do analista](../../docs/processing-queue/AGENTE_ANALISE_COMPACTA.md).

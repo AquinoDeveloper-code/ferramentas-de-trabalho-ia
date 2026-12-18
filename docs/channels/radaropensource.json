@@ -5,12 +5,12 @@
   "observed_on": "2026-12-15",
   "complete_history": false,
   "latest_public_sample": [
-    "DhB2pIjJSFk",
-    "DhBhUuCMUt_",
-    "DhBM4R1q1pu",
-    "DhA4PJ6IVyR",
-    "DhAj2-9A5ar",
-    "DhAO6w-MOd7"
+    "DhEa6DiPvqo",
+    "DhEGZLwB7g9",
+    "DhDx9TztbRZ",
+    "DhDdMQdBLrk",
+    "DhDIZXRIgQ_",
+    "DhCz4amB1Ka"
   ],
   "entries": [
     {
@@ -309,9 +309,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14.md",
       "url": "https://www.instagram.com/reel/Dg41-AcTcbC/",
       "queue_id": 75,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/075-handy-ditado-local.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg5Jti7AGht",
@@ -321,9 +321,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14.md",
       "url": "https://www.instagram.com/reel/Dg5Jti7AGht/",
       "queue_id": 76,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/076-treg-catalogo-apis-agentes.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg5eUZAhvIi",
@@ -333,9 +333,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14.md",
       "url": "https://www.instagram.com/reel/Dg5eUZAhvIi/",
       "queue_id": 77,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/077-tuff-tarefas-documentos-agentes.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg5y7OShuYZ",
@@ -345,9 +345,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14.md",
       "url": "https://www.instagram.com/reel/Dg5y7OShuYZ/",
       "queue_id": 78,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/078-rscode-editor-rust.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg6Hne0Ijbk",
@@ -357,9 +357,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14.md",
       "url": "https://www.instagram.com/reel/Dg6Hne0Ijbk/",
       "queue_id": 79,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/079-pixelperch-dock-windows.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg7FUH9BxZL",
@@ -369,9 +369,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14.md",
       "url": "https://www.instagram.com/reel/Dg7FUH9BxZL/",
       "queue_id": 80,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/080-freedns-registro-nomes-dns.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg7j2QrB0nw",
@@ -381,9 +381,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14-complementar.md",
       "url": "https://www.instagram.com/reel/Dg7j2QrB0nw/",
       "queue_id": 87,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/087-top-cinco-radar-repositorios.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg7u3x4hAEI",
@@ -393,9 +393,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14-complementar.md",
       "url": "https://www.instagram.com/reel/Dg7u3x4hAEI/",
       "queue_id": 88,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/088-nb3-pixel-character-craft.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg8DbGcCwyq",
@@ -405,9 +405,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14-complementar.md",
       "url": "https://www.instagram.com/reel/Dg8DbGcCwyq/",
       "queue_id": 89,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/089-tailremote.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg8YJKpuYTS",
@@ -417,9 +417,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14-complementar.md",
       "url": "https://www.instagram.com/reel/Dg8YJKpuYTS/",
       "queue_id": 90,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/090-pequenas-causas-ai.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg8sbD4BUwO",
@@ -429,9 +429,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14-complementar.md",
       "url": "https://www.instagram.com/reel/Dg8sbD4BUwO/",
       "queue_id": 91,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/091-telemetrycleaner.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg9qLXVhJI-",
@@ -441,9 +441,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14-complementar.md",
       "url": "https://www.instagram.com/reel/Dg9qLXVhJI-/",
       "queue_id": 92,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/092-keytremor.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg9-u9UK02L",
@@ -576,10 +576,82 @@
       "queue_status": "pending",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhCz4amB1Ka",
+      "topic": "StashDock: painel de arquivos, regras e prompts anunciado",
+      "published_at": "2026-12-17T06:03:05-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md",
+      "url": "https://www.instagram.com/reel/DhCz4amB1Ka/",
+      "queue_id": 111,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhDIZXRIgQ_",
+      "topic": "Equipe de agentes em Rust para servidor Linux anunciada",
+      "published_at": "2026-12-17T09:02:16-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md",
+      "url": "https://www.instagram.com/reel/DhDIZXRIgQ_/",
+      "queue_id": 112,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhDdMQdBLrk",
+      "topic": "Biblioteca auto-hospedada de livros e audiolivros anunciada",
+      "published_at": "2026-12-17T12:04:29-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md",
+      "url": "https://www.instagram.com/reel/DhDdMQdBLrk/",
+      "queue_id": 113,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhDx9TztbRZ",
+      "topic": "Curadoria de provedores de APIs de IA anunciada",
+      "published_at": "2026-12-17T15:06:21-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md",
+      "url": "https://www.instagram.com/reel/DhDx9TztbRZ/",
+      "queue_id": 114,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhEGZLwB7g9",
+      "topic": "Conversão de referências sociais em projetos editáveis anunciada",
+      "published_at": "2026-12-17T18:05:14-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md",
+      "url": "https://www.instagram.com/reel/DhEGZLwB7g9/",
+      "queue_id": 115,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhEa6DiPvqo",
+      "topic": "Redirecionamento de respostas Siri para modelos de IA anunciado",
+      "published_at": "2026-12-17T21:05:22-03:00",
+      "first_seen_on": "2026-12-15",
+      "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md",
+      "url": "https://www.instagram.com/reel/DhEa6DiPvqo/",
+      "queue_id": 116,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 18,
-  "catalogued_urls": 47,
-  "queue_snapshot_generated_at": "2026-12-17T15:27:42.509657+00:00"
+  "reviewed_videos": 30,
+  "catalogued_urls": 53,
+  "queue_snapshot_generated_at": "2026-12-18T19:11:49.061446+00:00"
 }

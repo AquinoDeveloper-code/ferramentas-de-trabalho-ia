@@ -17,7 +17,7 @@ text='''# Canal @radaropensource — mapa de vídeos e estudos
 
 [Perfil público](https://www.instagram.com/radaropensource/) · [Fila](../processing-queue/FILA.md) · [Orca](../../ORCA.md) · [JSON](radaropensource.json)
 
-Catálogo construído a partir de incorporações públicas e estudos desta colaboração. A amostra mais recente expôs seis vídeos; duas referências já tinham análise, quatro foram registradas para a rodada solicitada. O histórico completo do canal não foi acessado: fixados, seleção e limitações do Instagram podem alterar a amostra.
+Catálogo construído a partir de incorporações públicas e estudos desta colaboração. As amostras coletadas expõem até seis publicações por consulta. Os estados e links da tabela seguem o snapshot atual da fila. O histórico completo do canal não foi acessado: fixados, seleção e limitações do Instagram podem alterar a amostra.
 
 '''
 text+=f"**{len(rows)} URLs conhecidas; {data['reviewed_videos']} com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.\n\n"

@@ -15,15 +15,16 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-17T15:27:42.509657+00:00",
+    "snapshot_generated_at": "2026-12-18T19:11:49.061446+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 109,
+    "total": 123,
     "counts": {
-      "done": 73,
-      "pending": 36
+      "analyzing": 1,
+      "done": 92,
+      "pending": 30
     },
     "single_active_limit": 1,
     "jobs": [
@@ -697,178 +698,178 @@
         "url": "https://www.threads.com/share/BCRiwg0Za3",
         "kind": "threads_share",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/074-threads-paginas-produto-interativas.md"
       },
       {
         "id": 75,
         "url": "https://www.instagram.com/reel/Dg41-AcTcbC/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/075-handy-ditado-local.md"
       },
       {
         "id": 76,
         "url": "https://www.instagram.com/reel/Dg5Jti7AGht/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/076-treg-catalogo-apis-agentes.md"
       },
       {
         "id": 77,
         "url": "https://www.instagram.com/reel/Dg5eUZAhvIi/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/077-tuff-tarefas-documentos-agentes.md"
       },
       {
         "id": 78,
         "url": "https://www.instagram.com/reel/Dg5y7OShuYZ/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/078-rscode-editor-rust.md"
       },
       {
         "id": 79,
         "url": "https://www.instagram.com/reel/Dg6Hne0Ijbk/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/079-pixelperch-dock-windows.md"
       },
       {
         "id": 80,
         "url": "https://www.instagram.com/reel/Dg7FUH9BxZL/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/080-freedns-registro-nomes-dns.md"
       },
       {
         "id": 81,
         "url": "https://www.instagram.com/reel/Dg5JZmOt-Ft/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/081-custo-stack-sites-ia.md"
       },
       {
         "id": 82,
         "url": "https://www.instagram.com/reel/Dg6aT5ZM58A/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/082-harness-multiplos-agentes-contexto.md"
       },
       {
         "id": 83,
         "url": "https://www.instagram.com/reel/Dg58x3IhlRh/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/083-cinco-skills-claude-cloudflare.md"
       },
       {
         "id": 84,
         "url": "https://www.instagram.com/reel/DgGePOlCt2H/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/084-empresa-ia-sistemas-equipe-operacoes.md"
       },
       {
         "id": 85,
         "url": "https://www.instagram.com/reel/DfDBJfGvKWM/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/085-noticias-chatgpt-reels-crescimento.md"
       },
       {
         "id": 86,
         "url": "https://www.instagram.com/reel/Dg5XXc0pCmE/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/086-agentes-edicao-video-avello.md"
       },
       {
         "id": 87,
         "url": "https://www.instagram.com/reel/Dg7j2QrB0nw/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/087-top-cinco-radar-repositorios.md"
       },
       {
         "id": 88,
         "url": "https://www.instagram.com/reel/Dg7u3x4hAEI/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/088-nb3-pixel-character-craft.md"
       },
       {
         "id": 89,
         "url": "https://www.instagram.com/reel/Dg8DbGcCwyq/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/089-tailremote.md"
       },
       {
         "id": 90,
         "url": "https://www.instagram.com/reel/Dg8YJKpuYTS/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/090-pequenas-causas-ai.md"
       },
       {
         "id": 91,
         "url": "https://www.instagram.com/reel/Dg8sbD4BUwO/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/091-telemetrycleaner.md"
       },
       {
         "id": 92,
         "url": "https://www.instagram.com/reel/Dg9qLXVhJI-/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/092-keytremor.md"
       },
       {
         "id": 93,
         "url": "https://www.instagram.com/p/DfsnifUjD_8/",
         "kind": "post",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },
@@ -1010,6 +1011,132 @@
       {
         "id": 109,
         "url": "https://www.instagram.com/reel/DhB7P2mxQhg/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 110,
+        "url": "https://www.instagram.com/reel/DhAkixqBQ_m/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 111,
+        "url": "https://www.instagram.com/reel/DhCz4amB1Ka/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 112,
+        "url": "https://www.instagram.com/reel/DhDIZXRIgQ_/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 113,
+        "url": "https://www.instagram.com/reel/DhDdMQdBLrk/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 114,
+        "url": "https://www.instagram.com/reel/DhDx9TztbRZ/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 115,
+        "url": "https://www.instagram.com/reel/DhEGZLwB7g9/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 116,
+        "url": "https://www.instagram.com/reel/DhEa6DiPvqo/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 117,
+        "url": "https://www.instagram.com/p/DhERq76JYBx/",
+        "kind": "post",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 118,
+        "url": "https://www.instagram.com/reel/Dg6x99WzwX5/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 119,
+        "url": "https://www.instagram.com/reel/DhDGxCABL_N/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 120,
+        "url": "https://www.instagram.com/reel/DfqNDAciPjN/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 121,
+        "url": "https://www.instagram.com/reel/DhDZTGHBN3W/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 122,
+        "url": "https://www.instagram.com/reel/DeuZvcPqAGV/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 123,
+        "url": "https://www.instagram.com/reel/DfLCSibu-8N/",
         "kind": "reel",
         "requested_images": [],
         "status": "pending",
@@ -1727,6 +1854,20 @@
       "sources": [
         "tools/ollama-video-lab/README.md",
         "docs/context/CONTINUAR_NO_MAC.md"
+      ]
+    },
+    {
+      "id": "ADR-0014",
+      "title": "Contexto compacto e custo da esteira",
+      "status": "accepted",
+      "record_type": "implementation",
+      "recorded_on": "2026-12-15",
+      "path": "docs/adr/0014-contexto-compacto-custo.md",
+      "decision": "Pacotes privados completos por item, cache íntegro por conteúdo, sessões novas sem história extensa e revisão independente; modelo padrão mantido.",
+      "consequences": "Reduz redundância sem truncar transcrição; economia de cobrança e equivalência de qualidade não medidas. RuntimeOllama/Mac ainda não confirmado.",
+      "sources": [
+        "docs/processing-queue/CUSTO_E_CONTEXTO.md",
+        "tools/ollama-video-lab/evidence_packet.py"
       ]
     }
   ],

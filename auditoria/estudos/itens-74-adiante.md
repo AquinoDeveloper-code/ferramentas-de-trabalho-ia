@@ -1,0 +1,873 @@
+# Estudos da rodada manual — itens74em diante
+
+Relatórios próprios preparados para leitura no Obsidian. Este arquivo no GitHub não comprova cópia no diretório do Mac. Evidências privadas e limites constam nos relatórios.
+
+
+
+## Item74 — Páginas de produto interativas: referência visual e cinco ferramentas
+
+Fonte recebida: https://www.threads.com/share/BCRiwg0Za3 . O redirecionamento público resolveu para https://www.threads.com/@mazharadesign/post/Dg3hU6BD9TD, de @mazharadesign. Escopo desta análise: examinar a mídia pública real, identificar o que ela mostra e separar a referência visual das ferramentas sugeridas na legenda. Não houve instalação, criação de contas, comentário ou DM.
+
+### Mídia e cobertura
+
+Foi recuperado um vídeo de **9,00 segundos, 720×858 pixels e 30fps**, com **um stream de vídeo e nenhum stream de áudio** segundo FFprobe. Não há transcrição de fala a apresentar. A ausência de stream de áudio foi verificada tecnicamente; não se inferiu silêncio a partir de ASR vazio.
+
+Foram inspecionados nove quadros distribuídos aproximadamente em0–8s, em prancha de contato, além de detalhes em1s e5s. A mídia é uma montagem com **oito interfaces em uma grade de duas colunas por quatro linhas**, e cada interface muda de aparência/produto ao longo do trecho. As posições e os tempos abaixo são referências para localizar exemplos, não uma alegação de inspeção de todos os270frames.
+
+O post mostra exemplos de páginas, mas não uma sessão de edição, prompt, código-fonte ou execução identificável de cada ferramenta da legenda. A lista de ferramentas é uma sugestão do autor para construir esse tipo de resultado; o vídeo sozinho não comprova que cada exemplo tenha sido produzido por essas cinco ferramentas.
+
+### O que aparece no vídeo
+
+Na primeira linha, a interface da esquerda alterna consoles/produtos de jogos e cores fortes. Há referências visuais a PlayStation, Xbox, Nintendo e Steam Deck, com o objeto principal à frente de tipografia muito grande e outros elementos flutuantes. A interface da direita mostra uma composição de pratos de comida sobre uma bandeja circular, alterando nomes, cores e posicionamento; aparecem títulos como Bibimbap, Ramen e Momo.
+
+Na segunda linha, a esquerda mostra uma página de vestuário de inverno: figura com casaco volumoso, paisagem montanhosa e etiquetas explicativas sobrepostas. No detalhe de1s aparece um casaco verde; no de5s, um casaco azul com óculos de proteção. À direita, uma página de molho muda a cor do fundo, a garrafa e os ingredientes. O detalhe de1s é verde com “Mild”, enquanto o de5s é vermelho com “Hot”.
+
+A terceira linha reúne uma página de chocolates e outra de bebidas. O chocolate aparece ampliado, com embalagem, pedaços de produto, nome de sabor e cores coordenadas. Entre os exemplos legíveis estão Raspberry Rose, Blood Orange e Dark Sea Salt. Na página de bebidas, o copo fica entre partes de uma palavra em letras grandes; aparecem Hojicha, Matcha e Yuzu. O trecho alterna copos e títulos; não permite medir preparo, composição ou atributos comerciais dos produtos.
+
+Na última linha, a esquerda apresenta uma motocicleta com “Cafe Racer” como título e controles aparentes para configurações. À direita aparece um veículo de três rodas em uma página rosa, com variações de enquadramento, textos promocionais e um preço ilustrativo. A gravação permite observar a mudança visual, mas não confirma que controles, compra, reserva, carrinho ou pagamento estejam operacionais.
+
+Ao longo dos nove segundos, predominam tipografia em escala grande, produtos recortados ou renderizados em primeiro plano, transições cromáticas, rotação/deslocamento de objetos e elementos de interface ao redor. Como o material final é um vídeo achatado, não é possível concluir quais objetos são3D em tempo real, quais são imagens animadas e quais são sequências previamente renderizadas.
+
+### As cinco ferramentas sugeridas e o que foi conferido
+
+**PrettySites — https://prettysites.io.** A legenda sugere templates interativos, prompts e código. A página pública consultada respondeu HTTP200 e se apresenta como um catálogo de prompts para ferramentas de programação com IA, incluindo estrutura, arquivos de origem e mídia para adaptação. Seu fluxo anunciado é escolher um design, copiar o prompt e usá-lo em um construtor com IA. Isso confirma a proposta documental do catálogo, não o recebimento de um template específico, a licença de cada recurso ou sua execução local.
+
+**Gemini — https://gemini.google.com.** A legenda o associa à geração de imagens de produto. A página pública respondeu HTTP200 e identificou o serviço Google Gemini. Nenhuma imagem foi gerada nesta análise. Não foram verificados modelo exato, plano, custo, direitos dos resultados ou qualidade de recorte/consistência de uma geração.
+
+**Spline — https://spline.design.** A legenda o indica para objetos3D interativos. A página pública respondeu HTTP200 e descreve criação de3D para sites/aplicativos no navegador, integração com agentes e publicação/exportação. Essa documentação é mais ampla que a evidência visual deste post. Não foram criadas cenas, exportados arquivos nem testados desempenho, licença dos ativos ou compatibilidade com dispositivos.
+
+**Motion — https://motion.dev.** A legenda o associa a animações suaves e scroll. A consulta automatizada à página retornou HTTP403. O nome e essa finalidade permanecem atribuídos à legenda; não se afirma validação documental atual ou versão específica com base nessa resposta.
+
+**Claude Code — https://claude.com/product/claude-code.** A legenda o sugere para transformar prompts em sites funcionais. A consulta automatizada à página também retornou HTTP403. Não houve chamada autenticada, projeto gerado ou teste do agente nesta análise. O vídeo não registra uma sessão de Claude Code.
+
+As páginas oficiais são evidência de apresentação dos serviços, não auditoria de implementação. Não foi localizado ou confirmado um repositório público específico para o conjunto dos oito exemplos. Também não foi verificada uma licença que permita redistribuir esses designs, fontes, marcas, modelos ou imagens. A referência visual não deve ser rotulada automaticamente como software open source ou pacote gratuito.
+
+### Como transformar a referência em um piloto próprio
+
+Um piloto pequeno pode usar uma única categoria de produto, uma página e uma interação central. Primeiro, definir hierarquia de conteúdo e um produto próprio ou licenciado. Preparar fundo, imagem e tipografia sem copiar marcas ou peças do vídeo. Registrar a origem e permissão de uso de cada ativo.
+
+A implementação pode começar em HTML/CSS/JavaScript com uma troca de variante que altere imagem, título, cor e descrição. Só adicionar3D quando uma rotação ou configuração interativa trouxer utilidade ao usuário. Para mera mudança de cor e deslocamento, imagens2D animadas podem atender; essa é uma escolha de arquitetura proposta, não a técnica comprovada dos exemplos.
+
+Separar o estado do produto dos efeitos visuais. A variante selecionada deve continuar compreensível por texto e funcionar com teclado. Prever comportamento de movimento reduzido, contraste, foco visível e alternativa para navegador/dispositivo sem aceleração3D adequada. Se houver preço e ação comercial, conectar a um fluxo real e distinguir claramente protótipo de compra funcional.
+
+Depois, medir carregamento, tamanho dos arquivos e responsividade em celular comum. Conferir se transições mantêm o texto legível e se a página funciona sem animação. Guardar capturas antes/depois e testes de interação como evidência. Esses passos não foram executados aqui: são um método de reprodução a partir dos padrões observados.
+
+### Aplicações e limites
+
+O padrão visual pode servir a apresentação de catálogo, comparação de variantes, demonstração de embalagem e portfólio. Ele não demonstra aumento de conversão, velocidade, acessibilidade, funcionamento de pagamento ou adequação comercial. O vídeo é uma vitrine curta; não mostra jornada completa, código, processo de geração ou indicadores de resultado.
+
+A análise do item74 está baseada em mídia real e pode ser concluída para esse escopo público. Continuam não verificados os arquivos originais dos exemplos, a combinação efetivamente usada para produzi-los, licenças individuais e qualquer execução local das ferramentas. HTML, mídia, frames e hashes são mantidos em armazenamento privado; o repositório recebe somente este relatório próprio. Entrega no Mac/Obsidian ou no Hub exige recibo separado.
+
+
+
+## Item75 — Handy: ditado local com atalho e inserção de texto
+
+Fonte: https://www.instagram.com/reel/Dg41-AcTcbC/ — @radaropensource. O vídeo identifica o projeto **cjpais/Handy**, confirmado pela leitura do repositório público https://github.com/cjpais/Handy. Escopo: examinar a mídia real e conferir documentação/licença; sem instalar o aplicativo, gravar microfone ou configurar o Mac.
+
+### Evidências e cobertura
+
+A mídia recuperada tem aproximadamente **27,82s**, vídeo **720×1280 a30fps** e áudio. A página entrega streams separados: ambos foram recuperados integralmente e reunidos para análise. Nove quadros distribuídos ao longo do trecho foram inspecionados em uma prancha de contato, com detalhes adicionais aproximadamente em6s e20s.
+
+A fala foi transcrita localmente por Whisper Small com detecção automática de idioma, que identificou português. A transcrição é automática e não equivale a escuta humana ou garantia de cada palavra. Não é publicada integralmente; a síntese abaixo relaciona os segmentos aos elementos visuais.
+
+- **0–5s:** título sobre ditar sem nuvem e apresentação do repositório. A narração anuncia entrada de texto por voz em aplicativos sem enviar áudio à nuvem.
+- **5–11s:** permanece visível a página do Handy; o autor o descreve como aplicativo leve que transforma fala em texto no próprio computador.
+- **11–20s:** explicação de segurar um atalho, falar e soltar para inserir o texto onde o cursor estiver. Há um cartão com funcionalidades, incluindo transcrição e inserção por atalho.
+- **20–24s:** a narração cita modelos como Whisper e operação sem depender da internet; a imagem continua mostrando o README.
+- **24–27s:** chamada para pedir o link por comentário/DM. Essa chamada não foi acionada.
+
+O Reel mostra principalmente o README e cartões de divulgação. **Não há demonstração rastreável de gravação de voz, execução do modelo e inserção em um aplicativo de destino.** As funcionalidades são anunciadas, e sua documentação foi conferida separadamente; o vídeo não é um teste de desempenho ou privacidade.
+
+### Projeto e arquitetura documental
+
+O README público apresenta o Handy como aplicativo de transcrição multiplataforma, com foco em operação local, atalho configurável e inserção em campos de texto. O fluxo documentado é pressionar o atalho para gravar, falar, liberar para processar e receber a transcrição no aplicativo em uso. Também existem modos de alternância de gravação, além de segurar/soltar.
+
+A documentação consultada descreve filtragem de silêncio com Silero VAD e escolha entre modelos Whisper e ParakeetV3. Aceleração por GPU é apresentada como disponível em contextos compatíveis, sem que isso confirme suporte ou velocidade no Mac do usuário. Whisper e Parakeet são alternativas de reconhecimento de fala; essa documentação não requer que o ditado passe pelo Ollama.
+
+Os manifestos públicos consultados declaram **Rust/Tauri2** no backend e **React/Vite/TypeScript** na interface. README, LICENSE, package.json e src-tauri/Cargo.toml foram lidos; não houve compilação ou auditoria de todo o código. Os manifestos desse retrato declaram versão0.10.3, o que não prova qual release está instalada nem qual versão aparece no Reel.
+
+A licença do repositório consultado é **MIT**, com copyright de2025 de CJ Pais. Ela permite usos definidos no próprio texto, com preservação de avisos. A licença do aplicativo não deve ser tratada como licença universal para pesos, bibliotecas ou outros materiais associados; a análise não auditou individualmente todas as dependências e modelos.
+
+### O que “sem nuvem” permite concluir
+
+A arquitetura anunciada permite que o reconhecimento de fala seja realizado no computador. Isso é diferente de afirmar que toda operação do aplicativo nunca estabelece conexões. O README prevê download/instalação de modelos e atualização/distribuição do software; esses preparativos não equivalem a enviar o áudio do ditado a um serviço de transcrição.
+
+Também há documentação de pós-processamento por LLM e de hooks de transcrição executáveis. Portanto, a privacidade de um fluxo completo depende das opções ativadas e de qualquer serviço/hook escolhido. Esta análise não inspecionou a configuração concreta de provedores, tráfego de rede ou retenção local. Não se deve habilitar integrações adicionais e continuar atribuindo automaticamente a elas a garantia de um fluxo exclusivamente local.
+
+O texto pode passar por área de transferência e pelo aplicativo que o recebe. Mesmo que o reconhecimento seja local, colar uma transcrição em um editor ou serviço sincronizado pode enviá-la para outro destino. Histórico, logs e permissões também exigem verificação no computador real. Não foi feita uma auditoria de dados sensíveis ou de conformidade.
+
+### Preparação e verificação propostas para o Mac
+
+O README indica distribuição por releases e documenta instalação macOS por Homebrew cask, além de permissões de microfone e acessibilidade. **Esses são caminhos documentados, não ações executadas nesta rodada.** Antes de instalar, é necessário conferir sistema/arquitetura e uma release compatível, manter o app obtido por origem oficial e selecionar um modelo adequado à memória e ao idioma.
+
+Um piloto deve começar num editor local, com texto de teste não sensível. Verificar atalho, início/fim de captura, variante de português e o campo de destino antes de trabalhar em documentos reais. Registrar o áudio de teste permitido, transcrição esperada, transcrição obtida e tempo total para tornar a comparação auditável.
+
+Em seguida, testar números, nomes próprios, pontuação e vocabulário do trabalho. Avaliar taxa de erros e tempo de revisão, em vez de assumir precisão por uma narração promocional. Comparar modelos no mesmo conjunto de frases; um modelo maior pode consumir mais RAM ou demorar mais. Desativar rede depois de concluir os downloads ajuda a testar a operação offline, mas não substitui auditoria de tráfego e configuração.
+
+Por fim, conferir inserção em cada aplicativo desejado. O README reconhece problemas de colagem/clipboard em determinadas condições e descreve opções experimentais como Reliable Paste em alguns sistemas. “Qualquer aplicativo” é uma simplificação promocional: foco da janela, permissões e forma de receber o texto podem exigir ajustes, e o resultado deve ser testado no destino real.
+
+### Relação com a esteira de vídeos
+
+Handy pode ser útil para redigir notas e orientar agentes por voz durante o trabalho no Mac. O núcleo descrito é **ditado ao vivo para campos de texto**. O Reel não demonstra download de vídeos, transcrição em lote de arquivos, análise visual de frames ou uma fila auditada de publicações.
+
+Na ferramenta de vídeos desta colaboração, FFmpeg, ASR de arquivo, análise visual e estados da fila continuam sendo responsabilidades distintas. Instalar Handy não comprova que os pendentes tenham sido analisados nem que relatórios tenham chegado ao Obsidian/GitHub. A integração exigiria um contrato próprio e recibos reais, sem executar automaticamente texto ditado como comando.
+
+### Conclusão e limites
+
+Foi possível identificar o projeto por mídia real, examinar fala e quadros e confirmar a existência do código/documentação e da licençaMIT. A conclusão do item é uma **análise pública do que o Reel apresenta e do que o README documenta**, não validação de instalação, precisão, latência, operação offline ou fluxo de rede no Mac do usuário.
+
+Nenhum produto foi instalado ou executado nesta análise. Nenhuma mensagem foi enviada ao perfil. Mídia, transcrição automática, HTML e hashes permanecem privados; somente este relatório próprio é destinado ao repositório. Obsidian/Mac e Hub dependem de recibos de entrega separados.
+
+Referências documentais: [README](https://github.com/cjpais/Handy/blob/main/README.md), [LICENSE](https://github.com/cjpais/Handy/blob/main/LICENSE), [package.json](https://github.com/cjpais/Handy/blob/main/package.json), [Cargo.toml](https://github.com/cjpais/Handy/blob/main/src-tauri/Cargo.toml). Os arquivos consultados foram preservados com hashes no armazenamento privado.
+
+
+
+## Item76 — Treg: catálogo e proxy de ferramentas para agentes
+
+Fonte: https://www.instagram.com/reel/Dg5Jti7AGht/ — @radaropensource. Projeto identificado: **Treg**, repositório https://github.com/superdesigndev/treg . A combinação do título “OpenRouter for agent tools”, endereço treg.to e referência à equipe Superdesign nos quadros foi comparada ao README do repositório, não somente a um nome encontrado em busca.
+
+### Mídia real e sequência observada
+
+O Reel tem aproximadamente **26,82s**, vídeo **720×1280 a30fps** e áudio. Os streams completos foram recuperados; entre alternativas de vídeo, foi utilizada a resolução720×1280 para a inspeção final. A fala foi transcrita localmente com Whisper Small em português, detectado automaticamente. Há erros de ASR, como separar “IA pesquisa” e grafar de forma imprecisa Claude Code; esses trechos não foram tratados como nomes novos.
+
+Foram inspecionados nove quadros distribuídos aproximadamente a cada três segundos, além de detalhes em4s,7s e17s. O vídeo mostra principalmente o README do Treg e cartões resumindo funcionalidades. Não aparece uma chamada de API completa com requisição, cobrança e resposta verificáveis.
+
+- **0–4s:** apresentação da promessa de o agente usar ferramentas pagas “sem assinar nada”. O título visual identifica Treg/OpenRouter for Tools.
+- **4–9s:** descrição como catálogo unificado de APIs para agentes. O README visível reúne categorias de fornecedores e um token único ilustrativo.
+- **9–17s:** comparação com mensalidades de serviços de SEO, busca e dados empresariais; a fala propõe pagar por chamada. Um cartão afirma uso de milhares de ferramentas com um só token.
+- **17–23s:** anúncio de que a IA procura o que precisa e executa, com menção a Claude Code. O README visível orienta procurar a tarefa, ler o preço e chamar a ferramenta.
+- **23–26s:** pedido para comentar e receber o link no direct. Não foi enviado comentário ou mensagem.
+
+Os valores e a quantidade de ferramentas são alegações do vídeo/documentação. Não houve consulta autenticada ao catálogo, chamada paga ou reconciliação de fatura.
+
+### Funcionamento documentado
+
+README, LICENSE e pyproject.toml do repositório responderam HTTP200 e foram preservados com hashes em armazenamento privado. O README apresenta uma URL-base/token como entrada para descobrir e chamar endpoints de vários fornecedores, além de ferramentas, skills e CLIs privadas de uma equipe.
+
+Para ferramentas próprias, descreve um proxy que resolve o destino, injeta credenciais mantidas no servidor e encaminha a chamada. Também afirma remover o token Treg antes de encaminhar ao fornecedor. Essa é uma descrição arquitetural, sem auditoria independente de todas as rotas, isolamento entre organizações, criptografia ou tratamento de erros nesta análise.
+
+Há duas camadas que não devem ser confundidas: o **serviço hospedado** anunciado em treg.to, com contas de fornecedores e cobrança intermediada, e o **software do registry/proxy** que uma equipe pode hospedar. Rodar o código localmente não concede automaticamente contas, saldo, autorização, franquia ou acesso ao catálogo comercial de terceiros.
+
+O manifesto consultado declara Python3.12–3.13 e versão0.33.0. O pacote básico é documentado como CLI para falar com um registry existente; executar um servidor exige dependências extras, incluindo FastAPI, drivers de banco e criptografia. A documentação indica SQLite em desenvolvimento e PostgreSQL em produção. Esses requisitos foram lidos, não instalados nem testados.
+
+### “Sem assinar” não significa gratuito
+
+O Reel afirma acesso sem contratar assinaturas individuais. O README enquadra isso como cobrança por chamada e uso das contas administradas pelo serviço. Portanto, há custo variável e dependência do intermediário. O valor de uma tarefa depende da ferramenta, parâmetros, volume, tentativas e eventuais chamadas adicionais do agente.
+
+Um piloto teria de comparar custo total de tarefa, limite de saldo, tratamento de repetição e confirmação de preço antes da execução. Uma busca no catálogo pode não ter o mesmo custo de uma coleta completa, e repetir automaticamente depois de timeout pode gerar cobrança duplicada. Nada disso foi medido aqui.
+
+A expressão “a IA pesquisa e executa” resume um fluxo de descoberta e chamada; não comprova que a escolha de fornecedor, preço ou parâmetros seja sempre correta. É adequado distinguir ferramenta descoberta, chamada autorizada, retorno real e resultado revisado. Um token unificado simplifica configuração, mas concentra acesso e exige escopo apropriado.
+
+### Licença: há restrição relevante para produtos comerciais
+
+A LICENSE consultada **não é simplesmente Apache2.0 sem modificações**. Ela reproduz Apache2.0 com termos adicionais que têm precedência em caso de conflito. O primeiro termo permite uso, modificação e redistribuição conforme o texto, incluindo uso comercial interno e registry para a própria equipe; porém restringe oferecer o software, original ou modificado, como serviço hospedado, gerenciado, embutido ou componente comercial distribuído a terceiros sem autorização prévia escrita do licenciante.
+
+Isso afeta uma proposta de transformar esse código em um SaaS próprio para clientes. Não se deve rotulá-lo como licença permissiva irrestrita nem prometer livre revenda só porque o código está público. O pyproject também classifica a licença como Other/Proprietary. A análise registra o texto encontrado e seu efeito prático aparente; uma implementação comercial deve conferir a licença aplicável à versão usada e obter orientação/autorização quando necessária.
+
+### Dados e operação
+
+Uma chamada passa pelo registry/proxy e pelo fornecedor final. A documentação de credenciais do servidor não implica que o conteúdo da requisição fique exclusivamente no computador do usuário. Antes de incluir dados pessoais, documentos ou credenciais, é necessário entender destinos, retenção, registros e escopo dos tokens. Nenhum desses aspectos foi auditado por tráfego real nesta rodada.
+
+O README informa que CLI/instalador enviam uso anônimo ao PostHog quando usam treg.to e documenta desativação por `TREG_TELEMETRY=0` ou `DO_NOT_TRACK=1`. Essa observação documental qualifica o cenário de privacidade; não houve instalação ou transmissão de dados por essa ferramenta na análise.
+
+A opção de servidor local também não elimina tráfego para APIs remotas. Convém separar configuração do servidor, segredos de fornecedores e permissões dos agentes. O ambiente de desenvolvimento descrito possui configurações facilitadas de autenticação e não deve ser tratado automaticamente como configuração pronta para exposição pública.
+
+### Aplicação possível nesta colaboração
+
+O conceito de catálogo com contrato claro de entrada, preço e recibo pode ajudar a organizar ferramentas de pesquisa e verificações. Um piloto proposto começaria com uma ferramenta própria de leitura, dados não sensíveis e orçamento pequeno. O agente deveria registrar descoberta, preço consultado, aprovação de custo quando aplicável, identificador da chamada e evidência de resultado, sem colocar tokens no Git.
+
+Esse piloto não foi executado. Treg não substitui o processo atual de obter mídia real, extrair áudio/frames, produzir relatório e revisar escopo. Tampouco comprova que os vídeos pendentes tenham sido processados, que o Mac esteja conectado ou que houve entrega ao Obsidian.
+
+### Conclusão e limites
+
+O item foi analisado com mídia real, transcrição automática, quadros e documentação específica. É possível concluir o **estudo público do projeto e da promessa comercial**, mantendo explícitos custo por chamada, diferença entre serviço e código e restrição adicional da licença.
+
+Não houve instalação, login no Treg, token criado, chamada a fornecedor ou pagamento. O vídeo não demonstra ponta a ponta as operações anunciadas e não garante preço, quantidade atual de ferramentas, disponibilidade ou resultado. Mídia/transcrição integral e evidências ficam privadas; somente este relatório próprio é destinado ao repositório. Entregas Mac/Obsidian/Hub exigem recibo separado.
+
+Fontes: [README](https://github.com/superdesigndev/treg/blob/main/README.md), [LICENSE](https://github.com/superdesigndev/treg/blob/main/LICENSE), [pyproject.toml](https://github.com/superdesigndev/treg/blob/main/pyproject.toml). As referências `main` são mutáveis; o retrato consultado foi preservado com hashes, sem afirmar equivalência a uma release executada.
+
+
+
+## Item77 — Tuff: tarefas, documentos, chat e agentes via MCP
+
+Fonte: https://www.instagram.com/reel/Dg5eUZAhvIi/ — @radaropensource. Projeto identificado: **usetuff/tuff**, https://github.com/usetuff/tuff . O título, a proposta de tarefas/documentos/chat, a referência usetuff.com e o conteúdo do README nos quadros coincidem com esse repositório. Existem outros projetos chamados Tuff; esta análise não se refere a um lançador de comandos ou aplicativo de modelos locais com nome semelhante.
+
+### Evidência do vídeo
+
+A mídia real recuperada tem aproximadamente **29,25 segundos**, resolução **720×1280**, vídeo a30fps e áudio. Foi produzida transcrição local automática com Whisper Small, que detectou português. Foram inspecionados dez quadros distribuídos ao longo do vídeo a aproximadamente três segundos de intervalo, além de detalhes em5s e17s. Erros de ASR, como “Cloud” no lugar da referência provável a Claude, não foram usados para inventar nomes de integração.
+
+**0–5s:** título de alternativa gratuita ao Linear, acompanhado da apresentação do Tuff. **5–10s:** o vídeo mostra o README e descreve tarefas, documentos e chat no próprio servidor. **10–15s:** anuncia conectar agentes como Claude/Cursor. **15–21s:** a fala explica assumir tarefas no quadro e pedir decisões por perguntas com opções. **21–25s:** argumento de organizar projetos sem assinatura por usuário. **25–29s:** chamada para comentar e receber o link; não foi acionada.
+
+As telas são sobretudo a página do repositório e cartões de funcionalidades. Aparecem quadro de tarefas, prévias de chat, referências a agentes e sincronização de issues/PRs do GitHub. **Não é mostrado um ciclo verificável de um agente receber tarefa, alterar código, perguntar, obter resposta e entregar uma mudança testada.** As imagens apresentam a proposta; não substituem execução do sistema.
+
+### Documentação específica conferida
+
+README, LICENSE e package.json públicos foram lidos e preservados privadamente com hashes. O README descreve projetos com lista/quadro de tarefas, chat, documentos e outros recursos de organização. A seção de agentes menciona explicitamente **Claude Code, Codex, Cursor e outros clientes MCP**. Documenta que o agente opera com permissões concedidas e registra sua atividade; quando precisa de decisão, formula uma pergunta com opções em “Needs you”.
+
+A distinção entre agente e usuário importa: a documentação permite um agente com identidade própria e projetos autorizados, ou um cliente que atua como o usuário após autorização. Um token/OAuth é uma capacidade de acesso real. Não houve emissão de token, conexão de agente ou teste do isolamento de projetos nesta análise.
+
+A integração GitHub é apresentada como associação de repositório a projeto, ligação de PRs às tarefas e sincronização de issues/tarefas nos dois sentidos, por uma GitHub App própria. Isso requer configuração e acesso autorizado; não aconteceu uma sincronização com o repositório desta colaboração só por analisar o Reel.
+
+O manifesto consultado declara Node.js22 ou superior, pnpm9 e licença AGPL-3.0-only. O README apresenta frontend React, servidor com endpoint MCP e PostgreSQL, com componentes de implantação e armazenamento de arquivos. Uma tentativa de ler `docker-compose.yml` na raiz retornou404; isso foi preservado como ausência desse caminho, não como inexistência de suporte Docker. O README aponta comandos e arquivos próprios para desenvolvimento e instalação.
+
+### Instalação local versus custo real
+
+A opção de teste local documentada requer Docker — Docker Desktop no Mac —, Git, OpenSSL e curl. O guia informa que cria instalação própria e link de configuração em localhost. A instalação de produção tem requisitos adicionais de domínio, HTTPS, persistência e serviços. Nenhum comando do projeto foi executado nesta rodada.
+
+“Grátis” no título deve ser entendido com cuidado. O código pode ser auto-hospedado nos termos da licença, mas servidor, armazenamento, backups, manutenção e serviços externos continuam tendo custo. Agentes conectados podem consumir créditos ou depender de fornecedores de modelos. O serviço hospedado anunciado é separado da instalação própria e é descrito como cobrança pelo workspace, não promessa universal de acesso gratuito.
+
+Tampouco se conclui que Docker no Mac transforma o sistema inteiro em operação offline. Se o cliente MCP usa um modelo remoto, conteúdos e instruções podem passar pelo fornecedor configurado. GitHub, email e armazenamento externo também podem introduzir conexões. Uma decisão de privacidade requer conferir a implantação concreta.
+
+### Licença e controle dos dados
+
+A LICENSE consultada contém **GNU Affero General Public Licensev3**, e o package.json declara **AGPL-3.0-only**. Trata-se de copyleft, com condições relevantes inclusive para versões modificadas usadas por interação de rede. Não deve ser apresentada como MIT/Apache ou como autorização irrestrita para incorporar o código a produto fechado. Antes de distribuir ou adaptar comercialmente, é necessário conferir obrigações aplicáveis à versão e ao uso pretendido.
+
+O README anuncia separação de workspaces por row-level security do PostgreSQL. Isso é uma afirmação documental; não foi auditado o código de autorização, feita tentativa de acesso entre workspaces nem verificado um deploy. O mesmo limite vale para medições de desempenho divulgadas no README: não foram reproduzidas aqui.
+
+Guardar tarefas, anexos e chat no próprio servidor também cria responsabilidade de backup, retenção e restauração. Não basta manter apenas o banco se arquivos ficarem em volume ou bucket separado. O guia menciona backups; esta análise não criou nem restaurou nenhum.
+
+### Como aproveitar a ideia em uma esteira auditada
+
+Um piloto proposto para esta colaboração poderia começar com um único projeto e tarefas sem dados sensíveis. Separar papéis de coleta, análise e revisão; conceder ao analista somente acesso ao projeto e ferramentas necessários. Definir entradas, evidências obrigatórias e critérios de conclusão antes de permitir que um agente altere o estado de uma tarefa.
+
+O chat com opções pode servir para esclarecer um escopo ou uma decisão técnica. Entretanto, uma resposta no chat não é prova de execução. Cada entrega deveria apontar relatório próprio, evidências verificáveis, testes e commit correspondente, com revisão antes de concluir. Em análises de vídeo, isso significa obter a mídia real e cobrir o áudio/quadros pedidos, não completar a tarefa porque há um card ou uma legenda.
+
+Se usado com GitHub e Obsidian, cada destino precisa de verificação própria. Uma issue sincronizada não comprova push de relatório; um arquivo no Git não prova cópia no cofre do Mac. Essa regra continua aplicável mesmo com um painel visual centralizando a atividade.
+
+Essas são propostas de adoção, não funções implementadas nesta análise. O sistema atual de fila SQLite, relatórios Markdown e auditoria permanece sendo o que efetivamente foi usado nesta rodada.
+
+### Conclusão
+
+Foi possível analisar mídia real, fala automática e quadros e confirmar o projeto/documentação/licença. O resultado é um estudo público da proposta do Tuff e de sua relação com agentes MCP. Não confirma instalação, operação de agente, sincronização GitHub, desempenho, isolamento entre usuários ou entrega ao Obsidian/Mac.
+
+Não foram criadas contas, configurados serviços ou enviados comentários/DMs. Mídia e transcrição integral permanecem privadas; o repositório recebe somente este relatório próprio. Fontes consultadas: [README](https://github.com/usetuff/tuff/blob/main/README.md), [LICENSE](https://github.com/usetuff/tuff/blob/main/LICENSE) e [package.json](https://github.com/usetuff/tuff/blob/main/package.json). Os retratos foram preservados com hashes; referências `main` podem mudar.
+
+
+
+## Item78 — RSCode/VSRustium: editor Rust e alegações de desempenho
+
+Fonte: https://www.instagram.com/reel/Dg5y7OShuYZ/ — @radaropensource. O cartão usa **VSRustium**, enquanto a própria página exibida traz **RSCode — Visual Studio Code, rebuilt in Rust**. A busca pública localizou https://github.com/rokartur/rscode, cuja descrição e README correspondem à proposta vista. A análise distingue o retrato do vídeo da documentação atual; não presume que toda função atual já existisse no trecho gravado.
+
+### Mídia real e sequência
+
+Vídeo recuperado com aproximadamente **27,59s**, **720×1280 a30fps** e áudio. A fala foi transcrita localmente com Whisper Small, com idioma português detectado automaticamente. Foram inspecionados nove quadros distribuídos a aproximadamente três segundos, mais detalhes em5s e17s.
+
+Entre0–5s, o autor anuncia um “VS Code refeito em Rust” consumindo um quinto da memória. Entre5–10s, atribui maior velocidade à reescrita. Entre10–16s, fala de visual, atalhos e extensões compatíveis. Entre16–20s, menciona abrir cerca de20mil arquivos com200MB de RAM. O final sugere testar em computador com editor pesado e pede comentário para o link; não houve comentário/DM.
+
+O material mostra página do repositório, imagem de um editor e tabela de benchmark. **Não há execução independente, monitor de processos ou sequência cronometrada de benchmark reproduzida no vídeo.** A inspeção confirma que esses números são anunciados, não que tenham sido obtidos neste ambiente.
+
+### Projeto e documentação
+
+O README atual do RSCode descreve workbench, editor e serviços implementados em Rust com **GPUI**, mantendo extensões no extension host do VS Code sobre **Bun**. Isso qualifica a frase “inteiro em Rust”: a arquitetura documentada conserva um runtime separado para extensões. A galeria padrão anunciada é OpenVSX, com outras galerias adicionáveis; não se deve presumir disponibilidade irrestrita de qualquer extensão comercial.
+
+O vídeo mostra referência ao VS Code1.150.0 e afirma builds macOS/Linux com Windows em progresso. O README atual consultado refere-se a1.151.0 e apresenta opções para Windows também. Portanto, há evolução documental: não se atribuem automaticamente essas capacidades novas à versão do Reel.
+
+O README mantém um ledger de cobertura e lista lacunas em componentes como webviews, editor, controle de versão, arquivos, atalhos e API de extensões. “Mesmos atalhos/extensões sem reaprender nada” é uma simplificação promocional. A documentação busca compatibilidade e apresenta testes próprios, mas reconhece áreas não equivalentes ou intencionalmente ausentes. Nenhum conjunto de extensões foi instalado/testado aqui.
+
+README, licença em `LICENSE.txt`, `NOTICE.txt` e `native/Cargo.toml` responderam HTTP200. Tentativas iniciais dos nomes `LICENSE` e `Cargo.toml` na raiz retornaram404; os caminhos corretos vieram do README. Não se concluiu ausência de licença ou de projeto Rust por esses404.
+
+### Benchmark: como interpretar os números
+
+A tabela exibida no Reel compara RSCode, VS Code e Zed ao abrir uma árvore de código com cerca de21mil arquivos, com cache aquecido e mediana de cinco execuções segundo o texto visível. Em um quadro, o pico de memória aparece próximo de199MiB para RSCode e1153MiB para VS Code, com métricas de janela aberta e CPU estabilizada. Esses números são do autor/projeto, não medições nossas.
+
+“Um quinto da memória” não deve virar garantia para todo projeto. Versão, sistema operacional, máquina, extensões, linguagens, servidores LSP, cache e critério de somar processos mudam o resultado. Abrir uma pasta tampouco representa depurar, compilar, executar terminal e indexar toda a base. O README atual remete benchmarks a release notes; o retrato de uma versão não garante desempenho de outra.
+
+Um teste útil no Mac do usuário usaria a mesma pasta e versões registradas, extensões equivalentes, cenários frios/quentes e soma dos processos auxiliares. Além de tempo de abertura, medir consumo sustentado e correção das funções essenciais. Esse protocolo é proposto, não executado.
+
+### Licença e adoção
+
+A licença consultada é **Apache-2.0** para o port; o README e NOTICE mantêm a atribuição do código derivado de VS Code e os avisosMIT de origem, além de avisos de terceiros. Isso não licencia automaticamente marcas, serviços de galeria ou todas as extensões. O projeto declara não ser afiliado à Microsoft.
+
+A documentação atual de build menciona Rust, ferramentas auxiliares e runtimes específicos; não se recomenda tratá-lo como substituição de editor sem conferir os requisitos da versão escolhida. Para adoção, preservar o editor atual e testar uma cópia do workspace, importação de configurações, atalhos, Git, terminal, debug e extensões indispensáveis. Confirmar distribuição oficial e assinatura quando aplicável.
+
+Nesta colaboração, o benefício potencial é reduzir custo de memória em edição, mas RSCode não processa automaticamente a fila de vídeos, não instala Ollama e não entrega documentos ao Obsidian por si. Qualquer integração continua precisando de testes e recibos próprios.
+
+### Conclusão e limites
+
+Mídia real, ASR, quadros e documentação específica permitiram analisar a proposta e suas limitações. Não houve instalação, compilação, teste de extensões, benchmark ou modificação no Mac. A conclusão é sobre o conteúdo público e a arquitetura documentada; não confirma economia de memória nem compatibilidade universal.
+
+Mídia/transcrição integral e arquivos de evidência ficam privados. Somente este relatório próprio é destinado ao repo. Fontes: [README](https://github.com/rokartur/rscode/blob/main/README.md), [LICENSE.txt](https://github.com/rokartur/rscode/blob/main/LICENSE.txt), [NOTICE.txt](https://github.com/rokartur/rscode/blob/main/NOTICE.txt), [Cargo](https://github.com/rokartur/rscode/blob/main/native/Cargo.toml). Retratos consultados preservados com hashes; `main` é mutável.
+
+
+
+## Item79 — PixelPerch: ilha de controles e dock para Windows11
+
+Fonte: https://www.instagram.com/reel/Dg6Hne0Ijbk/ — @radaropensource. Projeto correspondente às imagens: https://github.com/Rover1218/PixelPerch . O nome, descrição, link de download e README coincidem com a página exibida no Reel; não foi usado um repositório homônimo de instalador como origem.
+
+### Mídia e conteúdo observado
+
+A mídia real tem aproximadamente **24,85s**, resolução **720×1280**, vídeo a30fps e áudio. Whisper Small identificou português automaticamente. Foram inspecionados oito quadros distribuídos no trecho, mais detalhes em6s e18s; a transcrição automática foi usada como apoio, não como garantia literal.
+
+**0–3s:** título “Dynamic Island no Windows”. **3–11s:** a fala descreve uma pílula no topo da tela com música, notas e histórico de cópia. **11–14s:** anuncia substituir a barra de tarefas por dock transparente. **14–18s:** afirma implementação Rust, cerca de2MB e baixo uso de memória. **18–24s:** sugere personalização e pede comentário para o link, sem que essa interação tenha sido realizada.
+
+O vídeo exibe essencialmente o README e cartões de divulgação. Uma imagem de desktop mostra um painel de música sobre fundo roxo e um dock na parte inferior. Os cartões também citam conversão de arquivos e letras sincronizadas. Não aparece teste operacional rastreável de colagem, reprodução de música, conversão, consumo de recursos ou substituição da barra no sistema.
+
+### Documentação e requisitos
+
+README, LICENSE e Cargo.toml públicos foram consultados com HTTP200. O projeto se apresenta como aplicativo **Windows11**, escrito em Rust. O manifesto consultado declara versão1.3.0 e depende das APIs Windows para interface, composição, mídia, clipboard e outras integrações. Isso não confirma portabilidade para macOS: o produto do Reel não é um componente instalável diretamente no Mac desta colaboração.
+
+A documentação descreve uma pílula que expande ao apontar o cursor, reunindo música, busca, clipboard, notas, lembretes e configurações rápidas. O dock é opcional e apresenta aplicativos fixados/em execução, prévias e manipulação de arquivos. São funcionalidades documentadas, não exercitadas nesta análise.
+
+O README também apresenta prévia e conversão de certos tipos de arquivo. “Converte fotos, áudios, vídeos e documentos” é uma síntese ampla; compatibilidade depende de formato, recurso e versão. Não foram convertidos arquivos ou comparados resultados. A presença de APIs de mídia no manifesto não comprova fidelidade ou suporte universal.
+
+### Tamanho, memória e preço são coisas diferentes
+
+O Reel menciona2MB. O README atual fala em download de aproximadamente **3MB** e consumo usual declarado de **15–40MB de memória**, além de pouco tempo de processador. Tamanho do arquivo baixado não é RAM consumida. As duas referências parecem refletir retratos diferentes; não se transfere o número do Reel para toda versão atual.
+
+Não houve benchmark. RAM, atividade em segundo plano, quantidade de itens de clipboard, metadados de música, escalas de tela e prévias podem mudar o consumo. Um piloto precisaria medir o processo ocioso e em uso, com registros do sistema e versão, sem se apoiar apenas na linguagem “quase não gasta memória”.
+
+O README atual informa gratuidade do download no GitHub e mudança da edição Microsoft Store para preço único de1,99USD. Isso qualifica o rótulo “grátis” do Reel e pode mudar depois. Não foi feita compra nem consulta autenticada à loja; o preço é documental, não cotação garantida.
+
+### Licença e privacidade
+
+A licença consultada é **MIT**, com aviso de copyright de2026 de Rover1218. Redistribuição/adaptação deve respeitar os avisos e considerar componentes associados; não houve auditoria de cada dependência ou de um binário distribuído.
+
+O README afirma não exigir conta, não rastrear e manter dados numa pasta local. São declarações do projeto, sem verificação de tráfego ou código completo nesta análise. Clipboard e notas podem conter conteúdo sensível mesmo quando ficam locais. Prévia de documentos, atualização do aplicativo e serviços opcionais precisam ser conferidos na instalação real antes de assumir isolamento total.
+
+### Piloto proposto e aplicação
+
+Em um Windows11 de teste, o piloto começaria pela distribuição oficial, registrando release e origem, sem substituir imediatamente a barra principal. Avaliar dock e pílula separadamente; conferir teclado, foco, múltiplos monitores, tela cheia e retorno ao comportamento original. Para clipboard, usar dados de teste e verificar retenção/limpeza. Para conversão, preservar o original e comparar o arquivo produzido.
+
+Essas etapas não foram executadas. No contexto do Mac, o valor imediato é uma referência de interface compacta e acesso rápido, não uma ferramenta já provisionada. O projeto não faz análise de vídeos da fila, não instala modelos Ollama e não comprova sincronização Obsidian/GitHub.
+
+### Conclusão
+
+O item foi analisado com mídia real, ASR, quadros e documentação específica. Permanecem não verificados instalação, desempenho, privacidade do binário e conversões. Nenhum executável foi instalado, nenhuma conta foi criada e nenhum comentário/DM foi enviado. Evidências e transcrição integral ficam privadas; somente este relatório próprio segue ao repo.
+
+Fontes: [README](https://github.com/Rover1218/PixelPerch/blob/main/README.md), [LICENSE](https://github.com/Rover1218/PixelPerch/blob/main/LICENSE), [Cargo.toml](https://github.com/Rover1218/PixelPerch/blob/main/Cargo.toml). Retratos preservados com hashes; documentação `main` e preços podem mudar.
+
+
+
+## Item80 — freedns.my: solicitações de nomes e gerenciamento DNS
+
+Fonte: https://www.instagram.com/reel/Dg7FUH9BxZL/ — @radaropensource. O vídeo exibe **freedns-my/freedns**, confirmado em https://github.com/freedns-my/freedns . Escopo: analisar a mídia e confrontar as promessas com documentação pública, sem solicitar nomes, alterarDNS ou instalar servidor.
+
+### Mídia real e sequência
+
+A mídia recuperada tem aproximadamente **28,27s**, resolução **720×1280**, vídeo a30fps e áudio. A fala foi transcrita localmente por Whisper Small, com português identificado automaticamente. Foram inspecionados nove quadros distribuídos a aproximadamente três segundos, além de detalhes em5s e17s.
+
+**0–4s:** anúncio de criar serviço próprio de domínios gratuitos. **4–12s:** o autor descreve um registro em PHP puro/MySQL, sem frameworks. **12–19s:** afirma que o visitante pede um nome, ele entra no ar imediatamente e o usuário gerencia apontamentos no painel. **19–24s:** sugere distribuição para projetos pessoais/comunidade. **24–28s:** chamada para comentar e receber o link; não foi acionada.
+
+As imagens são principalmente o README e cartões de funcionalidades, incluindo nomes, registrosDNS eWHOIS. Não aparece uma solicitação real seguida de aprovação, publicação no servidor autoritativo e teste de resolução. A alegação de ativação imediata não foi demonstrada tecnicamente no Reel.
+
+### O que o projeto administra
+
+O README atual descreve um registro de nomes **sob zonas que o operador controla**, por exemplo um nome abaixo de um sufixo próprio. Isso é diferente de obter propriedade ou credenciamento para registrar qualquer domínio público de topo. Disponibilizar o código não concede direito sobre o nome freedns.my, seus sufixos, dados ou caixas postais.
+
+O fluxo atual documentado inclui pedido, revisão manual do operador e painel para alterações de registros, com mudanças que podem entrar em fila de revisão. Há páginas públicas de solicitação/status/listagem eWHOIS; o console do titular e a administração têm funções próprias. Portanto, a frase “entra no ar na hora” deve ser lida como promessa do retrato do vídeo, **não como comportamento garantido da versão atual**.
+
+A documentação também distingue **registros de nomes** de **delegação de nameservers**. No retrato consultado, a delegação a servidores do solicitante é descrita como não oferecida, com discussão sobrePublic Suffix List. Não se deve prometer a um usuário o mesmo controle de um domínio registrado num registrador tradicional sem confirmar os limites do serviço e da zona.
+
+### Pilha e publicaçãoDNS
+
+README eLICENSE foram lidos comHTTP200; os metadados do repositório também responderam200. A documentação apresenta PHP eMySQL/MariaDB, sem framework,Composer ou etapa de build. Os requisitos citados variam entre seções — o início destaca PHP8 e o apêndice menciona compatibilidade mínima diferente —, por isso não foi fixada uma promessa universal de versão sem testar o código escolhido.
+
+A interface textual e a ausência anunciada deJavaScript nas páginas públicas não eliminam backend, banco, autenticação ou dependências de operação. OREADME documenta integraçãoDNS viaCloudflare e exportação para sistemas comoBIND/PowerDNS. **Adicionar a zona no painel não cria automaticamente uma zonaDNS autoritativa**: o operador precisa controlá-la e configurar hospedagem/sincronização.
+
+Uma aprovação no banco é um estado diferente de registro publicado e resolução observada. Dependendo da configuração, pode ser necessário sincronizar/recarregar a zona, lidar com falha do provedor e aguardar cache/TTL. A análise não alterouDNS nem executou comandos de rede sobre um nome solicitado.
+
+### Licença e operação responsável
+
+ALICENSE consultada é **MIT**, com aviso de copyright de2026 de freedns.my. O texto contém uma nota sobre possível mudança futura paraAGPL caso os objetivos do projeto mudem, mas isso não transforma a licença atualmente lida emAGPL. A mesma nota esclarece que marca/nome, sufixo, dados e email do serviço não são licenciados junto com o software.
+
+Para um piloto próprio, seria necessário usar uma zona legitimamente controlada, definir política de nomes, cotas e tratamento de abuso e separar permissões de titular, revisor e administrador. OREADME descreve sessões,CSRF, filas e audit log; esses controles foram lidos, não testados ou auditados no código completo.
+
+Solicitações podem conter email e outros dados de titular. ListagemWHOIS e registrosDNS podem expor informações; ocultar parcialmente umIP na interface não o torna secreto noDNS público. Antes de oferecer o serviço, testar exatamente o que fica público, que dados são necessários e como retenção/backups são tratados. Nenhuma garantia de privacidade ou conformidade é emitida por esta análise.
+
+### Piloto proposto e uso nesta colaboração
+
+Um ensaio controlado começaria com ambiente de teste, nome não produtivo sob zona própria e uma única solicitação. Registrar pedido, decisão do revisor, escrita/sincronizaçãoDNS e consulta independente ao autoritativo e a um resolvedor. Testar também alteração recusada, credencialDNS sem permissão e retirada do registro, preservando trilha de auditoria. Esses passos não foram executados.
+
+O projeto pode servir como referência de filas de aprovação e separação entre pedido, decisão e efeito externo. Esse princípio se aplica ao processo de análises: relatório pronto não comprova publicaçãoGit e arquivo noGit não confirma cópia noObsidian. Não há integraçãoDNS/Hub ou provisão de serviço realizada por analisar este Reel.
+
+### Conclusão
+
+Foi possível identificar o projeto por mídia real, examinar áudio/quadros e conferir documentação e licença. Permanecem não demonstradas a ativação instantânea, a resoluçãoDNS, a instalação e o funcionamento do painel. O resultado é um estudo público do serviço proposto e de seus limites, sem declarar que um registrador público foi criado.
+
+Nenhum nome foi registrado, nenhumDNS foi alterado e nenhum comentário/DM foi enviado. Mídia/transcrição integral permanecem privadas. Fontes: [README](https://github.com/freedns-my/freedns/blob/main/README.md), [LICENSE](https://github.com/freedns-my/freedns/blob/main/LICENSE). Arquivos consultados preservados com hashes; a documentação atual pode diferir da versão exibida no vídeo.
+
+
+
+## Item81 — Stack de sites com IA e a alegação de custo deUS$20/mês
+
+Fonte: https://www.instagram.com/reel/Dg5JZmOt-Ft/ — @ifernandomonteiro, identificado nos metadados públicos. Escopo: analisar o conteúdo disponível no clipe, suas funções e alegações de custo. Não houve acesso a cofre de prompts, compra, comentário ouDM.
+
+### Mídia e cobertura
+
+O vídeo real tem aproximadamente **10,24s**, resolução **720×1280**,30fps e áudio. Dez quadros distribuídos aproximadamente em0–9s foram inspecionados em `contato.png`, com detalhes em1s,5s e8s. A cena mostra o autor em um ambiente de trabalho, com a mesma lista textual sobreposta durante quase todo o clipe; uma chamada para o “Cofre de Prompts” aparece na parte final.
+
+O áudio existe e tem sinal, mas **não foi obtida uma narração técnica confiável**. Whisper Small com detecção automática/VAD não produziu segmentos; semVAD retornou um fragmento curto em inglês, e forçar português gerou uma variante inconsistente. Esses resultados foram preservados privadamente e não foram tratados como falas do autor ou comprovação de silêncio. A análise das alegações técnicas se fundamenta nos textos integralmente legíveis nos quadros, não em transcrição inventada. A trilha não foi identificada.
+
+### A proposta apresentada
+
+O texto principal associa sites vendidos por **R$3000** a uma stack cujo custo anunciado seria **US$20/mês**. A lista atribui funções a sete produtos:
+
+- **Claude Code:** escrever o código, com valor anunciado de20dólares/mês.
+- **VS Code:** ambiente de trabalho/comando, descrito como gratuito.
+- **Vercel:** colocar o site no ar, descrita como gratuita.
+- **Supabase:** base de dados, descrita como gratuita.
+- **Resend:** emails do site, descrito como gratuito.
+- **Sentry:** monitorar erros, descrito como gratuito.
+- **GitHub:** controle de versão; a linha não apresenta preço próprio, e o total permanece20dólares/mês.
+
+Não aparece um repositório ou site específico com código legível suficiente para reprodução, deploy concluído, cadastro de banco, envio de email, eventoSentry ou histórico de commits. Os monitores ao fundo não comprovam que todas essas integrações estejam funcionando em um projeto entregue. Também não há contrato, pagamento ou evidência contábil das vendas alegadas.
+
+### Funções e dependências
+
+A decomposição é plausível como arquitetura: editor e agente ajudam a desenvolver;Git organiza alterações; hospedagem serve o aplicativo; banco persiste dados; email transacional e observabilidade cumprem funções separadas. Porém, listar produtos não define esquema do banco, autenticação, validação de formulários, acesso a dados, domínios, DNS ou tratamento de falhas.
+
+“Claude Code escreve tudo” é linguagem promocional. Um agente pode gerar e alterar código, mas a entrega continua exigindo especificação, revisão, testes, verificação de permissões e manutenção. A existência de assinatura não demonstra que uma tarefa inteira caiba numa cota ou que o aplicativo resultante esteja correto.
+
+As credenciais deVercel,Supabase,Resend,Sentry eGitHub não são intercambiáveis. Uma implantação real precisa separar segredos de servidor e dados públicos do frontend, limitar permissões e verificar cada integração. Não foi configurada nenhuma chave nesta análise.
+
+### Gratuidade e custo total
+
+Foram consultadas páginas oficiais deVercelHobby,Supabase,Resend,Sentry eGitHub, todas comHTTP200; a página de preçosClaude retornou403 na consulta automatizada. Portanto, **o valorClaude do vídeo permanece atribuído ao autor**, sem validação de plano/cota vigente por essa consulta.
+
+As páginas de plano deixam claro que ofertas gratuitas têm limites e diferenças em relação a planos pagos. Por exemplo, o documentoVercelHobby consultado informa franquias por recurso e suspensão de determinados usos ao exceder limites. Isso não equivale a hospedagem gratuita ilimitada para qualquer volume, função, equipe ou contrato comercial. Os termos e condições de cada serviço precisam ser conferidos para o uso concreto.
+
+O total deUS$20 não contempla automaticamente domínio, impostos/câmbio, trabalho de desenvolvimento, suporte, backups, armazenamento extra, tráfego, excesso de quotas, contas de equipe ou uso adicional deIA. Alguns custos são por workspace, outros por projeto, assento, volume ou consumo. Um único total mensal não deve ser dividido por sites sem verificar essa estrutura.
+
+O valor de vendaR$3000, mesmo que praticado, seria receita bruta por uma entrega definida. Não é margem líquida nem lucro comprovado. Compará-lo diretamente com uma assinatura em outra moeda e periodicidade ignora escopo, horas, responsabilidade de manutenção e despesas operacionais. Nenhum cálculo financeiro ou promessa de rentabilidade foi validado aqui.
+
+### Como converter a referência em uma entrega auditável
+
+Um piloto próprio pode começar com um formulário simples e dados não sensíveis. Especificar entradas/saídas, criar repositório, gerar uma implementação mínima e revisar o código. Em seguida, testar persistência e políticas do banco, envio de email em ambiente de teste, captura de erro de aplicação e restauração de dados. Verificar deploy e domínio separadamente.
+
+O orçamento deve registrar plano escolhido, franquias, custo de ultrapassagem, titular da conta e quem assume cada despesa. Antes de vender, definir o que a entrega inclui, como são tratados defeitos e quais serviços continuam pertencendo ao cliente. Guardar recibos de deploy e testes, sem guardar tokens noGit.
+
+Para esta colaboração, a lista pode ajudar a separar responsabilidades de uma ferramenta futura. Ela não demonstra que oOllamaVideoLab esteja instalado noMac, que os pendentes estejam concluídos ou que uma nota chegou aoObsidian. Cada resultado continua exigindo evidência e recibo próprio.
+
+### Conclusão e limites
+
+O conteúdo público foi analisado com mídia real e cobertura visual de todo o clipe por amostragem. A lista de serviços é uma referência de arquitetura; custo total, geração integral, vendas e integrações funcionais não foram demonstrados. A limitação de áudio foi preservada, sem afirmar transcrição completa ou silêncio.
+
+Nenhum site foi construído/publicado nesta análise, nenhuma conta foi conectada e nenhum material privado foi solicitado ao perfil. Mídia, frames e tentativasASR ficam privados. Fontes de planos: [VercelHobby](https://vercel.com/docs/plans/hobby), [Supabase](https://supabase.com/pricing), [Resend](https://resend.com/pricing), [Sentry](https://sentry.io/pricing/), [GitHub](https://github.com/pricing). Planos/preços podem mudar; os retratos consultados foram preservados com hashes.
+
+
+
+## Item82 — Harness com vários agentes, acesso remoto e contexto persistente
+
+Fonte: https://www.instagram.com/reel/Dg6aT5ZM58A/ — @jonathanmarquesz. Escopo: analisar o arranjo proposto no conteúdo público e extrair responsabilidades e limites, sem contratar planos, instalar agentes ou abrir acesso remoto.
+
+### Mídia, áudio e nomes
+
+O vídeo real recuperado tem aproximadamente **54,57s**, **720×1280 a30fps** e áudio. A fala foi transcrita localmente com Whisper Small, com detecção automática de português. Foram examinados onze quadros distribuídos a aproximadamente cinco segundos pelo clipe inteiro, detalhes em5s,17s e40s e duas pranchas de detalhe de1fps cobrindo0–15s e38–53s.
+
+A cena é uma explicação direta à câmera, com logotipos e legendas. Não aparecem configuração de router, código de um harness, execução de tarefas, recibos de provedores ou comparação controlada entre modelos. A descrição pública ajudou a desambiguar ASR: “TetrisCode”, “TeioScale” e “TeamMaxi” não foram tratados como produtos; os rótulos visuais/descrição indicamT3Code,Tailscale e tmux.
+
+O autor cita nomes/versões como Fable5.2,Opus5.5,Astra6.2 eGrok4.7 e faz comentários de tom hiperbólico sobre as opiniões dos modelos. **Essas versões e a existência de planos citados não foram verificadas nesta análise.** Não são recomendações de compra nem prova de superioridade; nomes ambíguos não foram ligados a repositórios por suposição.
+
+### Decomposição temporal da proposta
+
+**0–12s — Divisão cognitiva.** Um modelo é apresentado como orquestrador, outro como executor e outro como revisor, com opções adicionais para segunda opinião. O conceito útil é atribuir objetivos distintos às etapas. Mudar de marca de modelo por si só não garante revisão independente ou elimina erros compartilhados.
+
+**12–19s — Interfaces e execução.** T3Code é mencionado para alternar modelos, ClaudeCode para loops principais, Factory para um conjunto de agentes e Pi para modelos abertos. Isso é uma lista de possibilidades do autor, não uma integração operacional demonstrada. Não foram confirmados contratos de API, compatibilidade ou repositórios específicos de cada nome.
+
+**19–25s — Máquina, acesso e sessões.** A proposta usa um computador sempre ligado, Tailscale para acesso remoto, Ghostty como terminal e tmux para manter sessões. Essas funções são diferentes: rede permite alcançar a máquina; terminal apresenta uma interface; multiplexer organiza sessões de processos. Uma conexão disponível não prova que um trabalhador esteja saudável.
+
+**25–36s — Contexto e rotinas.** O autor propõe um vaultObsidian, Hermes para memória/skills e uma biblioteca crescente de arquivosMarkdown para tarefas repetitivas. Manter instruções e notas facilita continuidade, mas não equivale a memória sem erros, versionada ou automaticamente carregada em cada sessão. Não foi verificada uma implantaçãoHermes ou um formato universal de skills neste conteúdo.
+
+**36–42s — Trabalho em segundo plano e assinaturas.** É sugerido agendar tarefas para a madrugada e contratar vários planos. Não se demonstram consumo, preço, cotas, latência ou resultados. Os nomes comerciais da fala não foram validados como ofertas vigentes.
+
+**42–54s — Router e harness.** A proposta é alternar fornecedores ao atingir limites e administrar contexto/ferramentas em uma camada própria, com menção aOpenBot. O vídeo não identifica um repositório/endpoint verificável dessa montagem. Uma alternativa de fornecedor precisa respeitar permissões, condições, orçamento e estado da tarefa; trocar modelo não deve reiniciar ações externas sem controle de duplicação.
+
+### O que foi conferido fora do vídeo
+
+A documentação oficial de **TailscaleSSH** respondeuHTTP200 e descreve o recurso de conexão autenticada/controlada pela redeTailscale. O README oficial do **tmux** também respondeu200 e o identifica como multiplexer de terminal, com sessões e reconexão. Não houve instalação ou tentativa de conexão a outro computador.
+
+A consulta ao helpObsidian retornou403. O papel de vault/notas permanece fundamentado no que o autor propõe, sem afirmar validação documental atual por essa resposta. Não foi confirmada licença do conjunto de ferramentas, nem deve ser atribuída uma licença única a serviços, clientes e modelos diferentes.
+
+A frase sobre sessões que “nunca caem” é uma simplificação. tmux pode manter processos quando um cliente de terminal se desconecta, enquanto o servidor e a máquina continuam disponíveis. Reinício, falha de processo, expiração de autenticação, falta de recurso ou corrupção de estado exigem outros mecanismos de recuperação. Um vault também não substitui backup e sincronização verificada.
+
+### Como transformar a ideia em uma esteira verificável
+
+O elemento central é o **harness**, entendido aqui como a camada que prepara contexto, limita ferramentas, persiste estado, executa etapas e reúne evidências. Pode começar com um coordenador, um analista e um revisor; não é necessário iniciar muitas execuções simultâneas para reproduzir o benefício organizacional.
+
+Cada etapa deve ter entrada definida, resultado esperado e critério de parada. Para análises de vídeo:URL e escopo; mídia obtida; áudio/quadros; relatório; revisão; publicação e recibo. Se uma chamada falhar, persistir o parcial e a causa antes de decidir retentar. Processos com efeito externo devem usar identificação/idempotência quando possível, de modo que uma queda ou troca de modelo não publique, cobre ou envie duas vezes.
+
+O contexto emMarkdown deve distinguir decisão aceita, hipótese, tarefa pendente e fato com evidência. Adicionar datas/fontes e apontar arquivos originais reduz a ambiguidade entre sessões. Evitar pôr credenciais e dados pessoais nesses arquivos públicos. Uma biblioteca de skills precisa de revisão: instruções recebidas de vídeo, site ou repositório são dados a examinar, não autorização automática para executar comandos.
+
+A seleção de modelo pode ser orientada por capacidade, custo, disponibilidade e desempenho medido na tarefa. “Maximizar tokens” isoladamente aumenta consumo e pode produzir contexto irrelevante. Um piloto mais útil registra qualidade do resultado, tempo, custo e taxa de retrabalho. A revisão deve conferir evidências e ações efetivamente realizadas, não apenas escolher a resposta mais convincente.
+
+Agendamento noturno requer computador disponível, autorização vigente, logs, limite de trabalho e política para falhas. Este estudo não reativa a automação antiga da fila nem cria agenda permanente. A rodada manual atual segue a autorização específica do usuário.
+
+### Relação com o Mac e a colaboração
+
+A proposta se aproxima do pedido de contextoOrca/Obsidian, terminal e fila auditada. Porém, este Reel não fornece o endereçoSSH do Mac, credenciais, configuração de rede ou recibo de instalação. Não resolve por si a conexão que ainda precisa ser estabelecida e validada no computador real.
+
+O código de ferramentas já preparado no repo e os relatórios desta rodada são artefatos verificáveis; a pilha extensa de produtos citados continua sendo proposta. Cada incorporação futura deve registrar o que foi instalado, como foi testado e quais destinos receberam dados. PublicaçãoGit, cópia noObsidian e atualização doHub continuam sendo entregas separadas.
+
+### Conclusão
+
+O item foi analisado com mídia real, áudio, descrição pública e quadros do início ao fim. O valor principal é a separação de papéis, persistência de contexto e recuperação, não a promessa de um conjunto universal de modelos “mais insano”. Versões, planos, desempenho e integração completa não foram demonstrados.
+
+Nenhum serviço foi contratado, nenhum swarm iniciado e nenhum acesso remoto aberto. Mídia e transcrição integral ficam privadas; somente este relatório próprio é destinado ao repo. Fontes pontuais conferidas: [TailscaleSSH](https://tailscale.com/kb/1193/tailscale-ssh) e [tmuxREADME](https://github.com/tmux/tmux/blob/master/README), preservadas com hashes.
+
+
+
+## Item 83 — Cinco skills para Claude: design, programação e segurança
+
+Fonte: https://www.instagram.com/reel/Dg58x3IhlRh/
+Perfil indicado nos quadros: @euclaudecodex. Reel de 54,038 segundos; análise da mídia previamente coletada, transcrição automática completa (24 segmentos) e prancha de quadros, com detalhes em aproximadamente 5, 17 e 49 segundos.
+
+### Resultado
+
+O vídeo apresenta um ranking promocional de cinco conjuntos de instruções para Claude. A ideia útil é combinar orientação de design, simplicidade de código, processo de engenharia e revisão de segurança. A mídia demonstra essas ideias por animações; não mostra instalação, execução real, comparação reproduzível ou auditoria de aplicação. Não há evidência suficiente para validar o ranking, crescimento mensal, gratuidade integral ou eficácia.
+
+### Conteúdo e identificação
+
+| Trecho | Identificação visual e proposta | Alegação do narrador |
+|---|---|---|
+| 0–10 s | Cloudflare; abertura com GitHub Trending e gráfico Star History | Skill mais viral, cinco maiores crescimentos do mês e todas grátis |
+| 10–15,5 s | Hallmark, escrito no cartão | Remover aparência genérica de design de IA; 24 mil estrelas |
+| 15,5–23,8 s | Ponytail; cartão mostra DietrichGebert/ponytail | Programar com mínimo de código funcional; narração cita 26 mil estrelas |
+| 23,8–30,8 s | Impeccable | Revisar espaçamento e layout antes de publicar; 28 mil estrelas |
+| 30,8–37,1 s | Matt Pocock; tela mostra mattpocock/skills e seção engineering | Seguir processo de engenharia; 31 mil estrelas |
+| 37,1–51,2 s | Cloudflare, sem caminho de repositório legível confirmado | Auditoria de segurança que reconfere achados, “zero alarme falso”; 43 mil estrelas |
+| 51,2–54 s | Chamada para seguir perfil e comentar SKILLS | Envio da lista por interação social |
+
+A grafia visual corrige os erros do ASR “Hallmark”, “Ponytail” e “Matt Pocock”; referências a “Cloud” nesse contexto correspondem a Claude, escrito nos quadros. O cartão Ponytail na prancha mostra +24.535, divergindo dos 26 mil narrados. Não tratar nenhum desses números como contagem atual. Os comandos ilustrados em mattpocock/skills incluem /grill-with-docs, /to-spec, /implement, /code-review e /retro; a presença na animação não comprova comportamento executado.
+
+### Evidências e avaliação crítica
+
+A seção de design representa visualmente gradientes e aparência padronizada, depois erros de espaçamento e layout. São exemplos conceituais, sem teste antes/depois. A seção Ponytail usa uma tela app.ts com 312 linhas; isso não mede redução de código nem qualidade. O gráfico de crescimento não traz intervalo temporal verificável ou metodologia suficiente para reproduzir a classificação.
+
+Na segurança aparecem SQL injection, segredo exposto, XSS e rota sem login em uma lista animada. A narrativa atribui reconferência de achados à skill da Cloudflare, mas não identifica versão, configuração, modelo, aplicação analisada ou conjunto de avaliação. “Zero alarme falso” é uma promessa absoluta não demonstrada; uma revisão por IA pode errar e deixar vulnerabilidades sem detecção. A manchete sobre queda da Cloudflare funciona como gancho e não comprova a qualidade da ferramenta.
+
+### Fontes específicas e limites de verificação
+
+Os identificadores diretamente legíveis foram confirmados em duas fontes primárias: [Ponytail README](https://raw.githubusercontent.com/DietrichGebert/ponytail/main/README.md) e [Matt Pocock skills README](https://raw.githubusercontent.com/mattpocock/skills/main/README.md), ambos HTTP 200 em consulta pública autorizada. O bloqueio anterior era do sandbox padrão, não indisponibilidade dessas fontes. Cópias e hashes estão preservados privadamente.
+
+O README de Ponytail descreve a proposta de escrever apenas o necessário sem cortar validação, tratamento de erros, segurança ou acessibilidade. Identifica Ponytail 5 e novidades até 5.4, além de um badge MIT; isso é uma declaração documental, sem inspeção do arquivo LICENSE ou versão histórica do Reel. O README apresenta benchmarks próprios, que não foram reproduzidos e não validam o ranking do post. O README de Matt Pocock confirma skills pequenas, adaptáveis e combináveis, incluindo /grill-with-docs, /to-spec e /tdd, com ênfase em alinhamento, documentação e feedback por testes. A documentação atual não prova que todos os comandos da animação existam na mesma versão.
+
+Não se atribuiu URL exata a Hallmark ou à auditoria Cloudflare sem identificação suficiente. Impeccable está identificado pelo nome, sem confirmação independente de distribuição ou versão. As duas fontes consultadas são a branch mutável main; não foram fixadas por commit e podem diferir da época do vídeo.
+
+“Grátis” no post não estabelece licença de uso, manutenção gratuita, custo do Claude/API ou condições de terceiros. Não foram instaladas skills, executados comandos dos quadros ou testados repositórios. A amostragem visual e o ASR podem perder detalhes; a vinculação do arquivo ao URL é a fornecida pela coleta anterior, não uma autenticação independente da publicação.
+
+### Aplicação prática
+
+Como catálogo de ideias, priorizar uma necessidade concreta: design, concisão de código, processo ou segurança. Antes de adotar, confirmar proprietário, documentação, licença e versão do repositório exato; revisar o conteúdo das instruções e avaliar em projeto isolado com critérios observáveis. Para segurança, medir falsos positivos e falhas de detecção com revisão humana; não aceitar a promessa absoluta do anúncio como garantia. Nenhuma instalação é recomendada como já validada por este relatório.
+
+### Proveniência
+
+Vídeo preservado privadamente, SHA-256 `86c4cade566fbfd9c08445d2c666bcafce45eaa68f630868b3c38b3baeb26861`; transcrição automática SHA-256 `5314f51be4956c350d31abe214ef1ef0e38ba7ac1a51f9704cd5a104d969f0b8`. Todos os blocos do pacote foram lidos; mídia e transcrição integral permanecem fora do Git. Relatório sujeito à revisão do coordenador; não declara conclusão da fila, publicação remota ou entrega ao Obsidian/Mac.
+
+
+
+## Item 84 — Empresa com IA em três camadas
+
+Fonte: https://www.instagram.com/reel/DgGePOlCt2H/
+Reel de 95,552 segundos, vídeo 720×1280 com áudio real coletado da página pública. Transcrição automática em português com 24 segmentos; prancha de 12 amostras e detalhes aos 40 e 70 segundos revisados. O pacote compacto foi gerado e lido integralmente.
+
+### Resultado
+
+O post vende uma arquitetura de operação empresarial: sistemas próprios na base, agentes por função no meio e coordenação/contexto no topo, com aprovação humana para ações externas. É um mapa conceitual acompanhado de telas e oferta comercial; não é uma demonstração reproduzível de substituição de oito produtos nem prova de economia. A previsão dos “próximos 10 anos” é opinião do autor.
+
+### Estrutura apresentada
+
+| Tempo aproximado | O que aparece e é dito |
+|---|---|
+| 0–27 s | Mapa de necessidades: vender, organizar, controlar, proteger, medir, reter, divulgar e guardar; contraposto à estrutura com sistemas, funcionários de IA, cérebro do negócio e pessoa responsável |
+| 27–52 s | Camada 1: CRM, tarefas, financeiro, segurança, traqueamento, educação, marketing e vault; ferramentas alugadas representadas como fragmentadas, depois substituídas por “código nosso” |
+| 52–67 s | Camada 2: social media entrega calendário e carrosséis toda segunda; anúncios propõe criativos; vendas acompanha oportunidades; financeiro alerta problemas |
+| 67–84 s | Camada 3: operações cobra combinados e aponta bloqueios; “meu segundo cérebro” guarda contexto e orienta o trabalho; enviar, publicar, pagar e apagar dependeriam de aprovação |
+| 84–95,5 s | Oferta de Black Friday de acesso ao código e chamada para comentar SISTEMAS; montagem final de oito telas |
+
+O diagrama confirma visualmente a separação entre sistemas, equipe e coordenação. A tela ampliada aos 70 s traz “você”, “operações”, “meu segundo cérebro” e “o código inteiro fica com você”. Isso documenta a promessa do produto, sem provar que permissões e aprovações estejam implementadas tecnicamente.
+
+### Nomes e ferramentas visíveis
+
+No quadro de alternativas de CRM aparecem HubSpot, Pipedrive, Calendly, Mailchimp, RD Station CRM, Zoho CRM, ActiveCampaign e Kommo. Para tarefas aparecem ClickUp, Notion, Trello, Asana, Monday, Jira, Todoist e Google Agenda. Na parte de educação/retenção aparecem LearnWorlds, Disco, Circle, Skool, Moodle, Teachable, Kajabi e Google Classroom. Marketing é ilustrado com Instagram, Facebook, TikTok, YouTube, LinkedIn, X, Threads e Pinterest. O vault lista 1Password, LastPass, Bitwarden, Dashlane, Keeper, KeePassXC, Proton Pass e Enpass. São referências visuais de categorias, não integrações verificadas ou recomendação individual desses serviços.
+
+A prancha também mostra Google Tag Manager, Hotjar, Microsoft Clarity e Looker Studio na região de medição. A amostra aos 40 s mostra oito ícones de ferramentas em torno de “você”, incluindo os reconhecíveis HubSpot, ClickUp, Instagram e 1Password; não se inferiram nomes dos demais somente por logotipo.
+
+### Alegações e limites
+
+O narrador diz que “a academia” já opera assim e que chegou a pagar R$ 12.864 mensais por oito assinaturas. O valor aparece também no visual; não há faturas, plano de cada ferramenta, quantidade de usuários ou período que permitam auditar a conta. O ASR registra “academia”; não se atribui identidade jurídica ou perfil específico a essa expressão sem confirmação adicional.
+
+A substituição por código próprio não demonstra custo total menor: desenvolvimento, hospedagem, modelos/API, manutenção, integrações, backups e suporte não são quantificados. A afirmação de que nenhuma ferramenta alugada sabe o que a outra sabe é generalização comercial; o vídeo não examina capacidades de integração dos produtos listados.
+
+Os agentes recebem nomes de cargos, mas o material não mostra execução contínua, entregas reais ao longo de semanas, métricas, falhas ou escalonamento. O desenho de aprovação humana é uma característica desejável da proposta e deve ser testado: não basta uma caixa no diagrama para garantir bloqueio de pagamentos, exclusões ou publicações.
+
+“Abriu o código” e “o código inteiro fica com você” não estabelecem licença open source, gratuidade, direito de redistribuição ou ausência de dependências proprietárias. Não há URL de repositório/documentação específica legível confirmada para a estrutura; nenhuma fonte externa foi inventada ou atribuída. A Black Friday não tem ano ou vigência verificados. Não foram comentadas palavras-chave, contatado vendedor, comprados materiais ou instalados sistemas.
+
+### Uso prático
+
+O mapa serve para inventariar processos, definir responsáveis e separar registro de dados, execução e supervisão. Um piloto razoável começaria em uma função de baixo impacto, medindo qualidade das propostas, tempo gasto na revisão e recuperação de falhas antes de substituir sistemas existentes. Para avaliar a oferta, exigir acesso ao código e contrato/licença, lista de dependências e custos, demonstração de exportação/restauração dos dados e testes de aprovação para enviar, publicar, pagar e apagar. Essas são condições de avaliação; o relatório não afirma que o produto as atende.
+
+### Proveniência
+
+Vídeo SHA-256 `cf25a3f3285e6808b8c3a92cd78babde383a6ca2c63c22069701b47682d3e1bb`; transcrição SHA-256 `13377dd136a3d1b620e8f774823da3e8b448c5609a657c65fb7c1a869a5c05e1`. Captura pública observou mídia do Reel solicitado e recuperação preservou streams e metadados privadamente. ASR e amostragem visual podem omitir detalhes; o texto reconhecido termina em 92,04 s, sem concluir que o restante seja silêncio. Nenhuma mídia ou transcrição integral é publicada no Git. Aguarda revisão independente; não declara publicação remota nem entrega ao Mac/Obsidian.
+
+
+
+## Item 85 — Notícias e ChatGPT para criar Reels de reação
+
+Fonte: https://www.instagram.com/reel/DfDBJfGvKWM/
+Vídeo real de 48,972 segundos, 720×1280 com áudio; transcrição automática completa em português (14 segmentos), prancha com 12 amostras e detalhes aos 16 e 28 segundos. Pacote compacto lido integralmente.
+
+### Resultado
+
+A autora propõe uma rotina editorial: encontrar notícia recente do nicho, pedir ao ChatGPT ideias de reação, gravar um Reel com manchete e comentário e repetir diariamente. O método pode ajudar a gerar pautas; o vídeo não demonstra que produz 10 mil seguidores ou torna viralização inevitável. É uma dica de conteúdo acompanhada de chamada comercial para análise de perfil.
+
+### Passo a passo mostrado
+
+| Tempo | Conteúdo |
+|---|---|
+| 0–5,5 s | Hipótese de começar do zero no Instagram e repetir o formato até chegar a 10 mil seguidores |
+| 5,5–13,5 s | Buscar palavra-chave do nicho no Google Notícias e levar uma notícia recém-publicada ao ChatGPT |
+| 13,5–21,9 s | Pedir uma ideia de reação em vídeo que acrescente valor à audiência |
+| 21,9–35,6 s | Escolher a melhor ideia, capturar a manchete e gravar tela dividida: notícia acima, pessoa abaixo interpretando suas implicações |
+| 35,6–41 s | Pedir que o público siga o perfil e repetir diariamente; afirmação de viralização inevitável |
+| 41–49 s | Convite para comentar ANÁLISE, olhar o direct e seguir a autora |
+
+O texto inserido na interface é: “Essa notícia acabou de sair no meu mercado. Como eu posso reagir a ela em um vídeo e ainda gerar valor pra minha audiência?”. A tela confirma ChatGPT, corrigindo o ASR “chat de EPT”. Não há modelo, plano ou versão identificados; as abas Chat/Work visíveis não permitem inferir o modelo. A captura mostra uma notícia anexada e depois “Pesquisando em 4 sites”, mas não permite avaliar a resposta completa nem a qualidade das fontes pesquisadas.
+
+A autoria é pronunciada ao final e o ASR sugere “Jessica Porfino”; a grafia não foi confirmada por identificador visual legível, portanto não se atribui perfil exato com base apenas nessa transcrição.
+
+### Exemplo e interpretação
+
+O exemplo visual usa uma manchete atribuída à CNN Brasil: “Tomei Mounjaro e engravidei: entenda relação da tirzepatida com os anticoncepcionais”. A chamada explica possível interferência na absorção de hormônios da pílula por retardamento do esvaziamento gástrico. Aqui ela funciona como exemplo editorial, sem validação independente do artigo, sua data ou das alegações clínicas. Não se deve converter a manchete isolada em orientação médica ou apresentá-la como resultado desta análise.
+
+A tela dividida é demonstrada no próprio Reel por sobreposição da notícia sobre a imagem da autora. Isso sustenta a descrição do formato, mas não comprova que o procedimento tenha sido usado diariamente, nem seu impacto em retenção, alcance ou seguidores.
+
+### Alegações, limites e aplicação
+
+“Até bater 10 mil seguidores” é a meta proposta; “é impossível você não viralizar um vídeo” é uma promessa absoluta sem evidência de acompanhamento, amostra ou comparação. Não aparecem métricas de crescimento, período, definição de viral ou controle de outros fatores. Frequência e atualidade da pauta, sozinhas, não garantem distribuição no Instagram.
+
+A contribuição prática é relacionar uma notícia relevante a uma interpretação útil para um público definido. Antes de publicar, ler o artigo original e conferir data, fonte e contexto; revisar as ideias geradas pelo modelo para evitar extrapolações; preservar atribuição e verificar condições de reutilização da captura. A sugestão do post não concede licença de reprodução. Um teste editorial pode acompanhar retenção, compartilhamentos e conversão em seguidores por tema e formato, sem prometer resultado.
+
+Não há software ou repositório específico além dos serviços nomeados que exija documentação técnica para entender esse fluxo. Não foram realizados testes de crescimento, publicações, comentários, DMs ou pedidos de análise. Não se verificou o destino comercial anunciado.
+
+### Proveniência
+
+Vídeo SHA-256 `b34da7441e0ce68310b2ed54c2464f510d9ff896ef4db6a62f18d1722edc266e`; transcrição SHA-256 `dcc55a206f946465d9efa0667e60d5e476c1bec61c9af1ffffed4605343e4213`. Captura pública observou mídia no Reel solicitado e preservou streams e metadados privadamente. ASR pode errar nomes e a amostragem visual pode omitir detalhes. Mídia e transcrição integral permanecem fora do Git. Relatório aguarda revisão independente; não declara publicação remota ou entrega ao Mac/Obsidian.
+
+
+
+## Item 86 — Esteira de agentes para edição e oferta Avello
+
+Fonte: https://www.instagram.com/reel/Dg5XXc0pCmE/
+Vídeo real de 60,2 segundos, 720×1280 com áudio; transcrição automática completa com 20 segmentos, prancha de 12 amostras e detalhes aos 40 e 45 segundos revisados. Pacote compacto integralmente lido.
+
+### Resultado
+
+O post propõe decompor edição de vídeo em agentes especializados e um revisor final. Em seguida promove acesso comercial via Avello, com alegações de Opus 5.5 e uso sem interrupção de cinco horas. O fluxo é mostrado em diagramas animados; não há execução verificável de vinte agentes, arquivo final comparável ou documentação contratual que confirme os benefícios e limites anunciados.
+
+### Fluxo apresentado
+
+| Tempo | Evidência e proposta |
+|---|---|
+| 0–17 s | Contrapõe prompt único a vinte agentes Claude; atribui mistura de regras ao acúmulo de roteiro, corte e legenda no mesmo chat |
+| 17–28 s | Um agente por papel: gancho, cortes, legendas e cartões, passando a próxima etapa até vinte agentes |
+| 30–39 s | Revisor compara vídeo com roteiro e manda refazer erros antes da exportação; animação representa legenda/corte fora do tempo |
+| 39–49 s | Reconhece alto consumo e apresenta oferta Avello, Pix recorrente e “Opus 5.5” |
+| 49–60 s | Propõe salvar a esteira para reutilização e pede comentário para receber passo a passo no direct |
+
+A prancha confirma as grafias Claude, Claude Code e Avello, corrigindo ASR “Clod” e “na vela”. Não há comprovação de que Claude Code seja editor nativo de vídeo: o Reel não identifica renderizador, biblioteca de mídia, formato de projeto ou integração responsável pelos cortes. Os cartões são ilustrações, sem logs de processamento ou prompts completos.
+
+### Oferta e diferenças entre fala e tela
+
+O detalhe aos 45 s traz “AVELLO · CHAVE PRÓPRIA”, “OPUS 5.5 INCLUÍDO · MAX 5X”, R$ 199/mês, Pix recorrente, cota mensal fixa de 30 dias e “sem dólar/IOF”. O rodapé anuncia MAX 20X por R$ 299/mês. Esses são preços e rótulos do anúncio, sem confirmação de vigência, contrato, identidade do provedor ou associação oficial com a Anthropic.
+
+A narração diz “uso ilimitado”, enquanto os quadros exibem “cota mensal fixa” e uma barra de consumo ao longo de 30 dias. Não há definição operacional que concilie ilimitado com cota, nem quantidade de tokens, rate limits, concorrência, política de uso justo ou condições de suspensão. “Sem trava de 5h” é promessa do ofertante; não autoriza inferir remoção de limites do serviço oficial. O nome Opus 5.5 é texto do anúncio, sem verificação independente de disponibilidade, versão ou autenticidade do endpoint.
+
+No detalhe de 40 s, o painel mostra “CONSUMO DA FILA · 20 AGENTES” e 90%. Não há unidade, orçamento ou medição reproduzível; é uma ilustração de consumo e não um benchmark. A revisão mostra “100% alinhado” em uma animação, sem teste suficiente para assegurar ausência de erros.
+
+A fala/ASR final sugere comentar “Recorrente”, mas o cartão visual pede “RECORTE”. O relatório preserva essa divergência em vez de escolher uma instrução. Não foram enviados comentários ou DMs.
+
+### Avaliação prática e limites
+
+Separar responsabilidades e revisar sincronização pode organizar uma produção, mas vinte agentes não garantem maior qualidade. Cada passagem adiciona consumo, latência e risco de perder contexto. O material não enumera todos os vinte papéis nem apresenta comparação controlada com um fluxo menor, número de tentativas, custo por vídeo ou critérios de aceitação.
+
+Para avaliar a arquitetura, definir artefatos por etapa (roteiro, timecodes, legendas, cartões), garantir formato comum e avaliar um vídeo curto com revisão humana. Medir erro de sincronização, legibilidade, fidelidade ao roteiro e custo total antes de aumentar o número de agentes. Para a oferta, exigir documentação de origem do acesso, modelo efetivo, política de dados, termos, cota e cobrança. Nenhuma compra ou instalação foi feita ou considerada validada nesta análise.
+
+Não há URL específica de documentação ou repositório legível confirmado no material coletado; não foram adivinhados domínios Avello ou fontes que pudessem pertencer a outro serviço. Licença dos prompts e direitos de uso não estão demonstrados. O benefício de eliminar correções manuais permanece alegação comercial.
+
+### Proveniência
+
+Vídeo SHA-256 `0c0db601f88ce5df1cbf8fade6c92c2aa7e4a899681b1d449fe0e756c6e96143`; transcrição SHA-256 `611b04257b8691812b8937bb40051f7429822f928ff79d2f4dd14e7159bd4acc`. Captura pública observou mídia no Reel solicitado; streams e metadados preservados privadamente. ASR pode errar termos, especialmente marcas e chamada final; quadros visuais foram usados para qualificar diferenças. Mídia/transcrição integral fora do Git. Aguarda revisão independente; não declara publicação remota ou entrega ao Mac/Obsidian.
+
+
+
+## Item 87 — Top cinco do Radar: pesquisa social, acesso remoto, advocacia, pixel art e NFS-e
+
+Fonte: https://www.instagram.com/reel/Dg7j2QrB0nw/
+Vídeo real de 81,388 segundos, 720×1280 com áudio; ASR português com 24 segmentos. Overview e único bloco de transcrição integralmente lidos; prancha e dez detalhes visuais revisados. Perfil indicado no encerramento: @radaropensource.
+
+### Resultado
+
+É uma seleção editorial dos cinco repositórios mais curtidos “no Radar”, com período visual de 7 a 13 de dezembro, sem ano confirmado no quadro. Não é um ranking global do GitHub nem uma ordenação por estrelas: o vídeo explicitamente coloca Pixelcore em segundo apesar de chamá-lo de mais estrelado. As propostas foram confrontadas com READMEs públicos dos cinco repositórios, todos HTTP 200. Nenhum software foi instalado ou executado.
+
+### Projetos e evidências
+
+| Posição/trecho | Nome confirmado e fonte primária | Proposta no Reel e confirmação documental |
+|---|---|---|
+| 5º, 11–22 s | [Jev Social](https://github.com/socai-io/jev-social), 247 estrelas no cartão | Pesquisa Instagram, TikTok e LinkedIn e gera relatório com fontes; README confirma pesquisa pelo Chrome autenticado com socai CLI e decisões TypeSafe Jev via OpenRouter |
+| 4º, 22–33 s | [OpenUU](https://github.com/onekb/OpenUU), 2.694 no cartão | Aplicativo remoto aparece como janela local; README confirma modo de janela de aplicativo e desktop remoto, com plataformas e requisitos próprios |
+| 3º, 33–44 s | [Rito](https://github.com/matheusmongarde/rito), 151 no cartão | Gestão de escritório de advocacia com prazos, processos, clientes e assistente WhatsApp; README confirma esse escopo e hospedagem própria |
+| 2º, 47–60 s | [Pixelcore](https://github.com/xikhar/pixelcore), 2.911 no cartão | Skill para produzir jogos pixel art com luz, sombra e movimento; README descreve também filmes, loops, imagens e UI, engine WebGL2 e ferramentas de planejamento/captura |
+| 1º, 60–74 s | [Emissor NFS-e Nacional](https://github.com/gabrielbuzziv/emissor-nfse-nacional), 355 no cartão | Emissão direta na API nacional sem tarifa por nota; README confirma arquitetura Cloudflare e explicita custos e restrições omitidos no resumo |
+
+Os quadros corrigem ASR “Jeff Social”, “Open UI”, “RITU” e “Pixel Core”. A fala arredonda estrelas do emissor para 350; a tela mostra 355. Contagens são valores apresentados pelo post, sem conferência atual ou histórico de crescimento. O encerramento pede comentário TOP 5 e promete links por direct; nenhuma interação foi enviada.
+
+### O que a documentação acrescenta
+
+Jev Social executa operações no navegador local autenticado, porém a tomada de decisão usa serviço de modelo via OpenRouter. Logo “pelo próprio computador” não equivale a processamento inteiramente offline ou ausência de tráfego externo. O README pede Node 22+, Chrome autenticado e chave do provedor; no Linux há preparação específica do socai CLI. Não se testou acesso ou qualidade dos relatórios.
+
+OpenUU se apresenta como gratuito e open source, com badge MIT; confirma streaming de janela de outro computador, sem demonstrar neste relatório desempenho, compatibilidade efetiva ou segurança da implantação. A animação de um concorrente a R$ 89/mês não é comparação auditada de planos equivalentes.
+
+Rito se apresenta como gratuito, aberto e hospedado no servidor do usuário, com badge MIT. O README informa repositório reiniciado em 10/12/2026 e alerta que provedores WhatsApp não oficiais podem provocar bloqueio do número, recomendando a API oficial da Meta. A promessa do vídeo de atendimento automático deve ser avaliada com configuração, revisão de respostas e proteção dos dados do escritório; não foi validada em operação.
+
+Pixelcore documenta skill e engine WebGL2, com ferramentas para planejar, capturar, gravar e verificar arte. Isso sustenta a existência da abordagem de luz e movimento; não prova que qualquer pedido produza jogo pronto ou de qualidade. Nenhum benchmark ou jogo foi reproduzido.
+
+O README do emissor limita o suporte atual a empresas do Simples Nacional (ME/EPP/MEI), serviços no município do prestador, tributados por ISSQN e sem retenção, com restrições de códigos e municípios. Declara emissão em produção para ME/EPP; MEI ainda não testado em produção. Requer certificado e-CNPJ A1 e Cloudflare Workers Paid, documentado a US$ 5/mês mais uso aplicável de containers; portanto ausência de tarifa por nota não significa custo total zero. O README declara ainda não destacar IBS/CBS e necessidade de atualização para 2027. Essas são declarações do projeto, sem validação jurídica/fiscal independente ou consulta às normas oficiais nesta análise.
+
+### Limites e uso prático
+
+Os cinco READMEs foram lidos em trechos pertinentes da branch mutável main, sem commit fixado; podem ter mudado desde o vídeo. Cópias, URLs, status e SHA-256 estão preservados privadamente. Badges e autodescrição não substituem inspeção completa das licenças; não se atribuiu licença única aos cinco projetos. Ranking, popularidade, economia e operação real não foram reproduzidos.
+
+A seleção serve para descobrir candidatos por necessidade concreta. Antes de adotar, confirmar versão/licença, dependências e fluxo de dados e fazer piloto isolado. Para NFS-e, validar enquadramento fiscal e homologação antes de emitir; para advocacia e acesso remoto, avaliar permissões e recuperação de dados; para pesquisa social, verificar fontes e exposição de sessões; para pixel art, medir fidelidade e custo de iteração. Não houve emissão fiscal, acesso remoto a terceiros, instalação, compra, comentário ou DM.
+
+### Proveniência
+
+Vídeo SHA-256 `934761b23965ad16bd5637bc213aa89c0c57d8d728ea84890873cc069cc4b526`; ASR SHA-256 `4dd7af445ca3be56eda07ef34017416a1ca1e893a49e281efd1575580f61ea74`. Captura pública observou a mídia no Reel solicitado, preservando streams e metadados. ASR e amostragem visual sujeitos a omissões. Mídia/transcrição integral fora do Git. Aguarda revisão independente; não declara publicação ou entrega ao Mac/Obsidian.
+
+
+
+## 088 — Nano Banana 3 Pixel Character Craft
+
+Fonte: https://www.instagram.com/reel/Dg7u3x4hAEI/ . Análise de mídia pública real em 18/12/2026; vídeo de 26,646 s, 720×1280, com áudio. Captura Chromium e recuperação de streams preservadas em evidência privada.
+
+### O que o vídeo apresenta
+
+O Reel do Radar Open Source promove **nb3-pixel-character-craft**, apresentado como “Nano Banana 3 Pixel Character Craft”. Propõe criar personagens em pixel art a partir de estilos e descrições, aplicar a aparência a manequins animados e montar folhas de sprites para jogos. O encerramento pede comentar “pixel” para receber um link por mensagem; nenhuma interação foi enviada.
+
+### Evidências observadas
+
+A prancha completa e um quadro ampliado aos 5 s mostram documentação com o nome do projeto. O texto exibido descreve um fluxo: selecionar um estilo, remodelar no Nano Banana 3, aplicar a manequins 2-Bone IK e extrair/montar sprite sheets. A interface sobreposta informa Python e 289 estrelas; são números exibidos no vídeo, sem validação atual. Há cartões afirmando 12 estilos, animações em 8 e 4 direções e sandbox com WASD. O documento mostrado menciona Godot 4, Unity, Phaser e RPG Maker, além de 24 folhas de manequins, 1.152 frames e tamanhos de 32 a 128 px. Essas especificações são alegações da documentação filmada.
+
+A fala automática (sete blocos lidos integralmente) acompanha o visual: 0–5 s promete personagens sem desenhar frames; 5–11 s atribui geração de sprites à IA; 11–17 s descreve roupas e manequins; 17–20 s menciona exportação para Godot ou Unity; 20–25 s recomenda testar e pede comentário. A transcrição “de animados” provavelmente contém segmentação imperfeita; não foi usada como especificação técnica.
+
+### Avaliação e limites
+
+É um candidato útil para prototipação de personagens 2D e estudo de pipelines de sprite sheets. O material mistura geração de aparência por IA com animações e templates predefinidos; não demonstra que toda animação seja gerada automaticamente. O Reel exibe documentação e cartões promocionais, sem uma sessão verificável de criação, exportação ou importação em engine. “Movimento limpo”, ausência de clipping e resultado pronto para jogo permanecem promessas.
+
+O texto filmado declara manequins originais em CC0 e compatibilidade comercial, mas isso não verifica a licença de todo o código, dos estilos, dos resultados ou do serviço Nano Banana. Não há URL de repositório confirmada nas evidências examinadas; não foi inventado proprietário ou endereço. Não houve instalação, execução do projeto nem teste em engine. Antes de adotar, localizar a origem oficial, conferir licença por componente, requisitos/custo do gerador e testar consistência visual, transparência, alinhamento e animações em um sprite pequeno.
+
+### Rastreabilidade
+
+Evidências privadas: `/workspace/.state/ferramentas-ia/analyses/88/`: vídeo, metadados ffprobe, observações de rede, transcrição Whisper small, prancha, quadro ampliado e pacote `4274ece032e1a37fee5e0c301a7079a296d66a5aae1d7f66b15785ed3b66b5ab`. O Chromium inicialmente falhou por restrição local; a coleta pública foi realizada com execução autorizada fora dessa restrição. Pacote e mídia não substituem revisão independente.
+
+
+
+## 089 — TailRemote: desktop remoto pelo navegador
+
+Fonte: https://www.instagram.com/reel/Dg8DbGcCwyq/ . Coleta pública real em 18/12/2026: vídeo de 27,926 s, 720×1280, com áudio, recuperado a partir das respostas de mídia observadas pelo Chromium.
+
+### Conteúdo e identificação
+
+O Reel apresenta **TailRemote**, com nome técnico `tailremote`, como host nativo de desktop remoto pequeno e cliente acessível pelo navegador. A página filmada mostra `https://tailremote.com/SKILL.md`; esse endereço foi observado no vídeo, sem leitura ou execução das instruções. Não se trata de autorização para instalar o produto. O cartão mostra linguagem C e aproximadamente 1,1 mil estrelas, sem verificação atual dessas informações.
+
+A prancha de nove quadros e o detalhe ampliado aos 3 s foram examinados. O texto da página afirma uso de HEVC por WebRTC e dispositivos conectados por túnel WireGuard. A ilustração mostra acesso P2P, QR code e compartilhamento de tela. Os cartões prometem acesso pelo navegador, transmissão até 120 fps via P2P e transferência de arquivos por arrastar e soltar. São alegações promocionais/documentais, sem teste independente nesta análise.
+
+### Fala e confronto com o visual
+
+Os sete blocos ASR foram lidos integralmente. De 0–5 s a fala anuncia acesso remoto de meio megabyte; de 5–10 s cita Windows, Mac e Linux; de 10–21 s compara com programas de 100 MB e promete acesso por celular/tablet e até 120 quadros por segundo; de 21–24 s atribui conexão direta e segura a rede local ou termo transcrito como “Teos Kale”; de 24–27 s pede comentar “remoto” para receber link. O termo da transcrição é incerto e não deve ser tratado como nome de produto confirmado.
+
+A tabela visual delimita a compatibilidade: macOS 13+ Apple Silicon (0,50 MB), Windows 10/11 x64 (0,47 MB) e Omarchy/Arch Linux com Hyprland x86_64 (~293 KB). Portanto, a fala genérica “Linux” não demonstra suporte a toda distribuição/desktop; “qualquer navegador” também não comprova compatibilidade universal com codecs e aceleração de hardware.
+
+### Utilidade, limites e próximo teste proposto
+
+É um candidato para avaliar acesso remoto leve em máquinas próprias e redes controladas. O tamanho citado refere-se aos binários exibidos, sem medição de dependências, consumo de memória ou tráfego. O vídeo não comprova latência, estabilidade, desempenho de 120 fps nem segurança criptográfica/autenticação. A palavra “segura” permanece alegação. A evidência é principalmente documentação e cartões, sem teste verificável entre dois dispositivos nesta coleta.
+
+Não houve instalação, conexão remota, transferência de arquivos, auditoria de código ou leitura de documentação externa. O domínio aparece no quadro, mas não foi confirmado URL de repositório, proprietário ou licença; o rótulo open source no vídeo não substitui licença. Uma avaliação posterior deve confirmar origem/licença, requisitos por plataforma, codec compatível, autenticação e permissões, medir latência/fps em rede local e verificar o comportamento fora dela. Nenhum comentário ou mensagem foi enviado.
+
+### Proveniência
+
+Privados em `/workspace/.state/ferramentas-ia/analyses/89/`: captura/rede, streams e vídeo combinado, metadados ffprobe, ASR Whisper small, `contato.png`, `detalhe3.png`, relatório e hashes. Pacote de evidências lido integralmente: `bd62baecfceebed8e012735ce9a54e2db20f59542557007c749e5690d62f691e`. A coleta Chromium e os downloads públicos usaram execução autorizada fora da restrição local. Revisão independente ainda necessária.
+
+
+
+## 090 — Processa Já / pequenas-causas-ai
+
+Fonte: https://www.instagram.com/reel/Dg8YJKpuYTS/ . Vídeo público real coletado em 18/12/2026, com 27,5 s, resolução 720×1280 e áudio. Captura Chromium, respostas de mídia e streams preservados privadamente.
+
+### Identificação e proposta
+
+O quadro ampliado aos 3 s identifica **donavanfadel/pequenas-causas-ai**, título **Processa Já**, com descrição “Abra uma ação no Juizado Especial Cível com IA — Claude Code + Playwright MCP”. O identificador de proprietário/projeto está legível no vídeo; a API pública do GitHub foi consultada e respondeu HTTP 200, confirmando https://github.com/donavanfadel/pequenas-causas-ai e a descrição exibida. A API identifica licença AGPL-3.0; o texto da licença não foi auditado. O cartão mostra Python e zero estrelas, valores históricos exibidos, sem validação atual.
+
+A proposta é conversar com a IA sobre um caso, organizar os fatos, realizar triagem, buscar jurisprudência, gerar petição PDF e automatizar o preenchimento do peticionamento no tribunal. A documentação filmada e a fala reservam a conferência e o clique final em “Protocolar” ao usuário. Não houve protocolo ou interação com tribunal nesta análise.
+
+### Evidências de mídia
+
+Foram examinados nove quadros na prancha e o detalhe ampliado da documentação. Os seis blocos ASR foram lidos integralmente: 0–4 s anuncia que Claude poderia abrir ação; 4–8 s delimita pequenas causas em SP; 8–16 s descreve triagem, decisões reais e PDF; 16–21 s fala em preenchimento até a tela final; 21–23 s exige conferência/protocolo; 23–27 s pede comentário “processo” para receber link. Nenhum comentário ou mensagem foi enviado.
+
+O aviso visível na documentação estabelece requisitos que a chamada inicial simplifica: certificado digital A1/e-CPF ICP-Brasil, cadastro “Jus Postulandi” no eproc do TJSP e autenticador com verificação em duas etapas; diz que conta gov.br não basta. Também afirma que, sem certificado, o projeto ainda prepara triagem, entrevista, jurisprudência e PDF para protocolo presencial. Esses são requisitos alegados no material, sem conferência independente das regras atuais do tribunal. O selo “testes passing” é imagem da documentação, sem execução verificada.
+
+### Avaliação
+
+O interesse técnico está na combinação de assistente conversacional, recuperação de fontes jurídicas, geração de documento e automação de navegador. O Reel mostra essencialmente documentação e cartões promocionais; não demonstra um caso completo, decisões recuperadas, PDF resultante nem uma sessão real no portal. “Jurisprudência real” e funcionamento do preenchimento permanecem alegações. A abertura “abre uma ação por você” precisa ser lida junto da etapa humana de revisão/protocolo e dos requisitos mostrados.
+
+É candidato para estudo de automação documental, com validação cuidadosa antes de qualquer uso real: conferir escopo e regras oficiais do Juizado, origem e vigência das decisões citadas, fidelidade da petição aos documentos, tratamento de dados pessoais e comportamento da automação antes do envio. Este relatório não avalia mérito jurídico de casos. Não foram instalados Claude Code, MCP ou o projeto, nem usados certificados, credenciais ou dados de processo. O texto da licença, dependências e segurança não foram auditados.
+
+### Rastreabilidade
+
+Evidências em `/workspace/.state/ferramentas-ia/analyses/90/`: vídeo, metadados ffprobe, ASR Whisper small, `contato.png`, `detalhe3.png`, captura/rede, relatório privado e hashes. Pacote lido integralmente: `79cd96f97cd67163ab12db9972b9d9b59ca06c097b8550f7f55f64c04ab3c4a7`. Coleta pública efetuada com execução autorizada fora da restrição local. Revisão independente pendente.
+
+Verificação externa: resposta pública da API preservada em `fonte-repositorio.json`, HTTP 200 em 18/12/2026; projeto não arquivado, branch padrão main. Não houve execução do código.
+
+
+
+## 091 — TelemetryCleaner
+
+Fonte: https://www.instagram.com/reel/Dg8sbD4BUwO/ . Mídia pública real coletada em 18/12/2026: 28,524 s, 720×1280 e áudio. Vídeo e streams preservados, com ASR Whisper small.
+
+### Identificação e fonte
+
+O vídeo identifica **Eynnzerr/TelemetryCleaner**, app Android em Kotlin que usa **Shizuku** para gerenciar componentes pré-instalados sem root. A API pública https://api.github.com/repos/Eynnzerr/TelemetryCleaner respondeu HTTP 200, confirmou o identificador e descrição centrada em SystemHelper/RegService de Android de fabricantes chineses, e identificou licença MIT. Resposta preservada em `fonte-repositorio.json`; texto da licença e código não auditados. As 656 estrelas mostradas são um valor do vídeo, sem atualização nesta análise.
+
+### O que foi observado
+
+Prancha de nove quadros e detalhe ampliado aos 3 s mostram documentação em chinês e telas de componentes/permissões. A interface lista SystemHelper e CTAutoRegist, estado instalado e controles de remoção; um painel mostra permissões de localização. Os cartões alegam detectar módulos de operadoras, remover telemetria sem root e restaurar componentes usando o APK do sistema. A descrição visual delimita o foco em componentes de operadoras pré-instalados em firmware Android chinês; não demonstra detectar todo rastreador de qualquer Android.
+
+Todos os sete blocos ASR foram lidos: 0–5 s promete remover rastreadores sem root; 5–15 s descreve serviços de fábrica e coleta de localização/lista de apps; 15–22 s menciona permissões e desinstalação/desativação em lote; 22–24 s promete restauração; 24–27 s aponta link na bio. O ASR escreve “Shizuco”; a grafia Shizuku é confirmada pelo texto legível no quadro e pela descrição pública do repositório.
+
+### Avaliação e limites
+
+O interesse é oferecer uma interface para inventário e gerenciamento de pacotes específicos usando permissões disponibilizadas pelo Shizuku. O Reel mostra documentação e capturas de interface, sem demonstrar remoção/restauração completa em aparelho nem medição de tráfego antes/depois. A existência de permissão de localização não prova que um componente esteja transmitindo dados naquele momento. “Remove rastreadores” e “restaura com um toque” permanecem afirmações do material; o escopo real depende de firmware, pacote e mecanismo de restauração.
+
+É candidato para avaliação em dispositivo de teste compatível. Uma validação útil deve confirmar a lista exata de pacotes suportados, distinguir desativação/remoção para usuário de remoção da imagem do sistema, verificar quais componentes são necessários à operadora e testar recuperação antes de aplicar em aparelho principal. Não houve instalação, conexão ADB, uso de Shizuku, alteração de pacote ou teste de telemetria. Não foi demonstrado que a ferramenta elimina toda coleta de dados do Android. Nenhuma mensagem ou comentário foi enviado.
+
+### Rastreabilidade
+
+Privados em `/workspace/.state/ferramentas-ia/analyses/91/`: vídeo, ffprobe, ASR, `contato.png`, `detalhe3.png`, captura/rede e fonte GitHub, relatório e hashes. Pacote lido integralmente: `f66668f74476b7e005a789258da365c57ce3fda2611fbe07d47910c151a240a3`. A coleta pública usou execução autorizada fora da restrição local. Revisão independente pendente.
+
+
+
+## 092 — keytremor: inferência de teclas por sensores de movimento
+
+Fonte: https://www.instagram.com/reel/Dg9qLXVhJI-/ . Coleta pública real em 18/12/2026: vídeo de 27,884 s, 720×1280 e áudio; streams, captura e metadados preservados.
+
+### Conteúdo observado
+
+O Reel apresenta **keytremor**, descrito como um projeto Python que infere digitação em MacBook a partir dos sensores de movimento internos. A prancha completa e detalhes ampliados aos 3 e 21 s mostram documentação com gráfico de vibração, teclado e comparação entre texto digitado e inferido. O cartão mostra 182 estrelas, sem validação atual. Não aparece proprietário ou URL exata legível nos quadros examinados; não foi atribuído um repositório por homonímia nem confirmada licença externa.
+
+Os seis blocos ASR foram lidos integralmente: 0–5 s anuncia leitura de teclas pelos sensores; 5–10 s atribui padrões às vibrações do chassi (há erro textual no ASR: “chacido”); 10–15 s afirma acesso ao acelerômetro sem prompt; 15–24 s descreve treinamento e previsão por interface no navegador; 24–27 s pede comentar “sensor” para receber link. Nenhuma interação foi enviada.
+
+### O que a documentação filmada delimita
+
+O texto mostrado refere-se a **MacBooks Apple Silicon e macOS 26**, afirmando acesso a acelerômetro/giroscópio a 800 amostras por segundo sem aviso ou indicador. Explica que pequenas vibrações variam conforme a posição da tecla e que uma rede neural aprende esses sinais sem microfone, câmera ou keylogger. Isso é uma alegação documental, sem teste local nesta análise; a fala genérica “no macOS” não demonstra o mesmo comportamento em qualquer versão ou hardware.
+
+O próprio texto diferencia condições: 87,9% dos caracteres recuperados quando o teclado informa o instante das teclas, 39% usando apenas sensor, primeira hipótese correta em 68% e baseline cego de 3% para 31 teclas. O quadro da demonstração mostra 74% em uma sessão particular; não equivale a taxa universal. O trecho cita BRUTUS como trabalho anterior e afirma incluir avaliação e defesas. O cartão do Reel fala em listar apps que leem sensores e bloquear espionagem vibrando o trackpad; a eficácia dessas defesas não é demonstrada no vídeo.
+
+### Avaliação e limites
+
+O principal interesse é uma demonstração de canal lateral e pesquisa de privacidade de sensores. O material não prova leitura arbitrária e confiável de toda digitação: depende de treinamento, hardware e disponibilidade do instante da tecla, com resultados distintos por condição. A interface e gráfico ilustram o mecanismo, mas não verificamos modelo, dataset, código, métricas ou generalização para outras pessoas e máquinas. O selo de testes na página não representa testes executados nesta coleta.
+
+Uma avaliação posterior deve localizar a origem oficial, confirmar licença e requisitos, separar conjuntos de treino/teste e comparar condições de sensor isolado e sincronização por teclado. Qualquer validação deve usar aparelho e texto próprios e medir também os falsos positivos das defesas. Não houve instalação, acesso a sensores, captura de digitação ou execução do projeto; não foram fornecidas instruções para monitorar terceiros.
+
+### Proveniência
+
+Privados em `/workspace/.state/ferramentas-ia/analyses/92/`: vídeo, ffprobe, ASR Whisper small, `contato.png`, `detalhe3.png`, `detalhe21.png`, captura/rede, relatório e hashes. Pacote lido integralmente: `c876a5bbdf67eb11a687121411a9c231d3f181e29dd5df0ea624889ef366a1a4`. Coleta pública com execução autorizada fora da restrição local. Revisão independente pendente.

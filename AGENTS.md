@@ -1,5 +1,7 @@
 # Fluxo de trabalho deste repositório
 
+**Autorização manual atual — fechar a lista77–123:** o usuário solicitou “Continue com os pendentes até fechar a lista”. Concluir a lista existente, acrescida dos novos links118–123 e do pedido “Continue”, de forma serial nesta execução, sem parar no antigo limite de15min. Reutilizar77pronto (retomado e concluído com lease válida), avançar78em diante, analisar posts93/108/117com mídia/carrossel reais e registrar bloqueios comprovados sem simular conclusão. Um ativo por banco, revisão antes de done e publicação incremental. Não reativa agenda nem concede autorização automática sobre links futuros.
+
 **Rodada manual69–73 autorizada:** rodada concluída: carrosséis69/71com2/2 e7/7imagens e Reels70/72/73analisados. Total74itens,73concluídos e novoThreads74pendente, sem ativos/bloqueados. Lease73expirada recuperada pelaCLI; não reativa agenda nem abrange futuros links.
 
 **Rodada manual60–68 autorizada em13/12/2026:** rodada encerrada: nove Reels revisados,68concluídos no total e novo69pendente. Interrupção no67recuperada por CLI antes de análise real. Nota Obsidian preparada sem recibo local. Não reativa agenda nem abrange futuros links.
