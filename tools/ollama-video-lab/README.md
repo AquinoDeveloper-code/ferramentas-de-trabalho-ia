@@ -155,3 +155,5 @@ A consulta abre o SQLite existente em modo somente leitura. Ela compara URLs can
 - `local_only` e `export_only` identificam URLs exclusivas de cada lado. `same_status` compara apenas o estado do mesmo pedido.
 
 Uma exportação pode estar desatualizada. A expiração indicada no JSON não prova que um processo remoto está parado.
+
+[Compatibilidade do BeeBit com a fila visual e proposta de teste de texto](BEEBIT.md)
