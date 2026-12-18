@@ -4,7 +4,7 @@
 
 Catálogo construído a partir de incorporações públicas e estudos desta colaboração. As amostras coletadas expõem até seis publicações por consulta. Os estados e links da tabela seguem o snapshot atual da fila. O histórico completo do canal não foi acessado: fixados, seleção e limitações do Instagram podem alterar a amostra.
 
-**53 URLs conhecidas; 24 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
+**53 URLs conhecidas; 25 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
 
 | Referência | Tema | Data indicada | Estado e estudo |
 |---|---|---|---|
@@ -29,8 +29,8 @@ Catálogo construído a partir de incorporações públicas e estudos desta cola
 | [Dg8sbD4BUwO](https://www.instagram.com/reel/Dg8sbD4BUwO/) | Remoção de pacotes Android com Shizuku anunciada | 2026-12-14T21:02:21-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [Dg8YJKpuYTS](https://www.instagram.com/reel/Dg8YJKpuYTS/) | Automação de petições com Claude Code anunciada | 2026-12-14T18:05:10-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [Dg8DbGcCwyq](https://www.instagram.com/reel/Dg8DbGcCwyq/) | Desktop remoto por navegador e Tailscale anunciado | 2026-12-14T15:04:26-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [Dg7u3x4hAEI](https://www.instagram.com/reel/Dg7u3x4hAEI/) | Geração de sprites com IA anunciada | 2026-12-14T12:05:11-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [Dg7j2QrB0nw](https://www.instagram.com/reel/Dg7j2QrB0nw/) | Resumo semanal de cinco projetos anunciado | 2026-12-14T10:28:29-03:00 | Na fila: analyzing · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dg7u3x4hAEI](https://www.instagram.com/reel/Dg7u3x4hAEI/) | Geração de sprites com IA anunciada | 2026-12-14T12:05:11-03:00 | Na fila: analyzing · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dg7j2QrB0nw](https://www.instagram.com/reel/Dg7j2QrB0nw/) | Resumo semanal de cinco projetos anunciado | 2026-12-14T10:28:29-03:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/087-top-cinco-radar-repositorios.md) |
 | [Dg7FUH9BxZL](https://www.instagram.com/reel/Dg7FUH9BxZL/) | Registro de domínios em PHP/MySQL anunciado | 2026-12-14T09:01:18+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/080-freedns-registro-nomes-dns.md) |
 | [Dg6Hne0Ijbk](https://www.instagram.com/reel/Dg6Hne0Ijbk/) | PixelPerch: dock e widgets para Windows anunciados | 2026-12-14T00:02:25+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/079-pixelperch-dock-windows.md) |
 | [Dg5y7OShuYZ](https://www.instagram.com/reel/Dg5y7OShuYZ/) | Editor com aparência VS Code reescrito em Rust anunciado | 2026-12-13T21:01:26+00:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/078-rscode-editor-rust.md) |

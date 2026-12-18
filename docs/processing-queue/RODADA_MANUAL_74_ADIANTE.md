@@ -21,8 +21,9 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 84 | Concluído após revisão | [084-empresa-ia-sistemas-equipe-operacoes](resultados/084-empresa-ia-sistemas-equipe-operacoes.md) |
 | 85 | Concluído após revisão | [085-noticias-chatgpt-reels-crescimento](resultados/085-noticias-chatgpt-reels-crescimento.md) |
 | 86 | Concluído após revisão | [086-agentes-edicao-video-avello](resultados/086-agentes-edicao-video-avello.md) |
+| 87 | Concluído após revisão | [087-top-cinco-radar-repositorios](resultados/087-top-cinco-radar-repositorios.md) |
 
-Snapshot da rodada: 123 itens: 86 concluídos e 36 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 123 itens: 87 concluídos e 35 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 

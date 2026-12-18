@@ -381,9 +381,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14-complementar.md",
       "url": "https://www.instagram.com/reel/Dg7j2QrB0nw/",
       "queue_id": 87,
-      "queue_status": "analyzing",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/087-top-cinco-radar-repositorios.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg7u3x4hAEI",
@@ -393,7 +393,7 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14-complementar.md",
       "url": "https://www.instagram.com/reel/Dg7u3x4hAEI/",
       "queue_id": 88,
-      "queue_status": "pending",
+      "queue_status": "analyzing",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
     },
@@ -651,7 +651,7 @@
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 24,
+  "reviewed_videos": 25,
   "catalogued_urls": 53,
-  "queue_snapshot_generated_at": "2026-12-18T18:58:38.859992+00:00"
+  "queue_snapshot_generated_at": "2026-12-18T19:02:23.161935+00:00"
 }

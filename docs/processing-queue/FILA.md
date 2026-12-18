@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 18/12/2026 15:58 (Brasília)
+Atualização: 18/12/2026 16:02 (Brasília)
 
-Em análise: 1 · Concluído: 86 · Pendente: 36
+Em análise: 1 · Concluído: 87 · Pendente: 35
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -92,8 +92,8 @@ Em análise: 1 · Concluído: 86 · Pendente: 36
 | 84 | [Abrir fonte](https://www.instagram.com/reel/DgGePOlCt2H/) | — | Concluído | [Relatório](resultados/084-empresa-ia-sistemas-equipe-operacoes.md) |
 | 85 | [Abrir fonte](https://www.instagram.com/reel/DfDBJfGvKWM/) | — | Concluído | [Relatório](resultados/085-noticias-chatgpt-reels-crescimento.md) |
 | 86 | [Abrir fonte](https://www.instagram.com/reel/Dg5XXc0pCmE/) | — | Concluído | [Relatório](resultados/086-agentes-edicao-video-avello.md) |
-| 87 | [Abrir fonte](https://www.instagram.com/reel/Dg7j2QrB0nw/) | — | Em análise | — |
-| 88 | [Abrir fonte](https://www.instagram.com/reel/Dg7u3x4hAEI/) | — | Pendente | — |
+| 87 | [Abrir fonte](https://www.instagram.com/reel/Dg7j2QrB0nw/) | — | Concluído | [Relatório](resultados/087-top-cinco-radar-repositorios.md) |
+| 88 | [Abrir fonte](https://www.instagram.com/reel/Dg7u3x4hAEI/) | — | Em análise | — |
 | 89 | [Abrir fonte](https://www.instagram.com/reel/Dg8DbGcCwyq/) | — | Pendente | — |
 | 90 | [Abrir fonte](https://www.instagram.com/reel/Dg8YJKpuYTS/) | — | Pendente | — |
 | 91 | [Abrir fonte](https://www.instagram.com/reel/Dg8sbD4BUwO/) | — | Pendente | — |
