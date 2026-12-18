@@ -817,3 +817,57 @@ O interesse técnico está na combinação de assistente conversacional, recuper
 Evidências em `/workspace/.state/ferramentas-ia/analyses/90/`: vídeo, metadados ffprobe, ASR Whisper small, `contato.png`, `detalhe3.png`, captura/rede, relatório privado e hashes. Pacote lido integralmente: `79cd96f97cd67163ab12db9972b9d9b59ca06c097b8550f7f55f64c04ab3c4a7`. Coleta pública efetuada com execução autorizada fora da restrição local. Revisão independente pendente.
 
 Verificação externa: resposta pública da API preservada em `fonte-repositorio.json`, HTTP 200 em 18/12/2026; projeto não arquivado, branch padrão main. Não houve execução do código.
+
+
+
+## 091 — TelemetryCleaner
+
+Fonte: https://www.instagram.com/reel/Dg8sbD4BUwO/ . Mídia pública real coletada em 18/12/2026: 28,524 s, 720×1280 e áudio. Vídeo e streams preservados, com ASR Whisper small.
+
+### Identificação e fonte
+
+O vídeo identifica **Eynnzerr/TelemetryCleaner**, app Android em Kotlin que usa **Shizuku** para gerenciar componentes pré-instalados sem root. A API pública https://api.github.com/repos/Eynnzerr/TelemetryCleaner respondeu HTTP 200, confirmou o identificador e descrição centrada em SystemHelper/RegService de Android de fabricantes chineses, e identificou licença MIT. Resposta preservada em `fonte-repositorio.json`; texto da licença e código não auditados. As 656 estrelas mostradas são um valor do vídeo, sem atualização nesta análise.
+
+### O que foi observado
+
+Prancha de nove quadros e detalhe ampliado aos 3 s mostram documentação em chinês e telas de componentes/permissões. A interface lista SystemHelper e CTAutoRegist, estado instalado e controles de remoção; um painel mostra permissões de localização. Os cartões alegam detectar módulos de operadoras, remover telemetria sem root e restaurar componentes usando o APK do sistema. A descrição visual delimita o foco em componentes de operadoras pré-instalados em firmware Android chinês; não demonstra detectar todo rastreador de qualquer Android.
+
+Todos os sete blocos ASR foram lidos: 0–5 s promete remover rastreadores sem root; 5–15 s descreve serviços de fábrica e coleta de localização/lista de apps; 15–22 s menciona permissões e desinstalação/desativação em lote; 22–24 s promete restauração; 24–27 s aponta link na bio. O ASR escreve “Shizuco”; a grafia Shizuku é confirmada pelo texto legível no quadro e pela descrição pública do repositório.
+
+### Avaliação e limites
+
+O interesse é oferecer uma interface para inventário e gerenciamento de pacotes específicos usando permissões disponibilizadas pelo Shizuku. O Reel mostra documentação e capturas de interface, sem demonstrar remoção/restauração completa em aparelho nem medição de tráfego antes/depois. A existência de permissão de localização não prova que um componente esteja transmitindo dados naquele momento. “Remove rastreadores” e “restaura com um toque” permanecem afirmações do material; o escopo real depende de firmware, pacote e mecanismo de restauração.
+
+É candidato para avaliação em dispositivo de teste compatível. Uma validação útil deve confirmar a lista exata de pacotes suportados, distinguir desativação/remoção para usuário de remoção da imagem do sistema, verificar quais componentes são necessários à operadora e testar recuperação antes de aplicar em aparelho principal. Não houve instalação, conexão ADB, uso de Shizuku, alteração de pacote ou teste de telemetria. Não foi demonstrado que a ferramenta elimina toda coleta de dados do Android. Nenhuma mensagem ou comentário foi enviado.
+
+### Rastreabilidade
+
+Privados em `/workspace/.state/ferramentas-ia/analyses/91/`: vídeo, ffprobe, ASR, `contato.png`, `detalhe3.png`, captura/rede e fonte GitHub, relatório e hashes. Pacote lido integralmente: `f66668f74476b7e005a789258da365c57ce3fda2611fbe07d47910c151a240a3`. A coleta pública usou execução autorizada fora da restrição local. Revisão independente pendente.
+
+
+
+## 092 — keytremor: inferência de teclas por sensores de movimento
+
+Fonte: https://www.instagram.com/reel/Dg9qLXVhJI-/ . Coleta pública real em 18/12/2026: vídeo de 27,884 s, 720×1280 e áudio; streams, captura e metadados preservados.
+
+### Conteúdo observado
+
+O Reel apresenta **keytremor**, descrito como um projeto Python que infere digitação em MacBook a partir dos sensores de movimento internos. A prancha completa e detalhes ampliados aos 3 e 21 s mostram documentação com gráfico de vibração, teclado e comparação entre texto digitado e inferido. O cartão mostra 182 estrelas, sem validação atual. Não aparece proprietário ou URL exata legível nos quadros examinados; não foi atribuído um repositório por homonímia nem confirmada licença externa.
+
+Os seis blocos ASR foram lidos integralmente: 0–5 s anuncia leitura de teclas pelos sensores; 5–10 s atribui padrões às vibrações do chassi (há erro textual no ASR: “chacido”); 10–15 s afirma acesso ao acelerômetro sem prompt; 15–24 s descreve treinamento e previsão por interface no navegador; 24–27 s pede comentar “sensor” para receber link. Nenhuma interação foi enviada.
+
+### O que a documentação filmada delimita
+
+O texto mostrado refere-se a **MacBooks Apple Silicon e macOS 26**, afirmando acesso a acelerômetro/giroscópio a 800 amostras por segundo sem aviso ou indicador. Explica que pequenas vibrações variam conforme a posição da tecla e que uma rede neural aprende esses sinais sem microfone, câmera ou keylogger. Isso é uma alegação documental, sem teste local nesta análise; a fala genérica “no macOS” não demonstra o mesmo comportamento em qualquer versão ou hardware.
+
+O próprio texto diferencia condições: 87,9% dos caracteres recuperados quando o teclado informa o instante das teclas, 39% usando apenas sensor, primeira hipótese correta em 68% e baseline cego de 3% para 31 teclas. O quadro da demonstração mostra 74% em uma sessão particular; não equivale a taxa universal. O trecho cita BRUTUS como trabalho anterior e afirma incluir avaliação e defesas. O cartão do Reel fala em listar apps que leem sensores e bloquear espionagem vibrando o trackpad; a eficácia dessas defesas não é demonstrada no vídeo.
+
+### Avaliação e limites
+
+O principal interesse é uma demonstração de canal lateral e pesquisa de privacidade de sensores. O material não prova leitura arbitrária e confiável de toda digitação: depende de treinamento, hardware e disponibilidade do instante da tecla, com resultados distintos por condição. A interface e gráfico ilustram o mecanismo, mas não verificamos modelo, dataset, código, métricas ou generalização para outras pessoas e máquinas. O selo de testes na página não representa testes executados nesta coleta.
+
+Uma avaliação posterior deve localizar a origem oficial, confirmar licença e requisitos, separar conjuntos de treino/teste e comparar condições de sensor isolado e sincronização por teclado. Qualquer validação deve usar aparelho e texto próprios e medir também os falsos positivos das defesas. Não houve instalação, acesso a sensores, captura de digitação ou execução do projeto; não foram fornecidas instruções para monitorar terceiros.
+
+### Proveniência
+
+Privados em `/workspace/.state/ferramentas-ia/analyses/92/`: vídeo, ffprobe, ASR Whisper small, `contato.png`, `detalhe3.png`, `detalhe21.png`, captura/rede, relatório e hashes. Pacote lido integralmente: `c876a5bbdf67eb11a687121411a9c231d3f181e29dd5df0ea624889ef366a1a4`. Coleta pública com execução autorizada fora da restrição local. Revisão independente pendente.

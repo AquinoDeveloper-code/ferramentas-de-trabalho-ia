@@ -25,8 +25,10 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 88 | Concluído após revisão | [088-nb3-pixel-character-craft](resultados/088-nb3-pixel-character-craft.md) |
 | 89 | Concluído após revisão | [089-tailremote](resultados/089-tailremote.md) |
 | 90 | Concluído após revisão | [090-pequenas-causas-ai](resultados/090-pequenas-causas-ai.md) |
+| 91 | Concluído após revisão | [091-telemetrycleaner](resultados/091-telemetrycleaner.md) |
+| 92 | Concluído após revisão | [092-keytremor](resultados/092-keytremor.md) |
 
-Snapshot da rodada: 123 itens: 90 concluídos e 32 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 123 itens: 92 concluídos e 30 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 

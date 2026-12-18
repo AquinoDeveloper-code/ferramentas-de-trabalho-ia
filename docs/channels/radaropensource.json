@@ -429,9 +429,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14-complementar.md",
       "url": "https://www.instagram.com/reel/Dg8sbD4BUwO/",
       "queue_id": 91,
-      "queue_status": "analyzing",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/091-telemetrycleaner.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg9qLXVhJI-",
@@ -441,9 +441,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14-complementar.md",
       "url": "https://www.instagram.com/reel/Dg9qLXVhJI-/",
       "queue_id": 92,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/092-keytremor.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg9-u9UK02L",
@@ -651,7 +651,7 @@
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 28,
+  "reviewed_videos": 30,
   "catalogued_urls": 53,
-  "queue_snapshot_generated_at": "2026-12-18T19:08:06.614337+00:00"
+  "queue_snapshot_generated_at": "2026-12-18T19:11:49.061446+00:00"
 }

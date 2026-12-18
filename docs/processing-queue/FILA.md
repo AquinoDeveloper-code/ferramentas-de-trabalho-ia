@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 18/12/2026 16:08 (Brasília)
+Atualização: 18/12/2026 16:11 (Brasília)
 
-Em análise: 1 · Concluído: 90 · Pendente: 32
+Em análise: 1 · Concluído: 92 · Pendente: 30
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -96,9 +96,9 @@ Em análise: 1 · Concluído: 90 · Pendente: 32
 | 88 | [Abrir fonte](https://www.instagram.com/reel/Dg7u3x4hAEI/) | — | Concluído | [Relatório](resultados/088-nb3-pixel-character-craft.md) |
 | 89 | [Abrir fonte](https://www.instagram.com/reel/Dg8DbGcCwyq/) | — | Concluído | [Relatório](resultados/089-tailremote.md) |
 | 90 | [Abrir fonte](https://www.instagram.com/reel/Dg8YJKpuYTS/) | — | Concluído | [Relatório](resultados/090-pequenas-causas-ai.md) |
-| 91 | [Abrir fonte](https://www.instagram.com/reel/Dg8sbD4BUwO/) | — | Em análise | — |
-| 92 | [Abrir fonte](https://www.instagram.com/reel/Dg9qLXVhJI-/) | — | Pendente | — |
-| 93 | [Abrir fonte](https://www.instagram.com/p/DfsnifUjD_8/) | — | Pendente | — |
+| 91 | [Abrir fonte](https://www.instagram.com/reel/Dg8sbD4BUwO/) | — | Concluído | [Relatório](resultados/091-telemetrycleaner.md) |
+| 92 | [Abrir fonte](https://www.instagram.com/reel/Dg9qLXVhJI-/) | — | Concluído | [Relatório](resultados/092-keytremor.md) |
+| 93 | [Abrir fonte](https://www.instagram.com/p/DfsnifUjD_8/) | — | Em análise | — |
 | 94 | [Abrir fonte](https://www.instagram.com/reel/Dg9-u9UK02L/) | — | Pendente | — |
 | 95 | [Abrir fonte](https://www.instagram.com/reel/Dg-TZnLhAd1/) | — | Pendente | — |
 | 96 | [Abrir fonte](https://www.instagram.com/reel/Dg-oFN_Bsbo/) | — | Pendente | — |
