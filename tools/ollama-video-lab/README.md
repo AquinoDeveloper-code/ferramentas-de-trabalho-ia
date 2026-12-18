@@ -139,3 +139,19 @@ O launcher calcula a rodada pelos itens pending/retry_wait presentes no início,
 ## Reduzir custo de contexto
 
 [Modo compacto](../../docs/processing-queue/CUSTO_E_CONTEXTO.md): `evidence_packet.py` prepara pacotes privados sem chamar modelos, com transcrição integral em blocos limitados, inventário recursivo de mídia e cache por conteúdo. Sessões novas leem evidências do item em vez da conversa completa/HTML bruto. Mantém revisão independente e modelo padrão; economia de créditos e equivalência de qualidade ainda não foram medidas. [Contrato curto do analista](../../docs/processing-queue/AGENTE_ANALISE_COMPACTA.md).
+
+## Conferir divergências entre a fila do Mac e uma exportação
+
+Execute na pasta da ferramenta com um arquivo JSON já baixado e confira o horário da exportação.
+
+```sh
+.venv/bin/python queue_diff.py "$HOME/Library/Application Support/Orca/video-queue/queue.sqlite3" ../../docs/processing-queue/estado.json
+```
+
+A consulta abre o SQLite existente em modo somente leitura. Ela compara URLs canônicas e imagens solicitadas, preserva os IDs de cada origem e informa se o prazo de uma reserva já passou. Nenhuma tarefa é assumida, recuperada ou encerrada. A saída JSON omite tokens, URLs e caminhos de relatórios.
+
+- `export_has_result` indica que a exportação declara um resultado concluído para o mesmo escopo. Confira o arquivo e o conteúdo antes de reaproveitá-lo.
+- `different_focus` exige comparar as imagens solicitadas. `different_status` identifica os demais estados divergentes.
+- `local_only` e `export_only` identificam URLs exclusivas de cada lado. `same_status` compara apenas o estado do mesmo pedido.
+
+Uma exportação pode estar desatualizada. A expiração indicada no JSON não prova que um processo remoto está parado.
