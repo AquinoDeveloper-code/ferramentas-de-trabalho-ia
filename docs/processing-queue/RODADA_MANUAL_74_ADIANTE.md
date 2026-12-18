@@ -13,8 +13,10 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 76 | Concluído após revisão | [076-treg-catalogo-apis-agentes](resultados/076-treg-catalogo-apis-agentes.md) |
 | 77 | Concluído após revisão | [077-tuff-tarefas-documentos-agentes](resultados/077-tuff-tarefas-documentos-agentes.md) |
 | 78 | Concluído após revisão | [078-rscode-editor-rust](resultados/078-rscode-editor-rust.md) |
+| 79 | Concluído após revisão | [079-pixelperch-dock-windows](resultados/079-pixelperch-dock-windows.md) |
+| 80 | Concluído após revisão | [080-freedns-registro-nomes-dns](resultados/080-freedns-registro-nomes-dns.md) |
 
-Snapshot da rodada: 117 itens: 78 concluídos e 38 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 117 itens: 80 concluídos e 36 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 

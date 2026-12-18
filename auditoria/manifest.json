@@ -385,6 +385,14 @@
     {
       "file": "registros/20261218T103913Z-105aec88.md",
       "sha256": "616f3bc8011a5f74fba968fc8f399212f04674bb82ed05e62719e84052d088bc"
+    },
+    {
+      "file": "registros/20261218T104011Z-1839cf53.md",
+      "sha256": "09b98bf6b18b4cfe0f4c091e05bf16b0dfc029dc595f4d569480e73436f81e04"
+    },
+    {
+      "file": "registros/20261218T104308Z-9688d140.md",
+      "sha256": "0512420321e91a12cc2785fe7fe794dae21970fe09a2f57eefed1c28197f44c0"
     }
   ]
 }

@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 18/12/2026 07:37 (Brasília)
+Atualização: 18/12/2026 07:43 (Brasília)
 
-Encaminhado: 1 · Concluído: 78 · Pendente: 38
+Em análise: 1 · Concluído: 80 · Pendente: 36
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -84,9 +84,9 @@ Encaminhado: 1 · Concluído: 78 · Pendente: 38
 | 76 | [Abrir fonte](https://www.instagram.com/reel/Dg5Jti7AGht/) | — | Concluído | [Relatório](resultados/076-treg-catalogo-apis-agentes.md) |
 | 77 | [Abrir fonte](https://www.instagram.com/reel/Dg5eUZAhvIi/) | — | Concluído | [Relatório](resultados/077-tuff-tarefas-documentos-agentes.md) |
 | 78 | [Abrir fonte](https://www.instagram.com/reel/Dg5y7OShuYZ/) | — | Concluído | [Relatório](resultados/078-rscode-editor-rust.md) |
-| 79 | [Abrir fonte](https://www.instagram.com/reel/Dg6Hne0Ijbk/) | — | Encaminhado | — |
-| 80 | [Abrir fonte](https://www.instagram.com/reel/Dg7FUH9BxZL/) | — | Pendente | — |
-| 81 | [Abrir fonte](https://www.instagram.com/reel/Dg5JZmOt-Ft/) | — | Pendente | — |
+| 79 | [Abrir fonte](https://www.instagram.com/reel/Dg6Hne0Ijbk/) | — | Concluído | [Relatório](resultados/079-pixelperch-dock-windows.md) |
+| 80 | [Abrir fonte](https://www.instagram.com/reel/Dg7FUH9BxZL/) | — | Concluído | [Relatório](resultados/080-freedns-registro-nomes-dns.md) |
+| 81 | [Abrir fonte](https://www.instagram.com/reel/Dg5JZmOt-Ft/) | — | Em análise | — |
 | 82 | [Abrir fonte](https://www.instagram.com/reel/Dg6aT5ZM58A/) | — | Pendente | — |
 | 83 | [Abrir fonte](https://www.instagram.com/reel/Dg58x3IhlRh/) | — | Pendente | — |
 | 84 | [Abrir fonte](https://www.instagram.com/reel/DgGePOlCt2H/) | — | Pendente | — |

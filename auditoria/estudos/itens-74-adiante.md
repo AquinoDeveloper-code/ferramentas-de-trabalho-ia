@@ -287,3 +287,101 @@ Nesta colaboração, o benefício potencial é reduzir custo de memória em edi�
 Mídia real, ASR, quadros e documentação específica permitiram analisar a proposta e suas limitações. Não houve instalação, compilação, teste de extensões, benchmark ou modificação no Mac. A conclusão é sobre o conteúdo público e a arquitetura documentada; não confirma economia de memória nem compatibilidade universal.
 
 Mídia/transcrição integral e arquivos de evidência ficam privados. Somente este relatório próprio é destinado ao repo. Fontes: [README](https://github.com/rokartur/rscode/blob/main/README.md), [LICENSE.txt](https://github.com/rokartur/rscode/blob/main/LICENSE.txt), [NOTICE.txt](https://github.com/rokartur/rscode/blob/main/NOTICE.txt), [Cargo](https://github.com/rokartur/rscode/blob/main/native/Cargo.toml). Retratos consultados preservados com hashes; `main` é mutável.
+
+
+
+## Item79 — PixelPerch: ilha de controles e dock para Windows11
+
+Fonte: https://www.instagram.com/reel/Dg6Hne0Ijbk/ — @radaropensource. Projeto correspondente às imagens: https://github.com/Rover1218/PixelPerch . O nome, descrição, link de download e README coincidem com a página exibida no Reel; não foi usado um repositório homônimo de instalador como origem.
+
+### Mídia e conteúdo observado
+
+A mídia real tem aproximadamente **24,85s**, resolução **720×1280**, vídeo a30fps e áudio. Whisper Small identificou português automaticamente. Foram inspecionados oito quadros distribuídos no trecho, mais detalhes em6s e18s; a transcrição automática foi usada como apoio, não como garantia literal.
+
+**0–3s:** título “Dynamic Island no Windows”. **3–11s:** a fala descreve uma pílula no topo da tela com música, notas e histórico de cópia. **11–14s:** anuncia substituir a barra de tarefas por dock transparente. **14–18s:** afirma implementação Rust, cerca de2MB e baixo uso de memória. **18–24s:** sugere personalização e pede comentário para o link, sem que essa interação tenha sido realizada.
+
+O vídeo exibe essencialmente o README e cartões de divulgação. Uma imagem de desktop mostra um painel de música sobre fundo roxo e um dock na parte inferior. Os cartões também citam conversão de arquivos e letras sincronizadas. Não aparece teste operacional rastreável de colagem, reprodução de música, conversão, consumo de recursos ou substituição da barra no sistema.
+
+### Documentação e requisitos
+
+README, LICENSE e Cargo.toml públicos foram consultados com HTTP200. O projeto se apresenta como aplicativo **Windows11**, escrito em Rust. O manifesto consultado declara versão1.3.0 e depende das APIs Windows para interface, composição, mídia, clipboard e outras integrações. Isso não confirma portabilidade para macOS: o produto do Reel não é um componente instalável diretamente no Mac desta colaboração.
+
+A documentação descreve uma pílula que expande ao apontar o cursor, reunindo música, busca, clipboard, notas, lembretes e configurações rápidas. O dock é opcional e apresenta aplicativos fixados/em execução, prévias e manipulação de arquivos. São funcionalidades documentadas, não exercitadas nesta análise.
+
+O README também apresenta prévia e conversão de certos tipos de arquivo. “Converte fotos, áudios, vídeos e documentos” é uma síntese ampla; compatibilidade depende de formato, recurso e versão. Não foram convertidos arquivos ou comparados resultados. A presença de APIs de mídia no manifesto não comprova fidelidade ou suporte universal.
+
+### Tamanho, memória e preço são coisas diferentes
+
+O Reel menciona2MB. O README atual fala em download de aproximadamente **3MB** e consumo usual declarado de **15–40MB de memória**, além de pouco tempo de processador. Tamanho do arquivo baixado não é RAM consumida. As duas referências parecem refletir retratos diferentes; não se transfere o número do Reel para toda versão atual.
+
+Não houve benchmark. RAM, atividade em segundo plano, quantidade de itens de clipboard, metadados de música, escalas de tela e prévias podem mudar o consumo. Um piloto precisaria medir o processo ocioso e em uso, com registros do sistema e versão, sem se apoiar apenas na linguagem “quase não gasta memória”.
+
+O README atual informa gratuidade do download no GitHub e mudança da edição Microsoft Store para preço único de1,99USD. Isso qualifica o rótulo “grátis” do Reel e pode mudar depois. Não foi feita compra nem consulta autenticada à loja; o preço é documental, não cotação garantida.
+
+### Licença e privacidade
+
+A licença consultada é **MIT**, com aviso de copyright de2026 de Rover1218. Redistribuição/adaptação deve respeitar os avisos e considerar componentes associados; não houve auditoria de cada dependência ou de um binário distribuído.
+
+O README afirma não exigir conta, não rastrear e manter dados numa pasta local. São declarações do projeto, sem verificação de tráfego ou código completo nesta análise. Clipboard e notas podem conter conteúdo sensível mesmo quando ficam locais. Prévia de documentos, atualização do aplicativo e serviços opcionais precisam ser conferidos na instalação real antes de assumir isolamento total.
+
+### Piloto proposto e aplicação
+
+Em um Windows11 de teste, o piloto começaria pela distribuição oficial, registrando release e origem, sem substituir imediatamente a barra principal. Avaliar dock e pílula separadamente; conferir teclado, foco, múltiplos monitores, tela cheia e retorno ao comportamento original. Para clipboard, usar dados de teste e verificar retenção/limpeza. Para conversão, preservar o original e comparar o arquivo produzido.
+
+Essas etapas não foram executadas. No contexto do Mac, o valor imediato é uma referência de interface compacta e acesso rápido, não uma ferramenta já provisionada. O projeto não faz análise de vídeos da fila, não instala modelos Ollama e não comprova sincronização Obsidian/GitHub.
+
+### Conclusão
+
+O item foi analisado com mídia real, ASR, quadros e documentação específica. Permanecem não verificados instalação, desempenho, privacidade do binário e conversões. Nenhum executável foi instalado, nenhuma conta foi criada e nenhum comentário/DM foi enviado. Evidências e transcrição integral ficam privadas; somente este relatório próprio segue ao repo.
+
+Fontes: [README](https://github.com/Rover1218/PixelPerch/blob/main/README.md), [LICENSE](https://github.com/Rover1218/PixelPerch/blob/main/LICENSE), [Cargo.toml](https://github.com/Rover1218/PixelPerch/blob/main/Cargo.toml). Retratos preservados com hashes; documentação `main` e preços podem mudar.
+
+
+
+## Item80 — freedns.my: solicitações de nomes e gerenciamento DNS
+
+Fonte: https://www.instagram.com/reel/Dg7FUH9BxZL/ — @radaropensource. O vídeo exibe **freedns-my/freedns**, confirmado em https://github.com/freedns-my/freedns . Escopo: analisar a mídia e confrontar as promessas com documentação pública, sem solicitar nomes, alterarDNS ou instalar servidor.
+
+### Mídia real e sequência
+
+A mídia recuperada tem aproximadamente **28,27s**, resolução **720×1280**, vídeo a30fps e áudio. A fala foi transcrita localmente por Whisper Small, com português identificado automaticamente. Foram inspecionados nove quadros distribuídos a aproximadamente três segundos, além de detalhes em5s e17s.
+
+**0–4s:** anúncio de criar serviço próprio de domínios gratuitos. **4–12s:** o autor descreve um registro em PHP puro/MySQL, sem frameworks. **12–19s:** afirma que o visitante pede um nome, ele entra no ar imediatamente e o usuário gerencia apontamentos no painel. **19–24s:** sugere distribuição para projetos pessoais/comunidade. **24–28s:** chamada para comentar e receber o link; não foi acionada.
+
+As imagens são principalmente o README e cartões de funcionalidades, incluindo nomes, registrosDNS eWHOIS. Não aparece uma solicitação real seguida de aprovação, publicação no servidor autoritativo e teste de resolução. A alegação de ativação imediata não foi demonstrada tecnicamente no Reel.
+
+### O que o projeto administra
+
+O README atual descreve um registro de nomes **sob zonas que o operador controla**, por exemplo um nome abaixo de um sufixo próprio. Isso é diferente de obter propriedade ou credenciamento para registrar qualquer domínio público de topo. Disponibilizar o código não concede direito sobre o nome freedns.my, seus sufixos, dados ou caixas postais.
+
+O fluxo atual documentado inclui pedido, revisão manual do operador e painel para alterações de registros, com mudanças que podem entrar em fila de revisão. Há páginas públicas de solicitação/status/listagem eWHOIS; o console do titular e a administração têm funções próprias. Portanto, a frase “entra no ar na hora” deve ser lida como promessa do retrato do vídeo, **não como comportamento garantido da versão atual**.
+
+A documentação também distingue **registros de nomes** de **delegação de nameservers**. No retrato consultado, a delegação a servidores do solicitante é descrita como não oferecida, com discussão sobrePublic Suffix List. Não se deve prometer a um usuário o mesmo controle de um domínio registrado num registrador tradicional sem confirmar os limites do serviço e da zona.
+
+### Pilha e publicaçãoDNS
+
+README eLICENSE foram lidos comHTTP200; os metadados do repositório também responderam200. A documentação apresenta PHP eMySQL/MariaDB, sem framework,Composer ou etapa de build. Os requisitos citados variam entre seções — o início destaca PHP8 e o apêndice menciona compatibilidade mínima diferente —, por isso não foi fixada uma promessa universal de versão sem testar o código escolhido.
+
+A interface textual e a ausência anunciada deJavaScript nas páginas públicas não eliminam backend, banco, autenticação ou dependências de operação. OREADME documenta integraçãoDNS viaCloudflare e exportação para sistemas comoBIND/PowerDNS. **Adicionar a zona no painel não cria automaticamente uma zonaDNS autoritativa**: o operador precisa controlá-la e configurar hospedagem/sincronização.
+
+Uma aprovação no banco é um estado diferente de registro publicado e resolução observada. Dependendo da configuração, pode ser necessário sincronizar/recarregar a zona, lidar com falha do provedor e aguardar cache/TTL. A análise não alterouDNS nem executou comandos de rede sobre um nome solicitado.
+
+### Licença e operação responsável
+
+ALICENSE consultada é **MIT**, com aviso de copyright de2026 de freedns.my. O texto contém uma nota sobre possível mudança futura paraAGPL caso os objetivos do projeto mudem, mas isso não transforma a licença atualmente lida emAGPL. A mesma nota esclarece que marca/nome, sufixo, dados e email do serviço não são licenciados junto com o software.
+
+Para um piloto próprio, seria necessário usar uma zona legitimamente controlada, definir política de nomes, cotas e tratamento de abuso e separar permissões de titular, revisor e administrador. OREADME descreve sessões,CSRF, filas e audit log; esses controles foram lidos, não testados ou auditados no código completo.
+
+Solicitações podem conter email e outros dados de titular. ListagemWHOIS e registrosDNS podem expor informações; ocultar parcialmente umIP na interface não o torna secreto noDNS público. Antes de oferecer o serviço, testar exatamente o que fica público, que dados são necessários e como retenção/backups são tratados. Nenhuma garantia de privacidade ou conformidade é emitida por esta análise.
+
+### Piloto proposto e uso nesta colaboração
+
+Um ensaio controlado começaria com ambiente de teste, nome não produtivo sob zona própria e uma única solicitação. Registrar pedido, decisão do revisor, escrita/sincronizaçãoDNS e consulta independente ao autoritativo e a um resolvedor. Testar também alteração recusada, credencialDNS sem permissão e retirada do registro, preservando trilha de auditoria. Esses passos não foram executados.
+
+O projeto pode servir como referência de filas de aprovação e separação entre pedido, decisão e efeito externo. Esse princípio se aplica ao processo de análises: relatório pronto não comprova publicaçãoGit e arquivo noGit não confirma cópia noObsidian. Não há integraçãoDNS/Hub ou provisão de serviço realizada por analisar este Reel.
+
+### Conclusão
+
+Foi possível identificar o projeto por mídia real, examinar áudio/quadros e conferir documentação e licença. Permanecem não demonstradas a ativação instantânea, a resoluçãoDNS, a instalação e o funcionamento do painel. O resultado é um estudo público do serviço proposto e de seus limites, sem declarar que um registrador público foi criado.
+
+Nenhum nome foi registrado, nenhumDNS foi alterado e nenhum comentário/DM foi enviado. Mídia/transcrição integral permanecem privadas. Fontes: [README](https://github.com/freedns-my/freedns/blob/main/README.md), [LICENSE](https://github.com/freedns-my/freedns/blob/main/LICENSE). Arquivos consultados preservados com hashes; a documentação atual pode diferir da versão exibida no vídeo.

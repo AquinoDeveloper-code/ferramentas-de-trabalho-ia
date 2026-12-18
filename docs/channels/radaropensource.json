@@ -357,9 +357,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14.md",
       "url": "https://www.instagram.com/reel/Dg6Hne0Ijbk/",
       "queue_id": 79,
-      "queue_status": "dispatched",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/079-pixelperch-dock-windows.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg7FUH9BxZL",
@@ -369,9 +369,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-14.md",
       "url": "https://www.instagram.com/reel/Dg7FUH9BxZL/",
       "queue_id": 80,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/080-freedns-registro-nomes-dns.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg7j2QrB0nw",
@@ -651,7 +651,7 @@
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 22,
+  "reviewed_videos": 24,
   "catalogued_urls": 53,
-  "queue_snapshot_generated_at": "2026-12-18T10:37:57.497723+00:00"
+  "queue_snapshot_generated_at": "2026-12-18T10:43:08.502902+00:00"
 }
