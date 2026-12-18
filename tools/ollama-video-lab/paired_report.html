@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Comparação local · BeeBit e Ollama</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f5f1;color:#182c31;margin:0;font:16px/1.55 -apple-system,BlinkMacSystemFont,sans-serif}main{max-width:1080px;margin:auto;padding:38px 24px}header,nav,.grid{display:flex;align-items:center;gap:15px;flex-wrap:wrap}header{justify-content:space-between}h1,h2,p{margin:0}h1{font-size:clamp(30px,5vw,48px);letter-spacing:-.045em;line-height:1.2}h2{font-size:19px}small,label,.meta{font-size:14px;color:#506566}strong{font-size:28px;font-variant-numeric:tabular-nums}a{color:#06665b}button,input,select{font:inherit;color:inherit;background:#fff;border:1px solid #bfcbc8;border-radius:8px;padding:9px 14px}button,select,summary{cursor:pointer}button:hover{background:#e2efeb}button:disabled{opacity:.4}input{flex:1;min-width:170px}nav{margin:22px 0;gap:9px}.grid{align-items:stretch;margin:16px 0}.grid>*{flex:1 1 300px;border-radius:13px;background:white;padding:21px;border:1px solid #dbe1df}.grid>*:first-child{border-top:4px solid #127e70}.grid>*:last-child{border-top:4px solid #526db1}section{background:#e7ece9;border-radius:12px;padding:18px 20px}section p,article p{margin-top:10px;white-space:pre-wrap;overflow-wrap:anywhere}section p{font-size:15px}article p{font-size:18px}footer{color:#506566;font-size:14px;margin-top:20px}#index{max-width:150px}.warn{color:#94420a}#lead{margin-top:10px}article small{display:block;margin-top:13px}#state{min-width:80px}#none{padding:22px 0} [hidden]{display:none!important}
+</style>
+<main>
+<header><h1>BeeBit e Ollama</h1><a href="http://127.0.0.1:11436/" target="_blank" rel="noreferrer">Abrir BeeBit local ↗</a></header>
+<p id="lead"></p>
+<div class="grid" id="summary"></div>
+<nav aria-label="Buscar e filtrar">
+<input type="search" id="query" placeholder="Buscar no texto ou pelo número" aria-label="Buscar">
+<select id="mode" aria-label="Filtro"><option value="all">Todos os itens</option><option value="limit">No limite de tokens</option><option value="empty">Respostas vazias</option></select>
+<span id="state" aria-live="polite"></span></nav>
+<div id="none" hidden>Nenhum resultado para esta busca.</div>
+<div id="detail"><nav aria-label="Escolher item"><button id="prev">← Anterior</button><select id="index" aria-label="Item"></select><button id="next">Próximo →</button><button id="copy">Copiar entrada</button></nav>
+<section><h2>Entrada comum</h2><p id="prompt"></p></section>
+<div class="grid" id="outputs"></div></div>
+<footer>Tempos medidos do envio à resposta completa. O limite indica risco de corte. A ausência de um motivo de término exige revisão. A comparação usa texto e não mede compreensão de vídeo. Este arquivo contém dados privados.</footer>
+</main>
+<script>
+const data=__RECORDS__;
+const el=id=>document.getElementById(id), names={a:'BeeBit',b:'Ollama'}, fmt=t=>t.toLocaleString('pt-BR',{maximumFractionDigits:3});
+const add=(parent,tag,text,style='')=>{const node=document.createElement(tag);node.textContent=text;node.className=style;parent.append(node);return node};
+el('lead').textContent=data.pairs.length+' pares de respostas locais · limite de '+data.limit+' tokens por resposta';
+for(const k of ['a','b']){
+ const p=add(el('summary'),'div',''),s=data[k];add(p,'h2',names[k]);add(p,'strong',fmt(s.median)+' s');add(p,'div','Mediana por item · '+s.at_limit+' no limite · '+s.empty+' vazias','meta')
+}
+let rows=[];
+function draw(){
+ const i=el('index').selectedIndex,r=rows[i];el('none').hidden=!!r;el('detail').hidden=!r;
+ el('state').textContent=rows.length+' de '+data.pairs.length; if(!r)return;
+ el('prev').disabled=i===0;el('next').disabled=i===rows.length-1;el('copy').textContent='Copiar entrada';
+ el('prompt').textContent=r.prompt;el('outputs').replaceChildren();
+ for(const k of ['a','b']){
+ const a=r[k],p=add(el('outputs'),'article','');add(p,'h2',names[k]+' · '+fmt(a.elapsed)+' s');
+ add(p,'p',a.text.trim()||'Sem texto');const hit=a.eval_count>=data.limit;
+ add(p,'small',a.eval_count+' tokens · '+(hit?'limite atingido':a.done_reason==='stop'?'término confirmado':'término sem confirmação'),hit?'warn':'')
+ }}
+function filter(){
+ const q=el('query').value.toLowerCase(),mode=el('mode').value;
+ rows=data.pairs.filter(r=>[r.id,r.prompt,r.a.text,r.b.text].join(' ').toLowerCase().includes(q)&&(mode==='all'||[r.a,r.b].some(x=>mode==='limit'?x.eval_count>=data.limit:!x.text.trim())));
+ el('index').replaceChildren();for(const r of rows)add(el('index'),'option','Item '+r.id);draw()
+}
+el('query').oninput=el('mode').onchange=filter;el('index').onchange=draw;
+for(const [id,step] of [['prev',-1],['next',1]])el(id).onclick=()=>{el('index').selectedIndex+=step;draw()};
+el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(el('prompt').textContent);el('copy').textContent='Copiado'}catch{const s=getSelection();s.selectAllChildren(el('prompt'));el('copy').textContent='Use ⌘C'}};
+filter()
+</script></html>

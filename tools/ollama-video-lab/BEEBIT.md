@@ -22,3 +22,15 @@ No Apple Silicon, a [documentação desta versão](https://github.com/layer8labs
 4. Conferir nomes, números, vínculo com o tempo, atribuição de alegações e informações inventadas. Manter como incerta toda resposta cujo motivo de término não possa ser verificado. Não inferir parada normal a partir de `done` sozinho.
 
 O teste de texto não mede compreensão visual. A alternativa precisa mostrar benefício em relação ao fluxo local existente antes de qualquer adoção.
+
+## Conferência local de duas execuções
+
+O relatório HTML abre sem servidor, permite buscar por item ou texto, filtrar respostas vazias ou no limite e copiar a entrada. O atalho para o BeeBit supõe a interface em `http://127.0.0.1:11436/`. A comparação funciona mesmo com a interface desligada. O HTML inclui textos privados e deve ficar fora do Git.
+
+```sh
+.venv/bin/python paired_report.py /privado/beebit /privado/ollama /privado/pares.html --limit 58 --expected 46
+```
+
+Cada diretório deve conter somente arquivos JSON individuais com `id` inteiro positivo, `prompt` textual, `sha` hexadecimal SHA-256 do prompt UTF-8, `text` da resposta, `elapsed` em segundos, `eval_count` em tokens e opcionalmente `done_reason`. O gerador confere a igualdade das entradas, recusa IDs repetidos e não sobrescreve a saída. O operador deve confirmar a ordem das pastas, os IDs esperados, o arquivo de pesos e os parâmetros de execução. A opção `--expected` confere apenas o tamanho de cada lote.
+
+Para a rodada inicial usamos 46 pares de recortes de OCR e transcrição, Qwen3 0.6B Q4_0, quatro threads solicitadas e limite de 58 tokens. O comparador serve à inspeção humana. Não aprova rascunhos nem altera a fila.
