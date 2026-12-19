@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 19/12/2026 09:29 (Brasília)
+Atualização: 19/12/2026 12:27 (Brasília)
 
-Concluído: 102 · Pendente: 27 · Nova tentativa agendada: 1
+Em análise: 1 · Concluído: 103 · Pendente: 26
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -108,8 +108,8 @@ Concluído: 102 · Pendente: 27 · Nova tentativa agendada: 1
 | 100 | [Abrir fonte](https://www.instagram.com/reel/Dg7UwLwRS7x/) | — | Concluído | [Relatório](resultados/100-outdoor-ia-legibilidade.md) |
 | 101 | [Abrir fonte](https://www.instagram.com/reel/DhAWgKkNOMZ/) | — | Concluído | [Relatório](resultados/101-vender-servico-com-software.md) |
 | 102 | [Abrir fonte](https://www.instagram.com/reel/DgNW_XRvJiz/) | — | Concluído | [Relatório](resultados/102-criativos-modulares-gancho-corpo-cta.md) |
-| 103 | [Abrir fonte](https://www.instagram.com/reel/DhAj2-9A5ar/) | — | Nova tentativa agendada | — |
-| 104 | [Abrir fonte](https://www.instagram.com/reel/DhA4PJ6IVyR/) | — | Pendente | — |
+| 103 | [Abrir fonte](https://www.instagram.com/reel/DhAj2-9A5ar/) | — | Concluído | [Relatório](resultados/103-lgpd-skills-auditoria-privacidade.md) |
+| 104 | [Abrir fonte](https://www.instagram.com/reel/DhA4PJ6IVyR/) | — | Em análise | — |
 | 105 | [Abrir fonte](https://www.instagram.com/reel/DhBM4R1q1pu/) | — | Pendente | — |
 | 106 | [Abrir fonte](https://www.instagram.com/reel/DhBhUuCMUt_/) | — | Pendente | — |
 | 107 | [Abrir fonte](https://www.instagram.com/reel/DhB2pIjJSFk/) | — | Pendente | — |

@@ -1,3 +1,5 @@
+**Retomada manual atual — itens103–130:** o usuário autorizou seguir todos os28itens aguardando conclusão com baixo custo e muita qualidade. Reutilizar evidências válidas, processamento mecânico local, contextos curtos e revisão independente; um ativo por banco, publicação incremental, sem reativar agenda. Esta autorização substitui o limite123da rodada anterior e não abrange links futuros.
+
 # Fluxo de trabalho deste repositório
 
 **Autorização manual atual — fechar a lista77–123:** o usuário solicitou “Continue com os pendentes até fechar a lista”. Concluir a lista existente, acrescida dos novos links118–123 e do pedido “Continue”, de forma serial nesta execução, sem parar no antigo limite de15min. Reutilizar77pronto (retomado e concluído com lease válida), avançar78em diante, analisar posts93/108/117com mídia/carrossel reais e registrar bloqueios comprovados sem simular conclusão. Um ativo por banco, revisão antes de done e publicação incremental. Não reativa agenda nem concede autorização automática sobre links futuros.
