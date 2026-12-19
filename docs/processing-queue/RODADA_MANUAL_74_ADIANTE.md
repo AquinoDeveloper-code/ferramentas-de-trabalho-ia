@@ -30,8 +30,9 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 93 | Concluído após revisão | [093-agencia-ia-2027](resultados/093-agencia-ia-2027.md) |
 | 94 | Concluído após revisão | [094-freefall-assistente-voz-tela](resultados/094-freefall-assistente-voz-tela.md) |
 | 95 | Concluído após revisão | [095-clara-kanban-agentes](resultados/095-clara-kanban-agentes.md) |
+| 96 | Concluído após revisão | [096-proprio-punho-escrita-juridica](resultados/096-proprio-punho-escrita-juridica.md) |
 
-Snapshot da rodada: 123 itens: 95 concluídos e 27 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 123 itens: 96 concluídos e 26 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 

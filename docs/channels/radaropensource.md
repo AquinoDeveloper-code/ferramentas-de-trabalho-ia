@@ -4,7 +4,7 @@
 
 Catálogo construído a partir de incorporações públicas e estudos desta colaboração. As amostras coletadas expõem até seis publicações por consulta. Os estados e links da tabela seguem o snapshot atual da fila. O histórico completo do canal não foi acessado: fixados, seleção e limitações do Instagram podem alterar a amostra.
 
-**53 URLs conhecidas; 32 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
+**53 URLs conhecidas; 33 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
 
 | Referência | Tema | Data indicada | Estado e estudo |
 |---|---|---|---|
@@ -21,8 +21,8 @@ Catálogo construído a partir de incorporações públicas e estudos desta cola
 | [DhAj2-9A5ar](https://www.instagram.com/reel/DhAj2-9A5ar/) | Ferramentas de auditoria LGPD no código anunciadas | 2026-12-16T09:07:00-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [DhAO6w-MOd7](https://www.instagram.com/reel/DhAO6w-MOd7/) | Arquivo privado pesquisável de recibos/documentos anunciado | 2026-12-16T06:01:26-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [Dg_RHv3zROm](https://www.instagram.com/reel/Dg_RHv3zROm/) | Templates em código para vídeos explicativos anunciados | 2026-12-15T21:01:54-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [Dg-9pYvhVuX](https://www.instagram.com/reel/Dg-9pYvhVuX/) | Revisão adversarial de peças jurídicas com IA anunciada | 2026-12-15T18:11:21-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [Dg-oFN_Bsbo](https://www.instagram.com/reel/Dg-oFN_Bsbo/) | Skill de redação jurídica no estilo do autor anunciada | 2026-12-15T15:03:18-03:00 | Na fila: analyzing · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dg-9pYvhVuX](https://www.instagram.com/reel/Dg-9pYvhVuX/) | Revisão adversarial de peças jurídicas com IA anunciada | 2026-12-15T18:11:21-03:00 | Na fila: analyzing · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [Dg-oFN_Bsbo](https://www.instagram.com/reel/Dg-oFN_Bsbo/) | Skill de redação jurídica no estilo do autor anunciada | 2026-12-15T15:03:18-03:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/096-proprio-punho-escrita-juridica.md) |
 | [Dg-TZnLhAd1](https://www.instagram.com/reel/Dg-TZnLhAd1/) | Clara: tarefas Markdown e agentes via MCP anunciados | 2026-12-15T12:03:21-03:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/095-clara-kanban-agentes.md) |
 | [Dg9-u9UK02L](https://www.instagram.com/reel/Dg9-u9UK02L/) | Assistente de voz e tela para macOS anunciado | 2026-12-15T09:01:35-03:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/094-freefall-assistente-voz-tela.md) |
 | [Dg9qLXVhJI-](https://www.instagram.com/reel/Dg9qLXVhJI-/) | Ataque por sensores de MacBook anunciado | 2026-12-15T06:02:50-03:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/092-keytremor.md) |

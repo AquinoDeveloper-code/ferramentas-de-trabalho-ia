@@ -15,7 +15,7 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-19T04:59:49.002742+00:00",
+    "snapshot_generated_at": "2026-12-19T05:04:51.146318+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
@@ -23,8 +23,8 @@
     "total": 123,
     "counts": {
       "analyzing": 1,
-      "done": 95,
-      "pending": 27
+      "done": 96,
+      "pending": 26
     },
     "single_active_limit": 1,
     "jobs": [
@@ -896,16 +896,16 @@
         "url": "https://www.instagram.com/reel/Dg-oFN_Bsbo/",
         "kind": "reel",
         "requested_images": [],
-        "status": "analyzing",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/096-proprio-punho-escrita-juridica.md"
       },
       {
         "id": 97,
         "url": "https://www.instagram.com/reel/Dg-9pYvhVuX/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },

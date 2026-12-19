@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 19/12/2026 01:59 (Brasília)
+Atualização: 19/12/2026 02:04 (Brasília)
 
-Em análise: 1 · Concluído: 95 · Pendente: 27
+Em análise: 1 · Concluído: 96 · Pendente: 26
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -101,8 +101,8 @@ Em análise: 1 · Concluído: 95 · Pendente: 27
 | 93 | [Abrir fonte](https://www.instagram.com/p/DfsnifUjD_8/) | — | Concluído | [Relatório](resultados/093-agencia-ia-2027.md) |
 | 94 | [Abrir fonte](https://www.instagram.com/reel/Dg9-u9UK02L/) | — | Concluído | [Relatório](resultados/094-freefall-assistente-voz-tela.md) |
 | 95 | [Abrir fonte](https://www.instagram.com/reel/Dg-TZnLhAd1/) | — | Concluído | [Relatório](resultados/095-clara-kanban-agentes.md) |
-| 96 | [Abrir fonte](https://www.instagram.com/reel/Dg-oFN_Bsbo/) | — | Em análise | — |
-| 97 | [Abrir fonte](https://www.instagram.com/reel/Dg-9pYvhVuX/) | — | Pendente | — |
+| 96 | [Abrir fonte](https://www.instagram.com/reel/Dg-oFN_Bsbo/) | — | Concluído | [Relatório](resultados/096-proprio-punho-escrita-juridica.md) |
+| 97 | [Abrir fonte](https://www.instagram.com/reel/Dg-9pYvhVuX/) | — | Em análise | — |
 | 98 | [Abrir fonte](https://www.instagram.com/reel/Dg_RHv3zROm/) | — | Pendente | — |
 | 99 | [Abrir fonte](https://www.instagram.com/reel/DhAO6w-MOd7/) | — | Pendente | — |
 | 100 | [Abrir fonte](https://www.instagram.com/reel/Dg7UwLwRS7x/) | — | Pendente | — |
