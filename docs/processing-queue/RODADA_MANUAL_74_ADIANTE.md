@@ -45,8 +45,9 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 108 | Concluído após revisão | [108-hyperframes-carrossel-oito-imagens](resultados/108-hyperframes-carrossel-oito-imagens.md) |
 | 109 | Concluído após revisão | [109-mirofish-simulacoes-planejamento](resultados/109-mirofish-simulacoes-planejamento.md) |
 | 110 | Concluído após revisão | [110-dez-projetos-video-agentes](resultados/110-dez-projetos-video-agentes.md) |
+| 111 | Concluído após revisão | [111-stashdock-biblioteca-contexto](resultados/111-stashdock-biblioteca-contexto.md) |
 
-Snapshot da rodada: 130 itens: 110 concluídos e 19 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 130 itens: 111 concluídos e 18 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 

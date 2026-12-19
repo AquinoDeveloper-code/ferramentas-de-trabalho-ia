@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 19/12/2026 12:46 (Brasília)
+Atualização: 19/12/2026 12:52 (Brasília)
 
-Em análise: 1 · Concluído: 110 · Pendente: 19
+Em análise: 1 · Concluído: 111 · Pendente: 18
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -116,8 +116,8 @@ Em análise: 1 · Concluído: 110 · Pendente: 19
 | 108 | [Abrir fonte](https://www.instagram.com/p/Dg8bt2nkYgc/) | — | Concluído | [Relatório](resultados/108-hyperframes-carrossel-oito-imagens.md) |
 | 109 | [Abrir fonte](https://www.instagram.com/reel/DhB7P2mxQhg/) | — | Concluído | [Relatório](resultados/109-mirofish-simulacoes-planejamento.md) |
 | 110 | [Abrir fonte](https://www.instagram.com/reel/DhAkixqBQ_m/) | — | Concluído | [Relatório](resultados/110-dez-projetos-video-agentes.md) |
-| 111 | [Abrir fonte](https://www.instagram.com/reel/DhCz4amB1Ka/) | — | Em análise | — |
-| 112 | [Abrir fonte](https://www.instagram.com/reel/DhDIZXRIgQ_/) | — | Pendente | — |
+| 111 | [Abrir fonte](https://www.instagram.com/reel/DhCz4amB1Ka/) | — | Concluído | [Relatório](resultados/111-stashdock-biblioteca-contexto.md) |
+| 112 | [Abrir fonte](https://www.instagram.com/reel/DhDIZXRIgQ_/) | — | Em análise | — |
 | 113 | [Abrir fonte](https://www.instagram.com/reel/DhDdMQdBLrk/) | — | Pendente | — |
 | 114 | [Abrir fonte](https://www.instagram.com/reel/DhDx9TztbRZ/) | — | Pendente | — |
 | 115 | [Abrir fonte](https://www.instagram.com/reel/DhEGZLwB7g9/) | — | Pendente | — |
