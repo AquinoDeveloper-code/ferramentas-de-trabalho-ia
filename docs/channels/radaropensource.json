@@ -573,9 +573,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-15-complementar.md",
       "url": "https://www.instagram.com/reel/DhB2pIjJSFk/",
       "queue_id": 107,
-      "queue_status": "analyzing",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/107-open-saas-template-saas.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "DhCz4amB1Ka",
@@ -723,7 +723,7 @@
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 40,
+  "reviewed_videos": 41,
   "catalogued_urls": 59,
-  "queue_snapshot_generated_at": "2026-12-19T15:35:15.494884+00:00"
+  "queue_snapshot_generated_at": "2026-12-19T15:37:57.697407+00:00"
 }

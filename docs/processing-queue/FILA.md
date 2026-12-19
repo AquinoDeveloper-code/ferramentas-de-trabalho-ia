@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 19/12/2026 12:35 (Brasília)
+Atualização: 19/12/2026 12:37 (Brasília)
 
-Em análise: 1 · Concluído: 106 · Pendente: 23
+Em análise: 1 · Concluído: 107 · Pendente: 22
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -112,8 +112,8 @@ Em análise: 1 · Concluído: 106 · Pendente: 23
 | 104 | [Abrir fonte](https://www.instagram.com/reel/DhA4PJ6IVyR/) | — | Concluído | [Relatório](resultados/104-pasteplus-captura-historico-gravacao.md) |
 | 105 | [Abrir fonte](https://www.instagram.com/reel/DhBM4R1q1pu/) | — | Concluído | [Relatório](resultados/105-deskdive-controle-desktop-ia.md) |
 | 106 | [Abrir fonte](https://www.instagram.com/reel/DhBhUuCMUt_/) | — | Concluído | [Relatório](resultados/106-legislacao-brasileira-markdown.md) |
-| 107 | [Abrir fonte](https://www.instagram.com/reel/DhB2pIjJSFk/) | — | Em análise | — |
-| 108 | [Abrir fonte](https://www.instagram.com/p/Dg8bt2nkYgc/) | — | Pendente | — |
+| 107 | [Abrir fonte](https://www.instagram.com/reel/DhB2pIjJSFk/) | — | Concluído | [Relatório](resultados/107-open-saas-template-saas.md) |
+| 108 | [Abrir fonte](https://www.instagram.com/p/Dg8bt2nkYgc/) | — | Em análise | — |
 | 109 | [Abrir fonte](https://www.instagram.com/reel/DhB7P2mxQhg/) | — | Pendente | — |
 | 110 | [Abrir fonte](https://www.instagram.com/reel/DhAkixqBQ_m/) | — | Pendente | — |
 | 111 | [Abrir fonte](https://www.instagram.com/reel/DhCz4amB1Ka/) | — | Pendente | — |
