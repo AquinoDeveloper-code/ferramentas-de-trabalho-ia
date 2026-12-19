@@ -2,15 +2,15 @@
   "version": 1,
   "channel": "radaropensource",
   "profile_url": "https://www.instagram.com/radaropensource/",
-  "observed_on": "2026-12-15",
+  "observed_on": "2026-12-19",
   "complete_history": false,
   "latest_public_sample": [
-    "DhEa6DiPvqo",
-    "DhEGZLwB7g9",
-    "DhDx9TztbRZ",
-    "DhDdMQdBLrk",
-    "DhDIZXRIgQ_",
-    "DhCz4amB1Ka"
+    "DhH9YtAv7Kb",
+    "DhG_t0DMOrU",
+    "DhGrGzxCL65",
+    "DhGWpc5Oi74",
+    "DhGCFYkREIM",
+    "DhFtWneBqmt"
   ],
   "entries": [
     {
@@ -383,6 +383,48 @@
       "published_at": "2026-12-17T21:05:22-03:00",
       "first_seen_on": "2026-12-15",
       "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md"
+    },
+    {
+      "shortcode": "DhFtWneBqmt",
+      "topic": "Publicação confirmada; tema ainda não analisado",
+      "published_at": "2026-12-18T12:03:44+00:00",
+      "first_seen_on": "2026-12-19",
+      "metadata_source": "docs/processing-queue/coletas/20261219T090614Z-radar.md"
+    },
+    {
+      "shortcode": "DhGCFYkREIM",
+      "topic": "Publicação confirmada; tema ainda não analisado",
+      "published_at": "2026-12-18T15:09:15+00:00",
+      "first_seen_on": "2026-12-19",
+      "metadata_source": "docs/processing-queue/coletas/20261219T090614Z-radar.md"
+    },
+    {
+      "shortcode": "DhGWpc5Oi74",
+      "topic": "Publicação confirmada; tema ainda não analisado",
+      "published_at": "2026-12-18T18:07:37+00:00",
+      "first_seen_on": "2026-12-19",
+      "metadata_source": "docs/processing-queue/coletas/20261219T090614Z-radar.md"
+    },
+    {
+      "shortcode": "DhGrGzxCL65",
+      "topic": "Publicação confirmada; tema ainda não analisado",
+      "published_at": "2026-12-18T21:04:49+00:00",
+      "first_seen_on": "2026-12-19",
+      "metadata_source": "docs/processing-queue/coletas/20261219T090614Z-radar.md"
+    },
+    {
+      "shortcode": "DhG_t0DMOrU",
+      "topic": "Publicação confirmada; tema ainda não analisado",
+      "published_at": "2026-12-19T00:05:47+00:00",
+      "first_seen_on": "2026-12-19",
+      "metadata_source": "docs/processing-queue/coletas/20261219T090614Z-radar.md"
+    },
+    {
+      "shortcode": "DhH9YtAv7Kb",
+      "topic": "Publicação confirmada; tema ainda não analisado",
+      "published_at": "2026-12-19T09:02:14+00:00",
+      "first_seen_on": "2026-12-19",
+      "metadata_source": "docs/processing-queue/coletas/20261219T090614Z-radar.md"
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica."
