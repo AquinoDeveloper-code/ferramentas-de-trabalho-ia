@@ -43,8 +43,9 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 106 | Concluído após revisão | [106-legislacao-brasileira-markdown](resultados/106-legislacao-brasileira-markdown.md) |
 | 107 | Concluído após revisão | [107-open-saas-template-saas](resultados/107-open-saas-template-saas.md) |
 | 108 | Concluído após revisão | [108-hyperframes-carrossel-oito-imagens](resultados/108-hyperframes-carrossel-oito-imagens.md) |
+| 109 | Concluído após revisão | [109-mirofish-simulacoes-planejamento](resultados/109-mirofish-simulacoes-planejamento.md) |
 
-Snapshot da rodada: 130 itens: 108 concluídos e 21 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 130 itens: 109 concluídos e 20 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 
