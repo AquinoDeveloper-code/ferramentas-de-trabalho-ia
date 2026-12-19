@@ -473,6 +473,14 @@
     {
       "file": "registros/20261219T051450Z-cf0666fe.md",
       "sha256": "5ff043686d56140acc85ec83f0261aed679d3afbbf6327e01fd4da36376f5744"
+    },
+    {
+      "file": "registros/20261219T051646Z-d1f367fa.md",
+      "sha256": "ba72b3a2442b1122dd6cbcc88c3bfc38297c26a2431f1afa7118ec11e691d9df"
+    },
+    {
+      "file": "registros/20261219T051803Z-f96a977c.md",
+      "sha256": "f1c0db759d71fa05d8954f6713cf3bbc883e973c9bbfa4e5c35ba1b341668db4"
     }
   ]
 }

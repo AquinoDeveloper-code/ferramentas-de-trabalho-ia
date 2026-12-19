@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 19/12/2026 02:14 (Brasília)
+Atualização: 19/12/2026 02:18 (Brasília)
 
-Em análise: 1 · Concluído: 100 · Pendente: 22
+Em análise: 1 · Concluído: 101 · Pendente: 21
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -106,8 +106,8 @@ Em análise: 1 · Concluído: 100 · Pendente: 22
 | 98 | [Abrir fonte](https://www.instagram.com/reel/Dg_RHv3zROm/) | — | Concluído | [Relatório](resultados/098-explainer-video.md) |
 | 99 | [Abrir fonte](https://www.instagram.com/reel/DhAO6w-MOd7/) | — | Concluído | [Relatório](resultados/099-paperless-ngx.md) |
 | 100 | [Abrir fonte](https://www.instagram.com/reel/Dg7UwLwRS7x/) | — | Concluído | [Relatório](resultados/100-outdoor-ia-legibilidade.md) |
-| 101 | [Abrir fonte](https://www.instagram.com/reel/DhAWgKkNOMZ/) | — | Em análise | — |
-| 102 | [Abrir fonte](https://www.instagram.com/reel/DgNW_XRvJiz/) | — | Pendente | — |
+| 101 | [Abrir fonte](https://www.instagram.com/reel/DhAWgKkNOMZ/) | — | Concluído | [Relatório](resultados/101-vender-servico-com-software.md) |
+| 102 | [Abrir fonte](https://www.instagram.com/reel/DgNW_XRvJiz/) | — | Em análise | — |
 | 103 | [Abrir fonte](https://www.instagram.com/reel/DhAj2-9A5ar/) | — | Pendente | — |
 | 104 | [Abrir fonte](https://www.instagram.com/reel/DhA4PJ6IVyR/) | — | Pendente | — |
 | 105 | [Abrir fonte](https://www.instagram.com/reel/DhBM4R1q1pu/) | — | Pendente | — |
