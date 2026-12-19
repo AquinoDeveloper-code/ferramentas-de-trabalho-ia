@@ -8,6 +8,6 @@ if [ ! -x "$PYTHON" ]; then
 fi
 "$PYTHON" video_lab.py doctor
 video=$(osascript -e 'POSIX path of (choose file with prompt "Selecione o vídeo para análise local")')
-"$PYTHON" video_lab.py analyze "$video" --allow-model-download
+"$PYTHON" video_lab.py analyze "$video" --vision gemma3:4b --text gemma3:4b --whisper small --allow-model-download
 printf '\nPressione Enter para fechar.'
 read -r

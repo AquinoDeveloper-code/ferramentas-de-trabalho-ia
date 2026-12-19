@@ -22,12 +22,10 @@ if ! curl --noproxy '*' -fsS --max-time 3 http://127.0.0.1:11434/api/tags >/dev/
     sleep 1
   done
 fi
-RAM=$(sysctl -n hw.memsize)
-VISION='qwen3-vl:8b'
-TEXT='qwen3:8b'
-if [ "$RAM" -lt 17179869184 ]; then VISION='gemma3:4b'; TEXT='qwen3:4b'; fi
+.venv/bin/python -c 'from pathlib import Path; from video_lab import check_resources; check_resources(Path.home())'
+VISION='gemma3:4b'
+TEXT="$VISION"
 ollama pull "$VISION"
-ollama pull "$TEXT"
 .venv/bin/python - "$VISION" "$TEXT" "$STATE" <<'PY'
 import json,sys
 from pathlib import Path

@@ -2,7 +2,11 @@
 
 Referência: 15/12/2026. Este é um resumo operacional sanitizado, não exportação integral do chat nem importação de uma sessão nativa do Codex. Para obter a conversa bruta, use a opção de exportação disponível no produto de origem e mantenha o arquivo privado; este repositório público não é o destino da conversa integral.
 
-## Pedido atual
+## Atualização do Mac em 15/12/2026
+
+O ambiente local já foi usado para comparar cinco vídeos. Depois de uma interrupção do sistema, o perfil padrão passou a usar Gemma 3 4B e Whisper Small. Foi possível extrair evidências dos cinco vídeos sem usar o Ollama. A comparação dos relatórios completos com o novo perfil continua pendente. Preserve o trabalho de outros processos e a pausa da fila. Em caso de disputa pelo Ollama, consulte o [modo de extração local](../../tools/ollama-video-lab/README.md) e a [ADR-0013](../adr/0013-fila-local-ollama.md). Não inicie um segundo servidor para contornar o limite.
+
+## Pedido de instalação original
 
 Instalar e executar localmente no Mac o processo de análise dos pendentes com Ollama, mantendo evidências, revisão antes de concluir, auditoria Markdown e entregas separadas GitHub/Obsidian. O usuário autorizou acesso SSH, mas não forneceu host/usuário/porta e não foi localizada configuração SSH disponível no Cloud. Nunca inventar conexão ou afirmar instalação sem recibo.
 
