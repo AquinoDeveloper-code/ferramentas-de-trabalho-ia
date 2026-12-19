@@ -46,8 +46,10 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 109 | Concluído após revisão | [109-mirofish-simulacoes-planejamento](resultados/109-mirofish-simulacoes-planejamento.md) |
 | 110 | Concluído após revisão | [110-dez-projetos-video-agentes](resultados/110-dez-projetos-video-agentes.md) |
 | 111 | Concluído após revisão | [111-stashdock-biblioteca-contexto](resultados/111-stashdock-biblioteca-contexto.md) |
+| 112 | Concluído após revisão | [112-superbot-equipe-agentes](resultados/112-superbot-equipe-agentes.md) |
+| 113 | Concluído após revisão | [113-bookorbit-biblioteca-digital](resultados/113-bookorbit-biblioteca-digital.md) |
 
-Snapshot da rodada: 130 itens: 111 concluídos e 18 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 130 itens: 113 concluídos e 16 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 

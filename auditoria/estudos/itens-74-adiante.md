@@ -1890,3 +1890,108 @@ A documentação atual declara “For ChatGPT and DeepSeek Harness”, “StashD
 ### Proveniência
 
 Pacote privado: `b5f8d0ab9d0b22044fb408095a9b76da303f9d57d3ed66abd633e4dbaaf1fec5`. Quadros: E000 0,000 s; E001 2,885 s; E002 5,770 s; E003 8,655 s; E004 11,540 s; E005 14,424 s; E006 17,309 s; E007 20,194 s; E008 23,079 s. Detalhes: início, meio e fim. ASR automático integral: seis segmentos, 0–25 s. Originais e manifestos privados preservados; o relatório público não contém URLs assinadas de mídia ou credenciais.
+
+
+
+## Item 112 — SuperBot: equipe de agentes auto-hospedada
+
+Fonte: https://www.instagram.com/reel/DhDIZXRIgQ_/
+
+### Resultado e evidências
+
+O Reel apresenta **SuperBot**, uma equipe de agentes de IA com funções e memórias próprias, auto-hospedada em um servidor e operada por conversa. O nome é legível na página e nos cartões. O vídeo combina capturas promocionais e resumo editorial, sem executar tarefas de ponta a ponta. A identificação do produto é segura; o repositório canônico não está estabelecido pelas evidências disponíveis.
+
+Foram reutilizados a mídia real de 25,964 segundos (720 × 1280, com áudio), nove quadros E000–E008, a prancha e os três detalhes início/meio/fim. Todos os seis segmentos ASR foram lidos. Não houve nova coleta de mídia, instalação, execução de comandos apresentados no conteúdo ou teste funcional. O pacote registra vínculo URL/mídia fornecido pelo operador e sujeito a revisão.
+
+### Leitura temporal completa
+
+| Trecho | Observação e fala automática |
+|---|---|
+| 0–4,56 s; E000–E001 | A0000 anuncia “equipe de robôs autônomos no seu próprio servidor”. E000 é escuro; E001 mostra o cabeçalho SuperBot e a descrição da equipe. “Robôs” designa agentes de software no contexto visual, sem evidência de robótica física. |
+| 4,56–8,24 s; E002 | A0001 chama o projeto de alternativa aberta ao “GROCKBOT”. O texto legível resolve o nome: “Grok Bot”, com aviso de ausência de afiliação à xAI ou X. |
+| 8,24–13 s; E003–E004 | A0002 diz que um robô principal distribui trabalho a outros agentes. O cartão anuncia time de bots com tarefas próprias e agendamento de rotinas. |
+| 13–18,36 s; E005–E006 | A0003 declara memórias próprias e comunicação entre agentes. O cartão menciona repassar tarefas entre bots; a página mostra uma conversa de resumo de trabalho, não uma execução acompanhada. |
+| 18,36–22,2 s; E007 | A0004 diz “Cloud Code ou Codex” em Linux. O badge visual identifica **Claude Code | Codex | Pi**, corrigindo a grafia do primeiro nome e acrescentando Pi. Não há sessão de terminal ou instalação visível. |
+| 22,2–25,2 s; E008 | A0005 pede comentário “equipe” para receber link no Direct; o texto visual é compatível com o pedido. Nenhuma interação social foi realizada. |
+
+### Texto da página exibida e alegações
+
+O detalhe inicial diz “AI teammates with their own computer. Self-hosted, on any agent” e “Each one has a name, a job, memory, and a real computer”. Descreve auto-hospedagem em VPS e uso do agente de programação já utilizado pelo usuário. Os badges mostram **license MIT**, **built in Rust**, **runs on Claude Code | Codex | Pi** e **status early**. Esses são rótulos documentais exibidos no vídeo, sem leitura independente do código ou da licença.
+
+Uma captura de conversa mostra um agente principal, nomes de bots como Developer, Deploy, Researcher, Expenses, Inbox, Social, Recruiter e Calendar, e mensagens de resumo e delegação. A existência dessa captura não comprova que deploy, pesquisa, despesas ou calendário foram realmente executados. O texto “They finish work end to end and only ask you when they need approval” é promessa do produto, sem medição de autonomia ou validação dos controles de aprovação.
+
+O cartão editorial resume criar um time com tarefas próprias, agendar rotinas por bot e encaminhar tarefas entre bots. O número 526 e o rótulo Rust são observações da apresentação; a contagem não foi consultada no GitHub e não representa valor atual confirmado. “Open source” e MIT são alegações visuais consistentes, mas o arquivo legal da versão do projeto não foi inspecionado.
+
+### Identificação e limites documentais
+
+Os três detalhes em resolução original e os nove quadros não expõem domínio, URL de repositório ou proprietário de GitHub de forma legível. A moldura usa apenas “superbot”; a página apresentada tem nome genérico sem barra de endereço. Portanto, não foi inventado um domínio ou escolhido um projeto homônimo por busca. Não houve consulta externa a um endereço canônico: falta a fonte exata identificável que permitiria confirmar o destino. Uma extração limitada do DOM já coletado não forneceu endereço do produto; não se tratou de nova coleta da mídia.
+
+Fontes efetivamente consultadas são o Reel e sua documentação **exibida dentro da mídia**. A comprovação independente de licença MIT, requisitos Linux, arquitetura Rust e suporte aos agentes permanece pendente de URL oficial. O Linux aparece na fala; não há requisitos de versão, distribuição, CPU, memória ou isolamento suficientes para planejar implantação.
+
+### Utilidade e avaliação proposta
+
+O caso de uso apresentado é separar trabalho recorrente em agentes especializados e coordená-los por conversa. Em consultoria, um ensaio poderia dividir preparação de um briefing fictício, pesquisa sobre fontes públicas e revisão do texto, com um agente coordenando e um humano aprovando o resultado. A memória por agente pode ajudar a preservar instruções específicas, mas o vídeo não mede consistência, qualidade ou custo.
+
+Antes de qualquer piloto, obter o link oficial e confirmar licença, estágio do projeto, dependências, custos dos provedores e suporte real aos agentes anunciados. Um teste futuro deve observar uma delegação simples e rastreável, persistência de memória, uma rotina agendada e cancelamento, registrando o que cada bot leu e produziu. A captura de conversa não substitui esse ensaio. Nenhuma dessas etapas foi executada nesta análise.
+
+Como o produto promete agentes com acesso a computador, um piloto deve usar ambiente isolado, dados fictícios e permissões mínimas. Ações externas como envio de mensagens, acesso a contas ou implantação exigem aprovação humana explícita no desenho do piloto; o vídeo não demonstra quais controles existem. Não foram configurados bots ou rotinas.
+
+### Conclusão e proveniência
+
+SuperBot pode ser catalogado como candidato a coordenação de agentes auto-hospedados, com recursos e estágio inicial anunciados. Não há base para recomendar implantação em produção ou afirmar equivalência funcional ao Grok Bot. Permanecem sem confirmação independente o repositório, licença, instalação, requisitos e operação das rotinas/memórias/delegação.
+
+Pacote privado: `39b99d5119b39163904c1914e789696bbdce9bb717c2d8dc860bbec1fc6a33bd`. Quadros E000–E008 em 0,000; 2,885; 5,770; 8,655; 11,540; 14,424; 17,309; 20,194 e 23,079 segundos. ASR integral A0000–A0005, 0–25,2 s. Originais e manifestos preservados privadamente. Este relatório não publica URLs assinadas de mídia ou credenciais.
+
+
+
+## Item 113 — BookOrbit: biblioteca digital auto-hospedada
+
+Fonte: https://www.instagram.com/reel/DhDdMQdBLrk/
+
+### Resultado e alcance
+
+O Reel apresenta **BookOrbit**, uma plataforma auto-hospedada para ebooks, PDFs, audiolivros e quadrinhos, com sincronização de leitura entre aparelhos. O nome e o domínio **bookorbit.app** são legíveis. A consulta limitada à página oficial respondeu HTTP 200 e vinculou diretamente o repositório https://github.com/bookorbit/bookorbit. A evidência confirma a identidade e a proposta; não confirma o funcionamento dos recursos por teste.
+
+Foram reutilizados vídeo de 27,585 segundos (720 × 1280, com áudio), dez quadros E000–E009, prancha e três detalhes início/meio/fim. Foram lidos todos os sete segmentos ASR. Não houve nova coleta de mídia, instalação, execução, importação de livros ou teste de sincronização. O pacote indica vínculo URL/mídia fornecido pelo operador e sujeito a revisão.
+
+### Leitura temporal integral
+
+| Trecho | Fala automática e observação |
+|---|---|
+| 0,02–5,02 s; E000–E001 | A0000 anuncia sincronização de livros e audiolivros entre aparelhos. E000 é escuro; E001 mostra biblioteca em desktop e celular. Uma captura conjunta não comprova sincronização efetiva. |
+| 5,02–9,02 s; E002–E003 | A0001 descreve biblioteca digital no próprio servidor. A página se identifica como ecossistema open source e auto-hospedado. |
+| 9,02–13,02 s; E004 | A0002 menciona PDFs, quadrinhos e audiolivros. O cartão também inclui ebooks e combinação de ebook com audiolivro narrado. |
+| 13,02–18,02 s; E005–E006 | A0003 promete começar no navegador e continuar no celular sem perder a página. A página menciona progresso, destaques e status acompanhando o usuário. |
+| 18,02–21,02 s; E007 | A0004 diz que junta texto e áudio. O texto da página descreve read-along pareando ebook com seu audiolivro; não demonstra gerar voz a partir de qualquer arquivo. |
+| 21,02–24,02 s; E008 | A0005 recomenda testar; é opinião promocional, sem benchmark ou resultado de teste. |
+| 24,02–27,02 s; E009 | A0006 pede comentário “livros” para receber link no Direct, também visível na legenda. Nenhum comentário ou mensagem foi enviado. |
+
+### Recursos observados na documentação exibida
+
+O detalhe inicial lista ebooks, PDFs, audiolivros e quadrinhos, com leitura em iPhone, iPad, Apple Watch, Android, web, Kobo e KOReader. Descreve retomada entre dispositivos com progresso, destaques e status. Menciona parear ebook com audiolivro, assistente opcional de leitura sem spoilers, provedores de metadados, estatísticas, OPDS, Send-to-Kindle, múltiplos usuários com OIDC/SSO e importação de outras bibliotecas. São **afirmações da página capturada no vídeo**, sem exercício das integrações nesta análise.
+
+O cartão editorial enfatiza reunir formatos, combinar texto e áudio e tirar dúvidas sem spoilers; os selos mostram open source, Docker e offline. O detalhe final mostra o domínio bookorbit.app e rótulos v3.13.0, 8.2k estrelas e 6.3M Docker pulls; o cartão usa 8.158 e TypeScript. Esses números e versão são registros da imagem, sem consulta às métricas ou release atual. Não foram tratados como benchmark, garantia de maturidade ou arquitetura verificada.
+
+### Consulta oficial independente
+
+Apenas https://bookorbit.app/ foi consultado com GET por rede autorizada, com resposta **200**. O HTML/cabeçalhos, data UTC e hash foram preservados privadamente. A página se intitula “BookOrbit - Your reading space”, descreve biblioteca auto-hospedada para os quatro formatos e afirma sincronização entre dispositivos. O link GitHub aponta explicitamente para **https://github.com/bookorbit/bookorbit**; não foi inferido um proprietário a partir do nome.
+
+A página declara **AGPL-3.0**, Docker, armazenamento local, ausência de assinatura, leitura multiformato, múltiplos usuários/OIDC/SSO, metadados, sincronização bidirecional Kobo/KOReader e catálogo OPDS. Há links oficiais de instalação e aplicativos. O arquivo de licença e o código do repositório não foram lidos, portanto a licença é declaração oficial corroborada, sem análise jurídica do texto ou verificação da versão distribuída.
+
+Há uma diferença documental observável: o vídeo menciona 12 provedores internos e 15 externos prontos, enquanto a página consultada diz “9 providers”. Não se reconciliou versão ou escopo dessas contagens; não é correto combinar os números como se fossem o mesmo estado do produto. A página inicial consultada não detalha read-along ou assistente sem spoilers: esses dois pontos permanecem documentados apenas no vídeo, sem concluir que foram removidos. “Offline” aparece no cartão, mas não houve teste de leitura, áudio, autenticação ou IA sem rede. Auto-hospedagem não comprova que integrações e recursos opcionais sejam totalmente locais.
+
+### Utilidade e proposta de avaliação
+
+É candidato para organizar um acervo pessoal ou de equipe com diferentes formatos, especialmente quando o objetivo é retomar leitura em mais de um dispositivo. A utilidade depende da qualidade da organização, compatibilidade dos arquivos e fidelidade da sincronização. O material não mede latência, conflitos, consumo de recursos ou qualidade do assistente.
+
+Um piloto futuro pode usar livros de domínio público ou arquivos próprios: importar um ebook, um PDF, um quadrinho e um par ebook/audiolivro, abrir em dois dispositivos e conferir posição, destaques e conflitos após uso offline. Read-along precisa de um par compatível; o vídeo não autoriza supor alinhamento perfeito de qualquer edição. O assistente sem spoilers deve ser avaliado separadamente com perguntas cujo conteúdo posterior ao ponto de leitura seja conhecido, registrando respostas sem assumir garantia de ausência de spoilers. São propostas, não testes executados.
+
+Antes de operar para uma equipe, conferir documentação de instalação, atualização, backup/restauração, acesso e permissões por usuário. Integrações de metadados, IA e entrega de arquivos devem ser verificadas individualmente quanto a dados enviados e serviços exigidos. Não foram ativados downloads de títulos, contas ou integrações; o acervo de teste deve ter autorização de uso.
+
+### Conclusão e proveniência
+
+BookOrbit tem identidade estabelecida por nome, domínio legível e link oficial do repositório. É candidato a biblioteca digital auto-hospedada com sincronização anunciada. Não há teste funcional, validação de segurança, implantação ou confirmação de funcionamento offline. A recomendação é avaliação limitada antes de adoção; o conteúdo promocional não fornece prova suficiente para prometer retomada infalível, alinhamento de áudio ou ausência de spoilers.
+
+Pacote privado: `8af8ec7e11fd55897a88bc81e6ac1b3ed3a41d8d072cc6d0bc2b06392ade8e16`. Prancha E000–E009 em 0,000; 2,759; 5,517; 8,275; 11,034; 13,793; 16,551; 19,309; 22,068 e 24,827 segundos. ASR integral A0000–A0006, 0,02–27,02 s. Capturas e manifestos preservados; nenhum link de demonstração com token ou URL assinada de mídia é publicado aqui.
+
+SHA-256 do HTML oficial consultado: `6373b9502e279b4cb890f9251f05e9df7069719f28496dffbe2238c46e4261f0`.

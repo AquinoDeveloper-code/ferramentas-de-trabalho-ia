@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 19/12/2026 12:52 (Brasília)
+Atualização: 19/12/2026 12:56 (Brasília)
 
-Em análise: 1 · Concluído: 111 · Pendente: 18
+Em análise: 1 · Concluído: 113 · Pendente: 16
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -117,9 +117,9 @@ Em análise: 1 · Concluído: 111 · Pendente: 18
 | 109 | [Abrir fonte](https://www.instagram.com/reel/DhB7P2mxQhg/) | — | Concluído | [Relatório](resultados/109-mirofish-simulacoes-planejamento.md) |
 | 110 | [Abrir fonte](https://www.instagram.com/reel/DhAkixqBQ_m/) | — | Concluído | [Relatório](resultados/110-dez-projetos-video-agentes.md) |
 | 111 | [Abrir fonte](https://www.instagram.com/reel/DhCz4amB1Ka/) | — | Concluído | [Relatório](resultados/111-stashdock-biblioteca-contexto.md) |
-| 112 | [Abrir fonte](https://www.instagram.com/reel/DhDIZXRIgQ_/) | — | Em análise | — |
-| 113 | [Abrir fonte](https://www.instagram.com/reel/DhDdMQdBLrk/) | — | Pendente | — |
-| 114 | [Abrir fonte](https://www.instagram.com/reel/DhDx9TztbRZ/) | — | Pendente | — |
+| 112 | [Abrir fonte](https://www.instagram.com/reel/DhDIZXRIgQ_/) | — | Concluído | [Relatório](resultados/112-superbot-equipe-agentes.md) |
+| 113 | [Abrir fonte](https://www.instagram.com/reel/DhDdMQdBLrk/) | — | Concluído | [Relatório](resultados/113-bookorbit-biblioteca-digital.md) |
+| 114 | [Abrir fonte](https://www.instagram.com/reel/DhDx9TztbRZ/) | — | Em análise | — |
 | 115 | [Abrir fonte](https://www.instagram.com/reel/DhEGZLwB7g9/) | — | Pendente | — |
 | 116 | [Abrir fonte](https://www.instagram.com/reel/DhEa6DiPvqo/) | — | Pendente | — |
 | 117 | [Abrir fonte](https://www.instagram.com/p/DhERq76JYBx/) | — | Pendente | — |
