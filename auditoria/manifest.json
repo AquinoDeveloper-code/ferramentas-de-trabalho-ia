@@ -465,6 +465,10 @@
     {
       "file": "registros/20261219T005546Z-e3bfb0b4.md",
       "sha256": "f46f971ffc423e0249a8435752c776ccbe4de0aa124e768b2bb8c6911f5277ed"
+    },
+    {
+      "file": "registros/20261219T012520Z-50c5f3f4.md",
+      "sha256": "a49f8fd02211b514ffbb08dfd33e5723ca29809fe6dc3d545cde1fb7ff4fc9b1"
     }
   ]
 }
