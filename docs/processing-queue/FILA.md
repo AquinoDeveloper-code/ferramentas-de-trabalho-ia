@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 19/12/2026 13:01 (Brasília)
+Atualização: 19/12/2026 13:07 (Brasília)
 
-Em análise: 1 · Concluído: 115 · Pendente: 14
+Em análise: 1 · Concluído: 117 · Pendente: 12
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -121,9 +121,9 @@ Em análise: 1 · Concluído: 115 · Pendente: 14
 | 113 | [Abrir fonte](https://www.instagram.com/reel/DhDdMQdBLrk/) | — | Concluído | [Relatório](resultados/113-bookorbit-biblioteca-digital.md) |
 | 114 | [Abrir fonte](https://www.instagram.com/reel/DhDx9TztbRZ/) | — | Concluído | [Relatório](resultados/114-awesome-free-ai-apis-catalogo.md) |
 | 115 | [Abrir fonte](https://www.instagram.com/reel/DhEGZLwB7g9/) | — | Concluído | [Relatório](resultados/115-popost-remakes-video-carrossel.md) |
-| 116 | [Abrir fonte](https://www.instagram.com/reel/DhEa6DiPvqo/) | — | Em análise | — |
-| 117 | [Abrir fonte](https://www.instagram.com/p/DhERq76JYBx/) | — | Pendente | — |
-| 118 | [Abrir fonte](https://www.instagram.com/reel/Dg6x99WzwX5/) | — | Pendente | — |
+| 116 | [Abrir fonte](https://www.instagram.com/reel/DhEa6DiPvqo/) | — | Concluído | [Relatório](resultados/116-siri-llm-assistente-provedores.md) |
+| 117 | [Abrir fonte](https://www.instagram.com/p/DhERq76JYBx/) | — | Concluído | [Relatório](resultados/117-habilidades-2032-ia-processos.md) |
+| 118 | [Abrir fonte](https://www.instagram.com/reel/Dg6x99WzwX5/) | — | Em análise | — |
 | 119 | [Abrir fonte](https://www.instagram.com/reel/DhDGxCABL_N/) | — | Pendente | — |
 | 120 | [Abrir fonte](https://www.instagram.com/reel/DfqNDAciPjN/) | — | Pendente | — |
 | 121 | [Abrir fonte](https://www.instagram.com/reel/DhDZTGHBN3W/) | — | Pendente | — |

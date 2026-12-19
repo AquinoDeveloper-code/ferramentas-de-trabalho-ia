@@ -50,8 +50,10 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 113 | Concluído após revisão | [113-bookorbit-biblioteca-digital](resultados/113-bookorbit-biblioteca-digital.md) |
 | 114 | Concluído após revisão | [114-awesome-free-ai-apis-catalogo](resultados/114-awesome-free-ai-apis-catalogo.md) |
 | 115 | Concluído após revisão | [115-popost-remakes-video-carrossel](resultados/115-popost-remakes-video-carrossel.md) |
+| 116 | Concluído após revisão | [116-siri-llm-assistente-provedores](resultados/116-siri-llm-assistente-provedores.md) |
+| 117 | Concluído após revisão | [117-habilidades-2032-ia-processos](resultados/117-habilidades-2032-ia-processos.md) |
 
-Snapshot da rodada: 130 itens: 115 concluídos e 14 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 130 itens: 117 concluídos e 12 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 
