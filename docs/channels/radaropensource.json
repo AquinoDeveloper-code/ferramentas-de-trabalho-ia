@@ -2,15 +2,15 @@
   "version": 1,
   "channel": "radaropensource",
   "profile_url": "https://www.instagram.com/radaropensource/",
-  "observed_on": "2026-12-15",
+  "observed_on": "2026-12-19",
   "complete_history": false,
   "latest_public_sample": [
-    "DhEa6DiPvqo",
-    "DhEGZLwB7g9",
-    "DhDx9TztbRZ",
-    "DhDdMQdBLrk",
-    "DhDIZXRIgQ_",
-    "DhCz4amB1Ka"
+    "DhH9YtAv7Kb",
+    "DhG_t0DMOrU",
+    "DhGrGzxCL65",
+    "DhGWpc5Oi74",
+    "DhGCFYkREIM",
+    "DhFtWneBqmt"
   ],
   "entries": [
     {
@@ -525,7 +525,7 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-15-complementar.md",
       "url": "https://www.instagram.com/reel/DhAj2-9A5ar/",
       "queue_id": 103,
-      "queue_status": "pending",
+      "queue_status": "retry_wait",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
     },
@@ -648,10 +648,82 @@
       "queue_status": "pending",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhFtWneBqmt",
+      "topic": "Publicação confirmada; tema ainda não analisado",
+      "published_at": "2026-12-18T12:03:44+00:00",
+      "first_seen_on": "2026-12-19",
+      "metadata_source": "docs/processing-queue/coletas/20261219T090614Z-radar.md",
+      "url": "https://www.instagram.com/reel/DhFtWneBqmt/",
+      "queue_id": 124,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhGCFYkREIM",
+      "topic": "Publicação confirmada; tema ainda não analisado",
+      "published_at": "2026-12-18T15:09:15+00:00",
+      "first_seen_on": "2026-12-19",
+      "metadata_source": "docs/processing-queue/coletas/20261219T090614Z-radar.md",
+      "url": "https://www.instagram.com/reel/DhGCFYkREIM/",
+      "queue_id": 125,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhGWpc5Oi74",
+      "topic": "Publicação confirmada; tema ainda não analisado",
+      "published_at": "2026-12-18T18:07:37+00:00",
+      "first_seen_on": "2026-12-19",
+      "metadata_source": "docs/processing-queue/coletas/20261219T090614Z-radar.md",
+      "url": "https://www.instagram.com/reel/DhGWpc5Oi74/",
+      "queue_id": 126,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhGrGzxCL65",
+      "topic": "Publicação confirmada; tema ainda não analisado",
+      "published_at": "2026-12-18T21:04:49+00:00",
+      "first_seen_on": "2026-12-19",
+      "metadata_source": "docs/processing-queue/coletas/20261219T090614Z-radar.md",
+      "url": "https://www.instagram.com/reel/DhGrGzxCL65/",
+      "queue_id": 127,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhG_t0DMOrU",
+      "topic": "Publicação confirmada; tema ainda não analisado",
+      "published_at": "2026-12-19T00:05:47+00:00",
+      "first_seen_on": "2026-12-19",
+      "metadata_source": "docs/processing-queue/coletas/20261219T090614Z-radar.md",
+      "url": "https://www.instagram.com/reel/DhG_t0DMOrU/",
+      "queue_id": 128,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
+    },
+    {
+      "shortcode": "DhH9YtAv7Kb",
+      "topic": "Publicação confirmada; tema ainda não analisado",
+      "published_at": "2026-12-19T09:02:14+00:00",
+      "first_seen_on": "2026-12-19",
+      "metadata_source": "docs/processing-queue/coletas/20261219T090614Z-radar.md",
+      "url": "https://www.instagram.com/reel/DhH9YtAv7Kb/",
+      "queue_id": 129,
+      "queue_status": "pending",
+      "report_ref": null,
+      "coverage": "metadata_catalogue_only"
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
   "reviewed_videos": 36,
-  "catalogued_urls": 53,
-  "queue_snapshot_generated_at": "2026-12-19T05:18:03.868710+00:00"
+  "catalogued_urls": 59,
+  "queue_snapshot_generated_at": "2026-12-19T09:06:21.489331+00:00"
 }

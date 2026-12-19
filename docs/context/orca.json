@@ -15,16 +15,16 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-19T05:18:03.868710+00:00",
+    "snapshot_generated_at": "2026-12-19T09:06:21.489331+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
   "queue": {
-    "total": 123,
+    "total": 129,
     "counts": {
-      "analyzing": 1,
-      "done": 101,
-      "pending": 21
+      "done": 102,
+      "pending": 26,
+      "retry_wait": 1
     },
     "single_active_limit": 1,
     "jobs": [
@@ -950,17 +950,17 @@
         "url": "https://www.instagram.com/reel/DgNW_XRvJiz/",
         "kind": "reel",
         "requested_images": [],
-        "status": "analyzing",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/102-criativos-modulares-gancho-corpo-cta.md"
       },
       {
         "id": 103,
         "url": "https://www.instagram.com/reel/DhAj2-9A5ar/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
-        "last_error": null,
+        "status": "retry_wait",
+        "last_error": "lease_expired",
         "result_ref": null
       },
       {
@@ -1137,6 +1137,60 @@
       {
         "id": 123,
         "url": "https://www.instagram.com/reel/DfLCSibu-8N/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 124,
+        "url": "https://www.instagram.com/reel/DhFtWneBqmt/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 125,
+        "url": "https://www.instagram.com/reel/DhGCFYkREIM/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 126,
+        "url": "https://www.instagram.com/reel/DhGWpc5Oi74/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 127,
+        "url": "https://www.instagram.com/reel/DhGrGzxCL65/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 128,
+        "url": "https://www.instagram.com/reel/DhG_t0DMOrU/",
+        "kind": "reel",
+        "requested_images": [],
+        "status": "pending",
+        "last_error": null,
+        "result_ref": null
+      },
+      {
+        "id": 129,
+        "url": "https://www.instagram.com/reel/DhH9YtAv7Kb/",
         "kind": "reel",
         "requested_images": [],
         "status": "pending",

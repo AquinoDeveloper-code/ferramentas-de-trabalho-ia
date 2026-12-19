@@ -36,8 +36,9 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 99 | Concluído após revisão | [099-paperless-ngx](resultados/099-paperless-ngx.md) |
 | 100 | Concluído após revisão | [100-outdoor-ia-legibilidade](resultados/100-outdoor-ia-legibilidade.md) |
 | 101 | Concluído após revisão | [101-vender-servico-com-software](resultados/101-vender-servico-com-software.md) |
+| 102 | Concluído após revisão | [102-criativos-modulares-gancho-corpo-cta](resultados/102-criativos-modulares-gancho-corpo-cta.md) |
 
-Snapshot da rodada: 123 itens: 101 concluídos e 21 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 129 itens: 102 concluídos e 26 pendentes; 0 ativos, 0 bloqueados e 1 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 
