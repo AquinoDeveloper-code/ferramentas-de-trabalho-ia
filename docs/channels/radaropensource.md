@@ -4,7 +4,7 @@
 
 Catálogo construído a partir de incorporações públicas e estudos desta colaboração. As amostras coletadas expõem até seis publicações por consulta. Os estados e links da tabela seguem o snapshot atual da fila. O histórico completo do canal não foi acessado: fixados, seleção e limitações do Instagram podem alterar a amostra.
 
-**59 URLs conhecidas; 39 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
+**59 URLs conhecidas; 40 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
 
 | Referência | Tema | Data indicada | Estado e estudo |
 |---|---|---|---|
@@ -20,8 +20,8 @@ Catálogo construído a partir de incorporações públicas e estudos desta cola
 | [DhDdMQdBLrk](https://www.instagram.com/reel/DhDdMQdBLrk/) | Biblioteca auto-hospedada de livros e audiolivros anunciada | 2026-12-17T12:04:29-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [DhDIZXRIgQ_](https://www.instagram.com/reel/DhDIZXRIgQ_/) | Equipe de agentes em Rust para servidor Linux anunciada | 2026-12-17T09:02:16-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [DhCz4amB1Ka](https://www.instagram.com/reel/DhCz4amB1Ka/) | StashDock: painel de arquivos, regras e prompts anunciado | 2026-12-17T06:03:05-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [DhB2pIjJSFk](https://www.instagram.com/reel/DhB2pIjJSFk/) | Template SaaS React/Node com autenticação e cobrança anunciado | 2026-12-16T21:07:51-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [DhBhUuCMUt_](https://www.instagram.com/reel/DhBhUuCMUt_/) | Acervo de normas brasileiras em Markdown/Git anunciado | 2026-12-16T18:01:30-03:00 | Na fila: analyzing · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DhB2pIjJSFk](https://www.instagram.com/reel/DhB2pIjJSFk/) | Template SaaS React/Node com autenticação e cobrança anunciado | 2026-12-16T21:07:51-03:00 | Na fila: analyzing · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DhBhUuCMUt_](https://www.instagram.com/reel/DhBhUuCMUt_/) | Acervo de normas brasileiras em Markdown/Git anunciado | 2026-12-16T18:01:30-03:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/106-legislacao-brasileira-markdown.md) |
 | [DhBM4R1q1pu](https://www.instagram.com/reel/DhBM4R1q1pu/) | Controle de computador por IA em Rust/MCP anunciado | 2026-12-16T15:05:03-03:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/105-deskdive-controle-desktop-ia.md) |
 | [DhA4PJ6IVyR](https://www.instagram.com/reel/DhA4PJ6IVyR/) | Captura, gravação e histórico de clipboard local anunciados | 2026-12-16T12:03:47-03:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/104-pasteplus-captura-historico-gravacao.md) |
 | [DhAj2-9A5ar](https://www.instagram.com/reel/DhAj2-9A5ar/) | Ferramentas de auditoria LGPD no código anunciadas | 2026-12-16T09:07:00-03:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/103-lgpd-skills-auditoria-privacidade.md) |

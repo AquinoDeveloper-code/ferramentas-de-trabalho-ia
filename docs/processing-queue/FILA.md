@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 19/12/2026 12:33 (Brasília)
+Atualização: 19/12/2026 12:35 (Brasília)
 
-Em análise: 1 · Concluído: 105 · Pendente: 24
+Em análise: 1 · Concluído: 106 · Pendente: 23
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -111,8 +111,8 @@ Em análise: 1 · Concluído: 105 · Pendente: 24
 | 103 | [Abrir fonte](https://www.instagram.com/reel/DhAj2-9A5ar/) | — | Concluído | [Relatório](resultados/103-lgpd-skills-auditoria-privacidade.md) |
 | 104 | [Abrir fonte](https://www.instagram.com/reel/DhA4PJ6IVyR/) | — | Concluído | [Relatório](resultados/104-pasteplus-captura-historico-gravacao.md) |
 | 105 | [Abrir fonte](https://www.instagram.com/reel/DhBM4R1q1pu/) | — | Concluído | [Relatório](resultados/105-deskdive-controle-desktop-ia.md) |
-| 106 | [Abrir fonte](https://www.instagram.com/reel/DhBhUuCMUt_/) | — | Em análise | — |
-| 107 | [Abrir fonte](https://www.instagram.com/reel/DhB2pIjJSFk/) | — | Pendente | — |
+| 106 | [Abrir fonte](https://www.instagram.com/reel/DhBhUuCMUt_/) | — | Concluído | [Relatório](resultados/106-legislacao-brasileira-markdown.md) |
+| 107 | [Abrir fonte](https://www.instagram.com/reel/DhB2pIjJSFk/) | — | Em análise | — |
 | 108 | [Abrir fonte](https://www.instagram.com/p/Dg8bt2nkYgc/) | — | Pendente | — |
 | 109 | [Abrir fonte](https://www.instagram.com/reel/DhB7P2mxQhg/) | — | Pendente | — |
 | 110 | [Abrir fonte](https://www.instagram.com/reel/DhAkixqBQ_m/) | — | Pendente | — |

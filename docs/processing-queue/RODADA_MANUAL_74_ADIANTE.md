@@ -40,8 +40,9 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 103 | Concluído após revisão | [103-lgpd-skills-auditoria-privacidade](resultados/103-lgpd-skills-auditoria-privacidade.md) |
 | 104 | Concluído após revisão | [104-pasteplus-captura-historico-gravacao](resultados/104-pasteplus-captura-historico-gravacao.md) |
 | 105 | Concluído após revisão | [105-deskdive-controle-desktop-ia](resultados/105-deskdive-controle-desktop-ia.md) |
+| 106 | Concluído após revisão | [106-legislacao-brasileira-markdown](resultados/106-legislacao-brasileira-markdown.md) |
 
-Snapshot da rodada: 130 itens: 105 concluídos e 24 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 130 itens: 106 concluídos e 23 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 
