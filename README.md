@@ -91,6 +91,7 @@ Essas páginas vivem no próprio Git: os links funcionam no GitHub e depois do d
 | [Story Loop original](tools/story-loop-original/) | Revisar roteiros e propor aberturas | Assistente que aceite instruções ou documentos | Skill textual; sem experimento de retenção |
 | [URL Research Lab](tools/url-research-lab/) | Estudar URLs e vídeos; gerar passo a passo e ZIP | Python 3.10+; FFmpeg/Whisper e chave de IA opcionais | CLI utilizável; integrações e limites no manual |
 | [Editor de capas](tools/editor-de-capas/) | Montar capas com foto e texto | Navegador; abrir `index.html` | MVP local; sem geração IA ou recorte automático |
+| [Narrar Reel](tools/narrar-reel/) | Narrar vídeo curto com fala contínua e cenas no tempo da fala | Python 3.10+, FFmpeg e edge-tts | Testado com vídeo sintético e com dois Reels reais; voz avaliada só de ouvido |
 | [Motion Remotion](tools/motion-remotion/) | Produzir vídeos com código | Node/npm; instalar dependências | Demonstração de 15 s renderizada |
 | [NPC Memory Lab](tools/npc-memory-lab/) | Simular memória e consequências de ações | Navegador; abrir `index.html` | Núcleo testado; integração com engines pendente |
 | [WhatsApp em lote](tools/whatsapp-lote/) | Enviar pelo WhatsApp uma lista aprovada, uma mensagem por vez | Node 18+, Google Chrome; QR Code no celular | Conexão por QR e validações testadas; envio real depende do número conectado |
