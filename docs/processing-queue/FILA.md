@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 19/12/2026 12:37 (Brasília)
+Atualização: 19/12/2026 12:40 (Brasília)
 
-Em análise: 1 · Concluído: 107 · Pendente: 22
+Em análise: 1 · Concluído: 108 · Pendente: 21
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -113,8 +113,8 @@ Em análise: 1 · Concluído: 107 · Pendente: 22
 | 105 | [Abrir fonte](https://www.instagram.com/reel/DhBM4R1q1pu/) | — | Concluído | [Relatório](resultados/105-deskdive-controle-desktop-ia.md) |
 | 106 | [Abrir fonte](https://www.instagram.com/reel/DhBhUuCMUt_/) | — | Concluído | [Relatório](resultados/106-legislacao-brasileira-markdown.md) |
 | 107 | [Abrir fonte](https://www.instagram.com/reel/DhB2pIjJSFk/) | — | Concluído | [Relatório](resultados/107-open-saas-template-saas.md) |
-| 108 | [Abrir fonte](https://www.instagram.com/p/Dg8bt2nkYgc/) | — | Em análise | — |
-| 109 | [Abrir fonte](https://www.instagram.com/reel/DhB7P2mxQhg/) | — | Pendente | — |
+| 108 | [Abrir fonte](https://www.instagram.com/p/Dg8bt2nkYgc/) | — | Concluído | [Relatório](resultados/108-hyperframes-carrossel-oito-imagens.md) |
+| 109 | [Abrir fonte](https://www.instagram.com/reel/DhB7P2mxQhg/) | — | Em análise | — |
 | 110 | [Abrir fonte](https://www.instagram.com/reel/DhAkixqBQ_m/) | — | Pendente | — |
 | 111 | [Abrir fonte](https://www.instagram.com/reel/DhCz4amB1Ka/) | — | Pendente | — |
 | 112 | [Abrir fonte](https://www.instagram.com/reel/DhDIZXRIgQ_/) | — | Pendente | — |

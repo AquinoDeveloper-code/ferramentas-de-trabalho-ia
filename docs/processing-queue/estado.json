@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:37:57.697407+00:00",
+  "generated_at": "2026-12-19T15:40:25.545573+00:00",
   "single_active_limit": 1,
   "jobs": [
     {
@@ -1727,29 +1727,29 @@
       "url": "https://www.instagram.com/p/Dg8bt2nkYgc/",
       "kind": "post",
       "requested_images": [],
-      "status": "analyzing",
+      "status": "done",
       "attempts": 1,
       "occurrences": 1,
       "created_at": "2026-12-17T15:19:44.360156+00:00",
-      "updated_at": "2026-12-19T15:37:50.452723+00:00",
-      "available_at": "2026-12-17T15:19:44.360156+00:00",
-      "lease_until": "2026-12-19T15:52:50.452723+00:00",
+      "updated_at": "2026-12-19T15:40:15.710333+00:00",
+      "available_at": "2026-12-19T15:40:15.710333+00:00",
+      "lease_until": null,
       "last_error": null,
-      "result_available": false,
-      "result_ref": null
+      "result_available": true,
+      "result_ref": "docs/processing-queue/resultados/108-hyperframes-carrossel-oito-imagens.md"
     },
     {
       "id": 109,
       "url": "https://www.instagram.com/reel/DhB7P2mxQhg/",
       "kind": "reel",
       "requested_images": [],
-      "status": "pending",
-      "attempts": 0,
+      "status": "analyzing",
+      "attempts": 1,
       "occurrences": 1,
       "created_at": "2026-12-17T15:27:31.301286+00:00",
-      "updated_at": "2026-12-17T15:27:31.301286+00:00",
+      "updated_at": "2026-12-19T15:40:15.992445+00:00",
       "available_at": "2026-12-17T15:27:31.301286+00:00",
-      "lease_until": null,
+      "lease_until": "2026-12-19T15:55:15.992445+00:00",
       "last_error": null,
       "result_available": false,
       "result_ref": null

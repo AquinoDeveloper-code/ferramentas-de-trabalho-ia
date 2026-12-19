@@ -15,7 +15,7 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-19T15:37:57.697407+00:00",
+    "snapshot_generated_at": "2026-12-19T15:40:25.545573+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
@@ -23,8 +23,8 @@
     "total": 130,
     "counts": {
       "analyzing": 1,
-      "done": 107,
-      "pending": 22
+      "done": 108,
+      "pending": 21
     },
     "single_active_limit": 1,
     "jobs": [
@@ -1004,16 +1004,16 @@
         "url": "https://www.instagram.com/p/Dg8bt2nkYgc/",
         "kind": "post",
         "requested_images": [],
-        "status": "analyzing",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/108-hyperframes-carrossel-oito-imagens.md"
       },
       {
         "id": 109,
         "url": "https://www.instagram.com/reel/DhB7P2mxQhg/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },
