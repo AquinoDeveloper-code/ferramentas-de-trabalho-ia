@@ -621,9 +621,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md",
       "url": "https://www.instagram.com/reel/DhDx9TztbRZ/",
       "queue_id": 114,
-      "queue_status": "analyzing",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/114-awesome-free-ai-apis-catalogo.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "DhEGZLwB7g9",
@@ -633,9 +633,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md",
       "url": "https://www.instagram.com/reel/DhEGZLwB7g9/",
       "queue_id": 115,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/115-popost-remakes-video-carrossel.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "DhEa6DiPvqo",
@@ -645,7 +645,7 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md",
       "url": "https://www.instagram.com/reel/DhEa6DiPvqo/",
       "queue_id": 116,
-      "queue_status": "pending",
+      "queue_status": "analyzing",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
     },
@@ -723,7 +723,7 @@
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 44,
+  "reviewed_videos": 46,
   "catalogued_urls": 59,
-  "queue_snapshot_generated_at": "2026-12-19T15:56:42.259815+00:00"
+  "queue_snapshot_generated_at": "2026-12-19T16:01:22.502173+00:00"
 }

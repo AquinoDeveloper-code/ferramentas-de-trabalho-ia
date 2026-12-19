@@ -15,7 +15,7 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-19T15:56:42.259815+00:00",
+    "snapshot_generated_at": "2026-12-19T16:01:22.502173+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
@@ -23,8 +23,8 @@
     "total": 130,
     "counts": {
       "analyzing": 1,
-      "done": 113,
-      "pending": 16
+      "done": 115,
+      "pending": 14
     },
     "single_active_limit": 1,
     "jobs": [
@@ -1058,25 +1058,25 @@
         "url": "https://www.instagram.com/reel/DhDx9TztbRZ/",
         "kind": "reel",
         "requested_images": [],
-        "status": "analyzing",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/114-awesome-free-ai-apis-catalogo.md"
       },
       {
         "id": 115,
         "url": "https://www.instagram.com/reel/DhEGZLwB7g9/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/115-popost-remakes-video-carrossel.md"
       },
       {
         "id": 116,
         "url": "https://www.instagram.com/reel/DhEa6DiPvqo/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },

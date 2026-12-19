@@ -4,7 +4,7 @@
 
 Catálogo construído a partir de incorporações públicas e estudos desta colaboração. As amostras coletadas expõem até seis publicações por consulta. Os estados e links da tabela seguem o snapshot atual da fila. O histórico completo do canal não foi acessado: fixados, seleção e limitações do Instagram podem alterar a amostra.
 
-**59 URLs conhecidas; 44 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
+**59 URLs conhecidas; 46 com análise pública revisada.** As demais têm somente contexto/metadados, não vídeo assistido. Datas e temas têm o limite das fontes de cada linha.
 
 | Referência | Tema | Data indicada | Estado e estudo |
 |---|---|---|---|
@@ -14,9 +14,9 @@ Catálogo construído a partir de incorporações públicas e estudos desta cola
 | [DhGWpc5Oi74](https://www.instagram.com/reel/DhGWpc5Oi74/) | Publicação confirmada; tema ainda não analisado | 2026-12-18T18:07:37+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [DhGCFYkREIM](https://www.instagram.com/reel/DhGCFYkREIM/) | Publicação confirmada; tema ainda não analisado | 2026-12-18T15:09:15+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
 | [DhFtWneBqmt](https://www.instagram.com/reel/DhFtWneBqmt/) | Publicação confirmada; tema ainda não analisado | 2026-12-18T12:03:44+00:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [DhEa6DiPvqo](https://www.instagram.com/reel/DhEa6DiPvqo/) | Redirecionamento de respostas Siri para modelos de IA anunciado | 2026-12-17T21:05:22-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [DhEGZLwB7g9](https://www.instagram.com/reel/DhEGZLwB7g9/) | Conversão de referências sociais em projetos editáveis anunciada | 2026-12-17T18:05:14-03:00 | Na fila: pending · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
-| [DhDx9TztbRZ](https://www.instagram.com/reel/DhDx9TztbRZ/) | Curadoria de provedores de APIs de IA anunciada | 2026-12-17T15:06:21-03:00 | Na fila: analyzing · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DhEa6DiPvqo](https://www.instagram.com/reel/DhEa6DiPvqo/) | Redirecionamento de respostas Siri para modelos de IA anunciado | 2026-12-17T21:05:22-03:00 | Na fila: analyzing · [Contexto de metadados](../processing-queue/resultados/004-contexto-radaropensource.md) |
+| [DhEGZLwB7g9](https://www.instagram.com/reel/DhEGZLwB7g9/) | Conversão de referências sociais em projetos editáveis anunciada | 2026-12-17T18:05:14-03:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/115-popost-remakes-video-carrossel.md) |
+| [DhDx9TztbRZ](https://www.instagram.com/reel/DhDx9TztbRZ/) | Curadoria de provedores de APIs de IA anunciada | 2026-12-17T15:06:21-03:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/114-awesome-free-ai-apis-catalogo.md) |
 | [DhDdMQdBLrk](https://www.instagram.com/reel/DhDdMQdBLrk/) | Biblioteca auto-hospedada de livros e audiolivros anunciada | 2026-12-17T12:04:29-03:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/113-bookorbit-biblioteca-digital.md) |
 | [DhDIZXRIgQ_](https://www.instagram.com/reel/DhDIZXRIgQ_/) | Equipe de agentes em Rust para servidor Linux anunciada | 2026-12-17T09:02:16-03:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/112-superbot-equipe-agentes.md) |
 | [DhCz4amB1Ka](https://www.instagram.com/reel/DhCz4amB1Ka/) | StashDock: painel de arquivos, regras e prompts anunciado | 2026-12-17T06:03:05-03:00 | Vídeo analisado · [Relatório](../../docs/processing-queue/resultados/111-stashdock-biblioteca-contexto.md) |

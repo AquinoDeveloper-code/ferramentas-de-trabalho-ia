@@ -48,8 +48,10 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 111 | Concluído após revisão | [111-stashdock-biblioteca-contexto](resultados/111-stashdock-biblioteca-contexto.md) |
 | 112 | Concluído após revisão | [112-superbot-equipe-agentes](resultados/112-superbot-equipe-agentes.md) |
 | 113 | Concluído após revisão | [113-bookorbit-biblioteca-digital](resultados/113-bookorbit-biblioteca-digital.md) |
+| 114 | Concluído após revisão | [114-awesome-free-ai-apis-catalogo](resultados/114-awesome-free-ai-apis-catalogo.md) |
+| 115 | Concluído após revisão | [115-popost-remakes-video-carrossel](resultados/115-popost-remakes-video-carrossel.md) |
 
-Snapshot da rodada: 130 itens: 113 concluídos e 16 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 130 itens: 115 concluídos e 14 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 

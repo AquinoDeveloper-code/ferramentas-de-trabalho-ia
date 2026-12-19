@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 19/12/2026 12:56 (Brasília)
+Atualização: 19/12/2026 13:01 (Brasília)
 
-Em análise: 1 · Concluído: 113 · Pendente: 16
+Em análise: 1 · Concluído: 115 · Pendente: 14
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -119,9 +119,9 @@ Em análise: 1 · Concluído: 113 · Pendente: 16
 | 111 | [Abrir fonte](https://www.instagram.com/reel/DhCz4amB1Ka/) | — | Concluído | [Relatório](resultados/111-stashdock-biblioteca-contexto.md) |
 | 112 | [Abrir fonte](https://www.instagram.com/reel/DhDIZXRIgQ_/) | — | Concluído | [Relatório](resultados/112-superbot-equipe-agentes.md) |
 | 113 | [Abrir fonte](https://www.instagram.com/reel/DhDdMQdBLrk/) | — | Concluído | [Relatório](resultados/113-bookorbit-biblioteca-digital.md) |
-| 114 | [Abrir fonte](https://www.instagram.com/reel/DhDx9TztbRZ/) | — | Em análise | — |
-| 115 | [Abrir fonte](https://www.instagram.com/reel/DhEGZLwB7g9/) | — | Pendente | — |
-| 116 | [Abrir fonte](https://www.instagram.com/reel/DhEa6DiPvqo/) | — | Pendente | — |
+| 114 | [Abrir fonte](https://www.instagram.com/reel/DhDx9TztbRZ/) | — | Concluído | [Relatório](resultados/114-awesome-free-ai-apis-catalogo.md) |
+| 115 | [Abrir fonte](https://www.instagram.com/reel/DhEGZLwB7g9/) | — | Concluído | [Relatório](resultados/115-popost-remakes-video-carrossel.md) |
+| 116 | [Abrir fonte](https://www.instagram.com/reel/DhEa6DiPvqo/) | — | Em análise | — |
 | 117 | [Abrir fonte](https://www.instagram.com/p/DhERq76JYBx/) | — | Pendente | — |
 | 118 | [Abrir fonte](https://www.instagram.com/reel/Dg6x99WzwX5/) | — | Pendente | — |
 | 119 | [Abrir fonte](https://www.instagram.com/reel/DhDGxCABL_N/) | — | Pendente | — |
