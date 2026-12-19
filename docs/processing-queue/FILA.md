@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 19/12/2026 13:07 (Brasília)
+Atualização: 19/12/2026 13:11 (Brasília)
 
-Em análise: 1 · Concluído: 117 · Pendente: 12
+Em análise: 1 · Concluído: 119 · Pendente: 10
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -123,9 +123,9 @@ Em análise: 1 · Concluído: 117 · Pendente: 12
 | 115 | [Abrir fonte](https://www.instagram.com/reel/DhEGZLwB7g9/) | — | Concluído | [Relatório](resultados/115-popost-remakes-video-carrossel.md) |
 | 116 | [Abrir fonte](https://www.instagram.com/reel/DhEa6DiPvqo/) | — | Concluído | [Relatório](resultados/116-siri-llm-assistente-provedores.md) |
 | 117 | [Abrir fonte](https://www.instagram.com/p/DhERq76JYBx/) | — | Concluído | [Relatório](resultados/117-habilidades-2032-ia-processos.md) |
-| 118 | [Abrir fonte](https://www.instagram.com/reel/Dg6x99WzwX5/) | — | Em análise | — |
-| 119 | [Abrir fonte](https://www.instagram.com/reel/DhDGxCABL_N/) | — | Pendente | — |
-| 120 | [Abrir fonte](https://www.instagram.com/reel/DfqNDAciPjN/) | — | Pendente | — |
+| 118 | [Abrir fonte](https://www.instagram.com/reel/Dg6x99WzwX5/) | — | Concluído | [Relatório](resultados/118-composicao-video-vertical-areas-seguras.md) |
+| 119 | [Abrir fonte](https://www.instagram.com/reel/DhDGxCABL_N/) | — | Concluído | [Relatório](resultados/119-formatos-ads.md) |
+| 120 | [Abrir fonte](https://www.instagram.com/reel/DfqNDAciPjN/) | — | Em análise | — |
 | 121 | [Abrir fonte](https://www.instagram.com/reel/DhDZTGHBN3W/) | — | Pendente | — |
 | 122 | [Abrir fonte](https://www.instagram.com/reel/DeuZvcPqAGV/) | — | Pendente | — |
 | 123 | [Abrir fonte](https://www.instagram.com/reel/DfLCSibu-8N/) | — | Pendente | — |

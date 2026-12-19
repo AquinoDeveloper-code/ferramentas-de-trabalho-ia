@@ -52,8 +52,10 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 115 | Concluído após revisão | [115-popost-remakes-video-carrossel](resultados/115-popost-remakes-video-carrossel.md) |
 | 116 | Concluído após revisão | [116-siri-llm-assistente-provedores](resultados/116-siri-llm-assistente-provedores.md) |
 | 117 | Concluído após revisão | [117-habilidades-2032-ia-processos](resultados/117-habilidades-2032-ia-processos.md) |
+| 118 | Concluído após revisão | [118-composicao-video-vertical-areas-seguras](resultados/118-composicao-video-vertical-areas-seguras.md) |
+| 119 | Concluído após revisão | [119-formatos-ads](resultados/119-formatos-ads.md) |
 
-Snapshot da rodada: 130 itens: 117 concluídos e 12 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 130 itens: 119 concluídos e 10 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 
