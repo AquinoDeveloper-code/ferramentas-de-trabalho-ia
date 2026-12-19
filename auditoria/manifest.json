@@ -433,6 +433,14 @@
     {
       "file": "registros/20261218T191149Z-bc23ab1b.md",
       "sha256": "924bfd19caab105869391cddb8059508dbfa90f2905133043085a38ff5674213"
+    },
+    {
+      "file": "registros/20261219T045901Z-5c8cb9fa.md",
+      "sha256": "7e08ea3a142bad92439797173cf136e617fa0cd2c0b26f5385bff39d3e2b34ce"
+    },
+    {
+      "file": "registros/20261219T045949Z-46634c80.md",
+      "sha256": "240bb3528bab36c5cca8e6ac0d15e86ec469a146c7ab5bb2cea1d7ba6a752359"
     }
   ]
 }

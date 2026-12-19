@@ -453,9 +453,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-15.md",
       "url": "https://www.instagram.com/reel/Dg9-u9UK02L/",
       "queue_id": 94,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/094-freefall-assistente-voz-tela.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg-TZnLhAd1",
@@ -465,9 +465,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-15.md",
       "url": "https://www.instagram.com/reel/Dg-TZnLhAd1/",
       "queue_id": 95,
-      "queue_status": "pending",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/095-clara-kanban-agentes.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "Dg-oFN_Bsbo",
@@ -477,7 +477,7 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-15.md",
       "url": "https://www.instagram.com/reel/Dg-oFN_Bsbo/",
       "queue_id": 96,
-      "queue_status": "pending",
+      "queue_status": "analyzing",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
     },
@@ -651,7 +651,7 @@
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 30,
+  "reviewed_videos": 32,
   "catalogued_urls": 53,
-  "queue_snapshot_generated_at": "2026-12-18T19:11:49.061446+00:00"
+  "queue_snapshot_generated_at": "2026-12-19T04:59:49.002742+00:00"
 }

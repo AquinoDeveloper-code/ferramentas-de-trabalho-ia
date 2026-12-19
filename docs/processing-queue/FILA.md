@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 18/12/2026 16:11 (Brasília)
+Atualização: 19/12/2026 01:59 (Brasília)
 
-Em análise: 1 · Concluído: 92 · Pendente: 30
+Em análise: 1 · Concluído: 95 · Pendente: 27
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -98,10 +98,10 @@ Em análise: 1 · Concluído: 92 · Pendente: 30
 | 90 | [Abrir fonte](https://www.instagram.com/reel/Dg8YJKpuYTS/) | — | Concluído | [Relatório](resultados/090-pequenas-causas-ai.md) |
 | 91 | [Abrir fonte](https://www.instagram.com/reel/Dg8sbD4BUwO/) | — | Concluído | [Relatório](resultados/091-telemetrycleaner.md) |
 | 92 | [Abrir fonte](https://www.instagram.com/reel/Dg9qLXVhJI-/) | — | Concluído | [Relatório](resultados/092-keytremor.md) |
-| 93 | [Abrir fonte](https://www.instagram.com/p/DfsnifUjD_8/) | — | Em análise | — |
-| 94 | [Abrir fonte](https://www.instagram.com/reel/Dg9-u9UK02L/) | — | Pendente | — |
-| 95 | [Abrir fonte](https://www.instagram.com/reel/Dg-TZnLhAd1/) | — | Pendente | — |
-| 96 | [Abrir fonte](https://www.instagram.com/reel/Dg-oFN_Bsbo/) | — | Pendente | — |
+| 93 | [Abrir fonte](https://www.instagram.com/p/DfsnifUjD_8/) | — | Concluído | [Relatório](resultados/093-agencia-ia-2027.md) |
+| 94 | [Abrir fonte](https://www.instagram.com/reel/Dg9-u9UK02L/) | — | Concluído | [Relatório](resultados/094-freefall-assistente-voz-tela.md) |
+| 95 | [Abrir fonte](https://www.instagram.com/reel/Dg-TZnLhAd1/) | — | Concluído | [Relatório](resultados/095-clara-kanban-agentes.md) |
+| 96 | [Abrir fonte](https://www.instagram.com/reel/Dg-oFN_Bsbo/) | — | Em análise | — |
 | 97 | [Abrir fonte](https://www.instagram.com/reel/Dg-9pYvhVuX/) | — | Pendente | — |
 | 98 | [Abrir fonte](https://www.instagram.com/reel/Dg_RHv3zROm/) | — | Pendente | — |
 | 99 | [Abrir fonte](https://www.instagram.com/reel/DhAO6w-MOd7/) | — | Pendente | — |

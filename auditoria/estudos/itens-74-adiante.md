@@ -871,3 +871,117 @@ Uma avaliação posterior deve localizar a origem oficial, confirmar licença e 
 ### Proveniência
 
 Privados em `/workspace/.state/ferramentas-ia/analyses/92/`: vídeo, ffprobe, ASR Whisper small, `contato.png`, `detalhe3.png`, `detalhe21.png`, captura/rede, relatório e hashes. Pacote lido integralmente: `c876a5bbdf67eb11a687121411a9c231d3f181e29dd5df0ea624889ef366a1a4`. Coleta pública com execução autorizada fora da restrição local. Revisão independente pendente.
+
+
+
+#93 — Agência de IA orientada a processos
+
+Fonte: https://www.instagram.com/p/DfsnifUjD_8/ — @eusoukelvincleto. Análise de todas as10 imagens reais do carrossel, sem índice específico solicitado. O objeto público do próprio post contém10 entradas de mídia, todas de imagem;10/10 foram baixadas e examinadas. Não há vídeo no objeto nem ASR aplicável. A leitura pública respondeu com conteúdo do post; nenhuma interação com autor foi enviada.
+
+### Conteúdo por imagem
+
+1. Capa: “Se eu fosse abrir uma agência de IA em2027, faria isto”. Trata-se de orientação comercial prospectiva, não demonstração de software.
+2. Empresas querem leads qualificados, menos ligações perdidas, suporte rápido, menos burocracia, conteúdo e follow-up. A IA seria infraestrutura do resultado.
+3. Escolher processo caro. Exemplos: responder leads imobiliários em até60 segundos, pesquisar/personalizar prospecção B2B e suporte N1 com escalonamento humano. São exemplos promocionais, sem resultados medidos apresentados.
+4. Filtrar problemas por frequência, custo, repetição e mensurabilidade. Priorizar dinheiro, tempo ou capacidade.
+5. Oferta em quatro etapas: auditoria do processo, piloto pago delimitado, medição do resultado e expansão. Precificar por valor e risco da implementação, não por quantidade de nós.
+6. Stack em camadas: raciocínio com marcas GPT/Claude; agentes com OpenAI Agents API/Agents SDK; automação com n8n, Make ou código; sistemas empresariais; segurança com logs, avaliações, permissões e aprovação humana. A imagem distingue automação previsível de agente que exige julgamento. Nomes/versões ilustrados não foram confirmados em documentação externa nem testados.
+7. Construir prova antes de buscar clientes: processo real pequeno, versão funcional, dados de teste realistas, quebra proposital, correção de extremos e aprovação humana onde falhas importam. Registrar antes→sistema→depois. Exemplo visual de lead, pesquisa, qualificação, rascunho, aprovação e atualização de CRM.
+8. Aquisição por sinais concretos de dor: leads sem resposta, conteúdo manual ou contratação operacional. Propor abordagem contextual; recomenda30 bons prospectos em vez de spam a3.000 empresas. Não oferece evidência quantitativa dessa comparação.
+9. Diagnosticar na chamada: processo atual, frequência, responsáveis, duração, falhas, sistemas e resultado desejado. Fluxo: problema→linha de base→piloto pago→métrica→implantação; depois monitorar, avaliar, corrigir, melhorar e expandir. Alerta explícito contra prometer “100% autônomo”.
+10. Encerramento promocional: comentar “NOVA ECONOMIA” para receber material por DM. Material adicional não foi solicitado nem examinado.
+
+### Avaliação e aplicação
+
+O valor está no método de descoberta, piloto e medição, não numa ferramenta exclusiva. É aplicável como roteiro de consultoria: documentar uma linha de base, escolher uma etapa reversível, definir responsável humano e avaliar tempo, custo, qualidade e conversão. Exemplos como responder em60 segundos devem virar metas negociadas e medidas, não garantias copiadas do post.
+
+A stack é um mapa ilustrativo. Não há código, repositório, licença, preços ou evidência de execução demonstrados. Logos não comprovam integração. A previsão sobre2027 e a vantagem de “sair na frente” são alegações comerciais. Para adoção, validar disponibilidade atual de cada produto e adequação dos dados, definir escopo e critérios de aceitação e comparar o piloto com o processo anterior. Nenhuma instalação, compra ou configuração foi realizada.
+
+### Evidência e limites
+
+Originais privados: `analyses/93/post-object.json`, `slide-01.jpg` até `slide-10.jpg`; inventário `media-inventory.json` com índice, tipo, caminho, status HTTP e SHA256. `contact.jpg` reúne as10 imagens examinadas. HTML e captura pública preservados. O manifesto `SHA256SUMS` fixa os artefatos. Fonte primária consultada: o próprio post; não houve investigação de homônimos ou verificação externa das marcas/versões.
+
+
+
+## 094 — Freefall: assistente de voz e tela
+
+Fonte: https://www.instagram.com/reel/Dg9-u9UK02L/
+Projeto identificado: https://github.com/walidboulanouar/freefall
+
+### Resultado
+
+O Reel apresenta o Freefall como agente que recebe voz e contexto visual para operar aplicativos. A identidade é corroborada pelo nome, logotipo e URL legível no material, além dos metadados públicos já coletados do repositório. O conteúdo é uma apresentação promocional apoiada em página do projeto e animação de interface; não demonstra uma sessão completa verificável de comando falado, execução e resultado em um computador do apresentador.
+
+### Sequência observada e fala
+
+A mídia analisada tem 25,281 segundos, resolução 720 × 1280 e faixa de áudio, com seis segmentos de transcrição automática lidos integralmente. A prancha de nove quadros e o detalhe ampliado foram examinados.
+
+- 0–4,6 s: a chamada “Seu Mac clica sozinho” acompanha uma interface Directory com campo de pesquisa e ponteiro ilustrado. A narração promete que falar no microfone faz o Mac clicar.
+- 4,6–13,56 s: a página Freefall ocupa a tela. O texto visível descreve agente de voz e tela, processamento de tela/voz e planejamento com decisões rápidas. A fala atribui ao projeto movimentos de mouse, preenchimento de campos e abertura de programas enquanto o usuário fala.
+- Na região intermediária aparecem cartões: controlar o Mac por voz, operar apps em segundo plano sem mover o mouse e simular ações antes de clicar. Os selos “open source”, “roda local” e “um comando” são mensagens promocionais, não medições.
+- 13,56–18,6 s: a narração enumera provedores e modelos locais. O ASR registra “Cloud, chat de PT”, provavelmente referências a Claude e ChatGPT; a grafia não é transcrição humana confirmada. O texto da página nomeia OpenAI, Anthropic, Google Gemini, OpenRouter e execução local.
+- 18,6–21,76 s: a fala diz que encostar no mouse devolve o controle. A imagem continua mostrando a apresentação do projeto, sem teste específico dessa interrupção.
+- 21,76–24,04 s: chamada para comentar “clique” e receber link por direct. É uma ação de divulgação; não foi executada.
+
+O número 703 e o rótulo Python aparecem na moldura editorial. Não constituem contagem atual verificada do GitHub. A busca no Directory e o ponteiro estilizado ilustram o produto; os quadros não comprovam latência, robustez ou a alegação universal de funcionamento com qualquer modelo.
+
+### Confronto com a documentação coletada
+
+O README e os metadados de `walidboulanouar/freefall` confirmam a proposta de agente de voz e tela. A licença MIT aparece no README e no campo de licença da API; não houve auditoria jurídica ou revisão do código/licenças de todas as dependências.
+
+A documentação descreve app macOS 14 ou posterior em Apple silicon, sem suporte a Macs Intel. A versão documental 0.3.0 inclui Windows e Linux em preview, enquanto a página mostrada no Reel apresenta o produto como macOS. Isso é diferença entre os materiais disponíveis, sem evidência suficiente para datar a gravação ou atribuir erro ao vídeo.
+
+O README descreve modos Dry-run (planeja sem clicar), Background (atua em aplicativos sem deslocar o ponteiro do usuário), Drive (mouse/teclado reais, com ativação) e Guide (orientação visual). A afirmação de retomar controle pelo mouse exige contexto: a documentação a aplica ao CLI e aos modos Drive/Dry-run; Background permite uso paralelo em outros apps. Esc duas vezes é o mecanismo documentado de parada geral. Nada disso foi testado nesta análise.
+
+A compatibilidade é declarada para OpenAI, Anthropic, Gemini, OpenRouter e servidores locais/compatíveis; a documentação também menciona ChatGPT por Codex CLI autenticado. Isso não significa equivalência entre modelos, nem acesso gratuito a APIs. A aplicação é apresentada como gratuita, com eventual cobrança pelo uso do modelo. “Roda local” não garante privacidade local em qualquer configuração: o README informa envio de tela, voz e texto aos serviços escolhidos, e descreve opções locais e modo privado de uma aplicação.
+
+A documentação exige permissões de gravação de tela, acessibilidade e microfone. Descreve chaves no Keychain, demonstração roteirizada sem chave/rede, confirmações para ações sensíveis e downloads ainda sem assinatura. São características declaradas pelo mantenedor, não controles auditados aqui. A composição planejador, decisor e executor explica a promessa de agir durante a fala; não fornece comprovação independente de desempenho no Reel.
+
+### Utilidade e limites
+
+É um candidato para experimentar automação de interfaces e acessibilidade por voz, especialmente em Mac Apple silicon. Uma avaliação prática deveria começar com Demo/Dry-run, em uma tarefa reversível e sem conteúdo pessoal na tela, e comparar o plano com a ação pretendida antes de habilitar execução. Essa é uma proposta de avaliação, não instalação realizada.
+
+Não foram instalados aplicativos, configuradas contas, usadas chaves nem executados comandos do projeto. Não foram medidos velocidade, consumo, acurácia de voz em português ou confiabilidade em aplicativos reais. As fontes públicas foram reaproveitadas da coleta existente, sem nova consulta de rede. O pacote registra vínculo da fonte fornecido pelo operador sujeito a revisão; a coerência visual sustenta a identificação do produto, mas não substitui uma prova técnica adicional da origem da mídia.
+
+Evidências brutas, transcrição e mídia permanecem privadas. O relatório distingue o que aparece no Reel das declarações do README e das propostas desta análise.
+
+
+
+## 095 — Clara: Kanban no repositório para agentes de código
+
+Fonte: https://www.instagram.com/reel/Dg-TZnLhAd1/
+
+### Resultado
+
+O Reel apresenta Clara, um sistema de gestão de tarefas para equipes que usam agentes de programação. O diferencial anunciado é manter o quadro em arquivos Markdown no próprio repositório e permitir que pessoas e agentes usem o mesmo estado, por terminal, interface web e MCP. O vídeo mostra uma apresentação documental e cartões promocionais, sem uma execução completa de tarefa, criação de branch ou pull request observável.
+
+### Evidência examinada e sequência
+
+Foram lidos integralmente os sete segmentos de transcrição automática e examinados a prancha de nove quadros com tempos e os três detalhes ampliados. O vídeo tem 24,598 segundos, 720 × 1280 e faixa de áudio.
+
+- 0–4,6 s: a narração promete que o agente de código pode pegar tarefas do Kanban sozinho. Em 2,733 s aparece a página Clara, com “Your coding agents write the code” e tabela de capacidades.
+- 4,6–11,04 s: a fala descreve tarefas em Markdown dentro do repositório, sem servidor. Em 5,466 s a tabela informa que a pasta `.clara/` guarda tickets em Markdown e histórico append-only, ambos mesclados pelo Git. Em 8,199 s começa a transição para cartões explicativos.
+- 10,932–13,666 s: os cartões anunciam planejar épicos e tarefas com IA, colocar agentes para programar e abrir PRs e criar um segundo cérebro em grafo do projeto. Selos dizem open source, sem conta e execução local.
+- 11,04–18,24 s: a narração descreve abrir tarefas pelo terminal, agentes obterem cards por MCP e criarem branch para programar. Em 16,399 s retorna a tabela, não uma gravação de terminal executando esses passos.
+- 18,24–21 s: o ASR produz uma frase gramaticalmente incerta sobre entregar código para revisão. Não é possível tratar a redação automática como citação exata. Em 19,132 s a página legível descreve agentes que reivindicam tickets, trabalham em Git worktrees próprios e entregam trabalho para revisão; isso sustenta o sentido geral, sem comprovar execução.
+- 21–23,36 s: pedido para comentar “Kanban” e receber link por direct; o quadro de 21,865 s contém essa chamada. Nenhum comentário ou mensagem foi enviado.
+
+### O que a página exibida declara
+
+O detalhe inicial permite ler uma tabela com uma pasta de quadro, 102 operações compartilhadas entre CLI, quadro web, MCP, REST e biblioteca TypeScript, 19 ferramentas MCP para encontrar a próxima tarefa pronta, reivindicá-la, ler contexto, perguntar e entregar. São números da documentação mostrada, não inventário conferido no código atual.
+
+A tabela também declara um grafo ligando notas, tickets, sprints, pessoas, etiquetas, documentos e arquivos de código; cinco tipos de notas automáticas; sete agentes configuráveis por um comando, com adaptador personalizado; e sete importadores: Jira, Linear, GitHub issues, Trello, Beads, Backlog.md e Vibe Kanban. Esses itens indicam escopo anunciado, sem teste de interoperabilidade nesta análise.
+
+O detalhe final identifica Clara e o slogan “Jira tracks work. Clara ships it.” A descrição apresenta memória e guardrails para código escrito com IA, quadro em Markdown, CLI ou web para pessoas e MCP para agentes. A menção explícita a Git worktrees é mais específica que a simplificação “criam a branch” da narração. O papel do Clara é organizar contexto, reivindicação e entrega; o material não prova que qualquer agente conectado programe corretamente ou abra PRs automaticamente sem configuração.
+
+A página exibida contém badges npm v1.1.0, licença Apache-2.0, Node 22+, MCP 19 tools e ausência de telemetria. A licença é uma declaração visual do material, não uma confirmação independente do arquivo LICENSE. O nome Clara e TypeScript estão legíveis, mas o proprietário e a URL exata do repositório não estão identificáveis nos quadros examinados. Não foi atribuída URL por semelhança de nome nem feita consulta pública a um endereço adivinhado.
+
+“Sem servidor” significa, no contexto anunciado, ausência de serviço central de persistência/conta: a própria tabela diz que o quadro web escuta apenas em 127.0.0.1. Há portanto componente local atendendo a interface. “Roda local” e “sem conta” não demonstram que o agente/modelo usado pela equipe opere offline ou sem credenciais; esse aspecto depende da integração e não é explicado no Reel.
+
+A moldura mostra cerca de 1,0 mil estrelas e o cartão 1.040. São elementos editoriais capturados no vídeo, não contagem atual verificada.
+
+### Aplicação possível e limites
+
+A proposta pode servir a projetos que desejam versionar tarefas junto do código, fornecer contexto comum aos agentes e revisar suas entregas. Uma avaliação útil seria criar uma tarefa reversível em repositório de teste, observar reivindicação exclusiva, isolamento em worktree e entrega para revisão, incluindo como o sistema resolve duas tentativas concorrentes. Isso é sugestão de avaliação; concorrência, bloqueios e qualidade da entrega não foram testados.
+
+Não houve instalação, conta, configuração MCP, criação de branch/worktree, alteração de código nem abertura de PR. A análise usa mídia e ASR já coletados; não foram repetidos coleta ou reconhecimento de fala. A amostragem visual não equivale à inspeção de cada quadro. O pacote registra vínculo da fonte fornecido pelo operador sujeito a revisão; o conteúdo é coerente com a apresentação Clara, sem prova técnica adicional da origem. Mídia e transcrição brutas permanecem privadas.
