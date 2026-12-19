@@ -31,8 +31,10 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 94 | Concluído após revisão | [094-freefall-assistente-voz-tela](resultados/094-freefall-assistente-voz-tela.md) |
 | 95 | Concluído após revisão | [095-clara-kanban-agentes](resultados/095-clara-kanban-agentes.md) |
 | 96 | Concluído após revisão | [096-proprio-punho-escrita-juridica](resultados/096-proprio-punho-escrita-juridica.md) |
+| 97 | Concluído após revisão | [097-redator-adversarial-revisao-juridica](resultados/097-redator-adversarial-revisao-juridica.md) |
+| 98 | Concluído após revisão | [098-explainer-video](resultados/098-explainer-video.md) |
 
-Snapshot da rodada: 123 itens: 96 concluídos e 26 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 123 itens: 98 concluídos e 24 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 

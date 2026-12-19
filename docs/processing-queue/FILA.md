@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 19/12/2026 02:04 (Brasília)
+Atualização: 19/12/2026 02:08 (Brasília)
 
-Em análise: 1 · Concluído: 96 · Pendente: 26
+Em análise: 1 · Concluído: 98 · Pendente: 24
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -102,9 +102,9 @@ Em análise: 1 · Concluído: 96 · Pendente: 26
 | 94 | [Abrir fonte](https://www.instagram.com/reel/Dg9-u9UK02L/) | — | Concluído | [Relatório](resultados/094-freefall-assistente-voz-tela.md) |
 | 95 | [Abrir fonte](https://www.instagram.com/reel/Dg-TZnLhAd1/) | — | Concluído | [Relatório](resultados/095-clara-kanban-agentes.md) |
 | 96 | [Abrir fonte](https://www.instagram.com/reel/Dg-oFN_Bsbo/) | — | Concluído | [Relatório](resultados/096-proprio-punho-escrita-juridica.md) |
-| 97 | [Abrir fonte](https://www.instagram.com/reel/Dg-9pYvhVuX/) | — | Em análise | — |
-| 98 | [Abrir fonte](https://www.instagram.com/reel/Dg_RHv3zROm/) | — | Pendente | — |
-| 99 | [Abrir fonte](https://www.instagram.com/reel/DhAO6w-MOd7/) | — | Pendente | — |
+| 97 | [Abrir fonte](https://www.instagram.com/reel/Dg-9pYvhVuX/) | — | Concluído | [Relatório](resultados/097-redator-adversarial-revisao-juridica.md) |
+| 98 | [Abrir fonte](https://www.instagram.com/reel/Dg_RHv3zROm/) | — | Concluído | [Relatório](resultados/098-explainer-video.md) |
+| 99 | [Abrir fonte](https://www.instagram.com/reel/DhAO6w-MOd7/) | — | Em análise | — |
 | 100 | [Abrir fonte](https://www.instagram.com/reel/Dg7UwLwRS7x/) | — | Pendente | — |
 | 101 | [Abrir fonte](https://www.instagram.com/reel/DhAWgKkNOMZ/) | — | Pendente | — |
 | 102 | [Abrir fonte](https://www.instagram.com/reel/DgNW_XRvJiz/) | — | Pendente | — |
