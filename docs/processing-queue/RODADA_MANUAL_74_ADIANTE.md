@@ -38,8 +38,9 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 101 | Concluído após revisão | [101-vender-servico-com-software](resultados/101-vender-servico-com-software.md) |
 | 102 | Concluído após revisão | [102-criativos-modulares-gancho-corpo-cta](resultados/102-criativos-modulares-gancho-corpo-cta.md) |
 | 103 | Concluído após revisão | [103-lgpd-skills-auditoria-privacidade](resultados/103-lgpd-skills-auditoria-privacidade.md) |
+| 104 | Concluído após revisão | [104-pasteplus-captura-historico-gravacao](resultados/104-pasteplus-captura-historico-gravacao.md) |
 
-Snapshot da rodada: 130 itens: 103 concluídos e 26 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 130 itens: 104 concluídos e 25 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 

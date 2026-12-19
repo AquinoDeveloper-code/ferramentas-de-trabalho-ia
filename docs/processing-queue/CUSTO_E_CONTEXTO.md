@@ -37,3 +37,6 @@ A inferência totalmente local com Ollama evita uso do Codex naquela etapa, mas 
 ## Continuidade dos pendentes
 
 O analista anterior atingiu limite de uso no83 após coletar mídia/ASR. A lease foi recuperada pelaCLI e o relatório terminou com evidências existentes, em sessão compacta;83foi aprovado e concluído. Novos links118–123foram registrados. O pedido “Continue” mantém o fechamento manual da lista atual até123, sem agendamento futuro.
+
+
+Na retomada seguinte, o usuário autorizou os28itens103–130com baixo custo e muita qualidade. A mídia/ASR103foi reaproveitada sem download ou transcrição repetidos; revisão independente conferiu6segmentos,10quadros,3detalhes e hashes antes de done. Os novos124–130estão incluídos somente nesta rodada manual finita. Não há medição de créditos economizados nem recibo de execução Ollama no Mac.

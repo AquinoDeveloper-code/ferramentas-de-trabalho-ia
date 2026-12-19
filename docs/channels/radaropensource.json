@@ -537,9 +537,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-15-complementar.md",
       "url": "https://www.instagram.com/reel/DhA4PJ6IVyR/",
       "queue_id": 104,
-      "queue_status": "analyzing",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/104-pasteplus-captura-historico-gravacao.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "DhBM4R1q1pu",
@@ -549,7 +549,7 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-15-complementar.md",
       "url": "https://www.instagram.com/reel/DhBM4R1q1pu/",
       "queue_id": 105,
-      "queue_status": "pending",
+      "queue_status": "analyzing",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
     },
@@ -723,7 +723,7 @@
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 37,
+  "reviewed_videos": 38,
   "catalogued_urls": 59,
-  "queue_snapshot_generated_at": "2026-12-19T15:27:08.696919+00:00"
+  "queue_snapshot_generated_at": "2026-12-19T15:30:41.583981+00:00"
 }

@@ -15,7 +15,7 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-19T15:27:08.696919+00:00",
+    "snapshot_generated_at": "2026-12-19T15:30:41.583981+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
@@ -23,8 +23,8 @@
     "total": 130,
     "counts": {
       "analyzing": 1,
-      "done": 103,
-      "pending": 26
+      "done": 104,
+      "pending": 25
     },
     "single_active_limit": 1,
     "jobs": [
@@ -968,16 +968,16 @@
         "url": "https://www.instagram.com/reel/DhA4PJ6IVyR/",
         "kind": "reel",
         "requested_images": [],
-        "status": "analyzing",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/104-pasteplus-captura-historico-gravacao.md"
       },
       {
         "id": 105,
         "url": "https://www.instagram.com/reel/DhBM4R1q1pu/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },
