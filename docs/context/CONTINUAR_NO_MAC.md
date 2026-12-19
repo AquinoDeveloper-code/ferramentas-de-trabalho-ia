@@ -14,7 +14,7 @@ Instalar e executar localmente no Mac o processo de análise dos pendentes com O
 - [Ollama Video Lab](../../tools/ollama-video-lab/README.md)
 - [Decisão de integração](../adr/0013-fila-local-ollama.md)
 
-Último snapshot público: **130 itens: 104 concluídos e 25 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa**. A automação antiga permanece pausada. O novo pedido autoriza preparar/rodar esta fila local, não reativar agenda permanente. O banco privado Cloud não é o banco Mac; importar com preservação de IDs e nunca fundir SQLite por cópia cega. Os itens74em diante estão em rodada manual finita de vídeos; consulte a fila atual para estados. Não reabra concluídos. O post93 ainda requer coletor de imagens: o trabalhador atual não substitui carrossel por vídeo.
+Último snapshot público: **130 itens: 105 concluídos e 24 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa**. A automação antiga permanece pausada. O novo pedido autoriza preparar/rodar esta fila local, não reativar agenda permanente. O banco privado Cloud não é o banco Mac; importar com preservação de IDs e nunca fundir SQLite por cópia cega. Os itens74em diante estão em rodada manual finita de vídeos; consulte a fila atual para estados. Não reabra concluídos. O post93 ainda requer coletor de imagens: o trabalhador atual não substitui carrossel por vídeo.
 
 ## Passagem para o Terminal
 

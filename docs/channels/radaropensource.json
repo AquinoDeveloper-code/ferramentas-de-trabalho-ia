@@ -549,9 +549,9 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-15-complementar.md",
       "url": "https://www.instagram.com/reel/DhBM4R1q1pu/",
       "queue_id": 105,
-      "queue_status": "analyzing",
-      "report_ref": null,
-      "coverage": "metadata_catalogue_only"
+      "queue_status": "done",
+      "report_ref": "docs/processing-queue/resultados/105-deskdive-controle-desktop-ia.md",
+      "coverage": "reviewed_public_video_analysis"
     },
     {
       "shortcode": "DhBhUuCMUt_",
@@ -561,7 +561,7 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-15-complementar.md",
       "url": "https://www.instagram.com/reel/DhBhUuCMUt_/",
       "queue_id": 106,
-      "queue_status": "pending",
+      "queue_status": "analyzing",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
     },
@@ -723,7 +723,7 @@
     }
   ],
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
-  "reviewed_videos": 38,
+  "reviewed_videos": 39,
   "catalogued_urls": 59,
-  "queue_snapshot_generated_at": "2026-12-19T15:30:41.583981+00:00"
+  "queue_snapshot_generated_at": "2026-12-19T15:33:31.164131+00:00"
 }
