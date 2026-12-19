@@ -585,7 +585,7 @@
       "metadata_source": "docs/processing-queue/coletas/2026-12-15-consulta3.md",
       "url": "https://www.instagram.com/reel/DhCz4amB1Ka/",
       "queue_id": 111,
-      "queue_status": "pending",
+      "queue_status": "analyzing",
       "report_ref": null,
       "coverage": "metadata_catalogue_only"
     },
@@ -725,5 +725,5 @@
   "note": "Temas resumem referências identificadas; não comprovam promessas dos posts. Datas sem hora preservam precisão da fonte histórica.",
   "reviewed_videos": 41,
   "catalogued_urls": 59,
-  "queue_snapshot_generated_at": "2026-12-19T15:43:45.209102+00:00"
+  "queue_snapshot_generated_at": "2026-12-19T15:46:39.555058+00:00"
 }
