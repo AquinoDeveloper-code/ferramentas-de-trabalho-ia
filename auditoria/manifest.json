@@ -493,6 +493,10 @@
     {
       "file": "registros/20261219T090621Z-0ec47e83.md",
       "sha256": "50bd6b77bd68eefcba9d574e2e450632925cd29cac916c85d05845bd853169e9"
+    },
+    {
+      "file": "registros/20261219T122953Z-1ea58948.md",
+      "sha256": "3affc0355ededf2b1f2a04fc6ff1d17f0fc82df04d1c871f60cda6867004ea2a"
     }
   ]
 }
