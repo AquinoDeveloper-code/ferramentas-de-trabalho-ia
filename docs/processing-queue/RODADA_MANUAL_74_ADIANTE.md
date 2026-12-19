@@ -33,8 +33,10 @@ Estado inicial:109itens,73concluídos e36pendentes. Primeiro candidato FIFO:74, 
 | 96 | Concluído após revisão | [096-proprio-punho-escrita-juridica](resultados/096-proprio-punho-escrita-juridica.md) |
 | 97 | Concluído após revisão | [097-redator-adversarial-revisao-juridica](resultados/097-redator-adversarial-revisao-juridica.md) |
 | 98 | Concluído após revisão | [098-explainer-video](resultados/098-explainer-video.md) |
+| 99 | Concluído após revisão | [099-paperless-ngx](resultados/099-paperless-ngx.md) |
+| 100 | Concluído após revisão | [100-outdoor-ia-legibilidade](resultados/100-outdoor-ia-legibilidade.md) |
 
-Snapshot da rodada: 123 itens: 98 concluídos e 24 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
+Snapshot da rodada: 123 itens: 100 concluídos e 22 pendentes; 1 ativos, 0 bloqueados e 0 em retentativa. Mídia, transcrições integrais e logs permanecem privados.
 
 ## Destinos
 

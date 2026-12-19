@@ -1,8 +1,8 @@
 # Estado da fila
 
-Atualização: 19/12/2026 02:08 (Brasília)
+Atualização: 19/12/2026 02:14 (Brasília)
 
-Em análise: 1 · Concluído: 98 · Pendente: 24
+Em análise: 1 · Concluído: 100 · Pendente: 22
 
 | ID | Pedido | Imagens solicitadas | Estado | Resultado |
 |---|---|---|---|---|
@@ -104,9 +104,9 @@ Em análise: 1 · Concluído: 98 · Pendente: 24
 | 96 | [Abrir fonte](https://www.instagram.com/reel/Dg-oFN_Bsbo/) | — | Concluído | [Relatório](resultados/096-proprio-punho-escrita-juridica.md) |
 | 97 | [Abrir fonte](https://www.instagram.com/reel/Dg-9pYvhVuX/) | — | Concluído | [Relatório](resultados/097-redator-adversarial-revisao-juridica.md) |
 | 98 | [Abrir fonte](https://www.instagram.com/reel/Dg_RHv3zROm/) | — | Concluído | [Relatório](resultados/098-explainer-video.md) |
-| 99 | [Abrir fonte](https://www.instagram.com/reel/DhAO6w-MOd7/) | — | Em análise | — |
-| 100 | [Abrir fonte](https://www.instagram.com/reel/Dg7UwLwRS7x/) | — | Pendente | — |
-| 101 | [Abrir fonte](https://www.instagram.com/reel/DhAWgKkNOMZ/) | — | Pendente | — |
+| 99 | [Abrir fonte](https://www.instagram.com/reel/DhAO6w-MOd7/) | — | Concluído | [Relatório](resultados/099-paperless-ngx.md) |
+| 100 | [Abrir fonte](https://www.instagram.com/reel/Dg7UwLwRS7x/) | — | Concluído | [Relatório](resultados/100-outdoor-ia-legibilidade.md) |
+| 101 | [Abrir fonte](https://www.instagram.com/reel/DhAWgKkNOMZ/) | — | Em análise | — |
 | 102 | [Abrir fonte](https://www.instagram.com/reel/DgNW_XRvJiz/) | — | Pendente | — |
 | 103 | [Abrir fonte](https://www.instagram.com/reel/DhAj2-9A5ar/) | — | Pendente | — |
 | 104 | [Abrir fonte](https://www.instagram.com/reel/DhA4PJ6IVyR/) | — | Pendente | — |

@@ -15,7 +15,7 @@
   "authority": {
     "current_state": "docs/context/ESTADO_ATUAL.md",
     "queue_snapshot": "docs/processing-queue/estado.json",
-    "snapshot_generated_at": "2026-12-19T05:08:20.502981+00:00",
+    "snapshot_generated_at": "2026-12-19T05:14:50.234236+00:00",
     "operational_database": "private_cloud_sqlite_not_versioned",
     "historical_docs_are_not_current_status": true
   },
@@ -23,8 +23,8 @@
     "total": 123,
     "counts": {
       "analyzing": 1,
-      "done": 98,
-      "pending": 24
+      "done": 100,
+      "pending": 22
     },
     "single_active_limit": 1,
     "jobs": [
@@ -923,25 +923,25 @@
         "url": "https://www.instagram.com/reel/DhAO6w-MOd7/",
         "kind": "reel",
         "requested_images": [],
-        "status": "analyzing",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/099-paperless-ngx.md"
       },
       {
         "id": 100,
         "url": "https://www.instagram.com/reel/Dg7UwLwRS7x/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "done",
         "last_error": null,
-        "result_ref": null
+        "result_ref": "docs/processing-queue/resultados/100-outdoor-ia-legibilidade.md"
       },
       {
         "id": 101,
         "url": "https://www.instagram.com/reel/DhAWgKkNOMZ/",
         "kind": "reel",
         "requested_images": [],
-        "status": "pending",
+        "status": "analyzing",
         "last_error": null,
         "result_ref": null
       },
